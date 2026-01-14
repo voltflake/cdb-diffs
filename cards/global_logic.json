@@ -690,15 +690,15 @@
     "max_spectators_per_match": 10,
     "backfiller_warning_time": 180,
     "backfiller_kick_time": 240,
-    "min_build_time": 30,
+    "min_build_time": 0,
     "max_build_time": 600,
     "default_build_time": 300,
-    "min_respawn_time_mod": -0.75,
+    "min_respawn_time_mod": -0.93,
     "max_respawn_time_mod": 1,
     "default_resource_cap": 7500,
     "min_resource_cap": 1,
     "max_resource_cap": 15000,
-    "default_init_resource": 4000,
+    "default_init_resource": 2000,
     "min_init_resource": 1,
     "max_init_resource": 15000,
     "stop_on_creator_leave": true
@@ -707,7 +707,7 @@
     "game_mode": "game_mode_time_trial",
     "courses": [
       {
-        "map": "map_tt_boxer",
+        "map": null,
         "hero": "unit_hero_boxer",
         "devices": [
           "device_block_crate",
@@ -948,7 +948,7 @@
         ]
       },
       {
-        "map": "map_tt_nick_maze_test",
+        "map": null,
         "hero": "unit_hero_doc_eliza",
         "devices": [
           "device_block_crate",
@@ -1189,7 +1189,7 @@
         ]
       },
       {
-        "map": "map_tt_cogwheel",
+        "map": null,
         "hero": "unit_hero_cogwheel",
         "devices": [
           "device_cogwheel_mortar",
@@ -1431,7 +1431,7 @@
         ]
       },
       {
-        "map": "map_tt_tony",
+        "map": null,
         "hero": "unit_hero_engineer",
         "devices": [
           "device_block_crate",
@@ -1672,7 +1672,7 @@
         ]
       },
       {
-        "map": "map_tt_nigel",
+        "map": null,
         "hero": "unit_hero_hunter",
         "devices": [
           "device_block_crate",
@@ -1913,7 +1913,7 @@
         ]
       },
       {
-        "map": "map_tt_genie",
+        "map": null,
         "hero": "unit_hero_djinn",
         "devices": [
           "device_djinn_lamp",
@@ -2247,7 +2247,19 @@
       "power_coeff": 1.35,
       "max_level": 200,
       "level_rewards": {
+        "1": {
+          "type": "currency",
+          "currency": {
+            "virtual": 100
+          }
+        },
         "2": {
+          "type": "currency",
+          "currency": {
+            "virtual": 100
+          }
+        },
+        "4": {
           "type": "currency",
           "currency": {
             "virtual": 100
@@ -2325,25 +2337,7 @@
             "virtual": 500
           }
         },
-        "1": {
-          "type": "currency",
-          "currency": {
-            "virtual": 100
-          }
-        },
-        "4": {
-          "type": "currency",
-          "currency": {
-            "virtual": 100
-          }
-        },
         "125": {
-          "type": "currency",
-          "currency": {
-            "virtual": 1500
-          }
-        },
-        "175": {
           "type": "currency",
           "currency": {
             "virtual": 1500
@@ -2353,6 +2347,12 @@
           "type": "loot_crate",
           "crate_key": "loot_crate_uncommon",
           "amount": 1
+        },
+        "175": {
+          "type": "currency",
+          "currency": {
+            "virtual": 1500
+          }
         },
         "200": {
           "type": "loot_crate",
@@ -10671,8 +10671,8 @@
   "christmas_logic": {
     "match_count_unlock_reward": 10,
     "reward_key": "reward_christmas_2017",
-    "event_begin": "2017-12-19T14:00:00",
-    "event_end": "2018-01-02T23:59:59"
+    "event_begin": "2017-12-20T00:00:00",
+    "event_end": "2018-01-03T09:59:59"
   },
   "queue_dodge_logic": {
     "queue_dodge_timeout_hours": 12,
@@ -10904,9 +10904,9 @@
   },
   "perks": {
     "offensive": [
-      "perk_off_dig_that_ammo_1",
-      "perk_off_dig_that_ammo_2",
-      "perk_off_dig_that_ammo_3",
+      "perk_def_dig_that_health_1",
+      "perk_def_dig_that_health_2",
+      "perk_def_dig_that_health_3",
       "perk_off_killer_shield_1",
       "perk_off_killer_shield_2",
       "perk_off_killer_shield_3",
@@ -10915,10 +10915,10 @@
       "perk_off_killer_ammo_3",
       "perk_off_health_scavenger_1",
       "perk_off_health_scavenger_2",
-      "perk_off_health_scavenger_3",
       "perk_off_bags_of_bullets_1",
       "perk_off_bags_of_bullets_2",
       "perk_off_bags_of_bullets_3",
+      "perk_off_mags_of_bullets_3",
       "perk_off_quick_fingers_1",
       "perk_off_quick_fingers_2",
       "perk_off_quick_fingers_3",
@@ -10927,27 +10927,22 @@
       "perk_off_nerves_of_steel_3",
       "perk_off_fast_restock_1",
       "perk_off_fast_restock_2",
-      "perk_off_fast_restock_3",
       "perk_off_breadwinner_1",
       "perk_off_breadwinner_2",
-      "perk_off_breadwinner_3"
+      "perk_off_breadwinner_3",
+      "perk_off_rapid_reset_3"
     ],
     "defensive": [
-      "perk_def_dig_that_health_1",
-      "perk_def_dig_that_health_2",
-      "perk_def_dig_that_health_3",
       "perk_def_fleet_footed_1",
       "perk_def_fleet_footed_2",
       "perk_def_fleet_footed_3",
-      "perk_def_healthy_1",
-      "perk_def_healthy_2",
-      "perk_def_healthy_3",
       "perk_def_toe_ball_heel_knee_1",
       "perk_def_toe_ball_heel_knee_2",
       "perk_def_toe_ball_heel_knee_3",
       "perk_def_walk_it_off_1",
       "perk_def_walk_it_off_2",
       "perk_def_walk_it_off_3",
+      "perk_def_last_stand_momentum_3",
       "perk_def_killer_bricks_1",
       "perk_def_killer_bricks_2",
       "perk_def_killer_bricks_3",
@@ -10959,7 +10954,10 @@
       "perk_def_greedy_3",
       "perk_def_killer_speed_1",
       "perk_def_killer_speed_2",
-      "perk_def_killer_speed_3"
+      "perk_def_killer_speed_3",
+      "perk_def_field_logistics_3",
+      "perk_off_fast_restock_3",
+      "perk_off_health_scavenger_3"
     ],
     "heroes": {
       "unit_hero_engineer": [
@@ -10971,7 +10969,8 @@
         "perk_hero_engineer_world_builder_3",
         "perk_hero_engineer_wider_1",
         "perk_hero_engineer_wider_2",
-        "perk_hero_engineer_wider_3"
+        "perk_hero_engineer_wider_3",
+        "perk_hero_engineer_construction_supplies"
       ],
       "unit_hero_ninja": [
         "perk_hero_ninja_mystical_teleport_1",
@@ -10982,7 +10981,13 @@
         "perk_hero_ninja_bloody_bleeding_3",
         "perk_hero_ninja_shadow_lizard_1",
         "perk_hero_ninja_shadow_lizard_2",
-        "perk_hero_ninja_shadow_lizard_3"
+        "perk_hero_ninja_shadow_lizard_3",
+        "perk_hero_ninja_bomber_man_1",
+        "perk_hero_ninja_bomber_man_2",
+        "perk_hero_ninja_bomber_man_3",
+        "perk_hero_ninja_vanisher_1",
+        "perk_hero_ninja_vanisher_2",
+        "perk_hero_ninja_vanisher_3"
       ],
       "unit_hero_astro": [
         "perk_hero_astro_go_go_go_1",
@@ -10993,7 +10998,8 @@
         "perk_hero_astro_fly_away_bad_guy_3",
         "perk_hero_astro_no_one_lives_forever_1",
         "perk_hero_astro_no_one_lives_forever_2",
-        "perk_hero_astro_no_one_lives_forever_3"
+        "perk_hero_astro_no_one_lives_forever_3",
+        "perk_hero_astro_portable_jetpack"
       ],
       "unit_hero_boxer": [
         "perk_hero_boxer_dashing_gentleman_1",
@@ -11004,18 +11010,18 @@
         "perk_hero_boxer_pleased_to_meet_you_3",
         "perk_hero_boxer_static_disruption_1",
         "perk_hero_boxer_static_disruption_2",
-        "perk_hero_boxer_static_disruption_3"
+        "perk_hero_boxer_static_disruption_3",
+        "perk_hero_boxer_antimatter_shield"
       ],
       "unit_hero_hunter": [
-        "perk_hero_hunter_high_caliber_rounds_1",
-        "perk_hero_hunter_high_caliber_rounds_2",
-        "perk_hero_hunter_high_caliber_rounds_3",
         "perk_hero_hunter_for_the_empire_1",
         "perk_hero_hunter_for_the_empire_2",
         "perk_hero_hunter_for_the_empire_3",
         "perk_hero_hunter_hunter_sense_1",
         "perk_hero_hunter_hunter_sense_2",
-        "perk_hero_hunter_hunter_sense_3"
+        "perk_hero_hunter_hunter_sense_3",
+        "perk_hero_hunter_tax_collector",
+        "perk_hero_hunter_high_caliber_rounds_3"
       ],
       "unit_hero_djinn": [
         "perk_hero_djinn_magic_builder_1",
@@ -11026,7 +11032,8 @@
         "perk_hero_djinn_speed_ball_3",
         "perk_hero_djinn_djinns_jinx_1",
         "perk_hero_djinn_djinns_jinx_2",
-        "perk_hero_djinn_djinns_jinx_3"
+        "perk_hero_djinn_djinns_jinx_3",
+        "perk_hero_djinn_tenacity"
       ],
       "unit_hero_sarge_stone": [
         "perk_hero_sarge_behind_enemy_lines_1",
@@ -11037,29 +11044,29 @@
         "perk_hero_sarge_just_a_scratch_3",
         "perk_hero_sarge_grenade_blast_1",
         "perk_hero_sarge_grenade_blast_2",
-        "perk_hero_sarge_grenade_blast_3"
+        "perk_hero_sarge_grenade_blast_3",
+        "perk_hero_sarge_hot_potato_1",
+        "perk_hero_sarge_hot_potato_2",
+        "perk_hero_sarge_hot_potato_3"
       ],
       "unit_hero_doc_eliza": [
         "perk_hero_eliza_splashing_damage_1",
         "perk_hero_eliza_splashing_damage_2",
         "perk_hero_eliza_splashing_damage_3",
-        "perk_hero_eliza_beautiful_bubbles_1",
-        "perk_hero_eliza_beautiful_bubbles_2",
-        "perk_hero_eliza_beautiful_bubbles_3",
         "perk_hero_eliza_alive_1",
         "perk_hero_eliza_alive_2",
-        "perk_hero_eliza_alive_3"
+        "perk_hero_eliza_alive_3",
+        "perk_hero_eliza_shield_block",
+        "perk_hero_eliza_beautiful_bubbles_3"
       ],
       "unit_hero_cogwheel": [
-        "perk_hero_cogwheel_heavier_metal_1",
-        "perk_hero_cogwheel_heavier_metal_2",
-        "perk_hero_cogwheel_heavier_metal_3",
         "perk_hero_cogwheel_last_bot_shooting_1",
         "perk_hero_cogwheel_last_bot_shooting_2",
         "perk_hero_cogwheel_last_bot_shooting_3",
         "perk_hero_cogwheel_pusher_1",
         "perk_hero_cogwheel_pusher_2",
-        "perk_hero_cogwheel_pusher_3"
+        "perk_hero_cogwheel_pusher_3",
+        "perk_hero_cogwheel_stoic"
       ],
       "unit_hero_kira": [
         "perk_hero_kira_thrills_for_days_1",
@@ -11070,7 +11077,8 @@
         "perk_hero_kira_kitty_party_3",
         "perk_hero_kira_idoru_1",
         "perk_hero_kira_idoru_2",
-        "perk_hero_kira_idoru_3"
+        "perk_hero_kira_idoru_3",
+        "perk_hero_kira_the_beat_goes_on"
       ],
       "unit_hero_magnus": [
         "perk_hero_magnus_lightning_builder_1",
@@ -11081,29 +11089,27 @@
         "perk_hero_magnus_static_pants_3",
         "perk_hero_magnus_ball_to_the_wall_1",
         "perk_hero_magnus_ball_to_the_wall_2",
-        "perk_hero_magnus_ball_to_the_wall_3"
+        "perk_hero_magnus_ball_to_the_wall_3",
+        "perk_hero_magnus_aftershock",
+        "perk_hero_magnus_tesla_tough_guy_3"
       ],
       "unit_hero_abe": [
         "perk_hero_abe_chill_dude_1",
         "perk_hero_abe_chill_dude_2",
         "perk_hero_abe_chill_dude_3",
-        "perk_hero_abe_facewash_1",
-        "perk_hero_abe_facewash_2",
-        "perk_hero_abe_facewash_3",
         "perk_hero_abe_yuri_n_ice_1",
         "perk_hero_abe_yuri_n_ice_2",
-        "perk_hero_abe_yuri_n_ice_3"
+        "perk_hero_abe_yuri_n_ice_3",
+        "perk_hero_abe_earthquake"
       ],
       "unit_hero_roly": [
         "perk_hero_roly_baller_1",
         "perk_hero_roly_baller_2",
         "perk_hero_roly_baller_3",
-        "perk_hero_roly_fatmobile_1",
-        "perk_hero_roly_fatmobile_2",
-        "perk_hero_roly_fatmobile_3",
         "perk_hero_roly_rolling_wild_1",
         "perk_hero_roly_rolling_wild_2",
-        "perk_hero_roly_rolling_wild_3"
+        "perk_hero_roly_rolling_wild_3",
+        "perk_hero_roly_bumper_ball"
       ],
       "unit_hero_kreepy": [
         "perk_hero_kreepy_going_bananas_1",
@@ -11114,7 +11120,8 @@
         "perk_hero_kreepy_nightmare_fuel_3",
         "perk_hero_kreepy_psycho_circus_1",
         "perk_hero_kreepy_psycho_circus_2",
-        "perk_hero_kreepy_psycho_circus_3"
+        "perk_hero_kreepy_psycho_circus_3",
+        "perk_hero_kreepy_quarterback"
       ],
       "unit_hero_trondson": [
         "perk_hero_trondson_fire_lamps_1",
@@ -11125,7 +11132,8 @@
         "perk_hero_trondson_echo_location_3",
         "perk_hero_trondson_singin_in_the_mine_1",
         "perk_hero_trondson_singin_in_the_mine_2",
-        "perk_hero_trondson_singin_in_the_mine_3"
+        "perk_hero_trondson_singin_in_the_mine_3",
+        "perk_hero_trondson_nerve_gas"
       ]
     }
   },

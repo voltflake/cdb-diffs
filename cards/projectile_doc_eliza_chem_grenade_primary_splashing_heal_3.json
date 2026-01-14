@@ -1,0 +1,32 @@
+{
+  "category": "projectile",
+  "_id": "projectile_doc_eliza_chem_grenade_primary_splashing_heal_3",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/AcidGrenade",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "gravity": 10,
+    "timeout": 3,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "AttachmentNode_GasGrenade",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 4
+  },
+  "unit_attachment": {
+    "name": "AttachementNode_GasGrenade",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 1
+  }
+}

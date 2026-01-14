@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "trondson_icon_W1_sonic_staff",
-  "render_fov": 30,
+  "render_fov": 35,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -119,7 +119,7 @@
       "hit_effect": {
         "type": "damage",
         "damage": {
-          "player_damage": 8,
+          "player_damage": 5,
           "world_damage": 4,
           "objective_damage": 0,
           "mining": false,
@@ -140,7 +140,7 @@
         "impact": "impact_bullet_common"
       },
       "timing": {
-        "attack_time": 0.125
+        "attack_time": 0.09
       },
       "ammo": {
         "rate": 1,

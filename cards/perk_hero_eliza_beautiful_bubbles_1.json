@@ -4,7 +4,7 @@
   "scope": "public",
   "icon": "shop_perk_hero_eliza_beautiful_bubbles",
   "name": {
-    "text": "Beautiful Bubbles",
+    "text": "Does nothing",
     "data": {
       "es": {
         "original": "Beautiful Bubbles",
@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Globe Gun damage increased by 5% / Chem Grenade ammo decreased by 1",
+    "text": "Does nothing.",
     "data": {
       "es": {
         "original": "Globe Gun damage increased by 7.5% / Chem Grenade ammo decreased by 2",
@@ -82,16 +82,5 @@
   "level": 1,
   "slot_type": "hero",
   "hero_dependency": "unit_hero_doc_eliza",
-  "perk_mods": [
-    {
-      "type": "gear",
-      "replace_from": "gear_doc_eliza_chem_grenade",
-      "replace_to": "gear_doc_eliza_chem_grenade_beautiful_bubbles_1"
-    },
-    {
-      "type": "gear",
-      "replace_from": "gear_doc_eliza_bubble_gun",
-      "replace_to": "gear_doc_eliza_bubble_gun_beautiful_bubbles_1"
-    }
-  ]
+  "perk_mods": []
 }

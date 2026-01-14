@@ -1,0 +1,91 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_ninja_bomber_man_2",
+  "scope": "public",
+  "icon": "shop_perk_hero_ninja_shadow_lizard",
+  "name": {
+    "text": "Bomber Man",
+    "data": {
+      "es": {
+        "original": "Bomber Man",
+        "translation": "Bomber Man"
+      },
+      "ru": {
+        "original": "Bomber Man",
+        "translation": "Bomber Man"
+      },
+      "de": {
+        "original": "Bomber Man",
+        "translation": "Bomber Man"
+      },
+      "fr": {
+        "original": "Bomber Man",
+        "translation": "Bomber Man"
+      },
+      "pt": {
+        "original": "Bomber Man",
+        "translation": "Bomber Man"
+      }
+    }
+  },
+  "description": {
+    "text": "Shrine bomb instantly explodes / Bomb deals 50 damage",
+    "data": {
+      "es": {
+        "original": "Shrine bomb instantly explodes / Bomb deals 50 damage",
+        "translation": "Shrine bomb instantly explodes / Bomb deals 50 damage"
+      },
+      "ru": {
+        "original": "Shrine bomb instantly explodes / Bomb deals 50 damage",
+        "translation": "Shrine bomb instantly explodes / Bomb deals 50 damage"
+      },
+      "de": {
+        "original": "Shrine bomb instantly explodes / Bomb deals 50 damage",
+        "translation": "Shrine bomb instantly explodes / Bomb deals 50 damage"
+      },
+      "fr": {
+        "original": "Shrine bomb instantly explodes / Bomb deals 50 damage",
+        "translation": "Shrine bomb instantly explodes / Bomb deals 50 damage"
+      },
+      "pt": {
+        "original": "Shrine bomb instantly explodes / Bomb deals 50 damage",
+        "translation": "Shrine bomb instantly explodes / Bomb deals 50 damage"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "bomber_man",
+  "level": 2,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_ninja",
+  "perk_mods": [
+    {
+      "type": "ability",
+      "replace_ability": "ability_ninja_vanish_bomber_man_2"
+    }
+  ]
+}

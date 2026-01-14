@@ -4,7 +4,7 @@
   "scope": "public",
   "icon": "shop_perk_hero_roly_fatmobile",
   "name": {
-    "text": "Fatmobile",
+    "text": "Does nothing",
     "data": {
       "es": {
         "original": "Fatmobile",
@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Health increased by 10% / Booster Rocket distance decreased by 10% ",
+    "text": "Does nothing.",
     "data": {
       "es": {
         "original": "Health increased by 10% / Standard movement speed and Booster Rocket distance decreased by 10% ",
@@ -82,17 +82,5 @@
   "level": 1,
   "slot_type": "hero",
   "hero_dependency": "unit_hero_roly",
-  "perk_mods": [
-    {
-      "type": "effect",
-      "constant": [
-        "effect_perk_fatmobile_pos_1"
-      ]
-    },
-    {
-      "type": "gear",
-      "replace_from": "gear_roly_tank_ball_rocket",
-      "replace_to": "gear_roly_tank_ball_rocket_fatmobile_1"
-    }
-  ]
+  "perk_mods": []
 }

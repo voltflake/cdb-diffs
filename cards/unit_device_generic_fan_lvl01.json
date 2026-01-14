@@ -2,8 +2,8 @@
   "category": "unit",
   "_id": "unit_device_generic_fan_lvl01",
   "scope": "public",
-  "build_time": 0.2,
-  "base_cost": 1,
+  "build_time": 1,
+  "base_cost": 50,
   "level": 1,
   "prefab": "Prefabs/Devices/Fan",
   "killscore_icon": "",
@@ -97,7 +97,7 @@
     "hit_effect": {
       "type": "knockback",
       "force": 6,
-      "midair_force": 1,
+      "midair_force": 6,
       "effect_range": 5,
       "linear_falloff": true,
       "affect_caster": false

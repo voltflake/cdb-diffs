@@ -1,0 +1,30 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_engineer_bfs_aura_man_at_work_neg",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_buildspeed",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 20,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 7,
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_hero_engineer_bfs_man_at_work_neg",
+      "effect_hero_engineer_turret_buff"
+    ],
+    "targeting": {
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

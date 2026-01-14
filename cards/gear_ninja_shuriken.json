@@ -57,14 +57,14 @@
   },
   "animation_tag": "NinjaStar",
   "primary_fire_icon": "shadow_icon_W2_shuriken",
-  "render_fov": 30,
-  "pickup_time": 0.3,
-  "drop_time": 0.2,
+  "render_fov": 40,
+  "pickup_time": 0.1,
+  "drop_time": 0.1,
   "equip_effects": [],
   "ammo": [
     {
       "pool": {
-        "pool_size": 30,
+        "pool_size": 45,
         "base_regen": 1
       }
     }

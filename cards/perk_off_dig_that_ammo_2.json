@@ -4,32 +4,32 @@
   "scope": "public",
   "icon": "shop_perk_off_dig_that_ammo",
   "name": {
-    "text": "Dig That Ammo",
+    "text": "Does nothing",
     "data": {
       "es": {
-        "original": "Dig That Ammo",
+        "original": "Does nothing",
         "translation": "Cavar para municiones"
       },
       "ru": {
-        "original": "Dig That Ammo",
+        "original": "Does nothing",
         "translation": "Накопай боеприпасов"
       },
       "de": {
-        "original": "Dig That Ammo",
+        "original": "Does nothing",
         "translation": "Munitionsgraben"
       },
       "fr": {
-        "original": "Dig That Ammo",
+        "original": "Does nothing",
         "translation": "Creuser, c'est de la balle"
       },
       "pt": {
-        "original": "Dig That Ammo",
+        "original": "Does nothing",
         "translation": "Escava Essa Munição Aí"
       }
     }
   },
   "description": {
-    "text": "When digging blocks, earn 10% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 15%",
+    "text": "Does nothing",
     "data": {
       "es": {
         "original": "When digging blocks, earn 4% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 10%",
@@ -81,13 +81,5 @@
   "label": "dig_that_ammo",
   "level": 2,
   "slot_type": "offensive",
-  "perk_mods": [
-    {
-      "type": "effect",
-      "constant": [
-        "effect_perk_dig_that_ammo_pos_2",
-        "effect_perk_dig_that_ammo_neg_2"
-      ]
-    }
-  ]
+  "perk_mods": []
 }

@@ -1,0 +1,19 @@
+{
+  "category": "impact",
+  "_id": "impact_engineer_caulk_gun_slow",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/EngineerCaulkGunHit",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/EngineerCaulkGunHit",
+  "hit_for_player_sound": {
+    "container_name": "base_sfx",
+    "event_name": "hit"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "base_sfx",
+    "event_name": "hit"
+  },
+  "impact_type": "none",
+  "affect_material": false,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

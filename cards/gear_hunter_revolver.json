@@ -57,9 +57,9 @@
   },
   "animation_tag": "Revolver",
   "primary_fire_icon": "sirsmith_icon_W2_revolver",
-  "render_fov": 30,
-  "pickup_time": 0.4,
-  "drop_time": 0.1,
+  "render_fov": 40,
+  "pickup_time": 0.3,
+  "drop_time": 0,
   "equip_effects": [],
   "ammo": [
     {
@@ -75,12 +75,12 @@
     "reload_time": 2
   },
   "cone_of_fire": {
-    "angle": 1,
-    "max_bloom": 8,
+    "angle": 0,
+    "max_bloom": 4,
     "crouch_mod": -0.5,
     "move_mod": 1.5,
-    "jump_mod": 10,
-    "reset_delay": 0.35,
+    "jump_mod": 0,
+    "reset_delay": 0.1,
     "reset_speed": 15
   },
   "reticles": [
@@ -108,10 +108,10 @@
         "angle": 10,
         "angle_variance": 20,
         "clearance": 3,
-        "magnitude": 4.5,
+        "magnitude": 10,
         "magnitude_variance": 1.5,
         "first_modifier": 1,
-        "recovery": 25,
+        "recovery": 15,
         "horizontal_tolerance": 15,
         "vertical_tolerance": 20,
         "persistent_recovery": true
@@ -137,8 +137,8 @@
         "impact": "impact_bullet_common"
       },
       "timing": {
-        "pre_attack_time": 0.0001,
-        "attack_time": 0.33
+        "pre_attack_time": 0,
+        "attack_time": 0.6
       },
       "ammo": {
         "rate": 1,
@@ -155,7 +155,7 @@
       "type": "aiming",
       "cone_of_fire": {
         "angle": 0.5,
-        "max_bloom": 7.5,
+        "max_bloom": 0,
         "crouch_mod": -0.5,
         "move_mod": 1,
         "jump_mod": 10,

@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_magnus_tesla_coil_tough_guy_3",
+  "scope": "public",
+  "icon": "block_tesla",
+  "group_key": "device_group_magnus_tesla_coil_tough_guy_3",
+  "name": {
+    "text": "Tesla Coil",
+    "data": {
+      "ru": {
+        "original": "Tesla Coil",
+        "translation": "Катушка Тесла"
+      },
+      "es": {
+        "original": "Tesla Coil",
+        "translation": "Bobina Tesla"
+      },
+      "de": {
+        "original": "Tesla Coil",
+        "translation": "Teslaspule"
+      },
+      "pt": {
+        "original": "Tesla Coil",
+        "translation": "Bobina de Tesla"
+      },
+      "fr": {
+        "original": "Tesla Coil",
+        "translation": "Bobine Tesla"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Each Tesla Coil can store one charge from Vander's Static Gloves.  Charge can be passed from one Tesla Coil to another and they will automatically target any enemies in range.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Each Tesla Coil can store one charge from Vander's Static Gloves.  Charge can be passed from one Tesla Coil to another and they will automatically target any enemies in range.",
+        "translation": "Особый блок. Vander может зарядить Катушку Тесла своими наэлектризованными перчатками, но всего один раз. Заряд может передаваться от одной Катушки Тесла к другой, атакуя всех врагов поблизости."
+      },
+      "es": {
+        "original": "Hero Block. Each Tesla Coil can store one charge from Vander's Static Gloves.  Charge can be passed from one Tesla Coil to another and they will automatically target any enemies in range.",
+        "translation": "Las bobinas Tesla canalizan y amplifican los rayos que salen de los guantes voltaicos. Los rayos se transmiten de una bobina a otra y atacan automáticamente a los enemigos que están dentro de su alcance."
+      },
+      "de": {
+        "original": "Hero Block. Each Tesla Coil can store one charge from Vander's Static Gloves.  Charge can be passed from one Tesla Coil to another and they will automatically target any enemies in range.",
+        "translation": "Heldenblock. Jede Teslaspule kann eine Ladung von Vanders Statikhandschuhen speichern. Die Ladung wird von Teslaspule zu Teslaspule übertragen und peilt automatisch Gegner in Reichweite an."
+      },
+      "pt": {
+        "original": "Hero Block. Each Tesla Coil can store one charge from Vander's Static Gloves.  Charge can be passed from one Tesla Coil to another and they will automatically target any enemies in range.",
+        "translation": "Bloco de herói. Cada Bobina de Tesla pode armazenar uma carga das Luvas Estáticas de Vander. Cargas podem passar de uma bobina para a outra, mirando automaticamente em inimigos dentro de seu alcance."
+      },
+      "fr": {
+        "original": "Hero Block. Each Tesla Coil can store one charge from Vander's Static Gloves.  Charge can be passed from one Tesla Coil to another and they will automatically target any enemies in range.",
+        "translation": "Bloc spécial. Chaque bobine Tesla peut stocker une charge des gants statiques de Vander Graaf. Cette charge est ensuite transmise d'une bobine à l'autre, et ciblera automatiquement tous les ennemis à portée."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 20,
+  "device_levels": [
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl01",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl02",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl03",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl04",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl05",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl06",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl07",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl08",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl09",
+    "unit_device_magnus_tesla_coil_tough_guy_3_lvl10"
+  ]
+}

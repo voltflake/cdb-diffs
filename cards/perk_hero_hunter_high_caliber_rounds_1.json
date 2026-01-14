@@ -4,7 +4,7 @@
   "scope": "public",
   "icon": "shop_perk_hero_hunter_high_caliber_rounds",
   "name": {
-    "text": "High Caliber Rounds",
+    "text": "Does nothing",
     "data": {
       "es": {
         "original": "High Caliber Rounds",
@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Nellie's damage increased by 10% / Nellie's clip size is reduced by 1",
+    "text": "Does nothing.",
     "data": {
       "es": {
         "original": "Nellie's damage increased by 10% / Nellie's clip size is reduced by 1",
@@ -82,11 +82,5 @@
   "level": 1,
   "slot_type": "hero",
   "hero_dependency": "unit_hero_hunter",
-  "perk_mods": [
-    {
-      "type": "gear",
-      "replace_from": "gear_hunter_rifle",
-      "replace_to": "gear_hunter_rifle_high_caliber_rounds_1"
-    }
-  ]
+  "perk_mods": []
 }

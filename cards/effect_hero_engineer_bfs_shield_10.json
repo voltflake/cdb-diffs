@@ -1,0 +1,31 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_engineer_bfs_shield_10",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "scores": 1,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "shield": 0.1
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

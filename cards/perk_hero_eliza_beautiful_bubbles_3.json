@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Globe Gun damage increased by 15% / Chem Grenade ammo decreased by 3",
+    "text": "Globe Gun no longer damages the user and splash range increased by 50% / Globe Gun clip size increased by 4 / Chem Grenade ammo pool reduced by 3",
     "data": {
       "es": {
         "original": "Globe Gun damage increased by 15% / Chem Grenade ammo decreased by 2",
@@ -85,13 +85,13 @@
   "perk_mods": [
     {
       "type": "gear",
-      "replace_from": "gear_doc_eliza_chem_grenade",
-      "replace_to": "gear_doc_eliza_chem_grenade_beautiful_bubbles_3"
+      "replace_from": "gear_doc_eliza_bubble_gun",
+      "replace_to": "gear_doc_eliza_bubble_gun_beautiful_bubbles_3"
     },
     {
       "type": "gear",
-      "replace_from": "gear_doc_eliza_bubble_gun",
-      "replace_to": "gear_doc_eliza_bubble_gun_beautiful_bubbles_3"
+      "replace_from": "gear_doc_eliza_chem_grenade",
+      "replace_to": "gear_doc_eliza_chem_grenade_beautiful_bubbles_3"
     }
   ]
 }

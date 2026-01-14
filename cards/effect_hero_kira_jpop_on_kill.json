@@ -1,0 +1,24 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_kira_jpop_on_kill",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "scores": 25,
+  "duration": 10,
+  "labels": [],
+  "effect": {
+    "type": "on_kill",
+    "effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": [
+        "effect_hero_kira_jpop_star_self_0",
+        "effect_hero_kira_jpop_star_aura_0",
+        "effect_hero_kira_jpop_on_kill"
+      ]
+    }
+  }
+}

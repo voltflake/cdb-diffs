@@ -1,0 +1,175 @@
+{
+  "category": "gear",
+  "_id": "gear_astro_saucer_launcher_mags_of_bullets_3",
+  "scope": "public",
+  "prefab": "saucer_launcher",
+  "icon": "weaponicon_astro_W2",
+  "killscore_icon": "icon_killscore_saucerlauncher",
+  "name": {
+    "text": "Saucer Launcher",
+    "data": {
+      "ru": {
+        "original": "Saucer Launcher",
+        "translation": "Тарелкомет"
+      },
+      "es": {
+        "original": "Saucer Launcher",
+        "translation": "Lanzaplatillos"
+      },
+      "de": {
+        "original": "Saucer Launcher",
+        "translation": "Fliegende Untertassen"
+      },
+      "pt": {
+        "original": "Saucer Launcher",
+        "translation": "Lança-discos"
+      },
+      "fr": {
+        "original": "Saucer Launcher",
+        "translation": "Lance-soucoupes"
+      }
+    }
+  },
+  "description": {
+    "text": "Launches explosive discs that can hover by walls. <BINDING_CAST2> to manually detonate discs before their fuses trigger them automatically.",
+    "data": {
+      "ru": {
+        "original": "Launches explosive discs that can hover by walls. <BINDING_CAST2> to manually detonate discs before their fuses trigger them automatically.",
+        "translation": "Стреляет разрывными дисками, которые могут перелетать через стены. Детонация происходит автоматически через некоторое время. Взорвать диски раньше можно с помощью <BINDING_CAST2>. "
+      },
+      "es": {
+        "original": "Launches explosive discs that can hover by walls. <BINDING_CAST2> to manually detonate discs before their fuses trigger them automatically.",
+        "translation": "Lanza discos explosivos que se adhieren a las superficies. <BINDING_CAST2> para detonarlos manualmente."
+      },
+      "de": {
+        "original": "Launches explosive discs that can hover by walls. <BINDING_CAST2> to manually detonate discs before their fuses trigger them automatically.",
+        "translation": "Feuert explosive Scheiben ab, die neben Wänden schweben können. Nutz die <BINDING_CAST2> zur manuellen Auslösung, bevor die Zündschnur sie zum explodieren bringt."
+      },
+      "pt": {
+        "original": "Launches explosive discs that can hover by walls. <BINDING_CAST2> to manually detonate discs before their fuses trigger them automatically.",
+        "translation": "Lança discos explosivos que podem pairar pelas paredes. Pressione <BINDING_CAST2> para detonar os discos manualmente antes que seus fusíveis os acionem automaticamente."
+      },
+      "fr": {
+        "original": "Launches explosive discs that can hover by walls. <BINDING_CAST2> to manually detonate discs before their fuses trigger them automatically.",
+        "translation": "Lance des disques explosifs pouvant flotter le long des murs. L'action secondaire (<BINDING_CAST2>) permet de faire exploser les disques manuellement avant leur explosion automatique."
+      }
+    }
+  },
+  "animation_tag": "saucer_launcher",
+  "primary_fire_icon": "astro_icon_W2_saucer",
+  "render_fov": 35,
+  "pickup_time": 0.4,
+  "drop_time": 0.1,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 40,
+        "base_regen": 2.1
+      },
+      "mag_size": 4.8
+    }
+  ],
+  "reload": {
+    "type": "full_clip",
+    "reload_time": 2
+  },
+  "cone_of_fire": {
+    "angle": 0.4,
+    "max_bloom": 100,
+    "crouch_mod": -0.3,
+    "move_mod": 2,
+    "jump_mod": 10,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "reticles": [
+    {
+      "type": "broken_circle",
+      "application": "opponent_only",
+      "preview_damage_range": 40,
+      "preview_max_range": 40,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 40,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "unit_projectile",
+        "unit_projectile_key": "unit_projectile_astro_saucer",
+        "min_speed": 1
+      },
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 5,
+        "clearance": 0,
+        "magnitude": 5,
+        "magnitude_variance": 0,
+        "first_modifier": 5,
+        "recovery": 10,
+        "horizontal_tolerance": 1,
+        "vertical_tolerance": 5,
+        "persistent_recovery": true
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 0.5
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": false
+    },
+    {
+      "type": "shot",
+      "auto_fire": false,
+      "range": 1,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "type": "all_units_bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 5,
+              "world_damage": 4,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1
+          }
+        ],
+        "constant": [],
+        "targeting": {
+          "affected_labels": [
+            "astro_disc"
+          ],
+          "affected_team": "friendly",
+          "caster_owned_only": true,
+          "ignore_caster": false
+        }
+      },
+      "timing": {
+        "attack_time": 0.1
+      },
+      "auto_switch": true
+    }
+  ]
+}

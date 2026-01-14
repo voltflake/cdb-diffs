@@ -28,7 +28,7 @@
     }
   },
   "description": {
-    "text": "Nellie's damage increased by 60% / Nellie's clip size is reduced by 3",
+    "text": "Nellie shots spot enemies on hit for 5 sec / Spot Prey charges reduced to 1",
     "data": {
       "fr": {
         "original": "Nellie's damage increased by 100% / Nellie's clip size is reduced by 3",
@@ -81,10 +81,9 @@
   "featured_image": "",
   "available_in_shop": true,
   "is_new": false,
-  "free_to_try": false,
+  "free_to_try": true,
   "items": [
     "perk_hero_hunter_high_caliber_rounds_3"
   ],
-  "dependency": "perk_hero_hunter_high_caliber_rounds_2",
-  "price_virtual": 11000
+  "price_virtual": 0
 }

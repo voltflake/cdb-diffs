@@ -57,10 +57,12 @@
   },
   "animation_tag": "CogwheelTool",
   "primary_fire_icon": "cogwheel_icon_tool",
-  "render_fov": 30,
+  "render_fov": 40,
   "pickup_time": 0.5,
   "drop_time": 0,
-  "equip_effects": [],
+  "equip_effects": [
+    "effect_tool_dig_speed_buff"
+  ],
   "reticles": [
     {
       "type": "dot",
@@ -90,7 +92,7 @@
           "ignore_invincibility": false,
           "ignore_defences": false
         },
-        "crit_modifier": 1,
+        "crit_modifier": 1.5,
         "impact": "impact_melee_common"
       },
       "timing": {

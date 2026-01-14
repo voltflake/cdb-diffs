@@ -57,15 +57,15 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "kira_icon_W2_kittylauncher",
-  "render_fov": 30,
-  "pickup_time": 0.8,
+  "render_fov": 50,
+  "pickup_time": 0.5,
   "drop_time": 0.2,
   "equip_effects": [],
   "ammo": [
     {
       "pool": {
         "pool_size": 16,
-        "base_regen": 0.25
+        "base_regen": 0.375
       },
       "mag_size": 6
     }

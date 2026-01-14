@@ -4,32 +4,32 @@
   "scope": "public",
   "icon": "shop_perk_dig_that_health",
   "name": {
-    "text": "Dig That Health",
+    "text": "Dig That Health and Ammo",
     "data": {
       "es": {
-        "original": "Dig That Health",
+        "original": "Dig That Health and Ammo",
         "translation": "Cavar para sanar"
       },
       "ru": {
-        "original": "Dig That Health",
+        "original": "Dig That Health and Ammo",
         "translation": "Нарой себе здоровья"
       },
       "de": {
-        "original": "Dig That Health",
+        "original": "Dig That Health and Ammo",
         "translation": "Heilungsgraben"
       },
       "fr": {
-        "original": "Dig That Health",
+        "original": "Dig That Health and Ammo",
         "translation": "Creuser, c'est la santé"
       },
       "pt": {
-        "original": "Dig That Health",
+        "original": "Dig That Health and Ammo",
         "translation": "Escava essa Vida Aí"
       }
     }
   },
   "description": {
-    "text": "When digging blocks, earn 15% of the brick reward as health / Bricks gained from digging decreased by 15%",
+    "text": "When digging blocks, earn 15% of the brick reward as health and 10% (including a weapon-specific modifier) as ammo / Bricks gained from digging decreased by 15% / Ammo pool for all weapons reduced by 15%",
     "data": {
       "es": {
         "original": "When digging blocks, earn 7.5% of the brick reward as health / Bricks gained from digging decreased by 10%",
@@ -80,13 +80,15 @@
   },
   "label": "dig_that_health",
   "level": 2,
-  "slot_type": "defensive",
+  "slot_type": "offensive",
   "perk_mods": [
     {
       "type": "effect",
       "constant": [
         "effect_perk_dig_that_health_pos_2",
-        "effect_perk_dig_that_health_neg_2"
+        "effect_perk_dig_that_ammo_pos_2",
+        "effect_perk_dig_that_health_neg_2",
+        "effect_perk_dig_that_ammo_neg_2"
       ]
     }
   ]

@@ -86,25 +86,34 @@
     "trigger_team": "opponent",
     "interval_effect": {
       "effect": {
-        "type": "damage",
-        "damage": {
-          "player_damage": 8,
-          "world_damage": 0,
-          "objective_damage": 0,
-          "mining": false,
-          "melee": true,
-          "ignore_invincibility": false,
-          "ignore_defences": false
-        },
-        "crit_modifier": 1,
-        "targeting": {
-          "affected_units": [
-            "player"
-          ],
-          "affected_team": "opponent",
-          "caster_owned_only": false,
-          "ignore_caster": false
-        }
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 8,
+              "world_damage": 0,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": true,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1,
+            "targeting": {
+              "affected_units": [
+                "player"
+              ],
+              "affected_team": "opponent",
+              "caster_owned_only": false,
+              "ignore_caster": false
+            }
+          }
+        ],
+        "constant": [
+          "effect_status_bleed_caltrops_lvl10"
+        ]
       },
       "target_self": false,
       "target_unit": true

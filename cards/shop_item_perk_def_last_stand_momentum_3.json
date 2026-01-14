@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_def_last_stand_momentum_3",
+  "scope": "public",
+  "name": {
+    "text": "Last Stand Momentum III",
+    "data": {
+      "de": {
+        "original": "Last Stand Momentum III",
+        "translation": "Last Stand Momentum III"
+      },
+      "pt": {
+        "original": "Last Stand Momentum III",
+        "translation": "Last Stand Momentum III"
+      },
+      "es": {
+        "original": "Last Stand Momentum III",
+        "translation": "Last Stand Momentum III"
+      },
+      "fr": {
+        "original": "Last Stand Momentum III",
+        "translation": "Last Stand Momentum III"
+      },
+      "ru": {
+        "original": "Last Stand Momentum III",
+        "translation": "Last Stand Momentum III"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+    "data": {
+      "es": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "ru": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "de": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "fr": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "pt": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Defensive",
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "DÇ¸fensif"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "ÑzÑñÑó¥?ÑóÑ«Ñø"
+      }
+    }
+  },
+  "image": "shop_perk_def_fleet_footed",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_def_last_stand_momentum_3"
+  ],
+  "price_virtual": 5000
+}

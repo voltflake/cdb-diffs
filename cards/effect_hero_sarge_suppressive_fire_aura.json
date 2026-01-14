@@ -1,0 +1,24 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_sarge_suppressive_fire_aura",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_dizzy",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 10,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 5,
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_hero_sarge_suppressive_fire"
+    ]
+  }
+}

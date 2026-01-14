@@ -1,0 +1,93 @@
+{
+  "category": "perk",
+  "_id": "perk_def_last_stand_momentum_3",
+  "scope": "public",
+  "icon": "shop_perk_def_fleet_footed",
+  "name": {
+    "text": "Last Stand Momentum",
+    "data": {
+      "es": {
+        "original": "Last Stand Momentum",
+        "translation": "Last Stand Momentum"
+      },
+      "ru": {
+        "original": "Last Stand Momentum",
+        "translation": "Last Stand Momentum"
+      },
+      "de": {
+        "original": "Last Stand Momentum",
+        "translation": "Last Stand Momentum"
+      },
+      "fr": {
+        "original": "Last Stand Momentum",
+        "translation": "Last Stand Momentum"
+      },
+      "pt": {
+        "original": "Last Stand Momentum",
+        "translation": "Last Stand Momentum"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+    "data": {
+      "es": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "ru": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "de": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "fr": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      },
+      "pt": {
+        "original": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%",
+        "translation": "Gain 25% movement speed while under 40% HP / Healing from all sources is reduced by 20%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "last_stand_momentum",
+  "level": 3,
+  "slot_type": "defensive",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_last_stand_momentum_pos_3",
+        "effect_perk_last_stand_momentum_neg_3"
+      ]
+    }
+  ]
+}

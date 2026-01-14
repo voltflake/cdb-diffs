@@ -57,10 +57,12 @@
   },
   "animation_tag": "Shovel",
   "primary_fire_icon": "sargestone_icon_tool",
-  "render_fov": 30,
-  "pickup_time": 0.3,
-  "drop_time": 0.2,
-  "equip_effects": [],
+  "render_fov": 50,
+  "pickup_time": 0.2,
+  "drop_time": 0.1,
+  "equip_effects": [
+    "effect_tool_dig_speed_buff"
+  ],
   "reticles": [
     {
       "type": "dot",
@@ -94,12 +96,12 @@
           "ignore_invincibility": false,
           "ignore_defences": false
         },
-        "crit_modifier": 1,
+        "crit_modifier": 1.5,
         "impact": "impact_melee_common"
       },
       "timing": {
-        "pre_attack_time": 0.15,
-        "attack_time": 0.15
+        "pre_attack_time": 0.05,
+        "attack_time": 0.25
       },
       "auto_switch": true
     },

@@ -3,9 +3,9 @@
   "_id": "game_mode_ranked",
   "scope": "public",
   "name": "RANKED",
-  "players_per_team": 4,
+  "players_per_team": 5,
   "min_players_in_squad": 1,
-  "max_players_in_squad": 4,
+  "max_players_in_squad": 5,
   "heroes_reqs": {
     "min_heroes_available": 3,
     "min_hero_level": 15

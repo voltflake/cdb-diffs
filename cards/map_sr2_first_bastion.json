@@ -1,0 +1,722 @@
+{
+  "category": "map",
+  "_id": "map_sr2_first_bastion",
+  "scope": "public",
+  "name": {
+    "text": "First Bastion",
+    "data": {
+      "ru": {
+        "original": "First Bastion",
+        "translation": "First Bastion"
+      },
+      "es": {
+        "original": "First Bastion",
+        "translation": "First Bastion"
+      },
+      "de": {
+        "original": "First Bastion",
+        "translation": "First Bastion"
+      },
+      "pt": {
+        "original": "First Bastion",
+        "translation": "First Bastion"
+      },
+      "fr": {
+        "original": "First Bastion",
+        "translation": "First Bastion"
+      }
+    }
+  },
+  "description": {
+    "text": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+    "data": {
+      "ru": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "Никогда не сдавайся и не убегай, ведь это последний бастион! Два куба и база."
+      },
+      "es": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "¡Defiende el último bastión!\nDos generadores y un núcleo."
+      },
+      "de": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "Gebt niemals auf! Bei dieser letzten Bastion wird nicht desertiert! Zwei Generatoren und eine Basis."
+      },
+      "pt": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "O último dos bastiões! Dois Cubos e uma Base."
+      },
+      "fr": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "N'abandonnez jamais ! Interdiction de fuir et de déserter ce bastion ! Deux cubes et une base."
+      }
+    }
+  },
+  "image": "https://i.gyazo.com/319b2d0d6091b4255033ffeb44786d96.jpg",
+  "large_image": "https://i.gyazo.com/319b2d0d6091b4255033ffeb44786d96.jpg",
+  "data": {
+    "version": 0,
+    "schema": 6,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 167,
+        "g": 251,
+        "b": 247,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team2",
+        "position": {
+          "x": 238.5,
+          "y": 17,
+          "z": 54.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 238.5,
+          "y": 17,
+          "z": 53.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 61.5,
+          "y": 17,
+          "z": 53.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 61.5,
+          "y": 17,
+          "z": 54.5
+        },
+        "direction": "right",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 150,
+          "y": 14,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 14,
+          "z": 77
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 17,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 17,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 20,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 20,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 222,
+          "y": 10,
+          "z": 53
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 283,
+          "y": 20,
+          "z": 52
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 180,
+          "y": 15,
+          "z": 53
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 118,
+          "y": 15,
+          "z": 53
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 13,
+          "y": 20,
+          "z": 52
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 10,
+          "z": 53
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "",
+      "render": "DaytimeCold",
+      "plane": "WaterPlane",
+      "plane_position": 3.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 127.5,
+      "barrier_1_team_2": 172.5,
+      "barrier_2_team_1": 110.5,
+      "barrier_2_team_2": 154.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 300,
+      "y": 50,
+      "z": 108
+    }
+  }
+}

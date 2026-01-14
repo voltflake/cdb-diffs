@@ -280,7 +280,7 @@
           }
         },
         "description": {
-          "text": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
+          "text": "Buffs build speed for Tony and nearby allies, grants a 10% shield, and buffs Lil' Buddy turrets around Tony with bonus damage.",
           "data": {
             "ru": {
               "original": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
@@ -321,7 +321,8 @@
       "gear_engineer_caulk_gun"
     ],
     "special_devices": [
-      "device_engineer_turret"
+      "device_engineer_turret",
+      "device_engineer_turret_snowman"
     ],
     "default_devices": [
       "device_block_brick",

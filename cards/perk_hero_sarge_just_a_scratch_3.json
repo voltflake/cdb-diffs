@@ -29,27 +29,27 @@
     }
   },
   "description": {
-    "text": "True Grit regenerates to 45% of maximum health / Healing effects from other sources reduced by 45%",
+    "text": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 35%",
     "data": {
       "es": {
-        "original": "True Grit regenerates to 55% of maximum health / Healing effects from other sources reduced by 25%",
-        "translation": "55% de regeneración de salud máxima mediante Pleno coraje / -25% efectos curativos de otros orígenes"
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 35%",
+        "translation": "65% de regeneración de salud máxima mediante Pleno coraje / -35% efectos curativos de otros orígenes"
       },
       "ru": {
-        "original": "True Grit regenerates to 55% of maximum health / Healing effects from other sources reduced by 25%",
-        "translation": "Способность «Настоящий мужик» восстанавливает до 55% максимального уровня здоровья. / При этом эффективность остального лечения снижается на 25%"
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 35%",
+        "translation": "Способность «Настоящий мужик» восстанавливает до 65% максимального уровня здоровья. / При этом эффективность остального лечения снижается на 35%"
       },
       "de": {
-        "original": "True Grit regenerates to 55% of maximum health / Healing effects from other sources reduced by 25%",
-        "translation": "Aufladung bis 55 % der max. Trefferpunkte durch Wahre Hartnäckigkeit / -25 % Heilung durch andere Heilressourcen"
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 35%",
+        "translation": "Aufladung bis 65 % der max. Trefferpunkte durch Wahre Hartnäckigkeit / -35 % Heilung durch andere Heilressourcen"
       },
       "fr": {
-        "original": "True Grit regenerates to 55% of maximum health / Healing effects from other sources reduced by 25%",
-        "translation": "Second souffle – Points de vie de base récupérés : 55 % / Effets de soins – Autres sources : - 25 %"
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 35%",
+        "translation": "Second souffle – Points de vie de base récupérés : 65 % / Effets de soins – Autres sources : - 35 %"
       },
       "pt": {
-        "original": "True Grit regenerates to 55% of maximum health / Healing effects from other sources reduced by 25%",
-        "translation": "Coragem Pura regenera para 55% do máximo de pontos de vida / Efeitos de cura de outras fontes reduzidos em 25%"
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 35%",
+        "translation": "Coragem Pura regenera para 65% do máximo de pontos de vida / Efeitos de cura de outras fontes reduzidos em 35%"
       }
     }
   },
@@ -110,6 +110,7 @@
         "device_kreepy_box",
         "device_magnus_tesla_coil",
         "device_ninja_nest",
+        "device_ninja_nest_bird",
         "device_roly_toxic_waste",
         "device_generic_ammo_resupply",
         "device_generic_ammo_resupply_djinn",

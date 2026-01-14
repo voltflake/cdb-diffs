@@ -59,7 +59,7 @@
   "primary_fire_icon": "roly_icon_W1_cannon",
   "render_fov": 30,
   "pickup_time": 0.3,
-  "drop_time": 0.2,
+  "drop_time": 0,
   "equip_effects": [],
   "ammo": [
     {
@@ -71,7 +71,7 @@
   ],
   "cone_of_fire": {
     "angle": 1.25,
-    "max_bloom": 2.5,
+    "max_bloom": 0,
     "crouch_mod": -1,
     "move_mod": 1,
     "jump_mod": 15,

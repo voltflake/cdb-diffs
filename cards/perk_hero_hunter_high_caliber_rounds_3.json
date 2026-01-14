@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Nellie's damage increased by 60% / Nellie's clip size is reduced by 3",
+    "text": "Nellie shots spot enemies on hit for 5 sec / Spot Prey charges reduced to 1",
     "data": {
       "es": {
         "original": "Nellie's damage increased by 20% / Nellie's clip size is reduced by 1",
@@ -86,7 +86,11 @@
     {
       "type": "gear",
       "replace_from": "gear_hunter_rifle",
-      "replace_to": "gear_hunter_rifle_high_caliber_rounds_3"
+      "replace_to": "gear_hunter_rifle_perk_high_caliber_rounds"
+    },
+    {
+      "type": "ability",
+      "replace_ability": "ability_hunter_spot_prey_high_caliber_rounds_3"
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "category": "effect",
+  "_id": "effect_device_smokebomb_aura_vanisher",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "duration": 13,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 5,
+    "interval_effects": [
+      {
+        "type": "damage",
+        "damage": {
+          "player_damage": 3,
+          "world_damage": 0,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "targeting": {
+          "affected_units": [
+            "player"
+          ],
+          "affected_team": "opponent",
+          "caster_owned_only": false,
+          "ignore_caster": false
+        }
+      }
+    ],
+    "interval": 1,
+    "constant_effects": [
+      "effect_status_dizzy"
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "category": "gear",
+  "_id": "gear_sarge_stone_m60_mags_of_bullets_3",
+  "scope": "public",
+  "prefab": "m60",
+  "icon": "weaponicon_seargent_W1",
+  "killscore_icon": "icon_killscore_rifle",
+  "name": {
+    "text": "M60 OMG",
+    "data": {
+      "ru": {
+        "original": "M60 OMG",
+        "translation": "Пулемет M60"
+      },
+      "es": {
+        "original": "M60 OMG",
+        "translation": "Ametralladora"
+      },
+      "de": {
+        "original": "M60 OMG",
+        "translation": "M60 OMG"
+      },
+      "pt": {
+        "original": "M60 OMG",
+        "translation": "M60 OMG"
+      },
+      "fr": {
+        "original": "M60 OMG",
+        "translation": "Mitrailleuse M60"
+      }
+    }
+  },
+  "description": {
+    "text": "Medium range rapid fire machine gun. Aim down the sights for better accuracy. Most useful against Heroes.",
+    "data": {
+      "ru": {
+        "original": "Medium range rapid fire machine gun. Aim down the sights for better accuracy. Most useful against Heroes.",
+        "translation": "Скорострельный пулемет средней дальности. Используй прицел для большей точности. Полезная штука в бою против любых героев."
+      },
+      "es": {
+        "original": "Medium range rapid fire machine gun. Aim down the sights for better accuracy. Most useful against Heroes.",
+        "translation": "Arma de alcance medio y disparo rápido. Haz clic derecho para apuntar con precisión. Más útil contra enemigos que contra bloques."
+      },
+      "de": {
+        "original": "Medium range rapid fire machine gun. Aim down the sights for better accuracy. Most useful against Heroes.",
+        "translation": "Schnellfeuergewehr für mittlere Distanzen. Nutz das Fadenkreuz für erhöhte Genauigkeit und lehr deinen Gegnern das Fürchten."
+      },
+      "pt": {
+        "original": "Medium range rapid fire machine gun. Aim down the sights for better accuracy. Most useful against Heroes.",
+        "translation": "Uma metralhadora de disparos rápidos e médio alcance. Use a mira para ter maior precisão. Mais útil contra heróis."
+      },
+      "fr": {
+        "original": "Medium range rapid fire machine gun. Aim down the sights for better accuracy. Most useful against Heroes.",
+        "translation": "Une mitrailleuse de moyenne portée et à tir rapide. Utilisez le viseur pour une meilleure précision. Elle est plus efficace contre les héros."
+      }
+    }
+  },
+  "animation_tag": "G36",
+  "primary_fire_icon": "sargestone_icon_W1_M60",
+  "render_fov": 50,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 300,
+        "base_regen": 20
+      },
+      "mag_size": 120
+    }
+  ],
+  "reload": {
+    "type": "full_clip",
+    "reload_time": 4
+  },
+  "cone_of_fire": {
+    "angle": 1,
+    "max_bloom": 2,
+    "crouch_mod": -1,
+    "move_mod": 1,
+    "jump_mod": 15,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "reticles": [
+    {
+      "type": "crosshair",
+      "application": "opponent_only",
+      "preview_damage_range": 40,
+      "preview_max_range": 80,
+      "show_in_ads": false
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 80,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_sarge_m60_bullet",
+        "min_speed": 400
+      },
+      "bloom": 0.3,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "magnitude": 1.5,
+        "magnitude_variance": 0.5,
+        "first_modifier": 1,
+        "recovery": 9,
+        "horizontal_tolerance": 5,
+        "vertical_tolerance": 7,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 6,
+          "world_damage": 6,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1.5,
+        "falloff": {
+          "reduction_coeff": 0.7,
+          "max_damage_range": 40,
+          "min_damage_range": 80,
+          "max_range": 80
+        },
+        "interrupt": {
+          "recall": true
+        },
+        "impact": "impact_bullet_common"
+      },
+      "timing": {
+        "attack_time": 0.125
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "aiming",
+      "cone_of_fire": {
+        "angle": 0.5,
+        "max_bloom": 2,
+        "crouch_mod": -1.5,
+        "move_mod": 1,
+        "jump_mod": 15,
+        "reset_delay": 0.15,
+        "reset_speed": 15
+      },
+      "camera_fov": 40,
+      "move_speed_mod": 0.5,
+      "scope": false,
+      "auto_switch": true
+    }
+  ]
+}

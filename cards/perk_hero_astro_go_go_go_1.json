@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Movement speed increased by 5% / Health decreased by 5%",
+    "text": "Active Ability holds 2 charges / Default health reduced by 10%",
     "data": {
       "es": {
         "original": "Movement speed increased by 7.5% / Health decreased by 10%",
@@ -84,10 +84,8 @@
   "hero_dependency": "unit_hero_astro",
   "perk_mods": [
     {
-      "type": "effect",
-      "constant": [
-        "effect_perk_go_go_go_pos_1"
-      ]
+      "type": "ability",
+      "replace_ability": "ability_astro_boost_go_go_go"
     },
     {
       "type": "effect",

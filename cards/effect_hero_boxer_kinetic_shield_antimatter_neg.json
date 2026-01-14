@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_boxer_kinetic_shield_antimatter_neg",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_sprint",
+    "constant_effects": [
+      "effect_status_shielded_kinetic_shield_antimatter_neg"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_sarge_hot_potato_3",
+  "scope": "public",
+  "icon": "shop_perk_hero_sarge_grenade_blast",
+  "name": {
+    "text": "Hot Potato",
+    "data": {
+      "es": {
+        "original": "Hot Potato",
+        "translation": "Hot Potato"
+      },
+      "ru": {
+        "original": "Hot Potato",
+        "translation": "Hot Potato"
+      },
+      "de": {
+        "original": "Hot Potato",
+        "translation": "Hot Potato"
+      },
+      "fr": {
+        "original": "Hot Potato",
+        "translation": "Hot Potato"
+      },
+      "pt": {
+        "original": "Hot Potato",
+        "translation": "Hot Potato"
+      }
+    }
+  },
+  "description": {
+    "text": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds",
+    "data": {
+      "es": {
+        "original": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds",
+        "translation": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds"
+      },
+      "ru": {
+        "original": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds",
+        "translation": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds"
+      },
+      "de": {
+        "original": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds",
+        "translation": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds"
+      },
+      "fr": {
+        "original": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds",
+        "translation": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds"
+      },
+      "pt": {
+        "original": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds",
+        "translation": "Frag Grenade Active Ability now explodes on impact / Increases Frag Grenade Active Ability cooldown by 15 seconds"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "hot_potato",
+  "level": 3,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_sarge_stone",
+  "perk_mods": [
+    {
+      "type": "ability",
+      "replace_ability": "ability_sarge_frag_grenade_hot_potato_3"
+    }
+  ]
+}

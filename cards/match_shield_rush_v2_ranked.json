@@ -159,7 +159,7 @@
     "random_pos_offset": 0,
     "spawn_height": 100
   },
-  "init_resource": 5000,
+  "init_resource": 2000,
   "resource_cap": 7500,
   "falling_blocks_logic": {
     "apply_reward_to_whole_team": true,
@@ -222,7 +222,7 @@
   "data": {
     "type": "shield_rush_2",
     "use_map_build_time": true,
-    "build_1_time": 120,
+    "build_1_time": 300,
     "end_match_delay": 7,
     "use_map_starting_resources": false
   }

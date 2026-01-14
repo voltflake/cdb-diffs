@@ -1,0 +1,65 @@
+{
+  "category": "device",
+  "_id": "device_generic_stone_spikes",
+  "scope": "public",
+  "icon": "block_rockspikes",
+  "group_key": "device_group_generic_stone_spikes",
+  "name": {
+    "text": "Rock Spikes",
+    "data": {
+      "ru": {
+        "original": "Rock Spikes",
+        "translation": "Каменные шипы"
+      },
+      "es": {
+        "original": "Rock Spikes",
+        "translation": "Rocas puntiagudas"
+      },
+      "de": {
+        "original": "Rock Spikes",
+        "translation": "Felszacken"
+      },
+      "pt": {
+        "original": "Rock Spikes",
+        "translation": "Estacas de Pedra"
+      },
+      "fr": {
+        "original": "Rock Spikes",
+        "translation": "Pointes acérées"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "es": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "de": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "pt": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "fr": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_stone_spikes"
+  ]
+}

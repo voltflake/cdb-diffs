@@ -57,7 +57,7 @@
   },
   "animation_tag": "EarthOrb",
   "primary_fire_icon": "djinn_icon_W2_orbs",
-  "render_fov": 30,
+  "render_fov": 50,
   "pickup_time": 0.5,
   "drop_time": 0,
   "equip_effects": [],
@@ -76,10 +76,10 @@
   },
   "cone_of_fire": {
     "angle": 1,
-    "max_bloom": 10,
+    "max_bloom": 0,
     "crouch_mod": -0.5,
-    "move_mod": 4,
-    "jump_mod": 15,
+    "move_mod": 0,
+    "jump_mod": 0,
     "reset_delay": 1,
     "reset_speed": 15
   },
@@ -143,7 +143,7 @@
         "impact": "impact_explosion_djinn_orbs_primary"
       },
       "timing": {
-        "pre_attack_time": 0.1,
+        "pre_attack_time": 0,
         "attack_time": 0.9
       },
       "ammo": {

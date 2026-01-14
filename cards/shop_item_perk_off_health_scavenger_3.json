@@ -28,52 +28,52 @@
     }
   },
   "description": {
-    "text": "30% extra healing from all sources / Default health reduced by 15%",
+    "text": "35% extra healing from all sources / Default health reduced by 15%",
     "data": {
       "es": {
-        "original": "20% extra healing from all sources / Default health reduced by 5%",
+        "original": "35% extra healing from all sources / Default health reduced by 15%",
         "translation": "+20% curación adicional de cualquier origen / -5% salud base"
       },
       "ru": {
-        "original": "20% extra healing from all sources / Default health reduced by 5%",
+        "original": "35% extra healing from all sources / Default health reduced by 15%",
         "translation": "Герой сможет восстанавливать (все источники) на 20% больше здоровья. / При этом общий запас здоровья снижается на 5%."
       },
       "de": {
-        "original": "20% extra healing from all sources / Default health reduced by 5%",
+        "original": "35% extra healing from all sources / Default health reduced by 15%",
         "translation": "+20 % Heilung von allen Quellen / -5 % Standardgesundheit"
       },
       "fr": {
-        "original": "20% extra healing from all sources / Default health reduced by 5%",
+        "original": "35% extra healing from all sources / Default health reduced by 15%",
         "translation": "Points de vie régénérés (toutes sources confondues) : +20 % / Points de vie de base : -5 %"
       },
       "pt": {
-        "original": "20% extra healing from all sources / Default health reduced by 5%",
+        "original": "35% extra healing from all sources / Default health reduced by 15%",
         "translation": "20% a mais de cura de todas as fontes / Pontos de vida padrão reduzidos em 5%"
       }
     }
   },
   "short_description": {
-    "text": "Offensive",
+    "text": "Defensive",
     "data": {
-      "de": {
-        "original": "Offensive",
-        "translation": "Offensive"
-      },
-      "pt": {
-        "original": "Offensive",
-        "translation": "Ofensiva"
-      },
       "es": {
-        "original": "Offensive",
-        "translation": "De ataque"
-      },
-      "fr": {
-        "original": "Offensive",
-        "translation": "Offensif"
+        "original": "Defensive",
+        "translation": "Defensive"
       },
       "ru": {
-        "original": "Offensive",
-        "translation": "Атака"
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensive"
       }
     }
   },

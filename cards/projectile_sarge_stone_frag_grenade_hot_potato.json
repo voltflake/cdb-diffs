@@ -1,0 +1,14 @@
+{
+  "category": "projectile",
+  "_id": "projectile_sarge_stone_frag_grenade_hot_potato",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/SargeAbilityGrenade",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "gravity": 10,
+    "timeout": 3,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_off_rapid_reset_3",
+  "scope": "public",
+  "name": {
+    "text": "Rapid Reset III",
+    "data": {
+      "es": {
+        "original": "Rapid Reset III",
+        "translation": "Rapid Reset III"
+      },
+      "ru": {
+        "original": "Rapid Reset III",
+        "translation": "Rapid Reset III"
+      },
+      "de": {
+        "original": "Rapid Reset III",
+        "translation": "Rapid Reset III"
+      },
+      "fr": {
+        "original": "Rapid Reset III",
+        "translation": "Rapid Reset III"
+      },
+      "pt": {
+        "original": "Rapid Reset III",
+        "translation": "Rapid Reset III"
+      }
+    }
+  },
+  "description": {
+    "text": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more",
+    "data": {
+      "es": {
+        "original": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more",
+        "translation": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more"
+      },
+      "ru": {
+        "original": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more",
+        "translation": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more"
+      },
+      "de": {
+        "original": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more",
+        "translation": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more"
+      },
+      "fr": {
+        "original": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more",
+        "translation": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more"
+      },
+      "pt": {
+        "original": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more",
+        "translation": "Using your active ability within 5s after a kill reduces its cooldown by 50% / Hero blocks cost 15% more"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Offensive",
+    "data": {
+      "es": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      }
+    }
+  },
+  "image": "shop_perk_off_quick_fingers",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": true,
+  "items": [
+    "perk_off_rapid_reset_3"
+  ],
+  "price_virtual": 0
+}

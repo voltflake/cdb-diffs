@@ -57,7 +57,7 @@
   },
   "animation_tag": "GattlingGun",
   "primary_fire_icon": "cogwheel_icon_W1_gatlinggun",
-  "render_fov": 30,
+  "render_fov": 40,
   "pickup_time": 0.5,
   "drop_time": 0,
   "equip_effects": [],
@@ -109,7 +109,7 @@
         "vertical_tolerance": 4,
         "persistent_recovery": true
       },
-      "spinup_time": 0.75,
+      "spinup_time": 0.3,
       "hit_effect": {
         "type": "damage",
         "damage": {

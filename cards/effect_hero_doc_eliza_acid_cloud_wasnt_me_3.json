@@ -4,15 +4,15 @@
   "scope": "public",
   "prefab_unit": "",
   "prefab_player": "",
-  "positive": false,
+  "positive": true,
   "labels": [],
   "effect": {
     "type": "aura",
     "outer_radius": 6,
     "interval_effects": [],
-    "interval": 0.33,
+    "interval": 0,
     "constant_effects": [
-      "effect_hero_doc_eliza_acid_cloud_damage"
+      "effect_status_regen_health_splashing_heal"
     ]
   }
 }

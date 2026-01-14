@@ -1005,7 +1005,10 @@
     }
   ],
   "shield_capture": {
-    "common": [],
+    "common": [
+      "unit_special_drop_point",
+      "unit_special_drop_point_blockbuster"
+    ],
     "base": [
       "unit_base_shield_capture"
     ],
@@ -1376,7 +1379,9 @@
         "unit_device_generic_ammo_resupply_djinn",
         "unit_device_generic_ammo_resupply_djinn_ghost",
         "unit_device_generic_radar_engineer",
-        "block_brick_trondson"
+        "block_brick_trondson",
+        "unit_device_generic_fan_lvl01",
+        "unit_device_generic_cannon_lvl01"
       ]
     }
   ],

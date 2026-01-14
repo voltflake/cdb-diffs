@@ -102,6 +102,11 @@
       },
       {
         "seconds": 300,
+        "supply_unit_key": "unit_supply_blockbuster_uber",
+        "drop_point_label": "drop_point_blockbuster"
+      },
+      {
+        "seconds": 300,
         "supply_unit_key": "unit_supply_blockbuster_extreme",
         "drop_point_label": "drop_point_blockbuster"
       }

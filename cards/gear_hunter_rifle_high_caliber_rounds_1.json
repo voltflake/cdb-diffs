@@ -57,17 +57,17 @@
   },
   "animation_tag": "Sniper",
   "primary_fire_icon": "sirsmith_icon_W1_elephantgun",
-  "render_fov": 30,
+  "render_fov": 50,
   "pickup_time": 0.9,
   "drop_time": 0.1,
   "equip_effects": [],
   "ammo": [
     {
       "pool": {
-        "pool_size": 28,
+        "pool_size": 200,
         "base_regen": 0.5
       },
-      "mag_size": 3
+      "mag_size": 200
     }
   ],
   "reload": {
@@ -75,13 +75,13 @@
     "reload_time": 3
   },
   "cone_of_fire": {
-    "angle": 7.5,
-    "max_bloom": 10,
+    "angle": 0,
+    "max_bloom": 20,
     "crouch_mod": -4,
-    "move_mod": 5,
-    "jump_mod": 15,
+    "move_mod": 3,
+    "jump_mod": 0,
     "reset_delay": 0.25,
-    "reset_speed": 10
+    "reset_speed": 12
   },
   "reticles": [
     {
@@ -101,14 +101,14 @@
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_hunter_rifle_bullet",
-        "min_speed": 500
+        "min_speed": 1000
       },
       "bloom": 10,
       "recoil": {
-        "angle": 15,
-        "angle_variance": 25,
+        "angle": 0,
+        "angle_variance": 5,
         "clearance": 3,
-        "magnitude": 10,
+        "magnitude": 30,
         "magnitude_variance": 2,
         "first_modifier": 1,
         "recovery": 20,
@@ -155,12 +155,12 @@
       "type": "aiming",
       "cone_of_fire": {
         "angle": 0.5,
-        "max_bloom": 10,
+        "max_bloom": 0,
         "crouch_mod": -0.5,
         "move_mod": 5,
         "jump_mod": 15,
         "reset_delay": 0,
-        "reset_speed": 15
+        "reset_speed": 12
       },
       "camera_fov": 20,
       "move_speed_mod": 0.5,

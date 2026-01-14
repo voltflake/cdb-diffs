@@ -3,7 +3,7 @@
   "_id": "unit_device_roly_toxic_waste_lvl10",
   "scope": "public",
   "build_time": 0.8,
-  "base_cost": 90,
+  "base_cost": 135,
   "level": 1,
   "prefab": "Prefabs/Devices/RolyToxicWaste",
   "killscore_icon": "icon_killscore_acidbarrel",
@@ -44,7 +44,7 @@
   "block_movement": false,
   "health": {
     "health": {
-      "max_health": 5,
+      "max_health": 4,
       "toughness": 0,
       "shield": 0,
       "health_type": "world",
@@ -100,7 +100,7 @@
           "pattern": {
             "type": "sphere",
             "block_key": "block_toxic_waste_rolydevice_lvl07",
-            "radius": 3,
+            "radius": 2,
             "fill_rate": 1
           }
         }

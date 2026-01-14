@@ -1,0 +1,89 @@
+{
+  "category": "block",
+  "_id": "block_bounce_plastic_lvl03",
+  "scope": "public",
+  "build_time": 0.2,
+  "base_cost": 25,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 1073,
+  "visual": {
+    "type": "prefab",
+    "material": "material_metal",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_bounce_plastic",
+        "name": {
+          "text": "Plastic Bounce Pad",
+          "data": {
+            "pt": {
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
+            },
+            "es": {
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
+            },
+            "de": {
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
+            },
+            "fr": {
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
+            },
+            "ru": {
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/BounceBlockHunterPlastic",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      }
+    ],
+    "face_align": true,
+    "rotation": false
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": false,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 50,
+    "toughness": 1,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "device",
+  "reward": {
+    "player_reward": 13,
+    "enemy_reward": 13,
+    "mining": true
+  },
+  "special": {
+    "type": "bounce",
+    "bounce_force": 10
+  }
+}

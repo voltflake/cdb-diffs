@@ -53,5 +53,8 @@
       }
     }
   },
-  "server_counters": {}
+  "server_counters": {
+    "buff_player_by_hero": 1,
+    "debuff_player_by_hero": 1
+  }
 }

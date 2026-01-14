@@ -60,7 +60,9 @@
   "render_fov": 30,
   "pickup_time": 0.3,
   "drop_time": 0.2,
-  "equip_effects": [],
+  "equip_effects": [
+    "effect_tool_dig_speed_buff"
+  ],
   "reticles": [
     {
       "type": "dot",
@@ -87,19 +89,19 @@
         "type": "damage",
         "damage": {
           "player_damage": 5,
-          "world_damage": 25,
+          "world_damage": 45,
           "objective_damage": 15,
           "mining": true,
           "melee": false,
           "ignore_invincibility": false,
           "ignore_defences": false
         },
-        "crit_modifier": 1,
+        "crit_modifier": 1.5,
         "impact": "impact_trondson_vibro_shovel_hit"
       },
       "timing": {
         "pre_attack_time": 0.15,
-        "attack_time": 0.15
+        "attack_time": 0.1
       },
       "auto_switch": true
     },

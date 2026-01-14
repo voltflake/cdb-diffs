@@ -1,0 +1,192 @@
+{
+  "category": "gear",
+  "_id": "gear_kreepy_extendo_gloves_mags_of_bullets_3",
+  "scope": "public",
+  "prefab": "kreepy_extendo_gloves",
+  "icon": "weaponicon_kreepy_W1",
+  "killscore_icon": "icon_killscore_kreepygloves",
+  "name": {
+    "text": "Extendo Gloves",
+    "data": {
+      "ru": {
+        "original": "Extendo Gloves",
+        "translation": "Удлиняющие перчатки"
+      },
+      "es": {
+        "original": "Extendo Gloves",
+        "translation": "Guantes tijera"
+      },
+      "de": {
+        "original": "Extendo Gloves",
+        "translation": "Erstrecko-Handschuhe"
+      },
+      "pt": {
+        "original": "Extendo Gloves",
+        "translation": "Luvas Extendo"
+      },
+      "fr": {
+        "original": "Extendo Gloves",
+        "translation": "Gants à ressort"
+      }
+    }
+  },
+  "description": {
+    "text": "Batter your opponents into submission! <BINDING_CAST1> to launch Kreepy's gloves at range, <BINDING_CAST2> for a whirling melee attack.",
+    "data": {
+      "ru": {
+        "original": "Batter your opponents into submission! <BINDING_CAST1> to launch Kreepy's gloves at range, <BINDING_CAST2> for a whirling melee attack.",
+        "translation": "Отправь врага в нокаут! <BINDING_CAST1> — стрельнуть во врага перчатками Kreepy с расстояния, <BINDING_CAST2> — нанести врагу серию ошеломляющих ударов с близка."
+      },
+      "es": {
+        "original": "Batter your opponents into submission! <BINDING_CAST1> to launch Kreepy's gloves at range, <BINDING_CAST2> for a whirling melee attack.",
+        "translation": "<BINDING_CAST1> para atacar a distancia. <BINDING_CAST2> para atacar de cerca."
+      },
+      "de": {
+        "original": "Batter your opponents into submission! <BINDING_CAST1> to launch Kreepy's gloves at range, <BINDING_CAST2> for a whirling melee attack.",
+        "translation": "Deine Gegner werden gar nicht wissen, wie ihnen geschieht! Nutz die <BINDING_CAST1>, um Kreepys Handschuhe in die Ferne zu schleudern, und die <BINDING_CAST2> für einen wirbelnden Nahkampfangriff."
+      },
+      "pt": {
+        "original": "Batter your opponents into submission! <BINDING_CAST1> to launch Kreepy's gloves at range, <BINDING_CAST2> for a whirling melee attack.",
+        "translation": "Bata nos oponentes até pedirem penico! <BINDING_CAST1> para lançar as luvas de Kreepy de longe e <BINDING_CAST2> para fazer um ataque giratório de perto."
+      },
+      "fr": {
+        "original": "Batter your opponents into submission! <BINDING_CAST1> to launch Kreepy's gloves at range, <BINDING_CAST2> for a whirling melee attack.",
+        "translation": "Soumettez vos ennemis à coups de poing ! L'action principale (<BINDING_CAST1>) propulse les gants de Kreepy pour une attaque à distance puissante, et l'action secondaire (<BINDING_CAST2>) déclenche une attaque rapprochée tourbillonnante."
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "kreepy_icon_W1_gloves",
+  "render_fov": 40,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 66,
+        "base_regen": 3
+      },
+      "mag_size": 7.2
+    }
+  ],
+  "reload": {
+    "type": "full_clip",
+    "reload_time": 1
+  },
+  "cone_of_fire": {
+    "angle": 1,
+    "max_bloom": 2,
+    "crouch_mod": -1,
+    "move_mod": 1,
+    "jump_mod": 10,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "reticles": [
+    {
+      "type": "broken_circle",
+      "application": "opponent_only",
+      "preview_damage_range": 20,
+      "preview_max_range": 40,
+      "show_in_ads": false
+    },
+    {
+      "type": "melee",
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "melee_heeling_angle": 0,
+      "melee_arc_angle": 60
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 40,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_kreepy_extendo_gloves_primary",
+        "min_speed": 50
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 18,
+              "world_damage": 18,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1.5,
+            "falloff": {
+              "reduction_coeff": 0.7,
+              "max_damage_range": 20,
+              "min_damage_range": 40,
+              "max_range": 40
+            },
+            "impact": "impact_kreepy_extendo_gloves_primary"
+          },
+          {
+            "type": "knockback",
+            "force": 4,
+            "midair_force": 6,
+            "effect_range": 2,
+            "linear_falloff": false,
+            "affect_caster": false
+          }
+        ],
+        "constant": [],
+        "impact": "impact_kreepy_extendo_gloves_primary"
+      },
+      "timing": {
+        "pre_attack_time": 0.2,
+        "attack_time": 0.2
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "melee",
+      "arc_angle": 30,
+      "heeling_angle": 0,
+      "range": 3,
+      "attack_type": "auto",
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 10,
+          "world_damage": 10,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1.25,
+        "impact": "impact_kreepy_extendo_gloves_secondary"
+      },
+      "timing": {
+        "attack_time": 0.25
+      },
+      "auto_switch": true
+    }
+  ]
+}

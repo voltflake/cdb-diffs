@@ -1,0 +1,55 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_hunter_brick_tax",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_bounty",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 10,
+  "duration": 5,
+  "labels": [],
+  "effect": {
+    "type": "on_death",
+    "effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "resource_all",
+          "affected_team": "opponent",
+          "ignore_caster_player": true,
+          "include_dead_players": true,
+          "resource": 0.1,
+          "supply": false
+        },
+        {
+          "type": "add_resource",
+          "amount": -0.1,
+          "supply": false
+        },
+        {
+          "type": "all_units_bunch",
+          "break_on_effect_fail": false,
+          "instant": [],
+          "constant": [
+            "effect_dummy_hunter_bounty"
+          ],
+          "targeting": {
+            "affected_units": [
+              "player"
+            ],
+            "affected_team": "opponent",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          }
+        }
+      ],
+      "constant": []
+    }
+  }
+}

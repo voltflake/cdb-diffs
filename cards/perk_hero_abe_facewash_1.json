@@ -4,7 +4,7 @@
   "scope": "public",
   "icon": "shop_perk_hero_abe_facewash",
   "name": {
-    "text": "Facewash",
+    "text": "Does nothing",
     "data": {
       "es": {
         "original": "Facewash",
@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "SnowThrower does 25% more damage / SnowThrower ammo reduced by 20%",
+    "text": "Does nothing.",
     "data": {
       "es": {
         "original": "SnowThrower does 25% more damage / SnowThrower ammo reduced by 25%",
@@ -82,11 +82,5 @@
   "level": 1,
   "slot_type": "hero",
   "hero_dependency": "unit_hero_abe",
-  "perk_mods": [
-    {
-      "type": "gear",
-      "replace_from": "gear_abe_snow_thrower",
-      "replace_to": "gear_abe_snow_thrower_facewash_1"
-    }
-  ]
+  "perk_mods": []
 }

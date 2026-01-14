@@ -57,7 +57,7 @@
   },
   "animation_tag": "CaulkGun",
   "primary_fire_icon": "cyrus_icon_w2_repairtool",
-  "render_fov": 30,
+  "render_fov": 40,
   "pickup_time": 0.4,
   "drop_time": 0.1,
   "equip_effects": [],
@@ -85,7 +85,7 @@
   "tools": [
     {
       "type": "channel",
-      "range": 6,
+      "range": 8,
       "interval_effects": [
         {
           "type": "heal",
@@ -123,7 +123,8 @@
             "affected_team": "opponent",
             "caster_owned_only": false,
             "ignore_caster": false
-          }
+          },
+          "impact": "impact_engineer_caulk_gun_slow"
         }
       ],
       "interval": 0.3,
@@ -175,7 +176,8 @@
             "affected_team": "opponent",
             "caster_owned_only": false,
             "ignore_caster": false
-          }
+          },
+          "impact": "impact_engineer_caulk_gun_slow"
         },
         {
           "type": "heal_blocks",

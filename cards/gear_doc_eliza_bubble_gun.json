@@ -58,8 +58,8 @@
   "animation_tag": "GlobeLauncher",
   "primary_fire_icon": "eliza_icon_W1_globelauncher",
   "render_fov": 30,
-  "pickup_time": 0.3,
-  "drop_time": 0.2,
+  "pickup_time": 0.1,
+  "drop_time": 0.1,
   "equip_effects": [],
   "ammo": [
     {
@@ -173,7 +173,7 @@
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_doc_eliza_bubble_gun_grenade",
-        "min_speed": 15
+        "min_speed": 20
       },
       "bloom": 0.2,
       "recoil": {
@@ -223,7 +223,7 @@
         "constant": []
       },
       "timing": {
-        "attack_time": 0.5
+        "attack_time": 0.4
       },
       "ammo": {
         "rate": 1,

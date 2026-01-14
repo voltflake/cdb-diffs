@@ -57,14 +57,14 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "abe_icon_W1_snowball",
-  "render_fov": 30,
-  "pickup_time": 0.3,
-  "drop_time": 0.2,
+  "render_fov": 35,
+  "pickup_time": 0,
+  "drop_time": 0.5,
   "equip_effects": [],
   "ammo": [
     {
       "pool": {
-        "pool_size": 6,
+        "pool_size": 15,
         "base_regen": 0.2
       }
     }
@@ -87,7 +87,7 @@
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_abe_snowball_primary",
-        "min_speed": 50
+        "min_speed": 70
       },
       "hit_effect": {
         "type": "damage",
@@ -123,8 +123,8 @@
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_abe_snowball_secondary",
-        "min_speed": 25,
-        "max_speed": 75,
+        "min_speed": 50,
+        "max_speed": 120,
         "hold_interval": 0.5
       },
       "hit_effect": {

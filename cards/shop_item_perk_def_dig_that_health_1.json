@@ -3,32 +3,32 @@
   "_id": "shop_item_perk_def_dig_that_health_1",
   "scope": "public",
   "name": {
-    "text": "Dig That Health I",
+    "text": "Dig That Health and Ammo I",
     "data": {
       "de": {
-        "original": "Dig That Health I",
+        "original": "Dig That Health and Ammo I",
         "translation": "Heilungsgraben I"
       },
       "pt": {
-        "original": "Dig That Health I",
+        "original": "Dig That Health and Ammo I",
         "translation": "Escava essa Vida Aí I"
       },
       "es": {
-        "original": "Dig That Health I",
+        "original": "Dig That Health and Ammo I",
         "translation": "Cavar para sanar I"
       },
       "fr": {
-        "original": "Dig That Health I",
+        "original": "Dig That Health and Ammo I",
         "translation": "Creuser, c'est la santé I"
       },
       "ru": {
-        "original": "Dig That Health I",
+        "original": "Dig That Health and Ammo I",
         "translation": "Накопай себе здоровья I"
       }
     }
   },
   "description": {
-    "text": "When digging blocks, earn 10% of the brick reward as health / Bricks gained from digging decreased by 10%",
+    "text": "When digging blocks, earn 10% of the brick reward as health and 5% (including a weapon-specific modifier) as ammo / Bricks gained from digging decreased by 10% / Ammo pool for all weapons reduced by 10%",
     "data": {
       "de": {
         "original": "Gain 2% health on digging per block / Lose 2% base Hero health pool",
@@ -53,27 +53,27 @@
     }
   },
   "short_description": {
-    "text": "Defensive",
+    "text": "Offensive",
     "data": {
       "de": {
-        "original": "Defensive",
-        "translation": "Defensive"
+        "original": "Offensive",
+        "translation": "Offensive"
       },
       "pt": {
-        "original": "Defensive",
-        "translation": "Defensivas"
+        "original": "Offensive",
+        "translation": "Ofensiva"
       },
       "es": {
-        "original": "Defensive",
-        "translation": "De defensa"
+        "original": "Offensive",
+        "translation": "De ataque"
       },
       "fr": {
-        "original": "Defensive",
-        "translation": "Défensif"
+        "original": "Offensive",
+        "translation": "Offensif"
       },
       "ru": {
-        "original": "Defensive",
-        "translation": "Оборона"
+        "original": "Offensive",
+        "translation": "Атака"
       }
     }
   },

@@ -1,0 +1,27 @@
+{
+  "category": "effect",
+  "_id": "effect_build_phase_damage_boost",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "name": {
+      "text": "Build Phase Damage",
+      "data": {}
+    },
+    "description": {
+      "text": "World damage deals 33% more during build phases.",
+      "data": {}
+    },
+    "icon": "gameplayeffects_buildspeed",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "world_damage": 0.33
+    }
+  }
+}

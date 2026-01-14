@@ -1,0 +1,21 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_killer_shield_pos_3_shield_20",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 4,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "shield": 0.2
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_def_field_logistics_3",
+  "scope": "public",
+  "name": {
+    "text": "Field Logistics III",
+    "data": {
+      "es": {
+        "original": "Field Logistics III",
+        "translation": "Field Logistics III"
+      },
+      "ru": {
+        "original": "Field Logistics III",
+        "translation": "Field Logistics III"
+      },
+      "de": {
+        "original": "Field Logistics III",
+        "translation": "Field Logistics III"
+      },
+      "fr": {
+        "original": "Field Logistics III",
+        "translation": "Field Logistics III"
+      },
+      "pt": {
+        "original": "Field Logistics III",
+        "translation": "Field Logistics III"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 40% faster / HP and ammo blocks cost 30% more",
+    "data": {
+      "es": {
+        "original": "Build 40% faster / HP and ammo blocks cost 30% more",
+        "translation": "Build 40% faster / HP and ammo blocks cost 30% more"
+      },
+      "ru": {
+        "original": "Build 40% faster / HP and ammo blocks cost 30% more",
+        "translation": "Build 40% faster / HP and ammo blocks cost 30% more"
+      },
+      "de": {
+        "original": "Build 40% faster / HP and ammo blocks cost 30% more",
+        "translation": "Build 40% faster / HP and ammo blocks cost 30% more"
+      },
+      "fr": {
+        "original": "Build 40% faster / HP and ammo blocks cost 30% more",
+        "translation": "Build 40% faster / HP and ammo blocks cost 30% more"
+      },
+      "pt": {
+        "original": "Build 40% faster / HP and ammo blocks cost 30% more",
+        "translation": "Build 40% faster / HP and ammo blocks cost 30% more"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Defensive",
+    "data": {
+      "es": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      }
+    }
+  },
+  "image": "shop_perk_def_killer_build",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": true,
+  "items": [
+    "perk_def_field_logistics_3"
+  ],
+  "price_virtual": 0
+}

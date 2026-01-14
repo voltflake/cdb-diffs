@@ -57,7 +57,7 @@
   },
   "animation_tag": "AcidGrenade",
   "primary_fire_icon": "eliza_icon_w2_grenade",
-  "render_fov": 30,
+  "render_fov": 35,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -83,7 +83,7 @@
       "type": "throw",
       "bullet": {
         "type": "projectile",
-        "projectile_key": "projectile_doc_eliza_chem_grenade_primary",
+        "projectile_key": "projectile_doc_eliza_chem_grenade_primary_splashing_heal_3",
         "min_speed": 15,
         "max_speed": 25,
         "hold_interval": 0.5
@@ -112,7 +112,7 @@
       "type": "throw",
       "bullet": {
         "type": "projectile",
-        "projectile_key": "projectile_doc_eliza_chem_grenade_secondary",
+        "projectile_key": "projectile_doc_eliza_chem_grenade_secondary_splashing_heal_3",
         "min_speed": 1.5
       },
       "hit_effect": {

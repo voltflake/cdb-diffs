@@ -1,0 +1,108 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_eliza_shield_block",
+  "scope": "public",
+  "icon": "shop_perk_hero_eliza_wasnt_me",
+  "name": {
+    "text": "Special Formula",
+    "data": {
+      "es": {
+        "original": "Special Formula",
+        "translation": "Special Formula"
+      },
+      "ru": {
+        "original": "Special Formula",
+        "translation": "Special Formula"
+      },
+      "de": {
+        "original": "Special Formula",
+        "translation": "Special Formula"
+      },
+      "fr": {
+        "original": "Special Formula",
+        "translation": "Special Formula"
+      },
+      "pt": {
+        "original": "Special Formula",
+        "translation": "Special Formula"
+      }
+    }
+  },
+  "description": {
+    "text": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%",
+    "data": {
+      "es": {
+        "original": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%",
+        "translation": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%"
+      },
+      "ru": {
+        "original": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%",
+        "translation": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%"
+      },
+      "de": {
+        "original": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%",
+        "translation": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%"
+      },
+      "fr": {
+        "original": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%",
+        "translation": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%"
+      },
+      "pt": {
+        "original": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%",
+        "translation": "Health and ammo stations are replaced with a Super Supply Station / Default health reduced by 10%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "eliza_shield_block",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_doc_eliza",
+  "perk_mods": [
+    {
+      "type": "device",
+      "replace_from": [
+        "device_generic_heal_station",
+        "device_generic_heal_station_trondson",
+        "device_generic_heal_station_firstaid",
+        "device_generic_heal_station_eliza",
+        "device_generic_heal_station_djinn",
+        "device_generic_ammo_resupply",
+        "device_generic_ammo_resupply_djinn",
+        "device_generic_ammo_resupply_djinn_ghost",
+        "device_generic_ammo_resupply_engineer"
+      ],
+      "replace_to": "device_eliza_shield_block"
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_eliza_shield_block_neg"
+      ]
+    }
+  ]
+}

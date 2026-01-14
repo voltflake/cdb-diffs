@@ -59,13 +59,13 @@
   "primary_fire_icon": "roly_icon_W2_rocket",
   "render_fov": 30,
   "pickup_time": 0.3,
-  "drop_time": 0.2,
+  "drop_time": 0,
   "equip_effects": [],
   "ammo": [
     {
       "pool": {
-        "pool_size": 25,
-        "base_regen": 1
+        "pool_size": 6,
+        "base_regen": 0.25
       }
     }
   ],
@@ -158,7 +158,7 @@
         "constant": []
       },
       "ammo": {
-        "rate": 4,
+        "rate": 1,
         "ammo_index": 0,
         "auto_reload_on_empty_gun_switch": true,
         "auto_reload_on_empty_gun_fire": true,
@@ -177,13 +177,8 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "type": "blocks_spawn",
-        "pattern": {
-          "type": "sphere",
-          "block_key": "block_toxic_waste",
-          "radius": 1.8,
-          "fill_rate": 0.4
-        }
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_roly_rocket_toxic_cloud"
       },
       "timing": {
         "attack_time": 0.3

@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_last_stand_momentum_pos_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_low_health",
+    "health_threshold": 0.4,
+    "constant_effects": [
+      "effect_perk_last_stand_momentum_pos_3_bunch"
+    ]
+  }
+}

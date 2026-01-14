@@ -57,7 +57,7 @@
   },
   "animation_tag": "M60",
   "primary_fire_icon": "sargestone_icon_W2_rocketlauncher",
-  "render_fov": 30,
+  "render_fov": 50,
   "pickup_time": 0.8,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -76,7 +76,7 @@
   },
   "cone_of_fire": {
     "angle": 1,
-    "max_bloom": 15,
+    "max_bloom": 0,
     "crouch_mod": -0.5,
     "move_mod": 6,
     "jump_mod": 15,
@@ -177,7 +177,7 @@
       "type": "aiming",
       "cone_of_fire": {
         "angle": 0.5,
-        "max_bloom": 10,
+        "max_bloom": 0,
         "crouch_mod": -0.5,
         "move_mod": 2,
         "jump_mod": 15,

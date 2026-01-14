@@ -1,0 +1,29 @@
+{
+  "category": "effect",
+  "_id": "effect_status_bleed_caltrops_lvl10",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_bleed",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 10,
+  "duration": 3,
+  "labels": [
+    "dot_organic"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "bleeding": 2.5
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

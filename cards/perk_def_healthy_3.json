@@ -4,7 +4,7 @@
   "scope": "public",
   "icon": "shop_perk_def_healthy",
   "name": {
-    "text": "Healthy",
+    "text": "Does nothing",
     "data": {
       "es": {
         "original": "Healthy",
@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Gain 15% default Hero health pool / Default movement speed is slower by 15%",
+    "text": "Does nothing.",
     "data": {
       "es": {
         "original": "Gain 10% default Hero health pool / Default movement speed is slower by 7.5%",
@@ -81,13 +81,5 @@
   "label": "healthy",
   "level": 3,
   "slot_type": "defensive",
-  "perk_mods": [
-    {
-      "type": "effect",
-      "constant": [
-        "effect_perk_healthy_pos_3",
-        "effect_perk_healthy_neg_3"
-      ]
-    }
-  ]
+  "perk_mods": []
 }

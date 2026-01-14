@@ -3,9 +3,9 @@
   "_id": "game_mode_mad",
   "scope": "public",
   "name": "ABLOCKALYPSE",
-  "players_per_team": 4,
+  "players_per_team": 5,
   "min_players_in_squad": 1,
-  "max_players_in_squad": 4,
+  "max_players_in_squad": 5,
   "match_mode": "match_shield_rush_mad",
   "selection_maps_count": 3,
   "lobby_mode": {

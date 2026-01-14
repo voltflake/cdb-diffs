@@ -1,0 +1,91 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_kira_the_beat_goes_on",
+  "scope": "public",
+  "icon": "shop_perk_hero_trondson_sing",
+  "name": {
+    "text": "The Beat Goes On",
+    "data": {
+      "es": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "ru": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "de": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "fr": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "pt": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      }
+    }
+  },
+  "description": {
+    "text": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+    "data": {
+      "es": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "ru": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "de": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "fr": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "pt": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "the_beat_goes_on",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_kira",
+  "perk_mods": [
+    {
+      "type": "ability",
+      "replace_ability": "ability_kira_jpop_star_refresh"
+    }
+  ]
+}

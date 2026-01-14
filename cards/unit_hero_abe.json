@@ -43,7 +43,7 @@
   "block_movement": false,
   "health": {
     "health": {
-      "max_health": 150,
+      "max_health": 210,
       "toughness": 0,
       "shield": 0,
       "health_type": "player",
@@ -335,7 +335,7 @@
     ],
     "ground_acceleration_mod": 1,
     "crouch_speed": 1,
-    "run_speed": 3.25,
+    "run_speed": 4.25,
     "jump_speed": 2,
     "sprint_speed": 6.5,
     "swim_speed": 1.5,

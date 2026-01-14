@@ -57,7 +57,7 @@
   },
   "animation_tag": "Shotgun",
   "primary_fire_icon": "cyrus_icon_w1_nailgun",
-  "render_fov": 30,
+  "render_fov": 50,
   "pickup_time": 0.4,
   "drop_time": 0.1,
   "equip_effects": [],
@@ -67,7 +67,7 @@
         "pool_size": 36,
         "base_regen": 2
       },
-      "mag_size": 6
+      "mag_size": 9
     }
   ],
   "reload": {
@@ -75,8 +75,8 @@
     "reload_time": 2
   },
   "cone_of_fire": {
-    "angle": 12.5,
-    "max_bloom": 20,
+    "angle": 5,
+    "max_bloom": 12,
     "crouch_mod": -2,
     "move_mod": 1,
     "jump_mod": 15,
@@ -117,7 +117,7 @@
         "persistent_recovery": true
       },
       "bullets": {
-        "count": 17
+        "count": 14
       },
       "hit_effect": {
         "type": "damage",
@@ -156,8 +156,8 @@
     {
       "type": "aiming",
       "cone_of_fire": {
-        "angle": 8.5,
-        "max_bloom": 15,
+        "angle": 1,
+        "max_bloom": 10,
         "crouch_mod": -2,
         "move_mod": 1,
         "jump_mod": 15,

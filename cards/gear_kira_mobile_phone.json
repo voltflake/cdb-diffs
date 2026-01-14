@@ -60,7 +60,9 @@
   "render_fov": 30,
   "pickup_time": 0.3,
   "drop_time": 0.2,
-  "equip_effects": [],
+  "equip_effects": [
+    "effect_tool_dig_speed_buff"
+  ],
   "reticles": [
     {
       "type": "dot",
@@ -94,7 +96,7 @@
           "ignore_invincibility": false,
           "ignore_defences": false
         },
-        "crit_modifier": 1,
+        "crit_modifier": 1.5,
         "impact": "impact_melee_common"
       },
       "timing": {

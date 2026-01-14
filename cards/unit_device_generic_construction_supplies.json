@@ -4,6 +4,7 @@
   "scope": "public",
   "build_time": 4,
   "base_cost": 500,
+  "cost_inc_per_unit": 500,
   "level": 1,
   "prefab": "Prefabs/Devices/ConstructionSupplies",
   "killscore_icon": "killscroll_turret_icon",
@@ -32,6 +33,10 @@
       }
     }
   },
+  "indicator": {
+    "icon": "block_contrsupplies",
+    "display_range": 20
+  },
   "icon_map_editor": "killscroll_turret_icon",
   "size": {
     "x": 1,
@@ -50,22 +55,29 @@
       "health_type": "world",
       "mining_only": false,
       "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 250,
+      "enemy_reward": 250,
+      "mining": true
     }
   },
   "labels": [
     "repairable"
   ],
   "fall_hit_modifier": 0,
-  "block_binding": "destroy",
+  "block_binding": "detach",
   "allow_underwater": false,
   "movement": {
-    "type": "static"
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
   },
-  "device_type": "none",
-  "init_effects": [
+  "device_type": "device",
+  "init_effects": [],
+  "enabled_effects": [
     "effect_device_construction_supply_aura"
   ],
-  "enabled_effects": [],
   "material": "material_metal",
   "treat_hits_as_owner_hits": false,
   "data": {

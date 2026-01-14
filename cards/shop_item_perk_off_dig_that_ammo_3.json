@@ -3,32 +3,32 @@
   "_id": "shop_item_perk_off_dig_that_ammo_3",
   "scope": "public",
   "name": {
-    "text": "Dig That Ammo III",
+    "text": "Does nothing III",
     "data": {
       "de": {
-        "original": "Dig That Ammo III",
+        "original": "Does nothing III",
         "translation": "Munitionsgraben III"
       },
       "pt": {
-        "original": "Dig That Ammo III",
+        "original": "Does nothing III",
         "translation": "Escava essa Munição Aí III"
       },
       "es": {
-        "original": "Dig That Ammo III",
+        "original": "Does nothing III",
         "translation": "Cavar para municiones III"
       },
       "fr": {
-        "original": "Dig That Ammo III",
+        "original": "Does nothing III",
         "translation": "Creuser, c'est de la balle III"
       },
       "ru": {
-        "original": "Dig That Ammo III",
+        "original": "Does nothing III",
         "translation": "Накопай боеприпасов III"
       }
     }
   },
   "description": {
-    "text": "When digging blocks, earn 15% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 20%",
+    "text": "Does nothing",
     "data": {
       "de": {
         "original": "Gain 10% ammo when digging / Ammo pool for all weapons reduced by 10%",
@@ -79,7 +79,7 @@
   },
   "image": "shop_perk_off_dig_that_ammo",
   "featured_image": "",
-  "available_in_shop": true,
+  "available_in_shop": false,
   "is_new": false,
   "free_to_try": false,
   "items": [

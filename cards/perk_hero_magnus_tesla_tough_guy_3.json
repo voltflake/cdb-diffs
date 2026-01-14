@@ -1,0 +1,100 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_magnus_tesla_tough_guy_3",
+  "scope": "public",
+  "icon": "shop_perk_hero_magnus_lightning_builder",
+  "name": {
+    "text": "Tesla Tough Guy",
+    "data": {
+      "es": {
+        "original": "Tesla Tough Guy",
+        "translation": "Tesla Tough Guy"
+      },
+      "ru": {
+        "original": "Tesla Tough Guy",
+        "translation": "Tesla Tough Guy"
+      },
+      "de": {
+        "original": "Tesla Tough Guy",
+        "translation": "Tesla Tough Guy"
+      },
+      "fr": {
+        "original": "Tesla Tough Guy",
+        "translation": "Tesla Tough Guy"
+      },
+      "pt": {
+        "original": "Tesla Tough Guy",
+        "translation": "Tesla Tough Guy"
+      }
+    }
+  },
+  "description": {
+    "text": "Tesla Coil health increased by 100% / Building costs increased by 35%",
+    "data": {
+      "es": {
+        "original": "Tesla Coil health increased by 100% / Building costs increased by 35%",
+        "translation": "Tesla Coil health increased by 100% / Building costs increased by 35%"
+      },
+      "ru": {
+        "original": "Tesla Coil health increased by 100% / Building costs increased by 35%",
+        "translation": "Tesla Coil health increased by 100% / Building costs increased by 35%"
+      },
+      "de": {
+        "original": "Tesla Coil health increased by 100% / Building costs increased by 35%",
+        "translation": "Tesla Coil health increased by 100% / Building costs increased by 35%"
+      },
+      "fr": {
+        "original": "Tesla Coil health increased by 100% / Building costs increased by 35%",
+        "translation": "Tesla Coil health increased by 100% / Building costs increased by 35%"
+      },
+      "pt": {
+        "original": "Tesla Coil health increased by 100% / Building costs increased by 35%",
+        "translation": "Tesla Coil health increased by 100% / Building costs increased by 35%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "tesla_tough_guy",
+  "level": 3,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_magnus",
+  "perk_mods": [
+    {
+      "type": "device",
+      "replace_from": [
+        "device_magnus_tesla_coil"
+      ],
+      "replace_to": "device_magnus_tesla_coil_tough_guy_3"
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_magnus_tesla_tough_guy_neg_3"
+      ]
+    }
+  ]
+}

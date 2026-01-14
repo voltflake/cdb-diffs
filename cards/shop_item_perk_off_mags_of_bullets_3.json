@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_off_mags_of_bullets_3",
+  "scope": "public",
+  "name": {
+    "text": "Mags of Bullets III",
+    "data": {
+      "de": {
+        "original": "Mags of Bullets III",
+        "translation": "Mags of Bullets III"
+      },
+      "pt": {
+        "original": "Mags of Bullets III",
+        "translation": "Mags of Bullets III"
+      },
+      "es": {
+        "original": "Mags of Bullets III",
+        "translation": "Mags of Bullets III"
+      },
+      "fr": {
+        "original": "Mags of Bullets III",
+        "translation": "Mags of Bullets III"
+      },
+      "ru": {
+        "original": "Mags of Bullets III",
+        "translation": "Mags of Bullets III"
+      }
+    }
+  },
+  "description": {
+    "text": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%",
+    "data": {
+      "es": {
+        "original": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%",
+        "translation": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%"
+      },
+      "ru": {
+        "original": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%",
+        "translation": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%"
+      },
+      "de": {
+        "original": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%",
+        "translation": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%"
+      },
+      "fr": {
+        "original": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%",
+        "translation": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%"
+      },
+      "pt": {
+        "original": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%",
+        "translation": "Clip size for all weapons increased by 20% / Reload time for all weapons increased by 20%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Offensive",
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      }
+    }
+  },
+  "image": "shop_perk_off_bags_off_bullets",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_off_mags_of_bullets_3"
+  ],
+  "price_virtual": 5000
+}

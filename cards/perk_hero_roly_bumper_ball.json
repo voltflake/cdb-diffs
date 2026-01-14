@@ -1,0 +1,98 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_roly_bumper_ball",
+  "scope": "public",
+  "icon": "shop_booster_1h_xp",
+  "name": {
+    "text": "Bumper Ball",
+    "data": {
+      "es": {
+        "original": "Bumper Ball",
+        "translation": "Bumper Ball"
+      },
+      "ru": {
+        "original": "Bumper Ball",
+        "translation": "Bumper Ball"
+      },
+      "de": {
+        "original": "Bumper Ball",
+        "translation": "Bumper Ball"
+      },
+      "fr": {
+        "original": "Bumper Ball",
+        "translation": "Bumper Ball"
+      },
+      "pt": {
+        "original": "Bumper Ball",
+        "translation": "Bumper Ball"
+      }
+    }
+  },
+  "description": {
+    "text": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo",
+    "data": {
+      "es": {
+        "original": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo",
+        "translation": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo"
+      },
+      "ru": {
+        "original": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo",
+        "translation": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo"
+      },
+      "de": {
+        "original": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo",
+        "translation": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo"
+      },
+      "fr": {
+        "original": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo",
+        "translation": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo"
+      },
+      "pt": {
+        "original": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo",
+        "translation": "Movement speed increased by 30% for 1 second after taking damage / Booster Rocket consumes 2 ammo"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "bumper_ball",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_roly",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_bumper_ball_pos"
+      ]
+    },
+    {
+      "type": "gear",
+      "replace_from": "gear_roly_tank_ball_rocket",
+      "replace_to": "gear_roly_tank_ball_rocket_bumper_ball"
+    }
+  ]
+}

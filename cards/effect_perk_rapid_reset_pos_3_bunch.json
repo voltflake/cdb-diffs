@@ -1,0 +1,21 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_rapid_reset_pos_3_bunch",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_boosted",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 5,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "ability_cooldown_reduction": 0.5
+    }
+  }
+}

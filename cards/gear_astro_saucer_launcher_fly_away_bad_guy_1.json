@@ -57,7 +57,7 @@
   },
   "animation_tag": "saucer_launcher",
   "primary_fire_icon": "astro_icon_W2_saucer",
-  "render_fov": 30,
+  "render_fov": 35,
   "pickup_time": 0.4,
   "drop_time": 0.1,
   "equip_effects": [],
@@ -65,7 +65,7 @@
     {
       "pool": {
         "pool_size": 36,
-        "base_regen": 3
+        "base_regen": 2.1
       },
       "mag_size": 4
     }

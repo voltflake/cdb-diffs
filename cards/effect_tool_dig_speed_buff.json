@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_tool_dig_speed_buff",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.05,
+      "sprint_speed": 0.05
+    }
+  }
+}

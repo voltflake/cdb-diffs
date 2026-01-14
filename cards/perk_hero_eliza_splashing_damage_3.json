@@ -4,7 +4,7 @@
   "scope": "public",
   "icon": "shop_perk_hero_eliza_splashing_damage",
   "name": {
-    "text": "Splashing Damage",
+    "text": "Splashing Heal",
     "data": {
       "es": {
         "original": "Splashing Damage",
@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Chem Grenade area of effect increased by 20% / Globe Gun ammo decreased by 30%",
+    "text": "Chem Grenade gas now spawns on impact and heals allies (stacks with Heal Stations) / Chem Grenade gas no longer deals damage",
     "data": {
       "es": {
         "original": "Chem Grenade area of effect increased by 20% / Globe Gun ammo decreased by 20%",
@@ -87,11 +87,6 @@
       "type": "gear",
       "replace_from": "gear_doc_eliza_chem_grenade",
       "replace_to": "gear_doc_eliza_chem_grenade_splashing_damage_3"
-    },
-    {
-      "type": "gear",
-      "replace_from": "gear_doc_eliza_bubble_gun",
-      "replace_to": "gear_doc_eliza_bubble_gun_splashing_damage_3"
     }
   ]
 }

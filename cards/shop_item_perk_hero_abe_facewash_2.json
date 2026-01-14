@@ -3,7 +3,7 @@
   "_id": "shop_item_perk_hero_abe_facewash_2",
   "scope": "public",
   "name": {
-    "text": "Facewash II",
+    "text": "Does nothing",
     "data": {
       "fr": {
         "original": "Facewash II",
@@ -28,7 +28,7 @@
     }
   },
   "description": {
-    "text": "SnowThrower does 35% more damage / SnowThrower ammo reduced by 25%",
+    "text": "Does nothing.",
     "data": {
       "fr": {
         "original": "SnowThrower has 35% more ammo / SnowThrower does 10% less damage",
@@ -79,7 +79,7 @@
   },
   "image": "shop_perk_hero_abe_facewash",
   "featured_image": "",
-  "available_in_shop": true,
+  "available_in_shop": false,
   "is_new": false,
   "free_to_try": false,
   "items": [

@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "vandergraaf_icon_W1_staticgloves",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.5,
   "drop_time": 0,
   "equip_effects": [],
@@ -76,10 +76,10 @@
   },
   "cone_of_fire": {
     "angle": 2,
-    "max_bloom": 10,
+    "max_bloom": 0,
     "crouch_mod": -2,
-    "move_mod": 4,
-    "jump_mod": 15,
+    "move_mod": 0,
+    "jump_mod": 0,
     "reset_delay": 0.5,
     "reset_speed": 15
   },
@@ -101,7 +101,7 @@
       "bullet": {
         "type": "hitscan"
       },
-      "bloom": 0.4,
+      "bloom": 0,
       "hit_effect": {
         "type": "bunch",
         "break_on_effect_fail": false,
@@ -187,7 +187,7 @@
         "constant": []
       },
       "timing": {
-        "pre_attack_time": 0.1,
+        "pre_attack_time": 0.08,
         "attack_time": 0.56
       },
       "ammo": {

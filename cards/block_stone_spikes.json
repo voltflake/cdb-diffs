@@ -2,8 +2,9 @@
   "category": "block",
   "_id": "block_stone_spikes",
   "scope": "public",
+  "base_cost": 30,
   "level": 1,
-  "killscore_icon": "icon_killscore_skull",
+  "killscore_icon": "icon_killscore_rockspikes",
   "block_id": 30,
   "visual": {
     "type": "prefab",
@@ -77,7 +78,7 @@
   "device_type": "none",
   "special": {
     "type": "inside_effect",
-    "trigger_team": "opponent",
+    "trigger_team": "both",
     "enter_effect": {
       "effect": {
         "type": "damage",
@@ -95,7 +96,7 @@
           "affected_units": [
             "player"
           ],
-          "affected_team": "opponent",
+          "affected_team": "both",
           "caster_owned_only": false,
           "ignore_caster": false
         }
