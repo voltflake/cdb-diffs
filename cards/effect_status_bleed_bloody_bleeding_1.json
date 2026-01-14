@@ -19,6 +19,11 @@
     "type": "buff",
     "buffs": {
       "bleeding": 4
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
     }
   }
 }

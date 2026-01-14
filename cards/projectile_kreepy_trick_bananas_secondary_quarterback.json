@@ -1,0 +1,39 @@
+{
+  "category": "projectile",
+  "_id": "projectile_kreepy_trick_bananas_secondary_quarterback",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/KreepyTrickBananasProjectileSecondary",
+  "behaviour": {
+    "type": "grenade",
+    "collision_mask": {
+      "player": true,
+      "walls": true,
+      "ground": true,
+      "other": false
+    },
+    "stop_on_collision": true,
+    "random_torque": false,
+    "trigger_radius": 0.1,
+    "timeout": 500,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "AttachmentNode_RightHand",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 4
+  },
+  "unit_attachment": {
+    "name": "AttachmentNode_RightHand",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 1
+  }
+}

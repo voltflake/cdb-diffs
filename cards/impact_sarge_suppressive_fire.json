@@ -1,0 +1,15 @@
+{
+  "category": "impact",
+  "_id": "impact_sarge_suppressive_fire",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/EngineerRushBuild",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/EngineerRushBuild",
+  "hit_sound": {
+    "container_name": "character_sfx_cyrus",
+    "event_name": "use_ability"
+  },
+  "impact_type": "none",
+  "affect_material": false,
+  "positive": true,
+  "ignore_wrong_damage_sound": false
+}

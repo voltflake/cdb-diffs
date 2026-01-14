@@ -1,0 +1,66 @@
+{
+  "category": "device",
+  "_id": "device_eliza_shield_block",
+  "scope": "public",
+  "icon": "block_eliza_shield",
+  "group_key": "device_group_eliza_shield_block",
+  "name": {
+    "text": "Super Supply Station",
+    "data": {
+      "ru": {
+        "original": "Super Supply Station",
+        "translation": "Лечебный блок"
+      },
+      "es": {
+        "original": "Super Supply Station",
+        "translation": "Bloque curativo"
+      },
+      "de": {
+        "original": "Super Supply Station",
+        "translation": "Heilstation"
+      },
+      "pt": {
+        "original": "Super Supply Station",
+        "translation": "Estação de Cura"
+      },
+      "fr": {
+        "original": "Super Supply Station",
+        "translation": "Station de soins"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "es": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "de": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "pt": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "fr": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 3.5,
+  "device_levels": [
+    "unit_device_eliza_shield_block"
+  ]
+}

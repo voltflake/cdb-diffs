@@ -1,0 +1,33 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_abe_frozen",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericSlow",
+  "prefab_player": "Prefabs/Effects/Constant/Unit/GenericSlow",
+  "gui_info": {
+    "icon": "gameplayeffects_ammo_and_healing",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 15,
+  "labels": [
+    "dot_organic"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "player_damage": -0.3,
+      "world_damage": -0.3,
+      "objective_damage": -0.3
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

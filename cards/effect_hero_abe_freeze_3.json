@@ -1,0 +1,18 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_abe_freeze_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 5,
+    "interval_effects": [],
+    "interval": 0.33,
+    "constant_effects": [
+      "effect_hero_abe_frozen"
+    ]
+  }
+}

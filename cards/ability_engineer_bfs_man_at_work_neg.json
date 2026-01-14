@@ -1,0 +1,28 @@
+{
+  "category": "ability",
+  "_id": "ability_engineer_bfs_man_at_work_neg",
+  "scope": "public",
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "charges": {
+    "max_charges": 1,
+    "charge_cooldown": 60
+  },
+  "behavior": {
+    "type": "cast",
+    "application": {
+      "type": "self",
+      "include_self_unit": true
+    },
+    "hit_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": [
+        "effect_hero_engineer_bfs_aura_man_at_work_neg"
+      ],
+      "impact": "impact_engineer_rush_ability"
+    }
+  }
+}

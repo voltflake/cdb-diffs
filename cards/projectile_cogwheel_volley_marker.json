@@ -4,9 +4,16 @@
   "scope": "public",
   "prefab": "Prefabs/Projectiles/CogwheelVolleyMarkerProjectile",
   "behaviour": {
-    "type": "rocket",
+    "type": "grenade",
+    "collision_mask": {
+      "player": true,
+      "walls": true,
+      "ground": true,
+      "other": true
+    },
+    "stop_on_collision": true,
+    "random_torque": false,
     "trigger_radius": 0.1,
-    "gravity": 10,
     "timeout": 3,
     "hit_on_timeout": true,
     "collide_with": "both"

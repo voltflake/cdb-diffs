@@ -1,0 +1,42 @@
+{
+  "category": "effect",
+  "_id": "effect_earthquake_player_damage",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericSlow",
+  "positive": false,
+  "scores": 15,
+  "labels": [
+    "dot_organic"
+  ],
+  "effect": {
+    "type": "interval",
+    "interval": 1,
+    "interval_effects": [
+      {
+        "type": "damage",
+        "damage": {
+          "player_damage": 10,
+          "world_damage": 0,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "interrupt": {
+          "recall": true
+        }
+      }
+    ],
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

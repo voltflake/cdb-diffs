@@ -29,27 +29,27 @@
     }
   },
   "description": {
-    "text": "Increases the radius of Yury's Avalanche Active Ability by 3 / Increases Avalanche Active Ability cooldown by 15 seconds",
+    "text": "Increases the radius of Yury's Avalanche Active Ability by 2 / Increases Avalanche Active Ability cooldown by 15 seconds",
     "data": {
       "es": {
-        "original": "Increases the radius of Yury's Avalanche Active Ability by 3 / Increases Avalanche Active Ability cooldown by 5 seconds",
-        "translation": "+3 espacios radio de la destreza Avalancha / +5 segundos tiempo de recarga de la destreza Avalancha"
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 2 / Increases Avalanche Active Ability cooldown by 15 seconds",
+        "translation": "+2 espacios radio de la destreza Avalancha / +15 segundos tiempo de recarga de la destreza Avalancha"
       },
       "ru": {
-        "original": "Increases the radius of Yury's Avalanche Active Ability by 3 / Increases Avalanche Active Ability cooldown by 5 seconds",
-        "translation": "Повышает радиус действия активной способности Yury Лавина на 3 / Повышает время перезарядки активной способности Лавина на 5 сек."
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 2 / Increases Avalanche Active Ability cooldown by 15 seconds",
+        "translation": "Повышает радиус действия активной способности Yury Лавина на 2 / Повышает время перезарядки активной способности Лавина на 15 сек."
       },
       "de": {
-        "original": "Increases the radius of Yury's Avalanche Active Ability by 3 / Increases Avalanche Active Ability cooldown by 5 seconds",
-        "translation": "+3 Flächenerweiterung der aktiven Fähigkeit 'Lawine' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Lawine'"
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 2 / Increases Avalanche Active Ability cooldown by 15 seconds",
+        "translation": "+2 Flächenerweiterung der aktiven Fähigkeit 'Lawine' / +15 Sekunden Aufladezeit der aktiven Fähigkeit 'Lawine'"
       },
       "fr": {
-        "original": "Increases the radius of Yury's Avalanche Active Ability by 3 / Increases Avalanche Active Ability cooldown by 5 seconds",
-        "translation": "Avalanche – Portée : +3 / Avalanche – Temps de rechargement : +5 sec."
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 2 / Increases Avalanche Active Ability cooldown by 15 seconds",
+        "translation": "Avalanche – Portée : +2 / Avalanche – Temps de rechargement : +15 sec."
       },
       "pt": {
-        "original": "Increases the radius of Yury's Avalanche Active Ability by 3 / Increases Avalanche Active Ability cooldown by 5 seconds",
-        "translation": "Aumenta a área afetada pela habilidade ativa Avalanche de Yuri em 3 / Aumenta o tempo de espera da Habilidade Ativa Avalanche em 5 segundos"
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 2 / Increases Avalanche Active Ability cooldown by 15 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Avalanche de Yuri em 2 / Aumenta o tempo de espera da Habilidade Ativa Avalanche em 15 segundos"
       }
     }
   },
@@ -85,7 +85,7 @@
   "perk_mods": [
     {
       "type": "ability",
-      "replace_ability": "ability_abe_avalanche_3"
+      "replace_ability": "ability_abe_freeze_3"
     }
   ]
 }

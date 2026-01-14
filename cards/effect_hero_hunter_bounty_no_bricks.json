@@ -1,0 +1,20 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_hunter_bounty_no_bricks",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "on_kill",
+    "effect": {
+      "type": "bunch",
+      "break_on_effect_fail": true,
+      "instant": [],
+      "constant": []
+    }
+  }
+}

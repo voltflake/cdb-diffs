@@ -44,7 +44,7 @@
   "block_movement": false,
   "health": {
     "health": {
-      "max_health": 5,
+      "max_health": 4,
       "toughness": 0,
       "shield": 0,
       "health_type": "world",
@@ -100,7 +100,7 @@
           "pattern": {
             "type": "sphere",
             "block_key": "block_toxic_waste_rolydevice_lvl07",
-            "radius": 3,
+            "radius": 2,
             "fill_rate": 1
           }
         }

@@ -1,0 +1,268 @@
+{
+  "category": "map",
+  "_id": "map_sr2_new_stronghold",
+  "scope": "public",
+  "name": {
+    "text": "Stronghold",
+    "data": {
+      "en": {
+        "original": "Stronghold",
+        "translation": "Stronghold"
+      },
+      "de": {
+        "original": "Stronghold",
+        "translation": "Stronghold"
+      },
+      "pt": {
+        "original": "Stronghold",
+        "translation": "Stronghold"
+      },
+      "fr": {
+        "original": "Stronghold",
+        "translation": "Stronghold"
+      },
+      "es": {
+        "original": "Stronghold",
+        "translation": "Stronghold"
+      },
+      "ru": {
+        "original": "Stronghold",
+        "translation": "Stronghold"
+      }
+    }
+  },
+  "description": {
+    "text": "Castles everywhere! Two Cubes and a Base.",
+    "data": {
+      "en": {
+        "original": "Castles everywhere! Two Cubes and a Base.",
+        "translation": "Castles everywhere! Two Cubes and a Base."
+      },
+      "de": {
+        "original": "Castles everywhere! Two Cubes and a Base.",
+        "translation": "Burgen so weit das Auge reicht! Zwei Generatoren und eine Basis."
+      },
+      "pt": {
+        "original": "Castles everywhere! Two Cubes and a Base.",
+        "translation": "Castelos para todo lado! Dois Cubos e uma Base."
+      },
+      "fr": {
+        "original": "Castles everywhere! Two Cubes and a Base.",
+        "translation": "Des ch�teaux � perte de vue�! Deux cubes et une base."
+      },
+      "es": {
+        "original": "Castles everywhere! Two Cubes and a Base.",
+        "translation": "�Construye castillos en el aire!\nDos generadores y un n�cleo."
+      },
+      "ru": {
+        "original": "Castles everywhere! Two Cubes and a Base.",
+        "translation": "Castles everywhere! Two Cubes and a Base."
+      }
+    }
+  },
+  "image": "https://i.gyazo.com/c2d7ea74dbbaa2306baabd7e63a2b1fe.jpg",
+  "large_image": "https://i.gyazo.com/c2d7ea74dbbaa2306baabd7e63a2b1fe.jpg",
+  "data": {
+    "version": 0,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 197,
+        "g": 197,
+        "b": 197,
+        "a": 255
+      },
+      {
+        "r": 153,
+        "g": 153,
+        "b": 153,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 9.5,
+          "y": 34,
+          "z": 31.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 246.5,
+          "y": 34,
+          "z": 32.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 128,
+          "y": 10,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 14,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 10,
+          "z": 53
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 10,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 20,
+          "y": 23,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 107,
+          "y": 12,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 87,
+          "y": 20,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 232,
+          "y": 23,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 147,
+          "y": 12,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 167,
+          "y": 20,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_stronghold",
+      "render": "DaytimeCold",
+      "plane": "WaterPlane",
+      "plane_position": 3.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 117.5,
+      "barrier_1_team_2": 138.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 256,
+      "y": 52,
+      "z": 64
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_bumper_ball_pos",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "scores": 15,
+  "labels": [],
+  "effect": {
+    "type": "on_damage_taken",
+    "effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": [
+        "effect_status_bumper_ball_hit"
+      ]
+    }
+  }
+}

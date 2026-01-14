@@ -57,7 +57,9 @@
     "gravity": 0
   },
   "device_type": "none",
-  "init_effects": [],
+  "init_effects": [
+    "effect_device_immunity_jinx"
+  ],
   "enabled_effects": [],
   "material": "material_blockbuster",
   "treat_hits_as_owner_hits": false,

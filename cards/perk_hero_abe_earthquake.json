@@ -1,0 +1,91 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_abe_earthquake",
+  "scope": "public",
+  "icon": "shop_perk_def_killer_bricks",
+  "name": {
+    "text": "Earthquake",
+    "data": {
+      "es": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "ru": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "de": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "fr": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "pt": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      }
+    }
+  },
+  "description": {
+    "text": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None",
+    "data": {
+      "es": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None"
+      },
+      "ru": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None"
+      },
+      "de": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None"
+      },
+      "fr": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None"
+      },
+      "pt": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / None"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "earthquake",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_abe",
+  "perk_mods": [
+    {
+      "type": "ability",
+      "replace_ability": "ability_abe_earthquake"
+    }
+  ]
+}

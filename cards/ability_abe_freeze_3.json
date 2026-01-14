@@ -1,0 +1,36 @@
+{
+  "category": "ability",
+  "_id": "ability_abe_freeze_3",
+  "scope": "public",
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "charges": {
+    "max_charges": 1,
+    "charge_cooldown": 75
+  },
+  "behavior": {
+    "type": "cast",
+    "application": {
+      "type": "projectile",
+      "projectile_key": "projectile_abe_avalanche_marker",
+      "speed": 10
+    },
+    "hit_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "replace_blocks",
+          "replace_with": "block_ice",
+          "range": 5
+        },
+        {
+          "type": "unit_spawn",
+          "unit_key": "unit_dummy_abe_freeze_3"
+        }
+      ],
+      "constant": []
+    }
+  }
+}
