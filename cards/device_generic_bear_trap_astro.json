@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_generic_bear_trap_astro",
+  "scope": "public",
+  "icon": "block_beartrap_astro",
+  "group_key": "device_group_generic_bear_trap",
+  "name": {
+    "text": "Electro Lazer Trap",
+    "data": {
+      "ru": {
+        "original": "Electro Lazer Trap",
+        "translation": "Лазерная ловушка"
+      },
+      "es": {
+        "original": "Electro Lazer Trap",
+        "translation": "Trampa láser"
+      },
+      "de": {
+        "original": "Electro Lazer Trap",
+        "translation": "Schocklaserfalle"
+      },
+      "pt": {
+        "original": "Electro Lazer Trap",
+        "translation": "Armadilha Eletrolaser"
+      },
+      "fr": {
+        "original": "Electro Lazer Trap",
+        "translation": "Piège électro-laser"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Traps enemies and causes them to bleed when stepped on. Hold 'em and shoot 'em!",
+    "data": {
+      "ru": {
+        "original": "Device Block. Traps enemies and causes them to bleed when stepped on. Hold 'em and shoot 'em!",
+        "translation": "Устройство. Любой противник, попавший в эту ловушку, начинает истекать кровью. Стреляй, пока они не могут двигаться!"
+      },
+      "es": {
+        "original": "Device Block. Traps enemies and causes them to bleed when stepped on. Hold 'em and shoot 'em!",
+        "translation": "Aprisiona y daña a quienes la pisen. Ideal para inmovilizar enemigos y efectuarles disparos precisos."
+      },
+      "de": {
+        "original": "Device Block. Traps enemies and causes them to bleed when stepped on. Hold 'em and shoot 'em!",
+        "translation": "Geräteblock. Schnappt zu, wenn Gegner auf sie treten und bringt sie zum Bluten. Halt sie fest und gib ihnen den Rest!"
+      },
+      "pt": {
+        "original": "Device Block. Traps enemies and causes them to bleed when stepped on. Hold 'em and shoot 'em!",
+        "translation": "Bloco de dispositivo. Aprisiona inimigos e faz com que sangrem ao pisarem nela. Capture e atire!"
+      },
+      "fr": {
+        "original": "Device Block. Traps enemies and causes them to bleed when stepped on. Hold 'em and shoot 'em!",
+        "translation": "Dispositif. Piège les ennemis qui le déclenchent, entraînant un saignement. Immobilisez-les et canardez-les !"
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_bear_trap_astro_lvl01",
+    "block_bear_trap_astro_lvl02",
+    "block_bear_trap_astro_lvl03",
+    "block_bear_trap_astro_lvl04",
+    "block_bear_trap_astro_lvl05",
+    "block_bear_trap_astro_lvl06",
+    "block_bear_trap_astro_lvl07",
+    "block_bear_trap_astro_lvl08",
+    "block_bear_trap_astro_lvl09",
+    "block_bear_trap_astro_lvl10"
+  ]
+}

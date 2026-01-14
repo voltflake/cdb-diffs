@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_roly_boomer",
+  "scope": "public",
+  "icon": "progress_roly_title3",
+  "name": {
+    "text": "Boomer",
+    "data": {
+      "ru": {
+        "original": "Boomer",
+        "translation": "Много шума"
+      },
+      "es": {
+        "original": "Boomer",
+        "translation": "Progenie numerosa"
+      },
+      "de": {
+        "original": "Boomer",
+        "translation": "Boomer"
+      },
+      "pt": {
+        "original": "Boomer",
+        "translation": "Estrondosa"
+      },
+      "fr": {
+        "original": "Boomer",
+        "translation": "Badaboum"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

@@ -1,0 +1,59 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_pretty_princess",
+  "scope": "public",
+  "icon": "medal_fieldleader",
+  "name": {
+    "text": "Pretty Princess",
+    "data": {
+      "ru": {
+        "original": "Pretty Princess",
+        "translation": "Прекрасная принцесса"
+      },
+      "es": {
+        "original": "Pretty Princess",
+        "translation": "Inmaculado"
+      },
+      "de": {
+        "original": "Pretty Princess",
+        "translation": "Voller Leben"
+      },
+      "pt": {
+        "original": "Pretty Princess",
+        "translation": "Princesinha"
+      },
+      "fr": {
+        "original": "Pretty Princess",
+        "translation": "Conte de fées"
+      }
+    }
+  },
+  "description": {
+    "text": "Didn't even muss up their hair!",
+    "data": {
+      "ru": {
+        "original": "Didn't even muss up their hair!",
+        "translation": "Даже прическа не растрепалась!"
+      },
+      "es": {
+        "original": "Didn't even muss up their hair!",
+        "translation": "¡Ni siquiera te despeinaste!"
+      },
+      "de": {
+        "original": "Didn't even muss up their hair!",
+        "translation": "Bombenwetter - die Frisur hält!"
+      },
+      "pt": {
+        "original": "Didn't even muss up their hair!",
+        "translation": "Não tirou nem um fio de cabelo do lugar!"
+      },
+      "fr": {
+        "original": "Didn't even muss up their hair!",
+        "translation": "Votre brushing est resté impeccable !"
+      }
+    }
+  },
+  "server_counters": {
+    "max_health_time": 1
+  }
+}

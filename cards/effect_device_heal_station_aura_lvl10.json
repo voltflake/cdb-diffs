@@ -1,0 +1,18 @@
+{
+  "category": "effect",
+  "_id": "effect_device_heal_station_aura_lvl10",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 3.5,
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_status_regen_health"
+    ]
+  }
+}

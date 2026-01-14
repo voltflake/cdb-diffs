@@ -1,0 +1,130 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_cogwheel_heavier_metal_3",
+  "scope": "public",
+  "icon": "shop_perk_hero_cogwheel_heavier_metal",
+  "name": {
+    "text": "Heavier Metal",
+    "data": {
+      "es": {
+        "original": "Heavier Metal",
+        "translation": "Metal más pesado"
+      },
+      "ru": {
+        "original": "Heavier Metal",
+        "translation": "Крепкая броня"
+      },
+      "de": {
+        "original": "Heavier Metal",
+        "translation": "Heavier Metal"
+      },
+      "fr": {
+        "original": "Heavier Metal",
+        "translation": "Acier trempé"
+      },
+      "pt": {
+        "original": "Heavier Metal",
+        "translation": "Metal ainda mais Pesado"
+      }
+    }
+  },
+  "description": {
+    "text": "Health increased by 20% / Movement speed decreased by 15%",
+    "data": {
+      "es": {
+        "original": "Health increased by 20% / Movement speed decreased by 10%",
+        "translation": "+20% salud / -10% velocidad de desplazamiento"
+      },
+      "ru": {
+        "original": "Health increased by 20% / Movement speed decreased by 10%",
+        "translation": "+20% к здоровью. / При этом скорость передвижения снижается на 10%."
+      },
+      "de": {
+        "original": "Health increased by 20% / Movement speed decreased by 10%",
+        "translation": "+20 % Gesundheit / -10 % Bewegungstempo"
+      },
+      "fr": {
+        "original": "Health increased by 20% / Movement speed decreased by 10%",
+        "translation": "Points de vie : +20 % / Vitesse de déplacement : -10 %"
+      },
+      "pt": {
+        "original": "Health increased by 20% / Movement speed decreased by 10%",
+        "translation": "Pontos de vida aumentados em 20% / Velocidade de movimento reduzida em 10%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "heavier_metal",
+  "level": 3,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_cogwheel",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_heavier_metal_pos_3"
+      ]
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_heavy_metal_neg_3"
+      ]
+    },
+    {
+      "type": "gear",
+      "replace_from": "gear_sarge_stone_rocket_launcher",
+      "replace_to": "gear_sarge_stone_shovel"
+    },
+    {
+      "type": "device",
+      "replace_from": [
+        "device_astro_orbital_beacon",
+        "device_boxer_gravity_well",
+        "device_sarge_bomb",
+        "device_djinn_lamp",
+        "device_eliza_acid_trap",
+        "device_engineer_turret",
+        "device_hunter_tiki",
+        "device_kira_portal",
+        "device_kreepy_box",
+        "device_magnus_tesla_coil",
+        "device_ninja_nest",
+        "device_roly_toxic_waste",
+        "device_sarge_bomb",
+        "device_generic_ammo_resupply",
+        "device_generic_ammo_resupply_djinn",
+        "device_generic_ammo_resupply_djinn_ghost",
+        "device_generic_ammo_resupply_engineer",
+        "device_generic_heal_station",
+        "device_block_bounce",
+        "device_block_fast_movement"
+      ],
+      "replace_to": "device_block_crate"
+    }
+  ]
+}

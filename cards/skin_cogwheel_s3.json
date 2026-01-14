@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_cogwheel_s3",
+  "scope": "public",
+  "prefab": "Prefabs/Units/CogwheelS3",
+  "fps_prefab": "Prefabs/Player/CogwheelPlayerS3",
+  "icon_portrait": "portrait_cogwheelS3",
+  "icon_portrait_profile": "shop_cogwheel_s3",
+  "bundle": "character_cogwheel",
+  "fps_bundle": "fps_cogwheel_s3",
+  "name": {
+    "text": "Cap'n Cog",
+    "data": {
+      "fr": {
+        "original": "Cap'n Cog",
+        "translation": "Cap'taine Cog"
+      },
+      "es": {
+        "original": "Cap'n Cog",
+        "translation": "Capitán Cog"
+      },
+      "de": {
+        "original": "Cap'n Cog",
+        "translation": "Käpt'n Cog"
+      },
+      "pt": {
+        "original": "Cap'n Cog",
+        "translation": "Capitão Cog"
+      },
+      "ru": {
+        "original": "Cap'n Cog",
+        "translation": "Капитан Cog"
+      }
+    }
+  },
+  "hero_key": "unit_hero_cogwheel",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "cogwheel_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "cogwheel_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "",
+    "event_name": "death_cogwheel"
+  }
+}

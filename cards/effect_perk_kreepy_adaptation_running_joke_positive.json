@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_kreepy_adaptation_running_joke_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.15,
+      "sprint_speed": 0.15
+    }
+  }
+}

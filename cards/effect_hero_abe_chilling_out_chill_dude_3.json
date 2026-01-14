@@ -1,0 +1,30 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_abe_chilling_out_chill_dude_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_nearby_block",
+    "radius": 2.5,
+    "blocks": [
+      "block_snow",
+      "block_ice",
+      "block_ice_lvl01",
+      "block_ice_lvl02",
+      "block_ice_lvl03",
+      "block_ice_lvl04",
+      "block_ice_lvl05",
+      "block_ice_lvl06",
+      "block_ice_lvl07",
+      "block_ice_lvl08",
+      "block_ice_lvl09",
+      "block_ice_lvl10"
+    ],
+    "effects": [
+      "effect_hero_abe_chilling_out_buff_chill_dude_3"
+    ]
+  }
+}

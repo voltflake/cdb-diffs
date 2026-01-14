@@ -1,0 +1,60 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_crash_test_dummy",
+  "scope": "public",
+  "icon": "medal_kamikaze",
+  "name": {
+    "text": "Crash Test Dummy",
+    "data": {
+      "ru": {
+        "original": "Crash Test Dummy",
+        "translation": "Манекен для испытаний"
+      },
+      "es": {
+        "original": "Crash Test Dummy",
+        "translation": "Vapuleado"
+      },
+      "de": {
+        "original": "Crash Test Dummy",
+        "translation": "Crashtest-Dummy"
+      },
+      "pt": {
+        "original": "Crash Test Dummy",
+        "translation": "Boneco de Testes"
+      },
+      "fr": {
+        "original": "Crash Test Dummy",
+        "translation": "Punching-ball"
+      }
+    }
+  },
+  "description": {
+    "text": "What a klutz!",
+    "data": {
+      "ru": {
+        "original": "What a klutz!",
+        "translation": "Вот недотепа!"
+      },
+      "es": {
+        "original": "What a klutz!",
+        "translation": "¡Ten más cuidado la próxima vez!"
+      },
+      "de": {
+        "original": "What a klutz!",
+        "translation": "Was für ein Tollpatsch!"
+      },
+      "pt": {
+        "original": "What a klutz!",
+        "translation": "Você é bem desastrado, não é?"
+      },
+      "fr": {
+        "original": "What a klutz!",
+        "translation": "On a connu plus dégourdi !"
+      }
+    }
+  },
+  "server_counters": {
+    "damaged_by_block": 1,
+    "killed_by_block": 20
+  }
+}

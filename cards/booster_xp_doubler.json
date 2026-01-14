@@ -1,0 +1,57 @@
+{
+  "category": "booster",
+  "_id": "booster_xp_doubler",
+  "scope": "public",
+  "name": {
+    "text": "Xp Doubler",
+    "data": {
+      "pt": {
+        "original": "Xp Doubler",
+        "translation": "Duplicador de EXP"
+      },
+      "es": {
+        "original": "Xp Doubler",
+        "translation": "Duplicador de PE"
+      },
+      "fr": {
+        "original": "Xp Doubler",
+        "translation": "Booster d'XP"
+      },
+      "de": {
+        "original": "Xp Doubler",
+        "translation": "EP-Verdoppler"
+      },
+      "ru": {
+        "original": "Xp Doubler",
+        "translation": "Двойной опыт"
+      }
+    }
+  },
+  "description": {
+    "text": "Xp Doubler Desc",
+    "data": {
+      "pt": {
+        "original": "Xp Doubler Desc",
+        "translation": "Descrição do Duplicador de EXP"
+      },
+      "es": {
+        "original": "Xp Doubler Desc",
+        "translation": "Duplicador de PE - Descripción"
+      },
+      "fr": {
+        "original": "Xp Doubler Desc",
+        "translation": "Xp Doubler Desc"
+      },
+      "de": {
+        "original": "Xp Doubler Desc",
+        "translation": "Xp Doubler Desc"
+      },
+      "ru": {
+        "original": "Xp Doubler Desc",
+        "translation": "Двойной опыт — описание"
+      }
+    }
+  },
+  "icon": "",
+  "match_xp_boost": 1
+}

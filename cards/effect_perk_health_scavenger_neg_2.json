@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_health_scavenger_neg_2",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_cap": -0.1
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_ammo_resupply_engineer",
+  "scope": "public",
+  "icon": "block_ammo_engineer",
+  "group_key": "device_group_generic_ammo_resupply",
+  "name": {
+    "text": "Acme Ammo Crate",
+    "data": {
+      "ru": {
+        "original": "Acme Ammo Crate",
+        "translation": "Улучшенный ящик с боеприпасами"
+      },
+      "es": {
+        "original": "Acme Ammo Crate",
+        "translation": "Caja de municiones acme"
+      },
+      "de": {
+        "original": "Acme Ammo Crate",
+        "translation": "Kojoten-Munitionskiste"
+      },
+      "pt": {
+        "original": "Acme Ammo Crate",
+        "translation": "Caixa de Munição Acme"
+      },
+      "fr": {
+        "original": "Acme Ammo Crate",
+        "translation": "Caisse de munitions Acme"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Resupplies the ammunition of allied heroes nearby.  Sprinting bird not included.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Resupplies the ammunition of allied heroes nearby.  Sprinting bird not included.",
+        "translation": "Устройство. Пополняет боеприпасы союзников, оказавшихся рядом. Патронов никогда много не бывает."
+      },
+      "es": {
+        "original": "Device Block. Resupplies the ammunition of allied heroes nearby.  Sprinting bird not included.",
+        "translation": "Recarga las municiones de los aliados cercanos. No incluye correcaminos."
+      },
+      "de": {
+        "original": "Device Block. Resupplies the ammunition of allied heroes nearby.  Sprinting bird not included.",
+        "translation": "Geräteblock. Versorgt nahe Verbündete mit Munition, außer ein schneller Rennvogel kommt dazwischen."
+      },
+      "pt": {
+        "original": "Device Block. Resupplies the ammunition of allied heroes nearby.  Sprinting bird not included.",
+        "translation": "Bloco de dispositivo. Reabastece a munição de heróis aliados próximos. Papa-léguas não incluído."
+      },
+      "fr": {
+        "original": "Device Block. Resupplies the ammunition of allied heroes nearby.  Sprinting bird not included.",
+        "translation": "Dispositif. Réapprovisionne les héros alliés aux alentours en munitions. Étrange oiseau sprinteur non inclus."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 3,
+  "device_levels": [
+    "unit_device_generic_ammo_resupply_engineer_lvl01",
+    "unit_device_generic_ammo_resupply_engineer_lvl02",
+    "unit_device_generic_ammo_resupply_engineer_lvl03",
+    "unit_device_generic_ammo_resupply_engineer_lvl04",
+    "unit_device_generic_ammo_resupply_engineer_lvl05",
+    "unit_device_generic_ammo_resupply_engineer_lvl06",
+    "unit_device_generic_ammo_resupply_engineer_lvl07",
+    "unit_device_generic_ammo_resupply_engineer_lvl08",
+    "unit_device_generic_ammo_resupply_engineer_lvl09",
+    "unit_device_generic_ammo_resupply_engineer_lvl10"
+  ]
+}

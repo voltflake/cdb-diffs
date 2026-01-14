@@ -1,0 +1,63 @@
+{
+  "category": "unit",
+  "_id": "unit_shield_debris",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Objects/RegularCubeDebris",
+  "killscore_icon": "",
+  "name": {
+    "text": "Cube Generator Debris",
+    "data": {
+      "ru": {
+        "original": "Cube Generator Debris",
+        "translation": "Обломки куба-генератора"
+      },
+      "de": {
+        "original": "Cube Generator Debris",
+        "translation": "Generator-Trümmer"
+      },
+      "pt": {
+        "original": "Cube Generator Debris",
+        "translation": "Restos de Gerador Cúbico"
+      },
+      "fr": {
+        "original": "Cube Generator Debris",
+        "translation": "Débris de cube générateur"
+      },
+      "es": {
+        "original": "Cube Generator Debris",
+        "translation": "Restos del generador"
+      }
+    }
+  },
+  "minimap_type": "shield_generator",
+  "size": {
+    "x": 2,
+    "y": 2,
+    "z": 2
+  },
+  "pivot_type": "zero",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": true,
+  "labels": [
+    "shield_generator_destroyed"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [
+    "effect_device_immunity_jinx",
+    "effect_device_immunity_bleed"
+  ],
+  "enabled_effects": [],
+  "material": "material_shield_gen",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}

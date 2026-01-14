@@ -1,0 +1,987 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_djinn",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Units/Umay",
+  "killscore_icon": "",
+  "name": {
+    "text": "Dream Genie",
+    "data": {
+      "ru": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "es": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "de": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "pt": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "fr": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "player_select_seargent",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 100,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_djinnS1",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_genie",
+      "icon_portrait_levelup": "levelup_farah_sk1",
+      "description": {
+        "text": "Difficulty: Advanced",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          }
+        }
+      },
+      "long_description": {
+        "text": "Block Djinn Long Desc",
+        "data": {
+          "ru": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Джинн (длинное описание)"
+          },
+          "es": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Genio revoltosa"
+          },
+          "de": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Block Djinn Long Desc"
+          },
+          "pt": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Block Djinn Long Desc"
+          },
+          "fr": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Djinn des blocs - Longue description"
+          }
+        }
+      },
+      "learning_video": "hero_djinn.ogg",
+      "message": {
+        "text": "At your command, Master",
+        "data": {
+          "ru": {
+            "original": "At your command, Master",
+            "translation": "Слушаю и повинуюсь, господин!"
+          },
+          "es": {
+            "original": "At your command, Master",
+            "translation": "Genio ingeniosa"
+          },
+          "de": {
+            "original": "At your command, Master",
+            "translation": "Zu Befehl, Meister!"
+          },
+          "pt": {
+            "original": "At your command, Master",
+            "translation": "Ao seu comando, Mestre"
+          },
+          "fr": {
+            "original": "At your command, Master",
+            "translation": "À vos ordres, maître"
+          }
+        }
+      },
+      "focus": {
+        "text": "Utility | Range | Construction",
+        "data": {
+          "ru": {
+            "original": "Utility | Range | Construction",
+            "translation": "Универсальность | Жизнестойкость | Строительство"
+          },
+          "es": {
+            "original": "Utility | Range | Construction",
+            "translation": "Utilidad | Alcance | Construcción"
+          },
+          "de": {
+            "original": "Utility | Range | Construction",
+            "translation": "Versorgung | Distanz | Bauen"
+          },
+          "pt": {
+            "original": "Utility | Range | Construction",
+            "translation": "Utilitários | Ataque à Distância | Construção"
+          },
+          "fr": {
+            "original": "Utility | Range | Construction",
+            "translation": "Support | Portée | Construction"
+          }
+        }
+      },
+      "difficulty": "hard",
+      "toughness": 0.4,
+      "mobility": 0.5,
+      "construction": 0.8,
+      "passive_ability": {
+        "icon": "passive_farah_farbuild",
+        "name": {
+          "text": "Conjuration",
+          "data": {
+            "ru": {
+              "original": "Conjuration",
+              "translation": "Материализация"
+            },
+            "es": {
+              "original": "Conjuration",
+              "translation": "Conjuro"
+            },
+            "de": {
+              "original": "Conjuration",
+              "translation": "Kunst der Beschwörung"
+            },
+            "pt": {
+              "original": "Conjuration",
+              "translation": "Conjuração"
+            },
+            "fr": {
+              "original": "Conjuration",
+              "translation": "Invocation occulte"
+            }
+          }
+        },
+        "description": {
+          "text": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+          "data": {
+            "ru": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "Выпускает снаряд, который строит выбранный блок в месте попадания. Позволяет ставить обычные и особые блоки, находясь на расстоянии."
+            },
+            "es": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "Construye el bloque elegido en el lugar donde impacta. Puede usarse para colocar bloques genéricos o exclusivos."
+            },
+            "de": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "Das Werkzeug feuert ein Projektil ab, das den ausgewählten Block am Zielort errichtet. Sowohl normale als auch Heldenblöcke können so aus der Ferne gebaut werden."
+            },
+            "pt": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "A ferramenta dispara um projétil que constrói o bloco selecionado no local atingido. Pode instalar blocos de herói ou genéricos à distância."
+            },
+            "fr": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "L'outil lance un projectile qui construit le bloc sélectionné sur le lieu d'impact. Les blocs spéciaux et génériques peuvent ainsi être déployés à distance."
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_farah",
+        "name": {
+          "text": "Jinx",
+          "data": {
+            "ru": {
+              "original": "Jinx",
+              "translation": "Проклятие"
+            },
+            "es": {
+              "original": "Jinx",
+              "translation": "Hechizo"
+            },
+            "de": {
+              "original": "Jinx",
+              "translation": "Fluch"
+            },
+            "pt": {
+              "original": "Jinx",
+              "translation": "Maldição"
+            },
+            "fr": {
+              "original": "Jinx",
+              "translation": "Malédiction"
+            }
+          }
+        },
+        "description": {
+          "text": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+          "data": {
+            "ru": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Создает артефакт Око Си'лата, который летит вперед короткое время, либо пока не будет уничтожен. Пока артефакт в игре, вражеские устройства рядом с Оком Си'лата окажутся под твоим контролем, а у вражеских героев будет сбит прицел."
+            },
+            "es": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Coloca un artefacto llamado Ojo de silat que, mientras está activo, hace que los dispositivos enemigos estén bajo tu control y que los enemigos no puedan apuntar con precisión."
+            },
+            "de": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Ruft das Auge von Si‘lat herbei, welches etwas nach vorne reist und für kurze Zeit oder bis es zerstört wird bestehen bleibt. Während das Artefakt im Spiel ist, fallen Geräte in der Nähe davon unter deine Kontrolle und die Zielfähigkeiten deiner Gegner werden gestört."
+            },
+            "pt": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Cria o artefato Olho de Si'lat, que viaja uma curta distância para frente e persiste por um curto tempo ou até ser destruído. Enquanto o artefato estiver em jogo, dispositivos inimigos próximos ao Olho de Si'lat ficam sob seu controle, e os heróis inimigos têm a sua mira atrapalhada."
+            },
+            "fr": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Fait apparaître l'Œil du Si'lat, qui se déplace sur une courte distance pendant quelques instants, ou jusqu'à ce qu'il soit détruit. Tant que cet artéfact est actif, les dispositifs ennemis à proximité tomberont sous votre contrôle, et les héros ennemis seront déstabilisés et ne pourront pas viser correctement."
+            }
+          }
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes"
+    },
+    "skins": [
+      "skin_djinn_s1",
+      "skin_djinn_s2",
+      "skin_djinn_s3",
+      "skin_djinn_s4",
+      "skin_djinn_s5"
+    ],
+    "class": "hero_class_brains",
+    "gears": [
+      "gear_djinn_conjuration",
+      "gear_djinn_spikes",
+      "gear_djinn_orbs"
+    ],
+    "special_devices": [
+      "device_djinn_lamp"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_generic_fire_trap",
+      "device_generic_bomb",
+      "device_generic_heal_station",
+      "device_generic_ammo_resupply"
+    ],
+    "active_ability_key": "ability_djinn_jinx",
+    "passive": [],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 1,
+    "run_speed": 3.5,
+    "jump_speed": 2,
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: Trickster & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Звание: Хитрец, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Titre : Illusionniste, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Título: Charlatão e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Título: Embustera\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Titel: Trickster & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_trickster"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Eye of Si'lat & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Значок: Око Си'лата, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Insigne : Œil du Si'lat, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Distintivo: Olho de Si'lat e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Distinción: Ojo de silat\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Abzeichen: Das Auge von Si'lat & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_djinn_eye"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: Ifrit's Flame",
+          "data": {
+            "ru": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Рамка: Пламя ифрита"
+            },
+            "fr": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Bordure : Flamme d'ifrit"
+            },
+            "pt": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Borda: Chamas de Ifrit"
+            },
+            "es": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Borde: Remolinos de arena"
+            },
+            "de": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Rahmen: Ifrits Flamme"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_djinn_1"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Seraph & Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Звание: Серафим, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Titre : Séraphin, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Título: Serafim e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Título: Bella genio\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Titel: Seraph & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_seraph"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: Marid's Boon",
+          "data": {
+            "ru": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Значок: Дар марида"
+            },
+            "fr": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Insigne : Bénédiction du Marid"
+            },
+            "pt": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Distintivo: Dádiva de Marid"
+            },
+            "es": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Distinción: Lámpara mágica"
+            },
+            "de": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Abzeichen: Marids Segen"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_djinn_lamp"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: Marid's Rest",
+          "data": {
+            "fr": {
+              "original": "Border: Marid's Rest",
+              "translation": "Bordure : Repos du Marid"
+            },
+            "pt": {
+              "original": "Border: Marid's Rest",
+              "translation": "Borda: Descanso de Marid"
+            },
+            "es": {
+              "original": "Border: Marid's Rest",
+              "translation": "Borde: Grabados arábigos"
+            },
+            "de": {
+              "original": "Border: Marid's Rest",
+              "translation": "Rahmen: Marids Ruhe"
+            },
+            "ru": {
+              "original": "Border: Marid's Rest",
+              "translation": "Рамка: Покой марида"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_djinn_2"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: Free Spirit",
+          "data": {
+            "ru": {
+              "original": "Title: Free Spirit",
+              "translation": "Звание: Свободный дух"
+            },
+            "fr": {
+              "original": "Title: Free Spirit",
+              "translation": "Titre : Esprit libre"
+            },
+            "pt": {
+              "original": "Title: Free Spirit",
+              "translation": "Título: Espírito Livre"
+            },
+            "es": {
+              "original": "Title: Free Spirit",
+              "translation": "Título: Espíritu libre"
+            },
+            "de": {
+              "original": "Title: Free Spirit",
+              "translation": "Titel: Freigeist"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_free_spirit"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+          "data": {
+            "fr": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques jaunes, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolo de Efeito, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo de arenisca\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Harte Bausteine, Abzeichen & 1.000 Goldbarren"
+            },
+            "ru": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: кирпич-усилитель, значок, бонус золота: 1000"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_djinn",
+          "badge_icon_djinn_buff_bricks"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Caja de municiones mágica\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Caisse de munitions magique, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Caixa de Munição Mágica, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: ящик с магическими боеприпасами, значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Magische Munitionskiste, Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_ammo_resupply_djinn_ghost",
+          "badge_icon_djinn_magical_ammo_crate",
+          "badge_title_djinn_lighting_the_lamp"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_djinn_100",
+          "badge_title_djinn_your_wish_is_their_command"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

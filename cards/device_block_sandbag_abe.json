@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_sandbag_abe",
+  "scope": "public",
+  "icon": "block_sandbag_abe",
+  "group_key": "device_group_block_sandbag",
+  "name": {
+    "text": "Winter Camo Sandbag",
+    "data": {
+      "ru": {
+        "original": "Winter Camo Sandbag",
+        "translation": "Зимний камуфляжный мешок с песком"
+      },
+      "es": {
+        "original": "Winter Camo Sandbag",
+        "translation": "Arena camuflada invernal"
+      },
+      "de": {
+        "original": "Winter Camo Sandbag",
+        "translation": "Winter-Tarnsandsack"
+      },
+      "pt": {
+        "original": "Winter Camo Sandbag",
+        "translation": "Saco de Areia Camuflado de Inverno"
+      },
+      "fr": {
+        "original": "Winter Camo Sandbag",
+        "translation": "Bloc de sable camouflé d'hiver"
+      }
+    }
+  },
+  "description": {
+    "text": "Building Block. As durable as the normal Sandbag Block but camouflaged for warfare in ice and snow.",
+    "data": {
+      "ru": {
+        "original": "Building Block. As durable as the normal Sandbag Block but camouflaged for warfare in ice and snow.",
+        "translation": "Блок. Такой же прочный, как и обычный мешок с песком, но с камуфляжной раскраской цвета льда и снега."
+      },
+      "es": {
+        "original": "Building Block. As durable as the normal Sandbag Block but camouflaged for warfare in ice and snow.",
+        "translation": "Tan duradero como el bloque de arena normal pero camuflado para escenarios nevados."
+      },
+      "de": {
+        "original": "Building Block. As durable as the normal Sandbag Block but camouflaged for warfare in ice and snow.",
+        "translation": "Baublock. So hart wie ein Sandsack-Block, jedoch mit Camouflage für den Krieg im Winter versehen."
+      },
+      "pt": {
+        "original": "Building Block. As durable as the normal Sandbag Block but camouflaged for warfare in ice and snow.",
+        "translation": "Bloco de construção. Tão resistente quanto o saco de areia normal, mas camuflado para batalhas na neve e no gelo."
+      },
+      "fr": {
+        "original": "Building Block. As durable as the normal Sandbag Block but camouflaged for warfare in ice and snow.",
+        "translation": "Bloc de construction. Aussi résistant que le bloc de sable ordinaire, mais presque invisible en cas de tempête de neige."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_sandbag_abe_lvl01",
+    "block_sandbag_abe_lvl02",
+    "block_sandbag_abe_lvl03",
+    "block_sandbag_abe_lvl04",
+    "block_sandbag_abe_lvl05",
+    "block_sandbag_abe_lvl06",
+    "block_sandbag_abe_lvl07",
+    "block_sandbag_abe_lvl08",
+    "block_sandbag_abe_lvl09",
+    "block_sandbag_abe_lvl10"
+  ]
+}

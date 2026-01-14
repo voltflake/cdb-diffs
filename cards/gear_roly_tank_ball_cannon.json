@@ -1,0 +1,188 @@
+{
+  "category": "gear",
+  "_id": "gear_roly_tank_ball_cannon",
+  "scope": "public",
+  "prefab": "tank_ball_cannon",
+  "icon": "weaponicon_roly_W1",
+  "killscore_icon": "icon_killscore_roly_cannon",
+  "name": {
+    "text": "TankBall Cannons",
+    "data": {
+      "ru": {
+        "original": "TankBall Cannons",
+        "translation": "Танковые пушки"
+      },
+      "es": {
+        "original": "TankBall Cannons",
+        "translation": "Cañones"
+      },
+      "de": {
+        "original": "TankBall Cannons",
+        "translation": "TankBall-Kanonen"
+      },
+      "pt": {
+        "original": "TankBall Cannons",
+        "translation": "Canhões da TanqueBola"
+      },
+      "fr": {
+        "original": "TankBall Cannons",
+        "translation": "Lance-missiles de Rolymobile"
+      }
+    }
+  },
+  "description": {
+    "text": "Powerful twin cannons with good range and accuracy. <BINDING_CAST1> for sustained alternating fire, <BINDING_CAST2> to launch a pair of high explosive shells.",
+    "data": {
+      "ru": {
+        "original": "Powerful twin cannons with good range and accuracy. <BINDING_CAST1> for sustained alternating fire, <BINDING_CAST2> to launch a pair of high explosive shells.",
+        "translation": "Две мощные пушки — дальнобойные и точные. <BINDING_CAST1> — непрерывная стрельба очередями, <BINDING_CAST2> — выстрел двумя очень мощными снарядами."
+      },
+      "es": {
+        "original": "Powerful twin cannons with good range and accuracy. <BINDING_CAST1> for sustained alternating fire, <BINDING_CAST2> to launch a pair of high explosive shells.",
+        "translation": "Cañones dobles de largo alcance y gran precisión. Oprime <BINDING_CAST1> para disparar cada uno de ellos de manera continua. Oprime <BINDING_CAST2> para disparar ambos a la vez."
+      },
+      "de": {
+        "original": "Powerful twin cannons with good range and accuracy. <BINDING_CAST1> for sustained alternating fire, <BINDING_CAST2> to launch a pair of high explosive shells.",
+        "translation": "Mächtige Zwillingskanonen mit einer guten Reichweite und Genauigkeit. <BINDING_CAST1> für beständiges Wechselfeuer, <BINDING_CAST2> für den Abschuss von ein Paar hochexplosiven Patronen."
+      },
+      "pt": {
+        "original": "Powerful twin cannons with good range and accuracy. <BINDING_CAST1> for sustained alternating fire, <BINDING_CAST2> to launch a pair of high explosive shells.",
+        "translation": "Poderosos canhões duplos com bom alcance e precisão. <BINDING_CAST1> para disparar tiros constantes e alternados, <BINDING_CAST2> para lançar um par de projéteis altamente explosivos."
+      },
+      "fr": {
+        "original": "Powerful twin cannons with good range and accuracy. <BINDING_CAST1> for sustained alternating fire, <BINDING_CAST2> to launch a pair of high explosive shells.",
+        "translation": "Deux canons à la portée et à la précision redoutables. Utilisez l'action principale (<BINDING_CAST1>) pour un feu nourri et l'action secondaire (<BINDING_CAST2>) pour lancer deux obus."
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "roly_icon_W1_cannon",
+  "render_fov": 30,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 50,
+        "base_regen": 1.5
+      }
+    }
+  ],
+  "cone_of_fire": {
+    "angle": 1.25,
+    "max_bloom": 2.5,
+    "crouch_mod": -1,
+    "move_mod": 1,
+    "jump_mod": 15,
+    "reset_delay": 0.5,
+    "reset_speed": 15
+  },
+  "reticles": [
+    {
+      "type": "crosshair",
+      "application": "opponent_only",
+      "preview_damage_range": 30,
+      "preview_max_range": 60,
+      "show_in_ads": false
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 60,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_roly_tank_ball_cannon_primary_1",
+        "min_speed": 100
+      },
+      "bloom": 0.5,
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 18,
+          "world_damage": 18,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1.5,
+        "falloff": {
+          "reduction_coeff": 0.7,
+          "max_damage_range": 30,
+          "min_damage_range": 60,
+          "max_range": 60
+        },
+        "impact": "impact_explosion_roly_tank_ball_cannon_primary"
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 0.45
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "burst",
+      "auto_fire": true,
+      "range": 40,
+      "hit_on_out_of_range": false,
+      "bullet": [
+        {
+          "type": "projectile",
+          "projectile_key": "projectile_roly_tank_ball_cannon_secondary_1",
+          "min_speed": 50
+        },
+        {
+          "type": "projectile",
+          "projectile_key": "projectile_roly_tank_ball_cannon_secondary_2",
+          "min_speed": 50
+        }
+      ],
+      "bloom": 5,
+      "hit_effect": {
+        "type": "splash_damage",
+        "damage": {
+          "player_damage": 18,
+          "world_damage": 18,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "radius": 2,
+        "unit_inst_effects": [],
+        "unit_const_effects": [],
+        "impact": "impact_explosion_roly_tank_ball_cannon_secondary"
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 1.5
+      },
+      "burst_shot_delay": 0,
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

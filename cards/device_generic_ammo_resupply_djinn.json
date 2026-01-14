@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_ammo_resupply_djinn",
+  "scope": "public",
+  "icon": "block_ammo_djinn",
+  "group_key": "device_group_generic_ammo_resupply",
+  "name": {
+    "text": "Ifrit's Golden Ammo Crate",
+    "data": {
+      "ru": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Золотой ящик ифрита с боеприпасами"
+      },
+      "es": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Caja de municiones dorada"
+      },
+      "de": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Ifrits goldene Munitionskiste"
+      },
+      "pt": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Caixote de Munição Dourado de Ifrit"
+      },
+      "fr": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Caisse de munitions dorée de l'ifrit"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. It's not quite a shining golden Oscar, but nearly as prestigious (even if it does work just like the normal Ammo Crate).",
+    "data": {
+      "ru": {
+        "original": "Device Block. It's not quite a shining golden Oscar, but nearly as prestigious (even if it does work just like the normal Ammo Crate).",
+        "translation": "Устройство. Это не совсем блестящий золотой «Оскар», но он почти такой же престижный (хотя ничем не отличается от обычного ящика с боеприпасами)."
+      },
+      "es": {
+        "original": "Device Block. It's not quite a shining golden Oscar, but nearly as prestigious (even if it does work just like the normal Ammo Crate).",
+        "translation": "Recarga las municiones de los aliados cercanos, pero está hecha de oro."
+      },
+      "de": {
+        "original": "Device Block. It's not quite a shining golden Oscar, but nearly as prestigious (even if it does work just like the normal Ammo Crate).",
+        "translation": "Geräteblock. Ist vielleicht nicht ganz so spektakulär wie ein Oskar, aber ziemlich nah dran (selbst wenn es einfach genau wie eine Munitionskiste funktioniert)."
+      },
+      "pt": {
+        "original": "Device Block. It's not quite a shining golden Oscar, but nearly as prestigious (even if it does work just like the normal Ammo Crate).",
+        "translation": "Bloco de dispositivo. Não é tão dourado quanto o Oscar, mas é quase tão prestigioso (mesmo que funcione igual a um Caixote de Munição normal)."
+      },
+      "fr": {
+        "original": "Device Block. It's not quite a shining golden Oscar, but nearly as prestigious (even if it does work just like the normal Ammo Crate).",
+        "translation": "Dispositif. Ce n'est certes pas un oscar, mais elle est presque aussi prestigieuse (même si elle fonctionne comme une caisse de munitions ordinaire)."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 3,
+  "device_levels": [
+    "unit_device_generic_ammo_resupply_djinn_lvl01",
+    "unit_device_generic_ammo_resupply_djinn_lvl02",
+    "unit_device_generic_ammo_resupply_djinn_lvl03",
+    "unit_device_generic_ammo_resupply_djinn_lvl04",
+    "unit_device_generic_ammo_resupply_djinn_lvl05",
+    "unit_device_generic_ammo_resupply_djinn_lvl06",
+    "unit_device_generic_ammo_resupply_djinn_lvl07",
+    "unit_device_generic_ammo_resupply_djinn_lvl08",
+    "unit_device_generic_ammo_resupply_djinn_lvl09",
+    "unit_device_generic_ammo_resupply_djinn_lvl10"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_astro_2",
+  "scope": "public",
+  "icon": "progress_astro_border2",
+  "name": {
+    "text": "Rocket Girl",
+    "data": {
+      "ru": {
+        "original": "Rocket Girl",
+        "translation": "Реактивная девочка"
+      },
+      "es": {
+        "original": "Rocket Girl",
+        "translation": "Cohetes"
+      },
+      "de": {
+        "original": "Rocket Girl",
+        "translation": "Raketengirl"
+      },
+      "pt": {
+        "original": "Rocket Girl",
+        "translation": "Menina-foguete"
+      },
+      "fr": {
+        "original": "Rocket Girl",
+        "translation": "Bombe spatiale"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

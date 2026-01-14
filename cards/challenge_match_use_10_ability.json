@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_use_10_ability",
+  "scope": "public",
+  "name": {
+    "text": "Stay Active",
+    "data": {
+      "pt": {
+        "original": "Stay Active",
+        "translation": "Atividade É Tudo"
+      },
+      "de": {
+        "original": "Stay Active",
+        "translation": "Bleib aktiv!"
+      },
+      "fr": {
+        "original": "Stay Active",
+        "translation": "L'activité, c'est le pied"
+      },
+      "es": {
+        "original": "Stay Active",
+        "translation": "No te desactives"
+      },
+      "ru": {
+        "original": "Stay Active",
+        "translation": "Не дай себе засохнуть"
+      }
+    }
+  },
+  "description": {
+    "text": "Use your Active Ability 3 times in a single match",
+    "data": {
+      "pt": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Usar sua habilidade ativa 3 vezes em uma única partida"
+      },
+      "de": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Benutz deine aktive Fähigkeit 3 Mal in einem Match."
+      },
+      "fr": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Utiliser une capacité active 3 fois en une partie."
+      },
+      "es": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Usa tu destreza activa 3 veces en una partida"
+      },
+      "ru": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Задействуй свою активную способность 3 раза в одном сражении"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "ability",
+  "counters": [
+    {
+      "type": "score",
+      "score": "ability_used"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_djinn_lamp": 75
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "category": "unit",
+  "_id": "unit_dummy_astro_orbital_skybeam_lvl10",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Devices/AstroOrbitalBeaconActivated",
+  "killscore_icon": "icon_killscore_orbitalstrike",
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "lifetime": 5.5,
+  "labels": [
+    "destroy_on_match_end"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [
+    "effect_device_immunity_jinx"
+  ],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "skybeam",
+    "hit_interval": 0.5,
+    "hit_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "splash_damage",
+          "damage": {
+            "player_damage": 45,
+            "world_damage": 40,
+            "objective_damage": 0,
+            "mining": false,
+            "melee": false,
+            "ignore_invincibility": false,
+            "ignore_defences": false
+          },
+          "radius": 3.5,
+          "unit_inst_effects": [],
+          "unit_const_effects": [],
+          "impact": "impact_explosion_orbital_beacon_skybeam"
+        },
+        {
+          "type": "splash_damage",
+          "damage": {
+            "player_damage": 0,
+            "world_damage": 15,
+            "objective_damage": 0,
+            "mining": false,
+            "melee": false,
+            "ignore_invincibility": false,
+            "ignore_defences": false
+          },
+          "radius": 2.5,
+          "unit_inst_effects": [],
+          "unit_const_effects": []
+        },
+        {
+          "type": "splash_damage",
+          "damage": {
+            "player_damage": 0,
+            "world_damage": 7,
+            "objective_damage": 0,
+            "mining": false,
+            "melee": false,
+            "ignore_invincibility": false,
+            "ignore_defences": false
+          },
+          "radius": 1.5,
+          "unit_inst_effects": [],
+          "unit_const_effects": []
+        },
+        {
+          "type": "knockback",
+          "force": 16,
+          "midair_force": 16,
+          "effect_range": 4,
+          "linear_falloff": true,
+          "affect_caster": true
+        }
+      ],
+      "constant": []
+    }
+  }
+}

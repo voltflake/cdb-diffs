@@ -1,0 +1,64 @@
+{
+  "category": "steam_shop_item",
+  "_id": "steam_shop_item_2",
+  "scope": "public",
+  "item_id": 2,
+  "quantity": 1,
+  "cost": {
+    "USD": 499,
+    "RUB": 12900,
+    "GBP": 329,
+    "MXN": 5599,
+    "CAD": 549,
+    "AUD": 569,
+    "EUR": 499,
+    "BRL": 1049,
+    "JPY": 49800,
+    "MYR": 1200,
+    "NZD": 599,
+    "NOK": 3600,
+    "PHP": 16595,
+    "SGD": 550,
+    "THB": 12900,
+    "TRY": 1000,
+    "UAH": 2900,
+    "CHF": 500,
+    "CNY": 2097,
+    "COP": 1190000,
+    "HKD": 3900,
+    "IDR": 4599900,
+    "KRW": 550000,
+    "PEN": 1495,
+    "SAR": 1700,
+    "TWD": 14800
+  },
+  "description": {
+    "text": "560 Platinum Bar Package",
+    "data": {
+      "de": {
+        "original": "560 Platinum Bar Package",
+        "translation": "Paket mit 560 Platinbarren"
+      },
+      "es": {
+        "original": "560 Platinum Bar Package",
+        "translation": "Paquete de 560 barras de platino"
+      },
+      "pt": {
+        "original": "560 Platinum Bar Package",
+        "translation": "Pacote de 560 Barras de Platina"
+      },
+      "fr": {
+        "original": "560 Platinum Bar Package",
+        "translation": "Pack de 560 lingots de platine"
+      },
+      "ru": {
+        "original": "560 Platinum Bar Package",
+        "translation": "560 платиновых слитков"
+      }
+    }
+  },
+  "real_currency": 560,
+  "icon": "real_2",
+  "most_popular": false,
+  "best_value": false
+}

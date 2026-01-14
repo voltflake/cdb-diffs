@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_build_5_smallbombs",
+  "scope": "public",
+  "name": {
+    "text": "Mad Bomber",
+    "data": {
+      "pt": {
+        "original": "Mad Bomber",
+        "translation": "Bombardeiro Louco"
+      },
+      "de": {
+        "original": "Mad Bomber",
+        "translation": "Badabumm"
+      },
+      "fr": {
+        "original": "Mad Bomber",
+        "translation": "Grenadier fou"
+      },
+      "es": {
+        "original": "Mad Bomber",
+        "translation": "Bombardero loco"
+      },
+      "ru": {
+        "original": "Mad Bomber",
+        "translation": "Взрывоголик"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 2 Dynamite Blocks in a single match.",
+    "data": {
+      "pt": {
+        "original": "Build 2 Dynamite Blocks in a single match.",
+        "translation": "Construir 2 blocos de dinamite em uma única partida"
+      },
+      "de": {
+        "original": "Build 2 Dynamite Blocks in a single match.",
+        "translation": "Platzier 2 Dynamitblöcke in einem Match."
+      },
+      "fr": {
+        "original": "Build 2 Dynamite Blocks in a single match.",
+        "translation": "Placer 2 dynamites en une partie."
+      },
+      "es": {
+        "original": "Build 2 Dynamite Blocks in a single match.",
+        "translation": "Coloca 2 dinamitas en una partida"
+      },
+      "ru": {
+        "original": "Build 2 Dynamite Blocks in a single match.",
+        "translation": "Установи 2 динамита в одном сражении."
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_bomb"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_bomb_boxer"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_bomb_roly"
+    }
+  ],
+  "total_value_required": 2,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_bomb": 100
+  }
+}

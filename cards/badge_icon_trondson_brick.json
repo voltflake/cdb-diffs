@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_trondson_brick",
+  "scope": "public",
+  "icon": "progress_trondson_item_prog10",
+  "name": {
+    "text": "Mossy Bricks",
+    "data": {
+      "ru": {
+        "original": "Mossy Bricks",
+        "translation": "Мшалые кирпичи"
+      },
+      "es": {
+        "original": "Mossy Bricks",
+        "translation": "Ladrillos con musgo"
+      },
+      "de": {
+        "original": "Mossy Bricks",
+        "translation": "Moosbausteine"
+      },
+      "pt": {
+        "original": "Mossy Bricks",
+        "translation": "Tijolos com Musgo"
+      },
+      "fr": {
+        "original": "Mossy Bricks",
+        "translation": "Briques moussues"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

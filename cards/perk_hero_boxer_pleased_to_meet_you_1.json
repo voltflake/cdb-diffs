@@ -1,0 +1,92 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_boxer_pleased_to_meet_you_1",
+  "scope": "public",
+  "icon": "shop_perk_hero_boxer_to_meet_you",
+  "name": {
+    "text": "Pleased To Meet You",
+    "data": {
+      "es": {
+        "original": "Pleased To Meet You",
+        "translation": "Encuentros cercanos"
+      },
+      "ru": {
+        "original": "Pleased To Meet You",
+        "translation": "Приятно познакомиться"
+      },
+      "de": {
+        "original": "Pleased To Meet You",
+        "translation": "Kaffeekränzchen"
+      },
+      "fr": {
+        "original": "Pleased To Meet You",
+        "translation": "Enchanté !"
+      },
+      "pt": {
+        "original": "Pleased To Meet You",
+        "translation": "Prazer em Conhecer"
+      }
+    }
+  },
+  "description": {
+    "text": "Graviton Stance reload time reduced by 10% / Graviton Stance ammo pool size reduced by 1",
+    "data": {
+      "es": {
+        "original": "Graviton Stance reload time reduced by 15% / Graviton Stance ammo reduced by 2",
+        "translation": "-15% tiempo de recarga de Puños de titanio / -2 municiones de Puños de titanio"
+      },
+      "ru": {
+        "original": "Graviton Stance reload time reduced by 15% / Graviton Stance ammo reduced by 2",
+        "translation": "Время ожидания повторной активации стойки «Гравитон» снижается на 15%. / Количество зарядов уменьшается на 2."
+      },
+      "de": {
+        "original": "Graviton Stance reload time reduced by 15% / Graviton Stance ammo reduced by 2",
+        "translation": "-15 % Nachladezeit von Gravitonhaltung / -2 Munition für Gravitonhaltung "
+      },
+      "fr": {
+        "original": "Graviton Stance reload time reduced by 15% / Graviton Stance ammo reduced by 2",
+        "translation": "Combat gravitationnel – Temps de rechargement : -15 % / Combat gravitationnel – Munitions : -2"
+      },
+      "pt": {
+        "original": "Graviton Stance reload time reduced by 15% / Graviton Stance ammo reduced by 2",
+        "translation": "Tempo de recarregamento de Postura de Gráviton reduzido em 15% / Munição de Postura de Gráviton reduzida em 2"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "pleased_to_meet_you",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_boxer",
+  "perk_mods": [
+    {
+      "type": "gear",
+      "replace_from": "gear_boxer_graviton_stance",
+      "replace_to": "gear_boxer_graviton_stance_pleased_to_meet_you_1"
+    }
+  ]
+}

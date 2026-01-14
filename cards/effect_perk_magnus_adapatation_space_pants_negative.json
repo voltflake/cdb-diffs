@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_magnus_adapatation_space_pants_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "fall_damage_reduction": -0.6
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_chest_tier_2_x25",
+  "scope": "public",
+  "name": {
+    "text": "Gold Bounty Blocks x25",
+    "data": {
+      "de": {
+        "original": "Gold Bounty Blocks x25",
+        "translation": "Gold-Beute-Block x25"
+      },
+      "fr": {
+        "original": "Gold Bounty Blocks x25",
+        "translation": "Bloc de butin d'or x25"
+      },
+      "es": {
+        "original": "Gold Bounty Blocks x25",
+        "translation": "25 regabloques de oro"
+      },
+      "pt": {
+        "original": "Gold Bounty Blocks x25",
+        "translation": "Bloco Premiado Ouro x25"
+      },
+      "ru": {
+        "original": "Gold Bounty Blocks x25",
+        "translation": "Золотой блок наживы x25"
+      }
+    }
+  },
+  "description": {
+    "text": "Get 25 Gold Bounty Blocks at once! \n \nThis Gold Bounty Block gives up to 800 Dust to spend on your Block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+    "data": {
+      "de": {
+        "original": "Get 25 Gold Bounty Blocks at once! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Hol dir mit einem Schlag 25 Gold-Beute-Blöcke!\n\nEin Gold-Beute-Block bringt dir zwischen 150 und 300 Kies zum Verbessern deiner Blöcke ein und dazu noch eine Chance auf neue Blöcke, Helden und Skins!"
+      },
+      "fr": {
+        "original": "Get 25 Gold Bounty Blocks at once! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Raflez 25 blocs d'un coup ! \n \nUn bloc d'or confère entre 150 et 300 grains de poussière pour débloquer des améliorations de blocs ! Vous aurez aussi une chance de rafler de nouveaux blocs, héros ou apparences !"
+      },
+      "pt": {
+        "original": "Get 25 Gold Bounty Blocks at once! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Obtenha 25 blocos premiados ouro de uma vez! \n \nEste bloco premiado de ouro pode dar entre 150 e 300 de poeira para gastar em melhorias para blocos, além de uma chance de obter novos blocos, heróis ou visuais!"
+      },
+      "es": {
+        "original": "Get 25 Gold Bounty Blocks at once! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "¡Adquiere 25 regabloques de oro!\n\nEste regabloque de oro brinda entre 150 y 300 partes de polvo que podrás gastar en mejoras de bloques, además de chances de conseguir nuevos bloques, personajes y aspectos."
+      },
+      "ru": {
+        "original": "Get 25 Gold Bounty Blocks at once! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Получи сразу 25 золотых блоков наживы! \n \nЭтот золотой блок наживы может дать тебе в награду от 150 до 300 ед. пыли для улучшения блоков, при этом есть шанс получить новые блоки, героев или варианты внешности!"
+      }
+    }
+  },
+  "short_description": {
+    "text": "",
+    "data": {}
+  },
+  "image": "shop_chest_gold",
+  "featured_image": "shop_chest_gold",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon",
+    "loot_crate_uncommon"
+  ],
+  "price_real": 4500
+}

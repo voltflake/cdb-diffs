@@ -1,0 +1,118 @@
+{
+  "category": "gear",
+  "_id": "gear_cogwheel_tool",
+  "scope": "public",
+  "prefab": "cogwheel_tool",
+  "icon": "weaponicon_cogwheel_dig",
+  "killscore_icon": "icon_killscore_chainsaw",
+  "name": {
+    "text": "Gear Grinder",
+    "data": {
+      "ru": {
+        "original": "Gear Grinder",
+        "translation": "Бензопила"
+      },
+      "es": {
+        "original": "Gear Grinder",
+        "translation": "Motosierra"
+      },
+      "de": {
+        "original": "Gear Grinder",
+        "translation": "Handkreissäge"
+      },
+      "pt": {
+        "original": "Gear Grinder",
+        "translation": "Moedor de Engrenagens"
+      },
+      "fr": {
+        "original": "Gear Grinder",
+        "translation": "Scie circulaire"
+      }
+    }
+  },
+  "description": {
+    "text": "Cog's Grinder arm does big damage to blocks and objectives and is just as good at building. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+    "data": {
+      "ru": {
+        "original": "Cog's Grinder arm does big damage to blocks and objectives and is just as good at building. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "С помощью своей бензопилы Cog может быстро разрушать или строить блоки и объекты. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      },
+      "es": {
+        "original": "Cog's Grinder arm does big damage to blocks and objectives and is just as good at building. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "de": {
+        "original": "Cog's Grinder arm does big damage to blocks and objectives and is just as good at building. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Cogs Handkreissäge löst bei Blöcken und Angriffszielen großen Schaden aus, kann aber genauso gut zum Bauen eingesetzt werden. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "pt": {
+        "original": "Cog's Grinder arm does big damage to blocks and objectives and is just as good at building. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "O braço Moedor de Cog causa grandes danos em blocos e objetivos, e também é bastante eficaz para construção. <BINDING_CAST1> para cavar, <BINDING_CAST2> para construir."
+      },
+      "fr": {
+        "original": "Cog's Grinder arm does big damage to blocks and objectives and is just as good at building. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "La scie circulaire de Cog est idéale pour infliger des dégâts aux blocs et objectifs, mais aussi pour construire. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      }
+    }
+  },
+  "animation_tag": "CogwheelTool",
+  "primary_fire_icon": "cogwheel_icon_tool",
+  "render_fov": 30,
+  "pickup_time": 0.5,
+  "drop_time": 0,
+  "equip_effects": [],
+  "reticles": [
+    {
+      "type": "dot",
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 3,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 5,
+          "world_damage": 25,
+          "objective_damage": 15,
+          "mining": true,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "impact": "impact_melee_common"
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 0.3
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "build",
+      "range": 3,
+      "lock": "movement_and_rotation",
+      "show_ghost": true,
+      "cast_on_release": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "timing": {
+        "attack_time": 0
+      },
+      "build_modifier": 1,
+      "auto_switch": true
+    }
+  ]
+}

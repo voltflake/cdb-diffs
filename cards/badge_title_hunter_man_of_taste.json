@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_hunter_man_of_taste",
+  "scope": "public",
+  "icon": "progress_hunter_title2",
+  "name": {
+    "text": "Man of Style",
+    "data": {
+      "ru": {
+        "original": "Man of Style",
+        "translation": "Стильный мужчина"
+      },
+      "es": {
+        "original": "Man of Style",
+        "translation": "Coleccionista de presas"
+      },
+      "de": {
+        "original": "Man of Style",
+        "translation": "Stilverbreiter"
+      },
+      "pt": {
+        "original": "Man of Style",
+        "translation": "Estiloso"
+      },
+      "fr": {
+        "original": "Man of Style",
+        "translation": "La grande classe"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

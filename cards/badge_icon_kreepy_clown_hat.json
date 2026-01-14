@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_kreepy_clown_hat",
+  "scope": "public",
+  "icon": "progress_kreepy_item2",
+  "name": {
+    "text": "Clown Hat",
+    "data": {
+      "ru": {
+        "original": "Clown Hat",
+        "translation": "Привет от клоуна"
+      },
+      "es": {
+        "original": "Clown Hat",
+        "translation": "Bonete"
+      },
+      "de": {
+        "original": "Clown Hat",
+        "translation": "Clownhut"
+      },
+      "pt": {
+        "original": "Clown Hat",
+        "translation": "Chapéu de Palhaço"
+      },
+      "fr": {
+        "original": "Clown Hat",
+        "translation": "Chapeau de clown"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

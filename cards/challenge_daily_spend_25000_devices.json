@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_spend_25000_devices",
+  "scope": "public",
+  "name": {
+    "text": "Toolmaker - Daily",
+    "data": {
+      "pt": {
+        "original": "Toolmaker - Daily",
+        "translation": "Ferramenteiro - Diário"
+      },
+      "de": {
+        "original": "Toolmaker - Daily",
+        "translation": "Gerätespezialist - Täglich"
+      },
+      "fr": {
+        "original": "Toolmaker - Daily",
+        "translation": "Outilleur (quotidien)"
+      },
+      "es": {
+        "original": "Toolmaker - Daily",
+        "translation": "Fabricante de herramientas"
+      },
+      "ru": {
+        "original": "Toolmaker - Daily",
+        "translation": "Инженер (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Spend as many Bricks on Device Blocks as you can before the timer runs out (Goal: 8,750)",
+    "data": {
+      "pt": {
+        "original": "Spend as many Bricks on Device Blocks as you can before the timer runs out (Goal: 8,750)",
+        "translation": "Gastar o máximo de tijolos em blocos de dispositivos que conseguir antes do tempo acabar (Objetivo: 8.750)"
+      },
+      "de": {
+        "original": "Spend as many Bricks on Device Blocks as you can before the timer runs out (Goal: 8,750)",
+        "translation": "Verwende vor Ablauf der Zeit so viele Bausteine auf Geräteblöcke, wie du schaffst (Ziel: 8.750)."
+      },
+      "fr": {
+        "original": "Spend as many Bricks on Device Blocks as you can before the timer runs out (Goal: 8,750)",
+        "translation": "Dépenser le plus de briques pour placer des dispositifs avant la fin du chrono (objectif : 8 750 briques)."
+      },
+      "es": {
+        "original": "Spend as many Bricks on Device Blocks as you can before the timer runs out (Goal: 8,750)",
+        "translation": "Usa 8750 cubos para colocar dispositivos antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Spend as many Bricks on Device Blocks as you can before the timer runs out (Goal: 8,750)",
+        "translation": "Потрать максимум кирпичей (минимум 8750) на изготовление устройств за отведенное время"
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 100,
+  "label": "spend",
+  "counters": [
+    {
+      "type": "score",
+      "score": "devices_built_resource"
+    }
+  ],
+  "total_value_required": 8750,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_force_gate": 400
+  }
+}

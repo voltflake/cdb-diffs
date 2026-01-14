@@ -1,0 +1,37 @@
+{
+  "category": "impact",
+  "_id": "impact_explosion_stomp",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/AstroStomp",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/AstroStomp",
+  "hit_for_player_sound": {
+    "container_name": "character_sfx_astrogirl",
+    "event_name": "force_fall"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "character_sfx_astrogirl",
+    "event_name": "force_fall"
+  },
+  "impact_type": "explosion",
+  "affect_material": true,
+  "positive": false,
+  "ignore_wrong_damage_sound": false,
+  "explosion_data": {
+    "inner_radius": 3,
+    "outer_radius": 5,
+    "vibrations": [
+      {
+        "time": 0,
+        "pulses": {
+          "custom": {
+            "max_start_value": 1,
+            "max_end_value": 1,
+            "min_start_value": 0.2,
+            "min_end_value": 0.2,
+            "duration": 200
+          }
+        }
+      }
+    ]
+  }
+}

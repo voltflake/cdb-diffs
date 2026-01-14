@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_heavy_metal_pos_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_cap": 0.2
+    }
+  }
+}

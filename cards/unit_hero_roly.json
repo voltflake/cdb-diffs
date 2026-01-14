@@ -1,0 +1,986 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_roly",
+  "scope": "public",
+  "level": 1,
+  "prefab": "",
+  "killscore_icon": "",
+  "name": {
+    "text": "Roly Poly Fat Fat",
+    "data": {
+      "ru": {
+        "original": "Roly Poly Fat Fat",
+        "translation": "Roly Poly Fat Fat"
+      },
+      "es": {
+        "original": "Roly Poly Fat Fat",
+        "translation": "Roly Poly Fat Fat"
+      },
+      "de": {
+        "original": "Roly Poly Fat Fat",
+        "translation": "Roly Poly Fat Fat"
+      },
+      "pt": {
+        "original": "Roly Poly Fat Fat",
+        "translation": "Roly Poly Fat Fat"
+      },
+      "fr": {
+        "original": "Roly Poly Fat Fat",
+        "translation": "Roly Poly Fat Fat"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "portrait_roly_polyS1",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 150,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_roly_polyS1",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_roly_s1",
+      "icon_portrait_levelup": "levelup_rolly_sk1",
+      "description": {
+        "text": "Difficulty: Starter ",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Starter ",
+            "translation": "Сложность: новичок"
+          },
+          "es": {
+            "original": "Difficulty: Starter ",
+            "translation": "Nivel: Básico"
+          },
+          "de": {
+            "original": "Difficulty: Starter ",
+            "translation": "Schwierigkeit: Leicht"
+          },
+          "pt": {
+            "original": "Difficulty: Starter ",
+            "translation": "Dificuldade: Iniciante"
+          },
+          "fr": {
+            "original": "Difficulty: Starter ",
+            "translation": "Difficulté : débutant"
+          }
+        }
+      },
+      "long_description": {
+        "text": "The world's cutest hamster. The world's deadliest hamster ball.",
+        "data": {
+          "ru": {
+            "original": "The world's cutest hamster. The world's deadliest hamster ball.",
+            "translation": "Самый забавный в мире хомяк. Самый опасный в мире шар с хомяком."
+          },
+          "es": {
+            "original": "The world's cutest hamster. The world's deadliest hamster ball.",
+            "translation": "Una máquina de matar que no para de comer."
+          },
+          "de": {
+            "original": "The world's cutest hamster. The world's deadliest hamster ball.",
+            "translation": "Der knuffigste Hamster der Welt. Der tödlichste Hamsterball der Welt."
+          },
+          "pt": {
+            "original": "The world's cutest hamster. The world's deadliest hamster ball.",
+            "translation": "A hamster mais bonitinha do mundo. A bola de hamster mais letal."
+          },
+          "fr": {
+            "original": "The world's cutest hamster. The world's deadliest hamster ball.",
+            "translation": "Le hamster le plus chou de l'univers. La Rolymobile la plus dangereuse de l'univers."
+          }
+        }
+      },
+      "learning_video": "hero_roly.ogg",
+      "message": {
+        "text": "Rampaging Hamster Deathmachine",
+        "data": {
+          "ru": {
+            "original": "Rampaging Hamster Deathmachine",
+            "translation": "Безумный хомяк-убийца"
+          },
+          "es": {
+            "original": "Rampaging Hamster Deathmachine",
+            "translation": "Hamster exterminador"
+          },
+          "de": {
+            "original": "Rampaging Hamster Deathmachine",
+            "translation": "Randalierende Hamster-Todesmaschine"
+          },
+          "pt": {
+            "original": "Rampaging Hamster Deathmachine",
+            "translation": "Máquina Mortífera de Hamster Desenfreada"
+          },
+          "fr": {
+            "original": "Rampaging Hamster Deathmachine",
+            "translation": "Rongeur destructeur en furie"
+          }
+        }
+      },
+      "focus": {
+        "text": "Brawn | Destruction | Range | Resilience",
+        "data": {
+          "ru": {
+            "original": "Brawn | Destruction | Range | Resilience",
+            "translation": "Сила | Разрушение | Дальний бой | Жизнестойкость"
+          },
+          "es": {
+            "original": "Brawn | Destruction | Range | Resilience",
+            "translation": "Fuerza | Destrucción | Alcance | Resistencia"
+          },
+          "de": {
+            "original": "Brawn | Destruction | Range | Resilience",
+            "translation": "Kraftpaket | Zerstörung | Distanz | Robustheit"
+          },
+          "pt": {
+            "original": "Brawn | Destruction | Range | Resilience",
+            "translation": "Força | Destruição | Ataque à Distância | Resistência"
+          },
+          "fr": {
+            "original": "Brawn | Destruction | Range | Resilience",
+            "translation": "Muscles | Destruction | Portée | Résistance"
+          }
+        }
+      },
+      "difficulty": "easy",
+      "toughness": 0.9,
+      "mobility": 0.6,
+      "construction": 0.5,
+      "passive_ability": {
+        "icon": "passive_roly_tankballarmor",
+        "name": {
+          "text": "TankBall Armor",
+          "data": {
+            "ru": {
+              "original": "TankBall Armor",
+              "translation": "Танковая броня"
+            },
+            "es": {
+              "original": "TankBall Armor",
+              "translation": "Armadura"
+            },
+            "de": {
+              "original": "TankBall Armor",
+              "translation": "TankBall-Rüstung"
+            },
+            "pt": {
+              "original": "TankBall Armor",
+              "translation": "Blindagem da TanqueBola"
+            },
+            "fr": {
+              "original": "TankBall Armor",
+              "translation": "Rolymobile blindée"
+            }
+          }
+        },
+        "description": {
+          "text": "Protected by the TankBall's heavy armor, Roly Poly Fat Fat is immune to critical hits.",
+          "data": {
+            "ru": {
+              "original": "Protected by the TankBall's heavy armor, Roly Poly Fat Fat is immune to critical hits.",
+              "translation": "Массивная танковая броня надежно защищает Roly Poly Fat Fat от критических ударов."
+            },
+            "es": {
+              "original": "Protected by the TankBall's heavy armor, Roly Poly Fat Fat is immune to critical hits.",
+              "translation": "Brinda inmunidad ante los golpes críticos."
+            },
+            "de": {
+              "original": "Protected by the TankBall's heavy armor, Roly Poly Fat Fat is immune to critical hits.",
+              "translation": "Durch die schwere Panzerung des TankBalls erleidet Roly Poly Fat Fat keine kritischen Treffer."
+            },
+            "pt": {
+              "original": "Protected by the TankBall's heavy armor, Roly Poly Fat Fat is immune to critical hits.",
+              "translation": "Protegida pela blindagem pesada da TanqueBola, Roly Poly Fat Fat é imune a acertos críticos."
+            },
+            "fr": {
+              "original": "Protected by the TankBall's heavy armor, Roly Poly Fat Fat is immune to critical hits.",
+              "translation": "Protégée par le blindage de sa Rolymobile, Roly Poly Fat Fat résiste aux coups critiques."
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_roly",
+        "name": {
+          "text": "Emplacement Mode",
+          "data": {
+            "ru": {
+              "original": "Emplacement Mode",
+              "translation": "Агрессивная защита"
+            },
+            "es": {
+              "original": "Emplacement Mode",
+              "translation": "Cortina protectora"
+            },
+            "de": {
+              "original": "Emplacement Mode",
+              "translation": "Stellungsmodus"
+            },
+            "pt": {
+              "original": "Emplacement Mode",
+              "translation": "Modo Plataforma"
+            },
+            "fr": {
+              "original": "Emplacement Mode",
+              "translation": "Mise en batterie"
+            }
+          }
+        },
+        "description": {
+          "text": "Shifts power to the Hamster Ball's defensive systems, making Roly Poly Fat Fat resistant to damage but disabling normal movement for a short duration. Can be cancelled by activating the ability a second time.",
+          "data": {
+            "ru": {
+              "original": "Shifts power to the Hamster Ball's defensive systems, making Roly Poly Fat Fat resistant to damage but disabling normal movement for a short duration. Can be cancelled by activating the ability a second time.",
+              "translation": "В этом режиме Roly Poly направляет всю энергию на защиту и становится неуязвимой, но ненадолго теряет способность передвигаться. Чтобы деактивировать режим, задействуй способность еще раз."
+            },
+            "es": {
+              "original": "Shifts power to the Hamster Ball's defensive systems, making Roly Poly Fat Fat resistant to damage but disabling normal movement for a short duration. Can be cancelled by activating the ability a second time.",
+              "translation": "Activa el sistema defensivo de la bola. Mientras dure su efecto, será resistente al daño pero no podrá moverse. Para cancelar esta destreza, actívala por segunda vez."
+            },
+            "de": {
+              "original": "Shifts power to the Hamster Ball's defensive systems, making Roly Poly Fat Fat resistant to damage but disabling normal movement for a short duration. Can be cancelled by activating the ability a second time.",
+              "translation": "Lenkt Energie in das Defensivsystem des Hamsterballs, wodurch Roly Poly Fat Fat keinen Schaden erleidet, sich jedoch für kurze Zeit nicht normal bewegen kann. Wird durch erneutes nutzen der Fähigkeit deaktiviert."
+            },
+            "pt": {
+              "original": "Shifts power to the Hamster Ball's defensive systems, making Roly Poly Fat Fat resistant to damage but disabling normal movement for a short duration. Can be cancelled by activating the ability a second time.",
+              "translation": "Transfere a energia elétrica para os sistemas defensivos da Bola de Hamster, tornando Roly Poly Fat Fat resistente a danos, mas desativando os movimentos normais por um curto período. Esse efeito pode ser cancelado ativando a habilidade novamente."
+            },
+            "fr": {
+              "original": "Shifts power to the Hamster Ball's defensive systems, making Roly Poly Fat Fat resistant to damage but disabling normal movement for a short duration. Can be cancelled by activating the ability a second time.",
+              "translation": "Active les systèmes défensifs de la Rolymobile, ce qui permet à Roly Poly Fat Fat de résister aux dégâts, mais l'empêche de se déplacer pendant quelques secondes. Pour annuler cet effet, activez la capacité une seconde fois."
+            }
+          }
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes"
+    },
+    "skins": [
+      "skin_roly_s1",
+      "skin_roly_s2",
+      "skin_roly_s3",
+      "skin_roly_s4"
+    ],
+    "class": "hero_class_brawn",
+    "gears": [
+      "gear_roly_robo_paw",
+      "gear_roly_tank_ball_cannon",
+      "gear_roly_tank_ball_rocket"
+    ],
+    "special_devices": [
+      "device_roly_toxic_waste"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_landmine",
+      "device_generic_respawn_point",
+      "device_generic_radar"
+    ],
+    "active_ability_key": "ability_roly_emplacement_mode_0",
+    "passive": [],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 1,
+    "run_speed": 3.25,
+    "jump_speed": 2,
+    "sprint_speed": 6.5,
+    "swim_speed": 1.5,
+    "swim_sprint_speed": 3,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: Nibbler & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: Nibbler & Gold Bars: 100",
+              "translation": "Звание: Острозубая, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: Nibbler & Gold Bars: 100",
+              "translation": "Titre : Crunch crunch, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Nibbler & Gold Bars: 100",
+              "translation": "Título: Roedora e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: Nibbler & Gold Bars: 100",
+              "translation": "Título: Roedor corroedor\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: Nibbler & Gold Bars: 100",
+              "translation": "Titel: Knabberer & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_roly_nibbler"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Toxic Waste & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Toxic Waste & Gold Bars: 100",
+              "translation": "Значок: токсические отходы, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Toxic Waste & Gold Bars: 100",
+              "translation": "Insigne : Déchets toxiques !, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Toxic Waste & Gold Bars: 100",
+              "translation": "Distintivo: Lixo Tóxico e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Toxic Waste & Gold Bars: 100",
+              "translation": "Distinción: Residuos tóxicos\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Toxic Waste & Gold Bars: 100",
+              "translation": "Abzeichen: Giftmüll & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_roly_no_raisins"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: Running Wheel",
+          "data": {
+            "ru": {
+              "original": "Border: Running Wheel",
+              "translation": "Рамка: Беличье колесо"
+            },
+            "fr": {
+              "original": "Border: Running Wheel",
+              "translation": "Bordure : En roue libre"
+            },
+            "pt": {
+              "original": "Border: Running Wheel",
+              "translation": "Borda: Esteira de Hamster"
+            },
+            "es": {
+              "original": "Border: Running Wheel",
+              "translation": "Borde: Rueda giratoria"
+            },
+            "de": {
+              "original": "Border: Running Wheel",
+              "translation": "Rahmen: Laufrad"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_roly_hamster_ball"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Cheeky & Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Title: Cheeky & Gold Bars: 200",
+              "translation": "Звание: Нахалка, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Cheeky & Gold Bars: 200",
+              "translation": "Titre : Petit filou, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Cheeky & Gold Bars: 200",
+              "translation": "Título: Descarada e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Cheeky & Gold Bars: 200",
+              "translation": "Título: Mejillas grandes\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Cheeky & Gold Bars: 200",
+              "translation": "Titel: Frech & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_roly_cheeky"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: Choc Chip Cookie ",
+          "data": {
+            "ru": {
+              "original": "Badge: Choc Chip Cookie ",
+              "translation": "Значок: шоколадные печеньки "
+            },
+            "fr": {
+              "original": "Badge: Choc Chip Cookie ",
+              "translation": "Insigne : Cookie aux pépites"
+            },
+            "pt": {
+              "original": "Badge: Choc Chip Cookie ",
+              "translation": "Distintivo: Bolacha de Chocolate"
+            },
+            "es": {
+              "original": "Badge: Choc Chip Cookie ",
+              "translation": "Distinción: Galleta de chocolate"
+            },
+            "de": {
+              "original": "Badge: Choc Chip Cookie ",
+              "translation": "Abzeichen: Schokokeks"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_roly_choc_chip_cookie"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: Hamstertrail ",
+          "data": {
+            "fr": {
+              "original": "Border: Hamstertrail ",
+              "translation": "Bordure : Cage à hamster"
+            },
+            "pt": {
+              "original": "Border: Hamstertrail ",
+              "translation": "Borda: Casinha de Roedor"
+            },
+            "es": {
+              "original": "Border: Hamstertrail ",
+              "translation": "Borde: Jaula para hamsters"
+            },
+            "de": {
+              "original": "Border: Hamstertrail ",
+              "translation": "Rahmen: Hamsterpfad"
+            },
+            "ru": {
+              "original": "Border: Hamstertrail ",
+              "translation": "Рамка: Хомячий след "
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_roly_armor_plated"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: Boomer",
+          "data": {
+            "ru": {
+              "original": "Title: Boomer",
+              "translation": "Звание: Много шума"
+            },
+            "fr": {
+              "original": "Title: Boomer",
+              "translation": "Titre : Badaboum"
+            },
+            "pt": {
+              "original": "Title: Boomer",
+              "translation": "Título: Estrondosa"
+            },
+            "es": {
+              "original": "Title: Boomer",
+              "translation": "Título: Progenie numerosa"
+            },
+            "de": {
+              "original": "Title: Boomer",
+              "translation": "Titel: Boomer"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_roly_boomer"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: Whitewashed Wood Crate, Badge & Gold Bars: 1,000",
+          "data": {
+            "ru": {
+              "original": "Block Skin: Whitewashed Wood Crate, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: побеленный деревянный ящик, значок, бонус золота: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Whitewashed Wood Crate, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Caisse en bois blanchi, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Whitewashed Wood Crate, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Caixote de Madeira Caiada, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: Whitewashed Wood Crate, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Caja de madera clara\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: Whitewashed Wood Crate, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Gekalkte Holzkiste, Abzeichen & 1.000 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_roly",
+          "badge_icon_roly_whitewashed_wood_crate"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Scrap Dynamite, Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Block Skin: Scrap Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Electrodinamita\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Scrap Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Dynamite de récup', Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Scrap Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Dinamite de Sucata, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Scrap Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: утильный динамит, значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Block Skin: Scrap Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Altstoff-Dynamit, Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_bomb_roly",
+          "badge_icon_roly_scrap_dynamite",
+          "badge_title_roly_hamster_rampage"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_roly_100",
+          "badge_title_roly_rolling_thunder"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "category": "material",
+  "_id": "material_kreepy_box",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_metal",
+  "impact_sound": {
+    "container_name": "blocks_metal",
+    "event_name": "impact"
+  },
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_metal",
+  "block_falling_impact_sound": "Play_metal_impact",
+  "footstep_surface_name": "LightMetal"
+}

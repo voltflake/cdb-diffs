@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_boxer_contender",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Contender",
+    "data": {
+      "ru": {
+        "original": "Contender",
+        "translation": "Претендент"
+      },
+      "es": {
+        "original": "Contender",
+        "translation": "Se buscan retadores al título"
+      },
+      "de": {
+        "original": "Contender",
+        "translation": "Anwärter"
+      },
+      "pt": {
+        "original": "Contender",
+        "translation": "Rival"
+      },
+      "fr": {
+        "original": "Contender",
+        "translation": "Sur le ring"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

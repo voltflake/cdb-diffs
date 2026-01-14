@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_cogwheel_s5",
+  "scope": "public",
+  "name": {
+    "text": "Cambot",
+    "data": {
+      "de": {
+        "original": "Cambot",
+        "translation": "Tarnbot"
+      },
+      "pt": {
+        "original": "Cambot",
+        "translation": "Cambot"
+      },
+      "es": {
+        "original": "Cambot",
+        "translation": "Camuflaje robótico"
+      },
+      "fr": {
+        "original": "Cambot",
+        "translation": "Commandobot"
+      },
+      "ru": {
+        "original": "Cambot",
+        "translation": "Камуфляж для робота"
+      }
+    }
+  },
+  "description": {
+    "text": "Now you see him, now you... where'd he go? Cogwheel seems to blend right into the background in camo spraypaint. They might not see you coming, but they'll still hear you. STOMP, STOMP, STOMP!",
+    "data": {
+      "de": {
+        "original": "Now you see him, now you... where'd he go? Cogwheel seems to blend right into the background in camo spraypaint. They might not see you coming, but they'll still hear you. STOMP, STOMP, STOMP!",
+        "translation": "Jetzt ist er da, jetzt ist er weg ... wo ist er nur hin? Durch seine Tarnfarben verschmilzt Cogwheel mit der Umgebung. Sie werden dich nicht kommen sehen, aber hören tun sie dich immer. STAMPF, STAMPF, STAMPF!"
+      },
+      "pt": {
+        "original": "Now you see him, now you... where'd he go? Cogwheel seems to blend right into the background in camo spraypaint. They might not see you coming, but they'll still hear you. STOMP, STOMP, STOMP!",
+        "translation": "Agora você está vendo ele, agora você... para onde é que ele foi? Cogwheel se confunde com o ambiente com uma pintura de camuflagem. Eles podem não ver você chegando, mas ainda vão ouvir tudo. TUM, TUM, TUM!"
+      },
+      "es": {
+        "original": "Now you see him, now you... where'd he go? Cogwheel seems to blend right into the background in camo spraypaint. They might not see you coming, but they'll still hear you. STOMP, STOMP, STOMP!",
+        "translation": "Gracias a este aspecto, Cogwheel puede mimetizarse con el ambiente que lo rodea. Quizás no lo puedas ver, pero seguramente lo escucharás llegar."
+      },
+      "fr": {
+        "original": "Now you see him, now you... where'd he go? Cogwheel seems to blend right into the background in camo spraypaint. They might not see you coming, but they'll still hear you. STOMP, STOMP, STOMP!",
+        "translation": "On le voit, on le voit plus, on le voit... mais où est-ce qu'il est passé ? Cogwheel semble se fondre dans le paysage grâce à son camouflage. Ils ne vous verront peut-être pas venir, mais ils vous entendront. BOUM, BOUM, BOUM !"
+      },
+      "ru": {
+        "original": "Now you see him, now you... where'd he go? Cogwheel seems to blend right into the background in camo spraypaint. They might not see you coming, but they'll still hear you. STOMP, STOMP, STOMP!",
+        "translation": "Сейчас мы видим его, а теперь... куда он делся? Похоже, Cogwheel слился с природой. Враги не видят тебя, но слышат звуки твоих шагов: ТОП, ТОП, ТОП!"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Heroic Skin",
+    "data": {
+      "de": {
+        "original": "Heroic Skin",
+        "translation": "Heldenhafter Skin"
+      },
+      "pt": {
+        "original": "Heroic Skin",
+        "translation": "Visual Heroico"
+      },
+      "es": {
+        "original": "Heroic Skin",
+        "translation": "Aspecto heroico"
+      },
+      "fr": {
+        "original": "Heroic Skin",
+        "translation": "Apparence héroïque"
+      },
+      "ru": {
+        "original": "Heroic Skin",
+        "translation": "Героическая внешность"
+      }
+    }
+  },
+  "image": "shop_cogwheel_s5",
+  "featured_image": "shop_cogwheel_s5_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_cogwheel_s5"
+  ],
+  "dependency": "unit_hero_cogwheel",
+  "price_real": 150
+}

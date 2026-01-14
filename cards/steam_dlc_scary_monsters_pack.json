@@ -1,0 +1,40 @@
+{
+  "category": "steam_dlc_item",
+  "_id": "steam_dlc_scary_monsters_pack",
+  "scope": "public",
+  "dlc_id": 400841,
+  "message": {
+    "text": "6 Scary Monsters Hero skins have been added to your inventory!",
+    "data": {
+      "es": {
+        "original": "6 Scary Monsters Hero skins have been added to your inventory!",
+        "translation": "Se añadieron 6 aspectos terroríficos a tu cuenta."
+      },
+      "de": {
+        "original": "6 Scary Monsters Hero skins have been added to your inventory!",
+        "translation": "6 unheimliche Monster-Heldenskins wurden deinem Konto hinzugefügt!"
+      },
+      "fr": {
+        "original": "6 Scary Monsters Hero skins have been added to your inventory!",
+        "translation": "6 apparences de héros effrayantes ont été ajoutées à votre inventaire !"
+      },
+      "ru": {
+        "original": "6 Scary Monsters Hero skins have been added to your inventory!",
+        "translation": "У тебя появилось 6 вариантов устрашающей внешности!"
+      },
+      "pt": {
+        "original": "6 Scary Monsters Hero skins have been added to your inventory!",
+        "translation": "6 visuais de herói \"Scary Monsters\" foram adicionados ao seu inventário!"
+      }
+    }
+  },
+  "money": {},
+  "items": [
+    "skin_doc_eliza_s4",
+    "skin_djinn_s3",
+    "skin_ninja_s5",
+    "skin_hunter_s5",
+    "skin_cogwheel_s6",
+    "skin_magnus_s5"
+  ]
+}

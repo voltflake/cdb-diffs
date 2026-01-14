@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_hunter_for_the_empire_2",
+  "scope": "public",
+  "name": {
+    "text": "For the Empire! II",
+    "data": {
+      "fr": {
+        "original": "For the Empire! II",
+        "translation": "Pour l'empire ! II"
+      },
+      "es": {
+        "original": "For the Empire! II",
+        "translation": "¡Por el nombre de la reina! II"
+      },
+      "ru": {
+        "original": "For the Empire! II",
+        "translation": "За императора! II"
+      },
+      "de": {
+        "original": "For the Empire! II",
+        "translation": "Für das Imperium! II"
+      },
+      "pt": {
+        "original": "For the Empire! II",
+        "translation": "Pelo Império! II"
+      }
+    }
+  },
+  "description": {
+    "text": "75% extra Bricks from Bounty / 10% increase to all build costs",
+    "data": {
+      "fr": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "Abondance de butin – Briques récupérées : +75 % / Coûts de construction (tous) : +10 %"
+      },
+      "es": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "+75% cubos adicionales de Cazarrecompensas / +10% costo de construcción"
+      },
+      "ru": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "75% к количеству наживы ― кирпичей. / Стоимость строительства всех построек возрастет на 10%."
+      },
+      "de": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "+75 % extra Bausteine durch Kopfgeld / +10 % auf alle Baukosten"
+      },
+      "pt": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "75% de tijolos a mais de Caçador de Recompensas / Aumento de 10% em todos os custos de construção"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_hunter_for_the_empire",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_hunter_for_the_empire_2"
+  ],
+  "dependency": "perk_hero_hunter_for_the_empire_1",
+  "price_virtual": 5000
+}

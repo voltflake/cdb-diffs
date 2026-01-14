@@ -1,0 +1,18 @@
+{
+  "category": "effect",
+  "_id": "effect_device_immunity_bleed",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "immunity",
+    "positive": false,
+    "negative": false,
+    "effect_labels": [
+      "dot_organic"
+    ],
+    "effect_keys": []
+  }
+}

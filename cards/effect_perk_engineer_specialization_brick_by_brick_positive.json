@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_engineer_specialization_brick_by_brick_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "resource_bonus": 0.2
+    }
+  }
+}

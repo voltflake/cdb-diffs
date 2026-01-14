@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_hunter_specialization_one_brick_shy_of_a_reload_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": -0.15,
+      "sprint_speed": -0.15
+    }
+  }
+}

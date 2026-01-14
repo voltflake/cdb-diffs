@@ -1,0 +1,480 @@
+{
+  "category": "map",
+  "_id": "map_sr2_blocky_resort",
+  "scope": "public",
+  "name": {
+    "text": "Blocky Resort",
+    "data": {
+      "es": {
+        "original": "Blocky Resort",
+        "translation": "Blocky Resort"
+      },
+      "pt": {
+        "original": "Blocky Resort",
+        "translation": "Blocky Resort"
+      },
+      "de": {
+        "original": "Blocky Resort",
+        "translation": "Blocky Resort"
+      },
+      "ru": {
+        "original": "Blocky Resort",
+        "translation": "Blocky Resort"
+      },
+      "fr": {
+        "original": "Blocky Resort",
+        "translation": "Blocky Resort"
+      }
+    }
+  },
+  "description": {
+    "text": "Room service doesn't usually include ammunition.  In this resort our Heroes might have to improvise. Created by Triangle. One Cube and a Base.",
+    "data": {
+      "es": {
+        "original": "Room service doesn't usually include ammunition.  In this resort our Heroes might have to improvise. Created by Triangle. One Cube and a Base.",
+        "translation": "Parece que alguien trajo municiones incluso en las vacaciones. Autor: Triangle.\nUn generador y un núcleo."
+      },
+      "pt": {
+        "original": "Room service doesn't usually include ammunition.  In this resort our Heroes might have to improvise. Created by Triangle. One Cube and a Base.",
+        "translation": "Serviço de quarto geralmente não inclui munição. Neste resort, nossos heróis podem precisar improvisar. Criado por Triangle. Um Cubo e uma Base."
+      },
+      "de": {
+        "original": "Room service doesn't usually include ammunition.  In this resort our Heroes might have to improvise. Created by Triangle. One Cube and a Base.",
+        "translation": "Zimmerservice beinhaltet normalerweise keinen Kugelregen. Von Triangle. Ein Generator und eine Basis. "
+      },
+      "ru": {
+        "original": "Room service doesn't usually include ammunition.  In this resort our Heroes might have to improvise. Created by Triangle. One Cube and a Base.",
+        "translation": "В обслуживание номеров боеприпасы обычно не включены. Возможно, на этом курорте нашим героям придется импровизировать. Создано Triangle. Один куб и база."
+      },
+      "fr": {
+        "original": "Room service doesn't usually include ammunition.  In this resort our Heroes might have to improvise. Created by Triangle. One Cube and a Base.",
+        "translation": "Généralement, les munitions ne sont pas au menu du service d'étage. Dans cet hôtel, nos héros devront improviser un peu. Créée par Triangle. Un cube et une base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-blocky-resort-thumb",
+  "large_image": "Gui/Maps/arena-blocky-resort-full",
+  "data": {
+    "version": 553,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 213,
+        "g": 190,
+        "b": 123,
+        "a": 255
+      },
+      {
+        "r": 92,
+        "g": 60,
+        "b": 46,
+        "a": 255
+      },
+      {
+        "r": 191,
+        "g": 164,
+        "b": 117,
+        "a": 255
+      },
+      {
+        "r": 149,
+        "g": 142,
+        "b": 138,
+        "a": 255
+      },
+      {
+        "r": 218,
+        "g": 218,
+        "b": 218,
+        "a": 255
+      },
+      {
+        "r": 191,
+        "g": 191,
+        "b": 191,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 17,
+        "g": 88,
+        "b": 108,
+        "a": 255
+      },
+      {
+        "r": 173,
+        "g": 89,
+        "b": 22,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 55.5,
+          "y": 23,
+          "z": 26.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 55.5,
+          "y": 23,
+          "z": 53.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 182.5,
+          "y": 23,
+          "z": 26.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 182.5,
+          "y": 23,
+          "z": 53.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 119,
+          "y": 13,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 13,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 17,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 17,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 13,
+          "z": 66
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 13,
+          "z": 66
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 86,
+          "y": 17,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 17,
+          "y": 17,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 217,
+          "y": 17,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 17,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "render": "DaytimeWarm",
+      "plane": "WaterPlane",
+      "plane_position": 9.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 100.5,
+      "barrier_1_team_2": 137.5,
+      "barrier_2_team_1": 65.5,
+      "barrier_2_team_2": 91.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 238,
+      "y": 52,
+      "z": 80
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

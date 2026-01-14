@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_hero_lvl_ninja_way_of_the_ninja",
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_ninja_way_of_the_ninja",
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_ninja": 50
+  },
+  "requires_stats_float": {}
+}

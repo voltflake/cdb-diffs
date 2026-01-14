@@ -1,0 +1,99 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_cogwheel_last_bot_shooting_2",
+  "scope": "public",
+  "icon": "shop_perk_hero_cogwheel_last_bot_shooting",
+  "name": {
+    "text": "Last Bot Shooting",
+    "data": {
+      "es": {
+        "original": "Last Bot Shooting",
+        "translation": "Último robot en pie"
+      },
+      "ru": {
+        "original": "Last Bot Shooting",
+        "translation": "Убить всех до единого"
+      },
+      "de": {
+        "original": "Last Bot Shooting",
+        "translation": "Füll die Taschen"
+      },
+      "fr": {
+        "original": "Last Bot Shooting",
+        "translation": "Le dernier des bots"
+      },
+      "pt": {
+        "original": "Last Bot Shooting",
+        "translation": "O Último dos Robôs"
+      }
+    }
+  },
+  "description": {
+    "text": "Ammo capacity for all weapons increased by 20% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+    "data": {
+      "es": {
+        "original": "Ammo capacity for all weapons increased by 20% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "+20% capacidad de municiones para todas las armas / -50% municiones ganadas mediante Heavy metal"
+      },
+      "ru": {
+        "original": "Ammo capacity for all weapons increased by 20% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "Боекомплект всего оружия будет на 20% больше / Пассивная способность «Тяжелый металл» дает на 50% меньше патронов"
+      },
+      "de": {
+        "original": "Ammo capacity for all weapons increased by 20% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "+20 % Munitionskapazität für alle Waffen / -50 % Munition durch Heavy Metal (passive Fähigkeit)"
+      },
+      "fr": {
+        "original": "Ammo capacity for all weapons increased by 20% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "Capacité en munitions (toutes armes confondues) : +20 % / Munitions récupérées (Recyclage de métal) : -50 %"
+      },
+      "pt": {
+        "original": "Ammo capacity for all weapons increased by 20% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "Capacidade de munição de todas as armas aumentada em 20% / Munição ganha de Artilharia Pesada (Habilidade Passiva) reduzida em 50%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "last_bot_shooting",
+  "level": 2,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_cogwheel",
+  "perk_mods": [
+    {
+      "type": "passive",
+      "replace_effects": [
+        "effect_hero_cogwheel_heavy_metal_last_bot_standing_2"
+      ]
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_last_bot_shooting_pos_2"
+      ]
+    }
+  ]
+}

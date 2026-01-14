@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_trondson_singin_in_the_mine_1",
+  "scope": "public",
+  "name": {
+    "text": "Singin' in the Mine I",
+    "data": {
+      "fr": {
+        "original": "Singin' in the Mine I",
+        "translation": "On rentre du boulot I"
+      },
+      "es": {
+        "original": "Singin' in the Mine I",
+        "translation": "Cantando en la mina I"
+      },
+      "ru": {
+        "original": "Singin' in the Mine I",
+        "translation": "Пение на рудниках I"
+      },
+      "de": {
+        "original": "Singin' in the Mine I",
+        "translation": "Minengesang I"
+      },
+      "pt": {
+        "original": "Singin' in the Mine I",
+        "translation": "Cantando na Mina I"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the radius of Heigh-Ho Active Ability by 2 / Increases Heigh-Ho Active Ability cooldown by 3 seconds",
+    "data": {
+      "fr": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 2 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Appel de la mine – Portée : +2 / Appel de la mine – Temps de rechargement : +5 sec."
+      },
+      "es": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 2 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "+2 espacios radio de la destreza Hey ho / +5 segundos tiempo de recarga de la destreza Hey ho"
+      },
+      "ru": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 2 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Хей-хо! на 2 / Повышает время перезарядки активной способности Хей-хо! на 5 сек."
+      },
+      "de": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 2 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "+2 Flächenerweiterung der aktiven Fähigkeit 'Heigh-Ho' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Heigh-Ho'"
+      },
+      "pt": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 2 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Escavando e Cantando em 2 / Aumenta o tempo de espera da Habilidade Ativa Escavando e Cantando em 5 segundos"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_trondson_sing",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_trondson_singin_in_the_mine_1"
+  ],
+  "price_virtual": 1500
+}

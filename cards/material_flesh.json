@@ -1,0 +1,12 @@
+{
+  "category": "material",
+  "_id": "material_flesh",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/GenericHitHealth",
+  "impact_forcefield_prefab": "Prefabs/Effects/Instant/GenericHitShield",
+  "impact_crit_prefab": "Prefabs/Effects/Instant/GenericHitCrit",
+  "destroy_prefab": "",
+  "block_center_effect": "",
+  "block_falling_impact_sound": "",
+  "footstep_surface_name": ""
+}

@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_engineer_s3",
+  "scope": "public",
+  "prefab": "Prefabs/Units/EngineerS3",
+  "fps_prefab": "Prefabs/Player/EngineerPlayerS3",
+  "icon_portrait": "portrait_engineerS3",
+  "icon_portrait_profile": "shop_tony_s3",
+  "bundle": "character_engineer",
+  "fps_bundle": "fps_engineer_s3",
+  "name": {
+    "text": "Spaced Out Tony",
+    "data": {
+      "fr": {
+        "original": "Spaced Out Tony",
+        "translation": "Tony de l'espace"
+      },
+      "es": {
+        "original": "Spaced Out Tony",
+        "translation": "Tony espacial"
+      },
+      "de": {
+        "original": "Spaced Out Tony",
+        "translation": "Weltraum-Tony"
+      },
+      "pt": {
+        "original": "Spaced Out Tony",
+        "translation": "Tony Espacial"
+      },
+      "ru": {
+        "original": "Spaced Out Tony",
+        "translation": "Космический Tony"
+      }
+    }
+  },
+  "hero_key": "unit_hero_engineer",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "tony_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "tony_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_engineer"
+  }
+}

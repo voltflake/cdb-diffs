@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_kira_1",
+  "scope": "public",
+  "icon": "progress_kira_border1",
+  "name": {
+    "text": "Kitties!",
+    "data": {
+      "ru": {
+        "original": "Kitties!",
+        "translation": "Котята!"
+      },
+      "es": {
+        "original": "Kitties!",
+        "translation": "Gatitos"
+      },
+      "de": {
+        "original": "Kitties!",
+        "translation": "Kätzchen!"
+      },
+      "pt": {
+        "original": "Kitties!",
+        "translation": "Gatinhos!"
+      },
+      "fr": {
+        "original": "Kitties!",
+        "translation": "Miaou !"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

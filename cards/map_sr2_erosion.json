@@ -1,0 +1,1020 @@
+{
+  "category": "map",
+  "_id": "map_sr2_erosion",
+  "scope": "public",
+  "name": {
+    "text": "Erosion",
+    "data": {}
+  },
+  "description": {
+    "text": "Lava flowing beneath broken bridges. Mud, stones and dangerous traps stand between the two teams. One base.",
+    "data": {}
+  },
+  "image": "Gui/Maps/map_sr2_erosion",
+  "large_image": "Gui/Maps/map_sr2_erosion",
+  "data": {
+    "version": 0,
+    "schema": 6,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 128,
+        "b": 128,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 157,
+        "b": 111,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 5.5,
+          "y": 23,
+          "z": 33.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 150.5,
+          "y": 23,
+          "z": 32.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 78,
+          "y": 23,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 78,
+          "y": 23,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 23.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 23.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 23.5,
+          "z": 20.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 23.5,
+          "z": 11.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 23.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 57.5,
+          "y": 28.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 28.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 23.5,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_kreepy_box",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 46.5,
+          "y": 23.5,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_kreepy_box",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 78,
+          "y": 28,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 32.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 26.5,
+          "y": 24.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 24.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 35.5,
+          "z": 14.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 70.5,
+          "y": 23.5,
+          "z": 5.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 23.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 33,
+          "y": 22,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 51.5,
+          "y": 26.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 61.5,
+          "y": 23.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 29.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 24.5,
+          "y": 24.5,
+          "z": 11.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 24.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 24.5,
+          "z": 15.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 24.5,
+          "z": 7.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 27.5,
+          "z": 40.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 23.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 23.5,
+          "z": 30.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 92.5,
+          "y": 23.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 92.5,
+          "y": 23.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 93.5,
+          "y": 23.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 23.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 98.5,
+          "y": 28.5,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 92.5,
+          "y": 28.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 23.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_kreepy_box",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 109.5,
+          "y": 23.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_kreepy_box",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 125.5,
+          "y": 32.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 129.5,
+          "y": 24.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 110.5,
+          "y": 24.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 121.5,
+          "y": 35.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 85.5,
+          "y": 23.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 23.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 22,
+          "z": 29
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 104.5,
+          "y": 26.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 94.5,
+          "y": 23.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 92.5,
+          "y": 29.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 131.5,
+          "y": 24.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 110.5,
+          "y": 24.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 114.5,
+          "y": 24.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 100.5,
+          "y": 24.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 132.5,
+          "y": 27.5,
+          "z": 25.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 140.5,
+          "y": 23.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_island_assault",
+      "render": "Sunset",
+      "plane": "LavaPlane",
+      "plane_position": 18.5,
+      "kill_position": 18.5,
+      "barrier_1_team_1": 58.5,
+      "barrier_1_team_2": 97.5,
+      "barrier_2_team_1": 65.5,
+      "barrier_2_team_2": 91.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 156,
+      "y": 50,
+      "z": 66
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

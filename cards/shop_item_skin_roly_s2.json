@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_roly_s2",
+  "scope": "public",
+  "name": {
+    "text": "High Techy Techy Roly",
+    "data": {
+      "de": {
+        "original": "High Techy Techy Roly",
+        "translation": "High Techy Techy Roly"
+      },
+      "pt": {
+        "original": "High Techy Techy Roly",
+        "translation": "High Techy Techy Roly"
+      },
+      "es": {
+        "original": "High Techy Techy Roly",
+        "translation": "Bola futurista"
+      },
+      "fr": {
+        "original": "High Techy Techy Roly",
+        "translation": "Roly high-tech"
+      },
+      "ru": {
+        "original": "High Techy Techy Roly",
+        "translation": "Изобретательная Roly"
+      }
+    }
+  },
+  "description": {
+    "text": "Roly had some spare time and whipped up a shiny, high tech version of her hamster ball. Great for trips to outer space or formal dinner parties.",
+    "data": {
+      "de": {
+        "original": "Roly had some spare time and whipped up a shiny, high tech version of her hamster ball. Great for trips to outer space or formal dinner parties.",
+        "translation": "Roly hatte etwas Zeit und hat sich eine glänzende High-Tech-Version ihres Hamsterballs gebaut. Der eignet sich super für den Weltraum oder gehobene Dinnerpartys!"
+      },
+      "pt": {
+        "original": "Roly had some spare time and whipped up a shiny, high tech version of her hamster ball. Great for trips to outer space or formal dinner parties.",
+        "translation": "Roly teve um tempo livre e criou uma versão de alta tecnologia da sua bola de hamster. Ótima para viajar para o espaço sideral ou para ocasiões formais."
+      },
+      "es": {
+        "original": "Roly had some spare time and whipped up a shiny, high tech version of her hamster ball. Great for trips to outer space or formal dinner parties.",
+        "translation": "Esta versión de la bola es ideal para viajes al espacio exterior y rodar por la Vía Láctea."
+      },
+      "fr": {
+        "original": "Roly had some spare time and whipped up a shiny, high tech version of her hamster ball. Great for trips to outer space or formal dinner parties.",
+        "translation": "Comme elle avait un peu de temps à tuer, Roly s'est construit une version high-tech de sa Rolymobile. Parfaite pour les virées dans l'espace ou les dîners habillés."
+      },
+      "ru": {
+        "original": "Roly had some spare time and whipped up a shiny, high tech version of her hamster ball. Great for trips to outer space or formal dinner parties.",
+        "translation": "На досуге Roly решила модернизировать свой шар — сделать его более стильным и современным. Теперь он в равной мере подходит как для полетов на Луну, так и для званых обедов."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_roly_s2",
+  "featured_image": "shop_roly_s2_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_roly_s2"
+  ],
+  "dependency": "unit_hero_roly",
+  "price_real": 300
+}

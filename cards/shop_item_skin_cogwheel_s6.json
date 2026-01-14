@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_cogwheel_s6",
+  "scope": "public",
+  "name": {
+    "text": "Mechanical Mummy",
+    "data": {
+      "de": {
+        "original": "Mechanical Mummy",
+        "translation": "Mechanische Mumie"
+      },
+      "pt": {
+        "original": "Mechanical Mummy",
+        "translation": "Múmia Mecânica"
+      },
+      "es": {
+        "original": "Mechanical Mummy",
+        "translation": "Momia mecánica"
+      },
+      "fr": {
+        "original": "Mechanical Mummy",
+        "translation": "Momie mécanique"
+      },
+      "ru": {
+        "original": "Mechanical Mummy",
+        "translation": "Механическая мумия"
+      }
+    }
+  },
+  "description": {
+    "text": "You'd never know Cogwheel was into Cosplay, would you? Can you guess his favorite film?",
+    "data": {
+      "de": {
+        "original": "You'd never know Cogwheel was into Cosplay, would you? Can you guess his favorite film?",
+        "translation": "Wer hätte schon gedacht, dass Cogwheel auf Cosplay steht. Kannst du seinen Lieblingsfilm erraten?"
+      },
+      "pt": {
+        "original": "You'd never know Cogwheel was into Cosplay, would you? Can you guess his favorite film?",
+        "translation": "Dava para imaginar que Cogwheel gostava de cosplay? Consegue descobrir qual é o filme preferido dele?"
+      },
+      "es": {
+        "original": "You'd never know Cogwheel was into Cosplay, would you? Can you guess his favorite film?",
+        "translation": "Nunca te hubieras imaginado que Cogwheel era un amante del cosplay, ¿o sí? ¿Podrías adivinar cuál es su película favorita?"
+      },
+      "fr": {
+        "original": "You'd never know Cogwheel was into Cosplay, would you? Can you guess his favorite film?",
+        "translation": "Qui eut cru que Cogwheel avait un faible pour le cosplay ? Et à le voir, vous avez sûrement deviné son film préféré, non ?"
+      },
+      "ru": {
+        "original": "You'd never know Cogwheel was into Cosplay, would you? Can you guess his favorite film?",
+        "translation": "Оказывается, Cogwheel — фанат переодевания. Кто бы мог подумать! Угадаешь его любимый фильм?"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Heroic Skin",
+    "data": {
+      "de": {
+        "original": "Heroic Skin",
+        "translation": "Heldenhafter Skin"
+      },
+      "pt": {
+        "original": "Heroic Skin",
+        "translation": "Visual Heróico"
+      },
+      "es": {
+        "original": "Heroic Skin",
+        "translation": "Aspecto heroico"
+      },
+      "fr": {
+        "original": "Heroic Skin",
+        "translation": "Apparence héroïque"
+      },
+      "ru": {
+        "original": "Heroic Skin",
+        "translation": "Героическая внешность"
+      }
+    }
+  },
+  "image": "shop_cogwheel_s6",
+  "featured_image": "shop_cogwheel_s6_featured",
+  "available_in_shop": true,
+  "release_date": "2015-10-13T17:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_cogwheel_s6"
+  ],
+  "dependency": "unit_hero_cogwheel",
+  "price_real": 150
+}

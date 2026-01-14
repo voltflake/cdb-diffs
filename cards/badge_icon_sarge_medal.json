@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_sarge_medal",
+  "scope": "public",
+  "icon": "progress_sarge_item2",
+  "name": {
+    "text": "Medal",
+    "data": {
+      "ru": {
+        "original": "Medal",
+        "translation": "Медаль"
+      },
+      "es": {
+        "original": "Medal",
+        "translation": "Medalla"
+      },
+      "de": {
+        "original": "Medal",
+        "translation": "Medaille"
+      },
+      "pt": {
+        "original": "Medal",
+        "translation": "Medalha"
+      },
+      "fr": {
+        "original": "Medal",
+        "translation": "Médaille"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

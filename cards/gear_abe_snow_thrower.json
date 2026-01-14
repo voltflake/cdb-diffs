@@ -1,0 +1,234 @@
+{
+  "category": "gear",
+  "_id": "gear_abe_snow_thrower",
+  "scope": "public",
+  "prefab": "snow_thrower",
+  "icon": "weaponicon_abe_W2",
+  "killscore_icon": "icon_killscore_snowthrower",
+  "name": {
+    "text": "SnowThrower 6000 SUX",
+    "data": {
+      "ru": {
+        "original": "SnowThrower 6000 SUX",
+        "translation": "Снегоуборщик 6000 SUX"
+      },
+      "es": {
+        "original": "SnowThrower 6000 SUX",
+        "translation": "Cañón de nieve"
+      },
+      "de": {
+        "original": "SnowThrower 6000 SUX",
+        "translation": "Schneeschleuder 6000 SUX"
+      },
+      "pt": {
+        "original": "SnowThrower 6000 SUX",
+        "translation": "SnowThrower™ 6000 SUX"
+      },
+      "fr": {
+        "original": "SnowThrower 6000 SUX",
+        "translation": "NivoAtomiseur 6000"
+      }
+    }
+  },
+  "description": {
+    "text": "Slow and damage enemies with a blast of freezing snow, or <BINDING_CAST2> to quickly deposit snow blocks. Limited ammo capacity when away from Snow or Ice Blocks.",
+    "data": {
+      "ru": {
+        "original": "Slow and damage enemies with a blast of freezing snow, or <BINDING_CAST2> to quickly deposit snow blocks. Limited ammo capacity when away from Snow or Ice Blocks.",
+        "translation": "Засыпьте врага ледяным снегом или быстро соорудите из него снежные блоки (<BINDING_CAST2>). Если вы будете далеко от снежного или ледяного блока, ваш боекомплект будет меньше."
+      },
+      "es": {
+        "original": "Slow and damage enemies with a blast of freezing snow, or <BINDING_CAST2> to quickly deposit snow blocks. Limited ammo capacity when away from Snow or Ice Blocks.",
+        "translation": "<BINDING_CAST1> para ralentizar y herir a los enemigos con una ráfaga de nieve. <BINDING_CAST2> para colocar bloques de nieve rápidamente. La capacidad de municiones será limitada al estar lejos de bloques de hielo o nieve."
+      },
+      "de": {
+        "original": "Slow and damage enemies with a blast of freezing snow, or <BINDING_CAST2> to quickly deposit snow blocks. Limited ammo capacity when away from Snow or Ice Blocks.",
+        "translation": "Verlangsame und verletze deine Gegner mit einer Explosion aus eisigem Schnee! Nutz die <BINDING_CAST2>, um Schneeblöcke schnell zu platzieren. Limitierte Munition, wenn kein Schnee oder Eis in der Nähe ist."
+      },
+      "pt": {
+        "original": "Slow and damage enemies with a blast of freezing snow, or <BINDING_CAST2> to quickly deposit snow blocks. Limited ammo capacity when away from Snow or Ice Blocks.",
+        "translation": "Desacelere e cause dano nos inimigos com uma rajada de neve congelante, ou aperte <BINDING_CAST2> para depositar blocos de neve rapidamente. Limite de munição limitado quando não há Neve ou Blocos de Gelo por perto."
+      },
+      "fr": {
+        "original": "Slow and damage enemies with a blast of freezing snow, or <BINDING_CAST2> to quickly deposit snow blocks. Limited ammo capacity when away from Snow or Ice Blocks.",
+        "translation": "Ralentissez vos ennemis et ensevelissez-les sous une tonne de neige glacée, ou placez rapidement des blocs de neige en utilisant l'action secondaire (<BINDING_CAST2>). Capacité en munitions limitée si vous êtes hors de portée d'un bloc de glace ou d'un bloc de neige."
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "abe_icon_W2_snowthrower",
+  "render_fov": 30,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 100,
+        "base_regen": 1
+      }
+    }
+  ],
+  "cone_of_fire": {
+    "angle": 1,
+    "max_bloom": 2,
+    "crouch_mod": -1,
+    "move_mod": 1,
+    "jump_mod": 15,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "reticles": [
+    {
+      "type": "broken_circle",
+      "application": "opponent_only",
+      "preview_damage_range": 10,
+      "preview_max_range": 15,
+      "show_in_ads": false
+    }
+  ],
+  "tools": [
+    {
+      "type": "spinup",
+      "range": 15,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_abe_snow_thrower_primary",
+        "min_speed": 100
+      },
+      "bloom": 0.125,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "magnitude": 1.5,
+        "magnitude_variance": 0.5,
+        "first_modifier": 1,
+        "recovery": 4,
+        "horizontal_tolerance": 1,
+        "vertical_tolerance": 4,
+        "persistent_recovery": true
+      },
+      "spinup_time": 0.75,
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 2.5,
+              "world_damage": 0,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1,
+            "targeting": {
+              "affected_units": [
+                "player"
+              ],
+              "affected_team": "opponent",
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "impact": "impact_abe_snow_thrower_primary"
+          }
+        ],
+        "constant": [
+          "effect_hero_abe_snow_thrower_slow"
+        ]
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 0.1
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 20,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_abe_snow_thrower_secondary",
+        "min_speed": 20
+      },
+      "bloom": 0.2,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "magnitude": 5,
+        "magnitude_variance": 2,
+        "first_modifier": 1,
+        "recovery": 12,
+        "horizontal_tolerance": 5,
+        "vertical_tolerance": 7,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 15,
+              "world_damage": 0,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1.25,
+            "targeting": {
+              "affected_units": [
+                "player"
+              ],
+              "affected_team": "opponent",
+              "caster_owned_only": false,
+              "ignore_caster": true
+            },
+            "impact": "impact_abe_snow_thrower_secondary"
+          },
+          {
+            "type": "blocks_spawn",
+            "pattern": {
+              "type": "one",
+              "block_key": "block_snow"
+            }
+          }
+        ],
+        "constant": []
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 0.5
+      },
+      "ammo": {
+        "rate": 10,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

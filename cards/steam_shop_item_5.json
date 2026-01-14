@@ -1,0 +1,64 @@
+{
+  "category": "steam_shop_item",
+  "_id": "steam_shop_item_5",
+  "scope": "public",
+  "item_id": 5,
+  "quantity": 1,
+  "cost": {
+    "USD": 4999,
+    "RUB": 89900,
+    "GBP": 2999,
+    "MXN": 43999,
+    "CAD": 5499,
+    "AUD": 5699,
+    "EUR": 4599,
+    "BRL": 9099,
+    "JPY": 498000,
+    "MYR": 9500,
+    "NZD": 5999,
+    "NOK": 34000,
+    "PHP": 123995,
+    "SGD": 4900,
+    "THB": 89900,
+    "TRY": 7500,
+    "UAH": 22900,
+    "CHF": 4800,
+    "CNY": 13300,
+    "COP": 9100000,
+    "HKD": 26000,
+    "IDR": 33599900,
+    "KRW": 5400000,
+    "PEN": 11195,
+    "SAR": 12500,
+    "TWD": 103800
+  },
+  "description": {
+    "text": "6250 Platinum Bar Package",
+    "data": {
+      "de": {
+        "original": "6250 Platinum Bar Package",
+        "translation": "Paket mit 6.250 Platinbarren"
+      },
+      "es": {
+        "original": "6250 Platinum Bar Package",
+        "translation": "Paquete de 6250 barras de platino"
+      },
+      "pt": {
+        "original": "6250 Platinum Bar Package",
+        "translation": "Pacote de 6250 Barras de Platina"
+      },
+      "fr": {
+        "original": "6250 Platinum Bar Package",
+        "translation": "Pack de 6 250 lingots de platine"
+      },
+      "ru": {
+        "original": "6250 Platinum Bar Package",
+        "translation": "6250 платиновых слитков"
+      }
+    }
+  },
+  "real_currency": 6250,
+  "icon": "real_5",
+  "most_popular": false,
+  "best_value": true
+}

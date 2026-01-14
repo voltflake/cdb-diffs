@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_astro_mission_commander",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Mission Commander",
+    "data": {
+      "ru": {
+        "original": "Mission Commander",
+        "translation": "Командир"
+      },
+      "es": {
+        "original": "Mission Commander",
+        "translation": "Misión intergaláctica"
+      },
+      "de": {
+        "original": "Mission Commander",
+        "translation": "Missionsleiter"
+      },
+      "pt": {
+        "original": "Mission Commander",
+        "translation": "Comandante da Missão"
+      },
+      "fr": {
+        "original": "Mission Commander",
+        "translation": "Commandant de mission"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

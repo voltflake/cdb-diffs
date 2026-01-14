@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_roly_choc_chip_cookie",
+  "scope": "public",
+  "icon": "progress_roly_item2",
+  "name": {
+    "text": "Choc Chip Cookie",
+    "data": {
+      "ru": {
+        "original": "Choc Chip Cookie",
+        "translation": "Шоколадные печеньки"
+      },
+      "es": {
+        "original": "Choc Chip Cookie",
+        "translation": "Galleta de chocolate"
+      },
+      "de": {
+        "original": "Choc Chip Cookie",
+        "translation": "Schokokeks"
+      },
+      "pt": {
+        "original": "Choc Chip Cookie",
+        "translation": "Bolacha de Chocolate"
+      },
+      "fr": {
+        "original": "Choc Chip Cookie",
+        "translation": "Cookie aux pépites"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

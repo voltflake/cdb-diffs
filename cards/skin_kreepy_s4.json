@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_kreepy_s4",
+  "scope": "public",
+  "prefab": "Prefabs/Units/KreepyS4",
+  "fps_prefab": "Prefabs/Player/KreepyPlayerS4",
+  "icon_portrait": "portrait_kreepyS4",
+  "icon_portrait_profile": "shop_kreepy_s4",
+  "bundle": "character_kreepy",
+  "fps_bundle": "fps_kreepy_s4",
+  "name": {
+    "text": "Santa's Kreepy Helper",
+    "data": {
+      "fr": {
+        "original": "Santa's Kreepy Helper",
+        "translation": "Kreepy lutin de Noël"
+      },
+      "es": {
+        "original": "Santa's Kreepy Helper",
+        "translation": "Ayudante de Santa"
+      },
+      "de": {
+        "original": "Santa's Kreepy Helper",
+        "translation": "Knecht Kreeprecht"
+      },
+      "pt": {
+        "original": "Santa's Kreepy Helper",
+        "translation": "Duende de Papai Noel"
+      },
+      "ru": {
+        "original": "Santa's Kreepy Helper",
+        "translation": "Kreepy — помощник Санты"
+      }
+    }
+  },
+  "hero_key": "unit_hero_kreepy",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

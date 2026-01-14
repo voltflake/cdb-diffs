@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_levelup_eliza_2",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_reload": 0.1
+    }
+  }
+}

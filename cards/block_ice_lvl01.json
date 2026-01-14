@@ -1,0 +1,99 @@
+{
+  "category": "block",
+  "_id": "block_ice_lvl01",
+  "scope": "public",
+  "base_cost": 10,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 755,
+  "visual": {
+    "type": "cube",
+    "icon": "block_ice",
+    "name": {
+      "text": "Ice",
+      "data": {
+        "pt": {
+          "original": "Ice",
+          "translation": "Gelo"
+        },
+        "es": {
+          "original": "Ice",
+          "translation": "Hielo"
+        },
+        "de": {
+          "original": "Ice",
+          "translation": "Eis"
+        },
+        "fr": {
+          "original": "Ice",
+          "translation": "Bloc de glace"
+        },
+        "ru": {
+          "original": "Ice",
+          "translation": "Лед"
+        }
+      }
+    },
+    "material": "material_ice",
+    "collider": "solid",
+    "materials": [
+      "BlockIce"
+    ],
+    "texture_indices": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "transparent": true,
+  "light_transparent": false,
+  "skylight_transparent": false,
+  "light_fade": 2,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": true,
+  "health": {
+    "max_health": 75,
+    "toughness": 0,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "hero",
+  "reward": {
+    "player_reward": 5,
+    "enemy_reward": 5,
+    "mining": true
+  },
+  "special": {
+    "type": "slippery",
+    "acceleration_mod": 0.1,
+    "friction_mod": 0.3,
+    "affect_team": "opponent"
+  }
+}

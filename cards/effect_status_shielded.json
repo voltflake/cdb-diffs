@@ -1,0 +1,22 @@
+{
+  "category": "effect",
+  "_id": "effect_status_shielded",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "shield": 1
+    }
+  }
+}

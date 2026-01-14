@@ -1,0 +1,24 @@
+{
+  "category": "effect",
+  "_id": "effect_blockbuster_lite_buff",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_blockbusterclassic",
+    "icon_pos_type": "positive",
+    "icon_form_type": "square"
+  },
+  "positive": true,
+  "duration": 90,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "world_damage": 0.5,
+      "objective_damage": 0.5
+    }
+  }
+}

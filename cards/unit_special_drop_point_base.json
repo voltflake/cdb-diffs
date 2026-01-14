@@ -1,0 +1,54 @@
+{
+  "category": "unit",
+  "_id": "unit_special_drop_point_base",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Pickups/MapEditor/CrateMetalParachute",
+  "killscore_icon": "",
+  "name": {
+    "text": "Supply base drop point",
+    "data": {
+      "fr": {
+        "original": "Supply base drop point",
+        "translation": "Point d'apparition du ravitaillement"
+      },
+      "es": {
+        "original": "Supply base drop point",
+        "translation": "Punto de caída de provisiones"
+      },
+      "ru": {
+        "original": "Supply base drop point",
+        "translation": "Место появления припасов на безе"
+      },
+      "de": {
+        "original": "Supply base drop point",
+        "translation": "Nachschub-Basisabwurfstelle"
+      },
+      "pt": {
+        "original": "Supply base drop point",
+        "translation": "Ponto base de suprimentos"
+      }
+    }
+  },
+  "pivot_type": "point_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "labels": [
+    "drop_point_base"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_none",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_ninja_bloody_bleeding_1",
+  "scope": "public",
+  "icon": "shop_perk_hero_ninja_bloody_bleeding",
+  "name": {
+    "text": "Bloody Bleeding",
+    "data": {
+      "es": {
+        "original": "Bloody Bleeding",
+        "translation": "Herida sangrante"
+      },
+      "ru": {
+        "original": "Bloody Bleeding",
+        "translation": "До последней капли крови"
+      },
+      "de": {
+        "original": "Bloody Bleeding",
+        "translation": "Bis aufs Blut"
+      },
+      "fr": {
+        "original": "Bloody Bleeding",
+        "translation": "Hémorragie"
+      },
+      "pt": {
+        "original": "Bloody Bleeding",
+        "translation": "Sangue Sangrento"
+      }
+    }
+  },
+  "description": {
+    "text": "Bleed damage from Katana and Ninja Stars increased by 1 per sec / Direct damage of Katana and Ninja Stars reduced by 10%",
+    "data": {
+      "es": {
+        "original": "Bleed damage from Katana and Ninja Stars increased to 3.5 per sec / Direct damage of Katana and Ninja Stars reduced by 10%",
+        "translation": "3,5 por segundo daño de Katana y Estrella ninja / -10% daño directo de Katana y Estrella ninja"
+      },
+      "ru": {
+        "original": "Bleed damage from Katana and Ninja Stars increased to 3.5 per sec / Direct damage of Katana and Ninja Stars reduced by 10%",
+        "translation": "Если атаковать врага катаной или сюрикеном, кровотечение будет причинять ему на 3,5 ед. больше урона в секунду / Прямой урон от атаки катаной или сюрикеном снизится на 10%"
+      },
+      "de": {
+        "original": "Bleed damage from Katana and Ninja Stars increased to 3.5 per sec / Direct damage of Katana and Ninja Stars reduced by 10%",
+        "translation": "+3,5 Blutschaden durch Katanas und Ninja-Sterne pro Sekunde / -10 % Direktschaden durch Katanas und Ninja-Sterne"
+      },
+      "fr": {
+        "original": "Bleed damage from Katana and Ninja Stars increased to 3.5 per sec / Direct damage of Katana and Ninja Stars reduced by 10%",
+        "translation": "Katana, Shurikens – Dégâts de saignement : + 3,5 par sec. / Katana, Shurikens – Dégâts directs : - 10 %"
+      },
+      "pt": {
+        "original": "Bleed damage from Katana and Ninja Stars increased to 3.5 per sec / Direct damage of Katana and Ninja Stars reduced by 10%",
+        "translation": "Dano de sangramento da Katana e de Estrelas Ninja aumentado para 3,5 por segundo / Dano direto da Katana e de Estrelas Ninja reduzido em 10%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "bloody_bleeding",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_ninja",
+  "perk_mods": [
+    {
+      "type": "gear",
+      "replace_from": "gear_ninja_katana_and_teleport",
+      "replace_to": "gear_ninja_katana_and_teleport_bloody_bleeding_1"
+    },
+    {
+      "type": "gear",
+      "replace_from": "gear_ninja_shuriken",
+      "replace_to": "gear_ninja_shuriken_bloody_bleeding_1"
+    }
+  ]
+}

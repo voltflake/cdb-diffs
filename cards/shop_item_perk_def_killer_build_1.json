@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_def_killer_build_1",
+  "scope": "public",
+  "name": {
+    "text": "Killer Build I",
+    "data": {
+      "de": {
+        "original": "Killer Build I",
+        "translation": "Killer Bautempo I"
+      },
+      "pt": {
+        "original": "Killer Build I",
+        "translation": "Construção Assassina I"
+      },
+      "es": {
+        "original": "Killer Build I",
+        "translation": "Construcción mortal I"
+      },
+      "fr": {
+        "original": "Killer Build I",
+        "translation": "Construction éclair I"
+      },
+      "ru": {
+        "original": "Killer Build I",
+        "translation": "Убойное строительство I"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 10% build speed for 5 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+    "data": {
+      "de": {
+        "original": "Gain 10% build speed for 5 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "+10 % Bautempo für 5 Sek. nach Töten eines Gegners / -10 % Bausteine pro Kill"
+      },
+      "pt": {
+        "original": "Gain 10% build speed for 5 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "Aumenta em 10% a velocidade de construção por 5 segundos ao matar um herói inimigo / Ganha 10% a menos de tijolos por abate"
+      },
+      "es": {
+        "original": "Gain 10% build speed for 5 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "+10% velocidad de construcción durante 5 segundos al matar a un enemigo / -10% cubos por cada víctima"
+      },
+      "fr": {
+        "original": "Gain 10% build speed for 5 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "Vitesse de construction (par victime) : +10 % pendant 5 sec. / Briques récupérées (par victime) : -10 %"
+      },
+      "ru": {
+        "original": "Gain 10% build speed for 5 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "+10% к темпам строительства за убийство вражеского героя (5 секунд). / За каждое убийство будет даваться на 10% меньше кирпичей."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Defensive",
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    }
+  },
+  "image": "shop_perk_def_killer_build",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_def_killer_build_1"
+  ],
+  "price_virtual": 500
+}

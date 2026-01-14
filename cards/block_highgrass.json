@@ -1,0 +1,65 @@
+{
+  "category": "block",
+  "_id": "block_highgrass",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 6,
+  "visual": {
+    "type": "highgrass",
+    "icon": "block_highgrass",
+    "name": {
+      "text": "Long Grass",
+      "data": {
+        "pt": {
+          "original": "Long Grass",
+          "translation": "Grama Alta"
+        },
+        "es": {
+          "original": "Long Grass",
+          "translation": "Césped largo"
+        },
+        "de": {
+          "original": "Long Grass",
+          "translation": "Langes Gras"
+        },
+        "fr": {
+          "original": "Long Grass",
+          "translation": "Herbe haute"
+        },
+        "ru": {
+          "original": "Long Grass",
+          "translation": "Высокая трава"
+        }
+      }
+    },
+    "material": "material_highgrass",
+    "collider": "none",
+    "materials": [
+      "BlockGrass"
+    ],
+    "texture_indices": [
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": false,
+  "grounded": true,
+  "replaceable": true,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": true,
+  "can_swim": false,
+  "has_team": false,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none"
+}

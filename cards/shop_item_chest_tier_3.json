@@ -1,0 +1,68 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_chest_tier_3",
+  "scope": "public",
+  "name": {
+    "text": "Diamond Bounty Block",
+    "data": {
+      "de": {
+        "original": "Diamond Bounty Block",
+        "translation": "Diamant-Beute-Block"
+      },
+      "fr": {
+        "original": "Diamond Bounty Block",
+        "translation": "Bloc de butin de diamant"
+      },
+      "es": {
+        "original": "Diamond Bounty Block",
+        "translation": "Regabloque de diamante"
+      },
+      "pt": {
+        "original": "Diamond Bounty Block",
+        "translation": "Bloco Premiado Diamante"
+      },
+      "ru": {
+        "original": "Diamond Bounty Block",
+        "translation": "Бриллиант. блок наживы"
+      }
+    }
+  },
+  "description": {
+    "text": "Diamond are Hero blocks best friends! \n \nThis Diamond Bounty Block gives at least 800 Dust to spend on your Block upgrades, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+    "data": {
+      "de": {
+        "original": "Diamond are Hero blocks best friends! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Diamanten sind des Blockes bester Freund! \n\nEin Diamanten-Beute-Block bringt dir mindestens 400 Kies zum Verbessern deiner Blöcke ein dazu noch eine größere Chance auf neue Blöcke, Helden und Skins!"
+      },
+      "fr": {
+        "original": "Diamond are Hero blocks best friends! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Les diamants sont éternels ! \n \nUn bloc de de diamant confère au moins 400 grains de poussière pour débloquer des améliorations de blocs ! Vous aurez aussi plus de chances de rafler de nouveaux blocs, héros et apparences !"
+      },
+      "pt": {
+        "original": "Diamond are Hero blocks best friends! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Diamantes são os melhores amigos dos blocos! \n \nEste bloco premiado de diamante dá pelo menos 400 de poeira para melhorar blocos, além de mais chances de obter novos blocos, heróis e visuais!"
+      },
+      "es": {
+        "original": "Diamond are Hero blocks best friends! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "¡Brilla como un diamante!\n\nEste regabloque de diamante brinda al menos 400 partes de polvo que podrás gastar en mejoras de bloques, además de más chances de conseguir nuevos bloques, personajes y aspectos."
+      },
+      "ru": {
+        "original": "Diamond are Hero blocks best friends! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Лучшие друзья особых блоков — это бриллианты! \n \nЭтот бриллиантовый блок наживы даст тебе в награду не менее 400 ед. пыли для улучшения блоков, при этом есть шанс получить новые блоки, героев или варианты внешности!"
+      }
+    }
+  },
+  "short_description": {
+    "text": "",
+    "data": {}
+  },
+  "image": "shop_chest_diamond",
+  "featured_image": "shop_chest_diamond",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "loot_crate_rare"
+  ],
+  "price_real": 300
+}

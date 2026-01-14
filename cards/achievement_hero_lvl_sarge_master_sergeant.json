@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_hero_lvl_sarge_master_sergeant",
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_sarge_master_sergeant",
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_sarge_stone": 100
+  },
+  "requires_stats_float": {}
+}

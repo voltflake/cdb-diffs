@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_astro_specialization_dancing_queen_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.25,
+      "sprint_speed": 0.25
+    }
+  }
+}

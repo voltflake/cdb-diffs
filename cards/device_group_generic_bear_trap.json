@@ -1,0 +1,42 @@
+{
+  "category": "device_group",
+  "_id": "device_group_generic_bear_trap",
+  "scope": "public",
+  "is_upgradable": true,
+  "block_category": "device",
+  "devices": [
+    "device_generic_bear_trap",
+    "device_generic_bear_trap_astro"
+  ],
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "rubble_key": "rubble_generic_bear_trap",
+  "upgradable_stats": {
+    "damage": "{special.enter_effect.effect.instant[0].damage.player_damage}",
+    "enemy_reward": "{reward.enemy_reward}",
+    "build_time": "{build_time}",
+    "base_cost": "{base_cost}",
+    "max_health": "{health.max_health}",
+    "root_duration": "{special.enter_effect.effect.constant[0]->duration}"
+  }
+}

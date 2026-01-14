@@ -1,0 +1,22 @@
+{
+  "category": "effect",
+  "_id": "effect_dummy_hunter_bounty",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_bounty",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "scores": 2,
+  "duration": 5,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {}
+  }
+}

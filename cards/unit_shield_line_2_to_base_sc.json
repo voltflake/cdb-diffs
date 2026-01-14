@@ -1,0 +1,111 @@
+{
+  "category": "unit",
+  "_id": "unit_shield_line_2_to_base_sc",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Objects/FlatCube",
+  "killscore_icon": "",
+  "name": {
+    "text": "Cube 2",
+    "data": {
+      "ru": {
+        "original": "Cube 2",
+        "translation": "Куб 2"
+      },
+      "es": {
+        "original": "Cube 2",
+        "translation": "Generador 2"
+      },
+      "de": {
+        "original": "Cube 2",
+        "translation": "Generator 2"
+      },
+      "pt": {
+        "original": "Cube 2",
+        "translation": "Cubo 2"
+      },
+      "fr": {
+        "original": "Cube 2",
+        "translation": "Cube 2"
+      }
+    }
+  },
+  "minimap_type": "shield_generator",
+  "indicator": {
+    "icon": "wsi_shieldgen"
+  },
+  "icon_map_editor": "unit_flat_cube",
+  "size": {
+    "x": 7,
+    "y": 1,
+    "z": 7
+  },
+  "pivot_type": "zero",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": true,
+  "health": {
+    "health": {
+      "max_health": 500,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "objective",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "forcefield": {
+      "max_amount": 50,
+      "recharge_rate": 1000,
+      "hit_recharge_delay": 15,
+      "empty_recharge_delay": 15
+    },
+    "kill_reward": {
+      "player_reward": 1000,
+      "team_reward": 1000,
+      "mining": false
+    }
+  },
+  "labels": [
+    "shield_generator",
+    "objective",
+    "line_2",
+    "srv2_objective_2"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [
+    "effect_shield_line_base",
+    "effect_device_immunity_jinx",
+    "effect_shield_debris_spawn_sc",
+    "effect_device_immunity_bleed"
+  ],
+  "enabled_effects": [],
+  "material": "material_shield_gen",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "damage_capture",
+    "capturer_label": "objective_capturer",
+    "damage_per_capturer": {
+      "1": 10,
+      "2": 15,
+      "3": 18,
+      "4": 21,
+      "5": 23
+    },
+    "capture_zone": {
+      "x": 7,
+      "y": 3,
+      "z": 7
+    },
+    "zone_effects": [
+      "effect_objective_capture"
+    ],
+    "damage_impact": "impact_bullet_common",
+    "damage_source": "damage_source_default"
+  }
+}

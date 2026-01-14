@@ -1,0 +1,24 @@
+{
+  "category": "effect",
+  "_id": "effect_status_burning_fire_trap_lvl05",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_burning",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 25,
+  "duration": 6,
+  "labels": [
+    "dot_mechanic"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "burning": 3
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_kira_thrills_for_days_1",
+  "scope": "public",
+  "name": {
+    "text": "Thrills For Days I",
+    "data": {
+      "fr": {
+        "original": "Thrills For Days I",
+        "translation": "Suis ton instinct I"
+      },
+      "es": {
+        "original": "Thrills For Days I",
+        "translation": "Emociones duraderas I"
+      },
+      "ru": {
+        "original": "Thrills For Days I",
+        "translation": "Долгий трепет I"
+      },
+      "de": {
+        "original": "Thrills For Days I",
+        "translation": "Munitionsmagnet I"
+      },
+      "pt": {
+        "original": "Thrills For Days I",
+        "translation": "São Tantas Emoções I"
+      }
+    }
+  },
+  "description": {
+    "text": "Ammo for all weapons increased by 10% / Thrill Kill duration decreased by 0.5 sec",
+    "data": {
+      "fr": {
+        "original": "Ammo for all weapons increased by 10% / Thrill Kill duration decreased by 1 sec",
+        "translation": "Munitions (toutes armes confondues) : +10 % / Instinct de tueuse – Durée : -1 sec."
+      },
+      "es": {
+        "original": "Ammo for all weapons increased by 10% / Thrill Kill duration decreased by 1 sec",
+        "translation": "+10% municiones para todas las armas / -1 seg. duración de Emoción perversa"
+      },
+      "ru": {
+        "original": "Ammo for all weapons increased by 10% / Thrill Kill duration decreased by 1 sec",
+        "translation": "+10% к запасам боеприпасов для всего оружия. / Кровавый угар будет длиться на 1 сек. меньше."
+      },
+      "de": {
+        "original": "Ammo for all weapons increased by 10% / Thrill Kill duration decreased by 1 sec",
+        "translation": "+10 % Munition für alle Waffen / -1 Sek. Dauer von Thrill-Kill"
+      },
+      "pt": {
+        "original": "Ammo for all weapons increased by 10% / Thrill Kill duration decreased by 1 sec",
+        "translation": "Munição para todas as armas aumentada em 10% / Duração de Emoção Assassina reduzida em 1 segundo"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_kira_thrills_for_days",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_kira_thrills_for_days_1"
+  ],
+  "price_virtual": 1500
+}

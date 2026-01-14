@@ -1,0 +1,122 @@
+{
+  "category": "gear",
+  "_id": "gear_astro_tool",
+  "scope": "public",
+  "prefab": "tool",
+  "icon": "weaponicon_astro_tool",
+  "killscore_icon": "icon_killscore_sonicdrill",
+  "name": {
+    "text": "Sonic Drill",
+    "data": {
+      "ru": {
+        "original": "Sonic Drill",
+        "translation": "Звуковая дрель"
+      },
+      "es": {
+        "original": "Sonic Drill",
+        "translation": "Taladro sónico"
+      },
+      "de": {
+        "original": "Sonic Drill",
+        "translation": "Schallbohrer"
+      },
+      "pt": {
+        "original": "Sonic Drill",
+        "translation": "Furadeira Sônica"
+      },
+      "fr": {
+        "original": "Sonic Drill",
+        "translation": "Perceuse sonique"
+      }
+    }
+  },
+  "description": {
+    "text": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+    "data": {
+      "ru": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Это чудо инженерной мысли поможет тебе как сооружать блоки и объекты, так и уничтожать их. <BINDING_Cast1> ― копать, <BINDING_Cast2> ― строить."
+      },
+      "es": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "de": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Dieses Hightech-Wunder ist darauf ausgerichtet zu bauen und Angriffsziele zu vernichten. <BINDING_Cast1> zum Graben, <BINDING_Cast2> zum Bauen."
+      },
+      "pt": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Esta maravilha da tecnologia foi projetada para construir e causar danos tanto em blocos quanto em objetivos."
+      },
+      "fr": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Cette merveille high-tech a été conçue pour construire et détruire des blocs, mais aussi pour infliger des dégâts aux objectifs. L'action principale (<BINDING_CAST1>) consiste à creuser, et l'action secondaire (<BINDING_CAST2>), à construire."
+      }
+    }
+  },
+  "animation_tag": "JackHammer",
+  "primary_fire_icon": "astro_icon_tool",
+  "render_fov": 30,
+  "pickup_time": 0.4,
+  "drop_time": 0.1,
+  "equip_effects": [],
+  "reticles": [
+    {
+      "type": "dot",
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true
+    }
+  ],
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 3,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 5,
+          "world_damage": 25,
+          "objective_damage": 15,
+          "mining": true,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "impact": "impact_melee_common"
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 0.3
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "build",
+      "range": 3,
+      "lock": "movement_and_rotation",
+      "show_ghost": true,
+      "cast_on_release": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "timing": {
+        "attack_time": 0
+      },
+      "build_modifier": 1,
+      "auto_switch": true
+    }
+  ]
+}

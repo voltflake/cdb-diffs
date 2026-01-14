@@ -1,0 +1,41 @@
+{
+  "category": "device_group",
+  "_id": "device_group_engineer_turret",
+  "scope": "public",
+  "is_upgradable": true,
+  "block_category": "hero",
+  "devices": [
+    "device_engineer_turret"
+  ],
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "rubble_key": "rubble_engineer_turret",
+  "upgradable_stats": {
+    "range": "{data.attack_range}",
+    "build_time": "{build_time}",
+    "base_cost": "{base_cost}",
+    "cost_inc_per_unit": "{cost_inc_per_unit}",
+    "max_health": "{health.health.max_health}",
+    "player_damage": "{data.hit_effect.instant[0].damage.player_damage}"
+  }
+}

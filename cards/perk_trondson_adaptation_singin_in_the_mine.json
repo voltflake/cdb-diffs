@@ -1,0 +1,91 @@
+{
+  "category": "perk",
+  "_id": "perk_trondson_adaptation_singin_in_the_mine",
+  "scope": "public",
+  "icon": "shop_perk_trondson_adaptation_singin_in_the_mine",
+  "name": {
+    "text": "Singin' in the Mine",
+    "data": {
+      "es": {
+        "original": "Singin' in the Mine III",
+        "translation": "Cantando en la mina III"
+      },
+      "ru": {
+        "original": "Singin' in the Mine III",
+        "translation": "Пение на рудниках III"
+      },
+      "de": {
+        "original": "Singin' in the Mine III",
+        "translation": "Minengesang III"
+      },
+      "fr": {
+        "original": "Singin' in the Mine III",
+        "translation": "On rentre du boulot III"
+      },
+      "pt": {
+        "original": "Singin' in the Mine III",
+        "translation": "Cantando na Mina III"
+      }
+    }
+  },
+  "description": {
+    "text": "Heigh-Ho Active Ability radius: +6 / Heigh-Ho Active Ability cooldown: +10s",
+    "data": {
+      "es": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 6 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "+6 espacios radio de la destreza Hey ho / +5 segundos tiempo de recarga de la destreza Hey ho"
+      },
+      "ru": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 6 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Хей-хо! на 6 / Повышает время перезарядки активной способности Хей-хо! на 5 сек."
+      },
+      "de": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 6 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "+6 Flächenerweiterung der aktiven Fähigkeit 'Heigh-Ho' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Heigh-Ho'"
+      },
+      "fr": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 6 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Appel de la mine – Portée : +6 / Appel de la mine – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 6 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Escavando e Cantando em 6 / Aumenta o tempo de espera da Habilidade Ativa Escavando e Cantando em 5 segundos"
+      }
+    }
+  },
+  "description_2": {
+    "text": "",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "singin_in_the_mine",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_trondson",
+  "perk_mods": [
+    {
+      "type": "ability",
+      "replace_ability": "ability_trondson_heigh_ho_perk_singin"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_djinn_1",
+  "scope": "public",
+  "icon": "progress_farah_border1",
+  "name": {
+    "text": "Ifrit's Flame",
+    "data": {
+      "ru": {
+        "original": "Ifrit's Flame",
+        "translation": "Пламя ифрита"
+      },
+      "es": {
+        "original": "Ifrit's Flame",
+        "translation": "Remolinos de arena"
+      },
+      "de": {
+        "original": "Ifrit's Flame",
+        "translation": "Ifrits Flamme"
+      },
+      "pt": {
+        "original": "Ifrit's Flame",
+        "translation": "Chamas de Ifrit"
+      },
+      "fr": {
+        "original": "Ifrit's Flame",
+        "translation": "Flamme d'ifrit"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

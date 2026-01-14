@@ -1,0 +1,100 @@
+{
+  "category": "block",
+  "_id": "block_fan_lvl01",
+  "scope": "public",
+  "build_time": 0.2,
+  "base_cost": 1,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 805,
+  "visual": {
+    "type": "cube",
+    "icon": "block_fan",
+    "name": {
+      "text": "Fan",
+      "data": {
+        "pt": {
+          "original": "Fan",
+          "translation": "Ventilador"
+        },
+        "es": {
+          "original": "Fan",
+          "translation": "Ventilador"
+        },
+        "de": {
+          "original": "Fan",
+          "translation": "Ventilator"
+        },
+        "fr": {
+          "original": "Fan",
+          "translation": "Ventilateur"
+        },
+        "ru": {
+          "original": "Fan",
+          "translation": "Фанат"
+        }
+      }
+    },
+    "material": "material_sandbag",
+    "collider": "solid",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "texture_indices": [
+      [
+        18,
+        26,
+        17,
+        17,
+        17,
+        17
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "transparent": false,
+  "light_transparent": false,
+  "skylight_transparent": false,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 150,
+    "toughness": 6,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "block",
+  "reward": {
+    "player_reward": 8,
+    "mining": true
+  },
+  "special": {
+    "type": "inside_effect",
+    "trigger_team": "both",
+    "inside_effects": [
+      "effect_device_fan"
+    ]
+  }
+}

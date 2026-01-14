@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_off_health_scavenger_2",
+  "scope": "public",
+  "name": {
+    "text": "Health Scavenger II",
+    "data": {
+      "de": {
+        "original": "Health Scavenger II",
+        "translation": "Gesundheit! II"
+      },
+      "pt": {
+        "original": "Health Scavenger II",
+        "translation": "Viciado em Cura II"
+      },
+      "es": {
+        "original": "Health Scavenger II",
+        "translation": "Recursos de salud II"
+      },
+      "fr": {
+        "original": "Health Scavenger II",
+        "translation": "Rapace II"
+      },
+      "ru": {
+        "original": "Health Scavenger II",
+        "translation": "Искатель здоровья II"
+      }
+    }
+  },
+  "description": {
+    "text": "20% extra healing from all sources / Default health reduced by 10%",
+    "data": {
+      "es": {
+        "original": "15% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+15% curación adicional de cualquier origen / -5% salud base"
+      },
+      "ru": {
+        "original": "15% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Герой сможет восстанавливать (все источники) на 15% больше здоровья. / При этом общий запас здоровья снижается на 5%."
+      },
+      "de": {
+        "original": "15% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+15 % Heilung von allen Quellen / -5 % Standardgesundheit"
+      },
+      "fr": {
+        "original": "15% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Points de vie régénérés (toutes sources confondues) : +15 % / Points de vie de base : -5 %"
+      },
+      "pt": {
+        "original": "15% extra healing from all sources / Default health reduced by 5%",
+        "translation": "15% a mais de cura de todas as fontes / Pontos de vida padrão reduzidos em 5%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Offensive",
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    }
+  },
+  "image": "shop_perk_off_health_scavenger",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_off_health_scavenger_2"
+  ],
+  "dependency": "perk_off_health_scavenger_1",
+  "price_virtual": 2500
+}

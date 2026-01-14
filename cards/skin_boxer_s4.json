@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_boxer_s4",
+  "scope": "public",
+  "prefab": "Prefabs/Units/SweetScienceS4",
+  "fps_prefab": "Prefabs/Player/SweetSciencePlayerS4",
+  "icon_portrait": "portrait_sweetscienceS4",
+  "icon_portrait_profile": "shop_boxer_s4",
+  "bundle": "character_sweetscience",
+  "fps_bundle": "fps_sweetscience_s4",
+  "name": {
+    "text": "Salty Sweet Science",
+    "data": {
+      "es": {
+        "original": "Salty Sweet Science",
+        "translation": "Agridulce"
+      },
+      "de": {
+        "original": "Salty Sweet Science",
+        "translation": "Salty Sweet Science"
+      },
+      "fr": {
+        "original": "Salty Sweet Science",
+        "translation": "Science amère"
+      },
+      "pt": {
+        "original": "Salty Sweet Science",
+        "translation": "Ciência Agridoce"
+      },
+      "ru": {
+        "original": "Salty Sweet Science",
+        "translation": "Salty Sweet Science"
+      }
+    }
+  },
+  "hero_key": "unit_hero_boxer",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "science_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "science_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sweetscience"
+  }
+}

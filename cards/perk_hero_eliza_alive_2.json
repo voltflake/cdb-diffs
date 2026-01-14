@@ -1,0 +1,91 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_eliza_alive_2",
+  "scope": "public",
+  "icon": "shop_perk_hero_eliza_its_alive",
+  "name": {
+    "text": "It's Alive! Alive!",
+    "data": {
+      "es": {
+        "original": "It's Alive! Alive!",
+        "translation": "Misión resurrección"
+      },
+      "ru": {
+        "original": "It's Alive! Alive!",
+        "translation": "Ничего! Жить будет!"
+      },
+      "de": {
+        "original": "It's Alive! Alive!",
+        "translation": "Es lebt, es leeebt!"
+      },
+      "fr": {
+        "original": "It's Alive! Alive!",
+        "translation": "Il est vivant ! VIVANT !"
+      },
+      "pt": {
+        "original": "It's Alive! Alive!",
+        "translation": "Está vivo, está VIVO!"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the amount of healing provided to team-mates by the Miracle Cure Active Ability by 10 HP / Increases Miracle Cure Active Ability cooldown by 10 seconds",
+    "data": {
+      "es": {
+        "original": "Increases the amount of healing provided to team-mates by the Miracle Cure Active Ability by 10 HP / Increases Miracle Cure Active Ability cooldown by 5 seconds",
+        "translation": "+10 puntos de salud destreza Cura milagrosa / +5 segundos tiempo de recarga de la destreza Cura milagrosa"
+      },
+      "ru": {
+        "original": "Increases the amount of healing provided to team-mates by the Miracle Cure Active Ability by 10 HP / Increases Miracle Cure Active Ability cooldown by 5 seconds",
+        "translation": "Увеличивает объем лечения игроков от активной способности Чудесное лекарство на 10 очков здоровья / Увеличивает время перезарядки активной способности Чудесное лекарство на 5 сек."
+      },
+      "de": {
+        "original": "Increases the amount of healing provided to team-mates by the Miracle Cure Active Ability by 10 HP / Increases Miracle Cure Active Ability cooldown by 5 seconds",
+        "translation": "+10 TP Heilung für Teammitglieder durch die aktive Fähigkeit 'Wunderheilung' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Wunderheilung'"
+      },
+      "fr": {
+        "original": "Increases the amount of healing provided to team-mates by the Miracle Cure Active Ability by 10 HP / Increases Miracle Cure Active Ability cooldown by 5 seconds",
+        "translation": "Remède miracle – Points de vie récupérés (coéquipiers) : +10 / Remède miracle – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the amount of healing provided to team-mates by the Miracle Cure Active Ability by 10 HP / Increases Miracle Cure Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a quantia de cura para companheiros de equipe proporcionada pela habilidade ativa Cura Milagrosa em 10 pontos de vida / Aumenta o tempo de espera da Habilidade Ativa Cura Milagrosa em 5 segundos"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "alive",
+  "level": 2,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_doc_eliza",
+  "perk_mods": [
+    {
+      "type": "ability",
+      "replace_ability": "ability_eliza_miracle_cure_2"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "category": "unit",
+  "_id": "unit_device_generic_radar_lvl07",
+  "scope": "public",
+  "build_time": 3.75,
+  "base_cost": 380,
+  "level": 1,
+  "prefab": "Prefabs/Devices/Radar",
+  "killscore_icon": "",
+  "name": {
+    "text": "Radar",
+    "data": {
+      "ru": {
+        "original": "Radar",
+        "translation": "Радар"
+      },
+      "es": {
+        "original": "Radar",
+        "translation": "Radar"
+      },
+      "de": {
+        "original": "Radar",
+        "translation": "Radar"
+      },
+      "pt": {
+        "original": "Radar",
+        "translation": "Radar"
+      },
+      "fr": {
+        "original": "Radar",
+        "translation": "Radar"
+      }
+    }
+  },
+  "minimap_type": "radar",
+  "icon_map_editor": "block_radar",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": true,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 140,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 200,
+      "enemy_reward": 160,
+      "mining": true
+    }
+  },
+  "labels": [
+    "repairable",
+    "disabled_in_build_phase"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "detach",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "device",
+  "init_effects": [],
+  "enabled_effects": [
+    "effect_device_radar_aura_lvl05"
+  ],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}

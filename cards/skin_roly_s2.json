@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_roly_s2",
+  "scope": "public",
+  "prefab": "Prefabs/Units/RolyPolyS2",
+  "fps_prefab": "Prefabs/Player/RolyPolyPlayerS2",
+  "icon_portrait": "portrait_roly_polyS2",
+  "icon_portrait_profile": "shop_roly_s2",
+  "bundle": "character_roly",
+  "fps_bundle": "fps_roly_s2",
+  "name": {
+    "text": "High Techy Techy Roly",
+    "data": {
+      "fr": {
+        "original": "High Techy Techy Roly",
+        "translation": "Roly high-tech"
+      },
+      "es": {
+        "original": "High Techy Techy Roly",
+        "translation": "Bola futurista"
+      },
+      "de": {
+        "original": "High Techy Techy Roly",
+        "translation": "High Techy Techy Roly"
+      },
+      "pt": {
+        "original": "High Techy Techy Roly",
+        "translation": "High Techy Techy Roly"
+      },
+      "ru": {
+        "original": "High Techy Techy Roly",
+        "translation": "Изобретательная Roly"
+      }
+    }
+  },
+  "hero_key": "unit_hero_roly",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

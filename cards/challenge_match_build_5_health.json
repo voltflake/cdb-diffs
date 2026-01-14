@@ -1,0 +1,88 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_build_5_health",
+  "scope": "public",
+  "name": {
+    "text": "Community Hospital",
+    "data": {
+      "pt": {
+        "original": "Community Hospital",
+        "translation": "Hospital Comunitário"
+      },
+      "de": {
+        "original": "Community Hospital",
+        "translation": "Krankenhaus"
+      },
+      "fr": {
+        "original": "Community Hospital",
+        "translation": "Hôpital local"
+      },
+      "es": {
+        "original": "Community Hospital",
+        "translation": "Hospital comunal"
+      },
+      "ru": {
+        "original": "Community Hospital",
+        "translation": "Вылечим всех"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 3 Heal Stations in a single match",
+    "data": {
+      "pt": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Construir 3 estações de cura em uma única partida"
+      },
+      "de": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Platzier 3 Heilstationen in einem Match."
+      },
+      "fr": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Placer 3 stations de soins en une partie."
+      },
+      "es": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Coloca 3 bloques curativos en una partida"
+      },
+      "ru": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Сооруди 3 лечебных блока в одном сражении"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_heal_station"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_heal_station_djinn"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_heal_station_eliza"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_heal_station_trondson"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_heal_station_firstaid"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_heal_station": 100
+  }
+}

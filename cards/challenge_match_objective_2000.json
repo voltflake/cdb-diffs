@@ -1,0 +1,76 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_objective_2000",
+  "scope": "public",
+  "name": {
+    "text": "Whack That Base",
+    "data": {
+      "pt": {
+        "original": "Whack That Base",
+        "translation": "Bate na Base"
+      },
+      "de": {
+        "original": "Whack That Base",
+        "translation": "Ran an die Basis!"
+      },
+      "fr": {
+        "original": "Whack That Base",
+        "translation": "Bulldozer"
+      },
+      "es": {
+        "original": "Whack That Base",
+        "translation": "Destrucción nuclear"
+      },
+      "ru": {
+        "original": "Whack That Base",
+        "translation": "Сровняй базу с землей"
+      }
+    }
+  },
+  "description": {
+    "text": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+    "data": {
+      "pt": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Causar 1.000 de dano em objetivos (cubos e bases) em uma partida"
+      },
+      "de": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Richte in einem Match 1.000 Schadenspunkte bei Angriffszielen an (Generatoren und Basen)."
+      },
+      "fr": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Infliger 1 000 points de dégâts aux objectifs (cubes et bases) en une partie."
+      },
+      "es": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Causa 1000 puntos de daño a generadores o núcleos en una partida"
+      },
+      "ru": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Нанеси 1000 ед. урона объектам (кубы и базы) в одном сражении"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "objective",
+  "counters": [
+    {
+      "type": "score",
+      "score": "damage_base"
+    },
+    {
+      "type": "score",
+      "score": "damage_shield"
+    }
+  ],
+  "total_value_required": 1000,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_sarge_bomb": 75
+  }
+}

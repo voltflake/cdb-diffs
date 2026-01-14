@@ -1,0 +1,31 @@
+{
+  "category": "projectile",
+  "_id": "projectile_kreepy_extendo_gloves_primary",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/KreepyExtendoGlovesProjectile",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "timeout": 0.8,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "ExtendoGlovesProjectileAnchor",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 20
+  },
+  "unit_attachment": {
+    "name": "ExtendoGlovesProjectileAnchor",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 10
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "category": "effect",
+  "_id": "effect_status_bleed_bloody_bleeding_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_bleed",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 10,
+  "duration": 5,
+  "labels": [
+    "dot_organic"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "bleeding": 6
+    }
+  }
+}

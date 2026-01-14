@@ -1,0 +1,84 @@
+{
+  "category": "block",
+  "_id": "block_force_gate_lvl07",
+  "scope": "public",
+  "build_time": 0.6,
+  "base_cost": 25,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 731,
+  "visual": {
+    "type": "gate",
+    "icon": "block_force_gate",
+    "name": {
+      "text": "Force Gate",
+      "data": {
+        "pt": {
+          "original": "Force Gate",
+          "translation": "Barreira de Força"
+        },
+        "es": {
+          "original": "Force Gate",
+          "translation": "Campo de fuerza"
+        },
+        "de": {
+          "original": "Force Gate",
+          "translation": "Kraftfeldblock"
+        },
+        "fr": {
+          "original": "Force Gate",
+          "translation": "Champ de force"
+        },
+        "ru": {
+          "original": "Force Gate",
+          "translation": "Силовое поле"
+        }
+      }
+    },
+    "material": "material_forcegate",
+    "collider": "none",
+    "materials": [
+      "BlockForcegate",
+      "BlockGradient"
+    ],
+    "texture_indices": [],
+    "decal_indices": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "can_be_passed_by_shot": true
+  },
+  "inside_screen_effect": "water",
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 2,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "ally",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": true,
+  "health": {
+    "max_health": 80,
+    "toughness": 2,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 10,
+  "device_type": "block",
+  "reward": {
+    "player_reward": 25,
+    "enemy_reward": 20,
+    "mining": true
+  }
+}

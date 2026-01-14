@@ -1,0 +1,28 @@
+{
+  "category": "effect",
+  "_id": "effect_status_regen_health_5s",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "duration": 5,
+  "labels": [
+    "heal"
+  ],
+  "effect": {
+    "type": "self",
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_status_regen_health"
+    ],
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

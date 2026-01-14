@@ -1,0 +1,97 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_eliza_beautiful_bubbles_1",
+  "scope": "public",
+  "icon": "shop_perk_hero_eliza_beautiful_bubbles",
+  "name": {
+    "text": "Beautiful Bubbles",
+    "data": {
+      "es": {
+        "original": "Beautiful Bubbles",
+        "translation": "Burbujas hermosas"
+      },
+      "ru": {
+        "original": "Beautiful Bubbles",
+        "translation": "Смотри, какие красивые пузырьки"
+      },
+      "de": {
+        "original": "Beautiful Bubbles",
+        "translation": "Säureregen"
+      },
+      "fr": {
+        "original": "Beautiful Bubbles",
+        "translation": "Jolies bulles"
+      },
+      "pt": {
+        "original": "Beautiful Bubbles",
+        "translation": "Glóbulos Fatais"
+      }
+    }
+  },
+  "description": {
+    "text": "Globe Gun damage increased by 5% / Chem Grenade ammo decreased by 1",
+    "data": {
+      "es": {
+        "original": "Globe Gun damage increased by 7.5% / Chem Grenade ammo decreased by 2",
+        "translation": "+7,5% daño de Lanzaesferas / -2 municiones de Granada química"
+      },
+      "ru": {
+        "original": "Globe Gun damage increased by 7.5% / Chem Grenade ammo decreased by 2",
+        "translation": "+7,5% к огневой мощи кислотной пушки. / 2 химические гранаты."
+      },
+      "de": {
+        "original": "Globe Gun damage increased by 7.5% / Chem Grenade ammo decreased by 2",
+        "translation": "+7,5 % Säurekugelgewehr-Schaden / -2 Chemiegranaten-Munition"
+      },
+      "fr": {
+        "original": "Globe Gun damage increased by 7.5% / Chem Grenade ammo decreased by 2",
+        "translation": "Fusil corrosif – Dégâts : +7,5 % / Grenade chimique – Munitions : -2"
+      },
+      "pt": {
+        "original": "Globe Gun damage increased by 7.5% / Chem Grenade ammo decreased by 2",
+        "translation": "Dano da Arma de Glóbulos aumentado em 7,5% / Munição da Granada Química reduzida em 2"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "beautiful_bubbles",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_doc_eliza",
+  "perk_mods": [
+    {
+      "type": "gear",
+      "replace_from": "gear_doc_eliza_chem_grenade",
+      "replace_to": "gear_doc_eliza_chem_grenade_beautiful_bubbles_1"
+    },
+    {
+      "type": "gear",
+      "replace_from": "gear_doc_eliza_bubble_gun",
+      "replace_to": "gear_doc_eliza_bubble_gun_beautiful_bubbles_1"
+    }
+  ]
+}

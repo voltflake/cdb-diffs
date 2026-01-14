@@ -1,0 +1,240 @@
+{
+  "category": "gear",
+  "_id": "gear_doc_eliza_bubble_gun_splashing_damage_2",
+  "scope": "public",
+  "prefab": "globe_launcher",
+  "icon": "weaponicon_eliza_W1",
+  "killscore_icon": "icon_killscore_globelauncher",
+  "name": {
+    "text": "Globe Gun",
+    "data": {
+      "ru": {
+        "original": "Globe Gun",
+        "translation": "Шариковая пушка"
+      },
+      "es": {
+        "original": "Globe Gun",
+        "translation": "Lanzaesferas"
+      },
+      "de": {
+        "original": "Globe Gun",
+        "translation": "Säurekugelgewehr"
+      },
+      "pt": {
+        "original": "Globe Gun",
+        "translation": "Arma de Glóbulos"
+      },
+      "fr": {
+        "original": "Globe Gun",
+        "translation": "Fusil corrosif"
+      }
+    }
+  },
+  "description": {
+    "text": "Launches globes of corrosive acid in a ballistic arc. <BINDING_CAST2> for a close range lob.",
+    "data": {
+      "ru": {
+        "original": "Launches globes of corrosive acid in a ballistic arc. <BINDING_CAST2> for a close range lob.",
+        "translation": "Стреляет шариками с едкой кислотой, летящими по баллистической траектории. Нажимай <BINDING_CAST2>, чтобы бросить шарик поближе."
+      },
+      "es": {
+        "original": "Launches globes of corrosive acid in a ballistic arc. <BINDING_CAST2> for a close range lob.",
+        "translation": "Lanza esferas de ácido corrosivo. <BINDING_CAST1> para disparar en línea recta. <BINDING_CAST2> para disparar en forma de parábola."
+      },
+      "de": {
+        "original": "Launches globes of corrosive acid in a ballistic arc. <BINDING_CAST2> for a close range lob.",
+        "translation": "Feuert Kugeln aus ätzender Säure in einem ballistischen Bogen ab. Nutz die <BINDING_CAST2> für Schüsse auf kurze Distanz."
+      },
+      "pt": {
+        "original": "Launches globes of corrosive acid in a ballistic arc. <BINDING_CAST2> for a close range lob.",
+        "translation": "Dispara glóbulos de ácido corrosivo em trajetória balística. Aperte <BINDING_CAST2> para lançar a curta distância."
+      },
+      "fr": {
+        "original": "Launches globes of corrosive acid in a ballistic arc. <BINDING_CAST2> for a close range lob.",
+        "translation": "Lance des projectiles d'acide corrosif suivant une trajectoire courbe. L'action secondaire (<BINDING_CAST2>) consiste en un lancer courbe à bout portant."
+      }
+    }
+  },
+  "animation_tag": "GlobeLauncher",
+  "primary_fire_icon": "eliza_icon_W1_globelauncher",
+  "render_fov": 30,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 32,
+        "base_regen": 2
+      },
+      "mag_size": 8
+    }
+  ],
+  "reload": {
+    "type": "partial",
+    "reload_time": 0.8,
+    "reload_rate": 2
+  },
+  "cone_of_fire": {
+    "angle": 1,
+    "max_bloom": 100,
+    "crouch_mod": -0.3,
+    "move_mod": 3,
+    "jump_mod": 15,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "reticles": [
+    {
+      "type": "hashed_crosshair",
+      "application": "opponent_only",
+      "preview_damage_range": 60,
+      "preview_max_range": 60,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 60,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_doc_eliza_bubble_gun_grenade",
+        "min_speed": 50
+      },
+      "bloom": 0.2,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "magnitude": 5,
+        "magnitude_variance": 2,
+        "first_modifier": 1,
+        "recovery": 12,
+        "horizontal_tolerance": 5,
+        "vertical_tolerance": 7,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "splash_damage",
+            "damage": {
+              "player_damage": 10,
+              "world_damage": 10,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "radius": 2.5,
+            "impact": "impact_eliza_explosion_globe_1"
+          },
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 10,
+              "world_damage": 10,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1
+          }
+        ],
+        "constant": []
+      },
+      "timing": {
+        "attack_time": 0.6
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 60,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_doc_eliza_bubble_gun_grenade",
+        "min_speed": 15
+      },
+      "bloom": 0.2,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "magnitude": 5,
+        "magnitude_variance": 2,
+        "first_modifier": 1,
+        "recovery": 12,
+        "horizontal_tolerance": 5,
+        "vertical_tolerance": 7,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "splash_damage",
+            "damage": {
+              "player_damage": 10,
+              "world_damage": 10,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "radius": 2.5,
+            "impact": "impact_eliza_explosion_globe_2"
+          },
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 10,
+              "world_damage": 10,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1
+          }
+        ],
+        "constant": []
+      },
+      "timing": {
+        "attack_time": 0.5
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

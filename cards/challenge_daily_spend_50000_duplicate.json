@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_spend_50000_duplicate",
+  "scope": "public",
+  "name": {
+    "text": "Big Spender - Daily",
+    "data": {
+      "pt": {
+        "original": "Big Spender - Daily",
+        "translation": "Gastador - Diário"
+      },
+      "de": {
+        "original": "Big Spender - Daily",
+        "translation": "Big Spender - Täglich"
+      },
+      "fr": {
+        "original": "Big Spender - Daily",
+        "translation": "La folie des grandeurs (quotidien)"
+      },
+      "es": {
+        "original": "Big Spender - Daily",
+        "translation": "Derroche de recursos"
+      },
+      "ru": {
+        "original": "Big Spender - Daily",
+        "translation": "Сладкая жизнь (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Spend as many Bricks as you can before the timer runs out (Goal: 20,000)",
+    "data": {
+      "pt": {
+        "original": "Spend as many Bricks as you can before the timer runs out (Goal: 20,000)",
+        "translation": "Gastar o máximo de tijolos que conseguir antes do tempo acabar (Objetivo: 20.000)"
+      },
+      "de": {
+        "original": "Spend as many Bricks as you can before the timer runs out (Goal: 20,000)",
+        "translation": "Verwende vor Ablauf der Zeit so viele Bausteine, wie du schaffst (Ziel: 20.000)."
+      },
+      "fr": {
+        "original": "Spend as many Bricks as you can before the timer runs out (Goal: 20,000)",
+        "translation": "Dépenser le plus de briques avant la fin du chrono (objectif : 20 000 briques)."
+      },
+      "es": {
+        "original": "Spend as many Bricks as you can before the timer runs out (Goal: 20,000)",
+        "translation": "Gasta 20.000 cubos antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Spend as many Bricks as you can before the timer runs out (Goal: 20,000)",
+        "translation": "Потрать максимум кирпичей (минимум 20 000) за отведенное время"
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 100,
+  "label": "spend",
+  "counters": [
+    {
+      "type": "score",
+      "score": "blocks_built_resource"
+    },
+    {
+      "type": "score",
+      "score": "devices_built_resource"
+    },
+    {
+      "type": "score",
+      "score": "hero_blocks_built_resource"
+    }
+  ],
+  "total_value_required": 20000,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_foam": 400
+  }
+}

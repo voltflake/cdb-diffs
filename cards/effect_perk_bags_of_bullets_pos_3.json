@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_bags_of_bullets_pos_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_pool": 0.25
+    }
+  }
+}

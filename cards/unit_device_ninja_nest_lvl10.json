@@ -1,0 +1,61 @@
+{
+  "category": "unit",
+  "_id": "unit_device_ninja_nest_lvl10",
+  "scope": "public",
+  "build_time": 1.5,
+  "base_cost": 150,
+  "level": 1,
+  "prefab": "Prefabs/Devices/Shintoshrine",
+  "killscore_icon": "",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 150,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 100,
+      "enemy_reward": 60,
+      "mining": true
+    }
+  },
+  "count_limit": {
+    "limit": 1,
+    "scope": "owner",
+    "drop_last": false
+  },
+  "labels": [
+    "repairable",
+    "ninja_nest"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "detach",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "hero",
+  "init_effects": [
+    "effect_device_buff_splash_damage_reduction_20"
+  ],
+  "enabled_effects": [],
+  "material": "material_ninja_nest",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}

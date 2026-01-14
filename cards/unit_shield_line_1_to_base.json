@@ -1,0 +1,92 @@
+{
+  "category": "unit",
+  "_id": "unit_shield_line_1_to_base",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Objects/RegularCube",
+  "killscore_icon": "",
+  "name": {
+    "text": "Cube 1",
+    "data": {
+      "ru": {
+        "original": "Cube 1",
+        "translation": "Куб 1"
+      },
+      "es": {
+        "original": "Cube 1",
+        "translation": "Generador 1"
+      },
+      "de": {
+        "original": "Cube 1",
+        "translation": "Generator 1"
+      },
+      "pt": {
+        "original": "Cube 1",
+        "translation": "Cubo 1"
+      },
+      "fr": {
+        "original": "Cube 1",
+        "translation": "Cube 1"
+      }
+    }
+  },
+  "minimap_type": "shield_generator",
+  "indicator": {
+    "icon": "wsi_shieldgen"
+  },
+  "icon_map_editor": "unit_cube_1_base",
+  "size": {
+    "x": 2,
+    "y": 2,
+    "z": 2
+  },
+  "pivot_type": "zero",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": true,
+  "health": {
+    "health": {
+      "max_health": 1500,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "objective",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "forcefield": {
+      "max_amount": 60,
+      "recharge_rate": 1000,
+      "hit_recharge_delay": 15,
+      "empty_recharge_delay": 15
+    },
+    "kill_reward": {
+      "player_reward": 1000,
+      "team_reward": 1000,
+      "mining": false
+    }
+  },
+  "labels": [
+    "shield_generator",
+    "objective",
+    "line_1"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [
+    "effect_shield_line_base",
+    "effect_device_immunity_jinx",
+    "effect_shield_debris_spawn",
+    "effect_device_immunity_bleed"
+  ],
+  "enabled_effects": [],
+  "material": "material_shield_gen",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "category": "map",
+  "_id": "map_test_shared",
+  "scope": "public",
+  "name": {
+    "text": "Debug Shared Match",
+    "data": {
+      "ru": {
+        "original": "Debug Shared Match",
+        "translation": "Совместный матч для отладки"
+      },
+      "es": {
+        "original": "Debug Shared Match",
+        "translation": "Depurar partida compartida"
+      },
+      "de": {
+        "original": "Debug Shared Match",
+        "translation": "Debug Shared Match"
+      },
+      "pt": {
+        "original": "Debug Shared Match",
+        "translation": "Debug Shared Match"
+      },
+      "fr": {
+        "original": "Debug Shared Match",
+        "translation": "Debug Shared Match"
+      }
+    }
+  },
+  "description": {
+    "text": "Using in Debug Shared Match",
+    "data": {
+      "ru": {
+        "original": "Using in Debug Shared Match",
+        "translation": "Используется в совместном матче для отладки"
+      },
+      "es": {
+        "original": "Using in Debug Shared Match",
+        "translation": "En uso al depurar partida compartida"
+      },
+      "de": {
+        "original": "Using in Debug Shared Match",
+        "translation": "Using in Debug Shared Match"
+      },
+      "pt": {
+        "original": "Using in Debug Shared Match",
+        "translation": "Using in Debug Shared Match"
+      },
+      "fr": {
+        "original": "Using in Debug Shared Match",
+        "translation": "Using in Debug Shared Match"
+      }
+    }
+  },
+  "image": "Gui/Maps/map_sr2_valentine",
+  "large_image": "Gui/Maps/map_sr2_valentine",
+  "data": {
+    "version": 15,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 255,
+        "g": 2,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 18.5,
+          "y": 20,
+          "z": 34.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 4.5,
+          "y": 20,
+          "z": 23.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 91.5,
+          "y": 20,
+          "z": 23.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 77.5,
+          "y": 20,
+          "z": 33.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 32.5,
+          "y": 20,
+          "z": 21.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 33.5,
+          "y": 20,
+          "z": 19.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 33.5,
+          "y": 20,
+          "z": 19.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 21,
+          "y": 20,
+          "z": 19
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_3",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 6,
+          "y": 20,
+          "z": 7
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_3_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 60,
+          "y": 20,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 20,
+          "z": 19
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_3",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 89,
+          "y": 20,
+          "z": 6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_3_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 3,
+          "y": 20,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 89,
+          "y": 20,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34,
+          "y": 20,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "render": "DaytimeCold",
+      "plane": "",
+      "plane_position": 10.1,
+      "kill_position": 11.6,
+      "barrier_1_team_1": 43.5,
+      "barrier_1_team_2": 52.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 96,
+      "y": 64,
+      "z": 48
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

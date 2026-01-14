@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_roly_s4",
+  "scope": "public",
+  "name": {
+    "text": "Roly Poly Dive Dive",
+    "data": {
+      "de": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Dive Dive"
+      },
+      "pt": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Nada Nada"
+      },
+      "es": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Nautilus"
+      },
+      "fr": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly tout terrain"
+      },
+      "ru": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Dive Dive"
+      }
+    }
+  },
+  "description": {
+    "text": "A pressurized hamster ball for exploring the depths of the ocean which also works remarkably well on land as well.  Cannons for fending off the mightiest beasts of the sea are equally as effective against Heroes.  It’s probably best not to ask what powers the boosters.",
+    "data": {
+      "de": {
+        "original": "A pressurized hamster ball for exploring the depths of the ocean which also works remarkably well on land as well.  Cannons for fending off the mightiest beasts of the sea are equally as effective against Heroes.  It’s probably best not to ask what powers the boosters.",
+        "translation": "Dieser Hamsterball kann die Tiefen der Meere erforschen, funktioniert aber auch perfekt an Land. Kanonen halten die mächtigsten Seeungeheuer und Helden fern, aber es ist wahrscheinlich besser, wenn du nicht fragst, was die Booster mit Energie versorgt."
+      },
+      "pt": {
+        "original": "A pressurized hamster ball for exploring the depths of the ocean which also works remarkably well on land as well.  Cannons for fending off the mightiest beasts of the sea are equally as effective against Heroes.  It’s probably best not to ask what powers the boosters.",
+        "translation": "Uma bola de hamster pressurizada para explorar as profundezas do oceano que também funciona muito bem em terra. Os canhões projetados para afastar as maiores feras do mar são igualmente eficazes contra heróis. É melhor nem perguntar o que alimenta os propulsores."
+      },
+      "es": {
+        "original": "A pressurized hamster ball for exploring the depths of the ocean which also works remarkably well on land as well.  Cannons for fending off the mightiest beasts of the sea are equally as effective against Heroes.  It’s probably best not to ask what powers the boosters.",
+        "translation": "Explora las profundidades del océano con este submarino. Si puedes enfrentar al kraken, sin dudas podrás vencer a tus enemigos en tierra firme."
+      },
+      "fr": {
+        "original": "A pressurized hamster ball for exploring the depths of the ocean which also works remarkably well on land as well.  Cannons for fending off the mightiest beasts of the sea are equally as effective against Heroes.  It’s probably best not to ask what powers the boosters.",
+        "translation": "Une boule à hamster pressurisée, idéale pour explorer les profondeurs océaniques comme pour parcourir des terrains abrupts. Ses canons repousseront aussi bien les monstres marins que les héros terrestres. Mieux vaut ne pas demander ce qui alimente ses boosters, par contre..."
+      },
+      "ru": {
+        "original": "A pressurized hamster ball for exploring the depths of the ocean which also works remarkably well on land as well.  Cannons for fending off the mightiest beasts of the sea are equally as effective against Heroes.  It’s probably best not to ask what powers the boosters.",
+        "translation": "Это шарик для хомяка под давлением, который используется для изучения океанских глубин. Здорово работает и на суше. Пушки, предназначенные для того, чтобы дать отпор самым могучим морским чудовищам, также эффективны против героев. Лучше не спрашивайте, на чем работают ускорители."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Awesome Skin",
+    "data": {
+      "de": {
+        "original": "Awesome Skin",
+        "translation": "Hammer Skin"
+      },
+      "pt": {
+        "original": "Awesome Skin",
+        "translation": "Visual Incrível"
+      },
+      "es": {
+        "original": "Awesome Skin",
+        "translation": "Aspecto asombroso"
+      },
+      "fr": {
+        "original": "Awesome Skin",
+        "translation": "Apparence sensass"
+      },
+      "ru": {
+        "original": "Awesome Skin",
+        "translation": "Отпадная внешность"
+      }
+    }
+  },
+  "image": "shop_roly_s4",
+  "featured_image": "shop_roly_s4_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_roly_s4"
+  ],
+  "dependency": "unit_hero_roly",
+  "price_real": 400
+}

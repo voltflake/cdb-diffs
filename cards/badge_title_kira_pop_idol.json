@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_kira_pop_idol",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Pop Idol",
+    "data": {
+      "ru": {
+        "original": "Pop Idol",
+        "translation": "Кумир миллионов"
+      },
+      "es": {
+        "original": "Pop Idol",
+        "translation": "Estrella pop"
+      },
+      "de": {
+        "original": "Pop Idol",
+        "translation": "Pop-Idol"
+      },
+      "pt": {
+        "original": "Pop Idol",
+        "translation": "Ídolo Pop"
+      },
+      "fr": {
+        "original": "Pop Idol",
+        "translation": "Idole de la pop"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

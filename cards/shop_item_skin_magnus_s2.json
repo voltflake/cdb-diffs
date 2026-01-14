@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_magnus_s2",
+  "scope": "public",
+  "name": {
+    "text": "Vander Punk",
+    "data": {
+      "de": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "pt": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "es": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "fr": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "ru": {
+        "original": "Vander Punk",
+        "translation": "Панк Vander"
+      }
+    }
+  },
+  "description": {
+    "text": "Vander has never really been a fan of public attention, but when he's not electrifying enemy heroes on the battle field, he's wowing the crowds on the dance floor. In disguise, of course.",
+    "data": {
+      "de": {
+        "original": "Vander has never really been a fan of public attention, but when he's not electrifying enemy heroes on the battle field, he's wowing the crowds on the dance floor. In disguise, of course.",
+        "translation": "Vander war nie ein großer Fan davon, im Zentrum der Aufmerksamkeit zu stehen, aber wenn er nicht gerade Gegner auf dem Schlachtfeld unter Strom setzt, dann erzeugt er gern auf der Tanzfläche Spannung bei den begeisterten Zuschauern. Verkleidet, natürlich."
+      },
+      "pt": {
+        "original": "Vander has never really been a fan of public attention, but when he's not electrifying enemy heroes on the battle field, he's wowing the crowds on the dance floor. In disguise, of course.",
+        "translation": "Vander nunca gostou muito de ser o centro das atenções, mas quando ele não está eletrificando os heróis inimigos no campo de batalha, ele está alucinando a galera na pista de dança. Disfarçado, é claro."
+      },
+      "es": {
+        "original": "Vander has never really been a fan of public attention, but when he's not electrifying enemy heroes on the battle field, he's wowing the crowds on the dance floor. In disguise, of course.",
+        "translation": "Todos conocen a ese famoso dúo musical que usa cascos de robot. ¿Pero sabían que quien se esconde detrás de uno de esos disfraces es el mismísimo Vander? Nosotros tampoco."
+      },
+      "fr": {
+        "original": "Vander has never really been a fan of public attention, but when he's not electrifying enemy heroes on the battle field, he's wowing the crowds on the dance floor. In disguise, of course.",
+        "translation": "Vander n'aime pas vraiment être le centre de l'attention, mais lorsqu'il n'est pas en train d'électrocuter ses ennemis sur le champ de bataille, il met le feu au dance-floor. En toute discrétion, bien sûr."
+      },
+      "ru": {
+        "original": "Vander has never really been a fan of public attention, but when he's not electrifying enemy heroes on the battle field, he's wowing the crowds on the dance floor. In disguise, of course.",
+        "translation": "Vander предпочитает оставаться в тени, но когда ему надоедает прожаривать врагов электричеством, он идет на танцпол ― заводить толпу. Только сначала он переодевается, чтобы его никто не узнал."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_magnus_s2",
+  "featured_image": "shop_magnus_s2_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_magnus_s2"
+  ],
+  "dependency": "unit_hero_magnus",
+  "price_real": 300
+}

@@ -1,0 +1,84 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_build_5_ammo",
+  "scope": "public",
+  "name": {
+    "text": "Amore For Ammo",
+    "data": {
+      "pt": {
+        "original": "Amore For Ammo",
+        "translation": "Amor por Munição"
+      },
+      "de": {
+        "original": "Amore For Ammo",
+        "translation": "Mehr Munition!"
+      },
+      "fr": {
+        "original": "Amore For Ammo",
+        "translation": "Des munitions ou rien"
+      },
+      "es": {
+        "original": "Amore For Ammo",
+        "translation": "Munidos de muchas municiones"
+      },
+      "ru": {
+        "original": "Amore For Ammo",
+        "translation": "Любовь к оружию"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 3 Ammo Crates in a single match",
+    "data": {
+      "pt": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Construir 3 caixotes de munição em uma única partida"
+      },
+      "de": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Platzier 3 Munitionskisten in einem Match."
+      },
+      "fr": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Placer 3 caisses de munitions en une partie."
+      },
+      "es": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Coloca 3 cajas de municiones en una partida"
+      },
+      "ru": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Сооруди 3 ящика с боеприпасами в одном сражении"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_ammo_resupply"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_ammo_resupply_engineer"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_ammo_resupply_djinn"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_ammo_resupply_djinn_ghost"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_ammo_resupply": 100
+  }
+}

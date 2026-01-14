@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_kreepy_specialization_kreepys_flying_circus_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "ammo_gain": -0.3
+    }
+  }
+}

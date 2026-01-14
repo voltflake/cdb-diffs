@@ -1,0 +1,24 @@
+{
+  "category": "effect",
+  "_id": "effect_status_safe_landing",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_safelanding",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "scores": 10,
+  "duration": 10,
+  "labels": [
+    "buff_mobility"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "fall_damage_reduction": 10
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "category": "gear",
+  "_id": "gear_kira_katty_launcher_thrills_for_days_2",
+  "scope": "public",
+  "prefab": "kira_katty_launcher",
+  "icon": "weaponicon_kira_W2",
+  "killscore_icon": "icon_killscore_kirakittylauncher",
+  "name": {
+    "text": "Kitty Launcher",
+    "data": {
+      "ru": {
+        "original": "Kitty Launcher",
+        "translation": "Кошкомет"
+      },
+      "es": {
+        "original": "Kitty Launcher",
+        "translation": "Lanzagatitos"
+      },
+      "de": {
+        "original": "Kitty Launcher",
+        "translation": "Kitty-Werfer"
+      },
+      "pt": {
+        "original": "Kitty Launcher",
+        "translation": "Lançador de Gatinho"
+      },
+      "fr": {
+        "original": "Kitty Launcher",
+        "translation": "Lance-miaou"
+      }
+    }
+  },
+  "description": {
+    "text": "This modified 4-pack launcher fires high explosive Kitty dolls in either rocket (<BINDING_CAST1>) or grenade (<BINDING_CAST2>) modes.",
+    "data": {
+      "ru": {
+        "original": "This modified 4-pack launcher fires high explosive Kitty dolls in either rocket (<BINDING_CAST1>) or grenade (<BINDING_CAST2>) modes.",
+        "translation": "Модифицированная 4-зарядная пусковая установка. Стреляет игрушечными котятами, начиненными мощной взрывчаткой. Может использоваться как ракетница (<BINDING_CAST1>) или как гранатомет (<BINDING_CAST2>)."
+      },
+      "es": {
+        "original": "This modified 4-pack launcher fires high explosive Kitty dolls in either rocket (<BINDING_CAST1>) or grenade (<BINDING_CAST2>) modes.",
+        "translation": "Este lanzamisiles portátil dispara adorables gatitos explosivos de manera recta (<BINDING_CAST1>) o en parábolas (<BINDING_CAST2>)."
+      },
+      "de": {
+        "original": "This modified 4-pack launcher fires high explosive Kitty dolls in either rocket (<BINDING_CAST1>) or grenade (<BINDING_CAST2>) modes.",
+        "translation": "Dieser modifizierte 4-Pack-Werfer feuert hochexplosive Kitty-Puppen als Raketen (<BINDING_CAST1>) oder Granaten (<BINDING_CAST2>) ab."
+      },
+      "pt": {
+        "original": "This modified 4-pack launcher fires high explosive Kitty dolls in either rocket (<BINDING_CAST1>) or grenade (<BINDING_CAST2>) modes.",
+        "translation": "Este lançador modificado com 4 ogivas dispara bonecos de gatinho explosivos nos modos foguete (<BINDING_CAST1>) e granada (<BINDING_CAST2>)."
+      },
+      "fr": {
+        "original": "This modified 4-pack launcher fires high explosive Kitty dolls in either rocket (<BINDING_CAST1>) or grenade (<BINDING_CAST2>) modes.",
+        "translation": "Ce lance-roquettes modifié projette des chatons en peluche explosifs en mode roquette (<BINDING_CAST1>) ou grenade (<BINDING_CAST2>)."
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "kira_icon_W2_kittylauncher",
+  "render_fov": 30,
+  "pickup_time": 0.8,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 18,
+        "base_regen": 0.25
+      },
+      "mag_size": 4
+    }
+  ],
+  "reload": {
+    "type": "full_clip",
+    "reload_time": 3
+  },
+  "cone_of_fire": {
+    "angle": 1,
+    "max_bloom": 12,
+    "crouch_mod": -0.5,
+    "move_mod": 6,
+    "jump_mod": 12,
+    "reset_delay": 0.2,
+    "reset_speed": 2
+  },
+  "reticles": [
+    {
+      "type": "broken_circle",
+      "application": "opponent_only",
+      "preview_damage_range": 70,
+      "preview_max_range": 70,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 67,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_kira_katty_launcher_primary",
+        "min_speed": 35
+      },
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 20,
+        "clearance": 0,
+        "magnitude": 15,
+        "magnitude_variance": 3,
+        "first_modifier": 1,
+        "recovery": 35,
+        "horizontal_tolerance": 20,
+        "vertical_tolerance": 20,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "splash_damage",
+            "damage": {
+              "player_damage": 30,
+              "world_damage": 30,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "radius": 2,
+            "unit_inst_effects": [],
+            "unit_const_effects": []
+          },
+          {
+            "type": "knockback",
+            "force": 4,
+            "midair_force": 3,
+            "effect_range": 2.5,
+            "linear_falloff": true,
+            "affect_caster": true
+          },
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 0,
+              "world_damage": 15,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1
+          }
+        ],
+        "constant": [],
+        "impact": "impact_explosion_kira_katty_launcher_hit"
+      },
+      "timing": {
+        "pre_attack_time": 0.1,
+        "attack_time": 0.65
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 67,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_kira_katty_launcher_secondary",
+        "min_speed": 15
+      },
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 20,
+        "clearance": 0,
+        "magnitude": 15,
+        "magnitude_variance": 3,
+        "first_modifier": 1,
+        "recovery": 35,
+        "horizontal_tolerance": 20,
+        "vertical_tolerance": 20,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "splash_damage",
+            "damage": {
+              "player_damage": 30,
+              "world_damage": 30,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "radius": 3,
+            "unit_inst_effects": [],
+            "unit_const_effects": []
+          },
+          {
+            "type": "knockback",
+            "force": 6,
+            "midair_force": 6,
+            "effect_range": 3,
+            "linear_falloff": true,
+            "affect_caster": true
+          },
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 0,
+              "world_damage": 0,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1
+          }
+        ],
+        "constant": [],
+        "impact": "impact_explosion_kira_katty_launcher_hit"
+      },
+      "timing": {
+        "pre_attack_time": 0.1,
+        "attack_time": 0.65
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

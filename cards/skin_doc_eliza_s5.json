@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_doc_eliza_s5",
+  "scope": "public",
+  "prefab": "Prefabs/Units/ElizaS5",
+  "fps_prefab": "Prefabs/Player/ElizaPlayerS5",
+  "icon_portrait": "portrait_elizaS5",
+  "icon_portrait_profile": "shop_eliza_s5",
+  "bundle": "character_eliza",
+  "fps_bundle": "fps_eliza_s5",
+  "name": {
+    "text": "Techno Merc Eliza",
+    "data": {
+      "fr": {
+        "original": "Techno Merc Eliza",
+        "translation": "Eliza en surchauffe"
+      },
+      "es": {
+        "original": "Techno Merc Eliza",
+        "translation": "Mercenaria tecnológica"
+      },
+      "de": {
+        "original": "Techno Merc Eliza",
+        "translation": "Elektro-Eliza"
+      },
+      "pt": {
+        "original": "Techno Merc Eliza",
+        "translation": "Eliza Tecnomercenária"
+      },
+      "ru": {
+        "original": "Techno Merc Eliza",
+        "translation": "Техноубийца Eliza"
+      }
+    }
+  },
+  "hero_key": "unit_hero_doc_eliza",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "eliza_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "eliza_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_eliza"
+  }
+}

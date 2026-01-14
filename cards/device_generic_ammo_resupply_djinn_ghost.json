@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_ammo_resupply_djinn_ghost",
+  "scope": "public",
+  "icon": "block_ammo_djinn_s3",
+  "group_key": "device_group_generic_ammo_resupply",
+  "name": {
+    "text": "Magical Ammo Crate",
+    "data": {
+      "ru": {
+        "original": "Magical Ammo Crate",
+        "translation": "Ящик с магическими боеприпасами."
+      },
+      "es": {
+        "original": "Magical Ammo Crate",
+        "translation": "Caja de municiones mágica"
+      },
+      "de": {
+        "original": "Magical Ammo Crate",
+        "translation": "Magische Munitionskiste"
+      },
+      "pt": {
+        "original": "Magical Ammo Crate",
+        "translation": "Caixa de Munição Mágica"
+      },
+      "fr": {
+        "original": "Magical Ammo Crate",
+        "translation": "Caisse de munitions magique"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Conjured up by a mystical djinn but the ammunition from these Ammo Crates works just the same as any other. ",
+    "data": {
+      "ru": {
+        "original": "Device Block. Conjured up by a mystical djinn but the ammunition from these Ammo Crates works just the same as any other. ",
+        "translation": "Устройство. Эти патроны созданы загадочным джинном, хотя ими можно стрелять так же, как и обычными. "
+      },
+      "es": {
+        "original": "Device Block. Conjured up by a mystical djinn but the ammunition from these Ammo Crates works just the same as any other. ",
+        "translation": "De iguales características que las cajas de municiones, pese a su aspecto diferente."
+      },
+      "de": {
+        "original": "Device Block. Conjured up by a mystical djinn but the ammunition from these Ammo Crates works just the same as any other. ",
+        "translation": "Geräteblock. Diese Munitionskisten wurden mit Magie herbeigerufen, aber ihre Munition funktioniert genauso gut wie alle anderen."
+      },
+      "pt": {
+        "original": "Device Block. Conjured up by a mystical djinn but the ammunition from these Ammo Crates works just the same as any other. ",
+        "translation": "Bloco de dispositivo. Apesar de conjurada por um gênio místico, a munição destes caixotes de munição funcionam como qualquer outra."
+      },
+      "fr": {
+        "original": "Device Block. Conjured up by a mystical djinn but the ammunition from these Ammo Crates works just the same as any other. ",
+        "translation": "Dispositif. Il a été conjuré par un djinn, mais les munitions qu'il contient sont les mêmes que celles des caisses de munitions ordinaires."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 3,
+  "device_levels": [
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl01",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl02",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl03",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl04",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl05",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl06",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl07",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl08",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl09",
+    "unit_device_generic_ammo_resupply_djinn_ghost_lvl10"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "category": "projectile",
+  "_id": "projectile_kreepy_box",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/KreepyBoxProjectile",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.3,
+    "timeout": 0.4,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  }
+}

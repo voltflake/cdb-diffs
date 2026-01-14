@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_win_skills_5",
+  "scope": "public",
+  "name": {
+    "text": "Stay Agile - Daily",
+    "data": {
+      "pt": {
+        "original": "Stay Agile - Daily",
+        "translation": "Agilidade em Primeiro Lugar - Diário"
+      },
+      "de": {
+        "original": "Stay Agile - Daily",
+        "translation": "Bleib locker - Täglich"
+      },
+      "fr": {
+        "original": "Stay Agile - Daily",
+        "translation": "Agile comme un chat (quotidien)"
+      },
+      "es": {
+        "original": "Stay Agile - Daily",
+        "translation": "Hasta la victoria, con destreza"
+      },
+      "ru": {
+        "original": "Stay Agile - Daily",
+        "translation": "Не сиди на месте (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Win as many matches with a Skill Role Hero as you can before the timer runs out (Goal: 3)",
+    "data": {
+      "pt": {
+        "original": "Win as many matches with a Skill Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Ganhar o máximo de partidas com um herói no papel de Habilidade antes do tempo acabar (Objetivo: 3)"
+      },
+      "de": {
+        "original": "Win as many matches with a Skill Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Gewinn vor Ablauf der Zeit so viele Matche als Profi-Held, wie du schaffst (Ziel: 3)."
+      },
+      "fr": {
+        "original": "Win as many matches with a Skill Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Remporter le plus de parties avec un héros de la classe « Experts » avant la fin du chrono (objectif : 3 parties)."
+      },
+      "es": {
+        "original": "Win as many matches with a Skill Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Gana 3 partidas con personajes de clase Destreza antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Win as many matches with a Skill Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Выиграй максимум сражений (минимум 3) героем «Умение» за отведенное время"
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 100,
+  "label": "skills",
+  "counters": [
+    {
+      "type": "score",
+      "score": "win_skills"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_astro_orbital_beacon": 300
+  }
+}

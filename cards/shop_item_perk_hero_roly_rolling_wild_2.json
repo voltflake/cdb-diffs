@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_roly_rolling_wild_2",
+  "scope": "public",
+  "name": {
+    "text": "Rolling Wild II",
+    "data": {
+      "fr": {
+        "original": "Rolling Wild II",
+        "translation": "Alors, ça roule ? II"
+      },
+      "es": {
+        "original": "Rolling Wild II",
+        "translation": "A rodar sin parar II"
+      },
+      "ru": {
+        "original": "Rolling Wild II",
+        "translation": "Дикие покатушки II"
+      },
+      "de": {
+        "original": "Rolling Wild II",
+        "translation": "Wildes Rumgerolle II"
+      },
+      "pt": {
+        "original": "Rolling Wild II",
+        "translation": "Devastação Rolante II"
+      }
+    }
+  },
+  "description": {
+    "text": "Allows movement at 20% of normal speed whilst the Emplacement Mode Active Ability is in use / Increases Active Ability cooldown by 10 seconds",
+    "data": {
+      "fr": {
+        "original": "Allows movement at 20% of normal speed whilst the Emplacement Mode Active Ability is in use / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Vitesse de mouvement : 20 % de la vitesse de base quand Mise en batterie est activée / Mise en batterie – Temps de rechargement : +5 sec."
+      },
+      "es": {
+        "original": "Allows movement at 20% of normal speed whilst the Emplacement Mode Active Ability is in use / Increases Active Ability cooldown by 5 seconds",
+        "translation": "20% velocidad de movimiento mientras está en uso Cortina protectora / +5 segundos el tiempo de recarga de la destreza activa"
+      },
+      "ru": {
+        "original": "Allows movement at 20% of normal speed whilst the Emplacement Mode Active Ability is in use / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Позволяет увеличить обычную скорость движения на 20% при использовании активной способности Агрессивная защита / Повышает время перезарядки активной способности на 5 сек."
+      },
+      "de": {
+        "original": "Allows movement at 20% of normal speed whilst the Emplacement Mode Active Ability is in use / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Ermöglicht ein um 20 % erhöhtes Bewegungstempo, während die aktive Fähigkeit 'Stellungsmodus' verwendet wird. / Erhöht die Aufladezeit der aktiven Fähigkeit um 5 Sekunden."
+      },
+      "pt": {
+        "original": "Allows movement at 20% of normal speed whilst the Emplacement Mode Active Ability is in use / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Permite movimento a 20% da velocidade normal enquanto a habilidade ativa Modo Plataforma está em uso / Aumenta o tempo de espera da Habilidade Ativa em 5 segundos"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_roly_rolling_wild",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_roly_rolling_wild_2"
+  ],
+  "dependency": "perk_hero_roly_rolling_wild_1",
+  "price_virtual": 5000
+}

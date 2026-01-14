@@ -1,0 +1,122 @@
+{
+  "category": "gear",
+  "_id": "gear_roly_robo_paw",
+  "scope": "public",
+  "prefab": "robo_paw",
+  "icon": "weaponicon_roly_tool",
+  "killscore_icon": "icon_killscore_roly_tool",
+  "name": {
+    "text": "RoboPaw",
+    "data": {
+      "ru": {
+        "original": "RoboPaw",
+        "translation": "Роборука"
+      },
+      "es": {
+        "original": "RoboPaw",
+        "translation": "Robogarra"
+      },
+      "de": {
+        "original": "RoboPaw",
+        "translation": "RoboPfote"
+      },
+      "pt": {
+        "original": "RoboPaw",
+        "translation": "RoboPata"
+      },
+      "fr": {
+        "original": "RoboPaw",
+        "translation": "RoboPatte"
+      }
+    }
+  },
+  "description": {
+    "text": "The multifunction RoboPaw allows Roy Poly Fat Fat to quickly dig, build and damage objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+    "data": {
+      "ru": {
+        "original": "The multifunction RoboPaw allows Roy Poly Fat Fat to quickly dig, build and damage objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "C помощью универсальной роборуки Roly Poly строит и уничтожает объекты, а также копает.  <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      },
+      "es": {
+        "original": "The multifunction RoboPaw allows Roy Poly Fat Fat to quickly dig, build and damage objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "de": {
+        "original": "The multifunction RoboPaw allows Roy Poly Fat Fat to quickly dig, build and damage objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Durch die Multifunktion-RoboPfote kann Roly Poly Fat Fat schnell graben, bauen und Ziele beschädigen. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "pt": {
+        "original": "The multifunction RoboPaw allows Roy Poly Fat Fat to quickly dig, build and damage objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "A RoboPata multifuncional permite que Roy Poly Fat Fat escave, construa e cause danos em objetivos rapidamente. <BINDING_CAST1> para escavar, <BINDING_CAST2> para construir."
+      },
+      "fr": {
+        "original": "The multifunction RoboPaw allows Roy Poly Fat Fat to quickly dig, build and damage objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Grâce à sa RoboPatte multifonction, Roly Poly Fat Fat peut creuser, construire et infliger des dégâts aux objectifs rapidement. Utilisez l'action principale (<BINDING_CAST1>) pour creuser et l'action secondaire (<BINDING_CAST2>) pour construire."
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "roly_icon_tool",
+  "render_fov": 30,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "reticles": [
+    {
+      "type": "dot",
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true
+    }
+  ],
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 3,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 5,
+          "world_damage": 25,
+          "objective_damage": 15,
+          "mining": true,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "impact": "impact_melee_common"
+      },
+      "timing": {
+        "pre_attack_time": 0.15,
+        "attack_time": 0.15
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "build",
+      "range": 3,
+      "lock": "movement_and_rotation",
+      "show_ghost": true,
+      "cast_on_release": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "timing": {
+        "attack_time": 0
+      },
+      "build_modifier": 1,
+      "auto_switch": true
+    }
+  ]
+}

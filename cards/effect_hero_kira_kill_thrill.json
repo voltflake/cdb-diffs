@@ -1,0 +1,19 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_kira_kill_thrill",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "duration": 5,
+  "labels": [],
+  "effect": {
+    "type": "self",
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_status_regen_health_5",
+      "effect_status_shielded"
+    ]
+  }
+}

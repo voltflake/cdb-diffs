@@ -1,0 +1,139 @@
+{
+  "category": "gear",
+  "_id": "gear_doc_eliza_chem_grenade_splashing_damage_1",
+  "scope": "public",
+  "prefab": "acid_grenade",
+  "icon": "weaponicon_eliza_W2",
+  "killscore_icon": "icon_killscore_acidgrenade",
+  "name": {
+    "text": "Chem Grenade",
+    "data": {
+      "ru": {
+        "original": "Chem Grenade",
+        "translation": "Химическая граната"
+      },
+      "es": {
+        "original": "Chem Grenade",
+        "translation": "Granada química"
+      },
+      "de": {
+        "original": "Chem Grenade",
+        "translation": "Chemiegranate"
+      },
+      "pt": {
+        "original": "Chem Grenade",
+        "translation": "Granada Química"
+      },
+      "fr": {
+        "original": "Chem Grenade",
+        "translation": "Grenade chimique"
+      }
+    }
+  },
+  "description": {
+    "text": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+    "data": {
+      "ru": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Граната, выпускающая ядовитое облако. Превосходно подходит для нанесения урона по площади. Используй ПКМ, чтобы бросить гранату рядом с собой."
+      },
+      "es": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Emite una nube tóxica excelente para controlar áreas. Haz clic para lanzarlas lejos o clic derecho para lanzarlas cerca."
+      },
+      "de": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Löst eine ätzende Gaswolke aus. Sehr gut für die Gebietskontrolle. Mit Rechtsklick lässt du eine an deinem Standort fallen."
+      },
+      "pt": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Uma granada que emite uma nuvem de gás corrosivo. Excelente para controle de área. Use o tiro secundário para largá-la."
+      },
+      "fr": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Une grenade qui émet un nuage corrosif. Elle est très utile pour prendre le contrôle d'une zone. Utilisez la commande d'action secondaire pour la lâcher."
+      }
+    }
+  },
+  "animation_tag": "AcidGrenade",
+  "primary_fire_icon": "eliza_icon_w2_grenade",
+  "render_fov": 30,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 8,
+        "base_regen": 0.25
+      }
+    }
+  ],
+  "reticles": [
+    {
+      "type": "hashed",
+      "application": "opponent_only",
+      "preview_damage_range": 0,
+      "preview_max_range": 0,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "throw",
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_doc_eliza_chem_grenade_primary",
+        "min_speed": 15,
+        "max_speed": 25,
+        "hold_interval": 0.5
+      },
+      "hit_effect": {
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_eliza_acid_cloud_splashing_damage_1",
+        "impact": "impact_eliza_explosion_acid_grenade"
+      },
+      "timing": {
+        "pre_attack_time": 0.4,
+        "attack_time": 0.6
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "throw",
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_doc_eliza_chem_grenade_secondary",
+        "min_speed": 1.5
+      },
+      "hit_effect": {
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_eliza_acid_cloud_splashing_damage_1",
+        "impact": "impact_eliza_explosion_acid_grenade"
+      },
+      "timing": {
+        "pre_attack_time": 0.45,
+        "attack_time": 0.45
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

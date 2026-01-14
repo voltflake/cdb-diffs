@@ -1,0 +1,32 @@
+{
+  "category": "projectile",
+  "_id": "projectile_ninja_shuriken_arc",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/Shuriken",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "gravity": 10,
+    "timeout": 0.5,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "AttachmentNode_Shuriken",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 5
+  },
+  "unit_attachment": {
+    "name": "AttachmentNode_Shuriken",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 5
+  }
+}

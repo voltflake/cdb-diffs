@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_wolf_of_block_street",
+  "scope": "public",
+  "steam_tag": "achievement_wolf_of_block_street",
+  "requires_stats_int": {
+    "int_accumulate_resources": 1000000
+  },
+  "requires_stats_float": {}
+}

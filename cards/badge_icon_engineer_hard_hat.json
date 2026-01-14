@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_engineer_hard_hat",
+  "scope": "public",
+  "icon": "progress_engineer_item1",
+  "name": {
+    "text": "Hard Hat",
+    "data": {
+      "ru": {
+        "original": "Hard Hat",
+        "translation": "Защитная каска"
+      },
+      "es": {
+        "original": "Hard Hat",
+        "translation": "Casco de construcción"
+      },
+      "de": {
+        "original": "Hard Hat",
+        "translation": "Schutzhelm"
+      },
+      "pt": {
+        "original": "Hard Hat",
+        "translation": "Capacete"
+      },
+      "fr": {
+        "original": "Hard Hat",
+        "translation": "Casque de chantier"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

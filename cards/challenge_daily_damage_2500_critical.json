@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_damage_2500_critical",
+  "scope": "public",
+  "name": {
+    "text": "Tin Head - Daily",
+    "data": {
+      "pt": {
+        "original": "Tin Head - Daily",
+        "translation": "Cabeça de Lata - Diário"
+      },
+      "de": {
+        "original": "Tin Head - Daily",
+        "translation": "Blechkopf - Täglich"
+      },
+      "fr": {
+        "original": "Tin Head - Daily",
+        "translation": "Du plomb dans la tête (quotidien)"
+      },
+      "es": {
+        "original": "Tin Head - Daily",
+        "translation": "Cabeza de metal"
+      },
+      "ru": {
+        "original": "Tin Head - Daily",
+        "translation": "Целься в голову (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Deal as much damage with headshots as you can before the timer runs out (Goal: 500)",
+    "data": {
+      "pt": {
+        "original": "Deal as much damage with headshots as you can before the timer runs out (Goal: 500)",
+        "translation": "Causar o máximo de dano que puder com tiros na cabeça antes do tempo acabar (Objetivo: 500)"
+      },
+      "de": {
+        "original": "Deal as much damage with headshots as you can before the timer runs out (Goal: 500)",
+        "translation": "Richte vor Ablauf der Zeit so viel Schaden durch Headshots an, wie du schaffst (Ziel: 500)."
+      },
+      "fr": {
+        "original": "Deal as much damage with headshots as you can before the timer runs out (Goal: 500)",
+        "translation": "Infliger le plus de dégâts par tirs en pleine tête avant la fin du chrono (objectif : 500 points de dégâts)."
+      },
+      "es": {
+        "original": "Deal as much damage with headshots as you can before the timer runs out (Goal: 500)",
+        "translation": "Causa 500 puntos de daño mediante disparos a la cabeza antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Deal as much damage with headshots as you can before the timer runs out (Goal: 500)",
+        "translation": "Нанеси врагу макс. кол-во урона (мин. 500 ед.) за отведенное время. Стреляй только в голову."
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 80,
+  "label": "damage",
+  "counters": [
+    {
+      "type": "score",
+      "score": "damage_player_critical_by_hero"
+    }
+  ],
+  "total_value_required": 500,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_hunter_tiki": 300
+  }
+}

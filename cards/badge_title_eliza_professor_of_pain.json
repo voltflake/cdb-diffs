@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_eliza_professor_of_pain",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Professor of Pain",
+    "data": {
+      "ru": {
+        "original": "Professor of Pain",
+        "translation": "Магистр боли"
+      },
+      "es": {
+        "original": "Professor of Pain",
+        "translation": "Ciencias del dolor"
+      },
+      "de": {
+        "original": "Professor of Pain",
+        "translation": "Schmerzdoktorin"
+      },
+      "pt": {
+        "original": "Professor of Pain",
+        "translation": "Mestre da Dor"
+      },
+      "fr": {
+        "original": "Professor of Pain",
+        "translation": "Professeur Douleur"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

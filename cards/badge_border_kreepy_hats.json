@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_kreepy_hats",
+  "scope": "public",
+  "icon": "progress_kreepy_border2",
+  "name": {
+    "text": "Klown Hats",
+    "data": {
+      "ru": {
+        "original": "Klown Hats",
+        "translation": "Клоунские шляпы"
+      },
+      "es": {
+        "original": "Klown Hats",
+        "translation": "Sombreros de payaso"
+      },
+      "de": {
+        "original": "Klown Hats",
+        "translation": "Clownhüte"
+      },
+      "pt": {
+        "original": "Klown Hats",
+        "translation": "Chapéus de Palhaço"
+      },
+      "fr": {
+        "original": "Klown Hats",
+        "translation": "Chapeaux de clown"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

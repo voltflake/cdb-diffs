@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_off_quick_fingers_1",
+  "scope": "public",
+  "name": {
+    "text": "Quick Fingers I",
+    "data": {
+      "de": {
+        "original": "Quick Fingers I",
+        "translation": "Schnellfinger I"
+      },
+      "pt": {
+        "original": "Quick Fingers I",
+        "translation": "Dedos Ágeis I"
+      },
+      "es": {
+        "original": "Quick Fingers I",
+        "translation": "Dedos rápidos I"
+      },
+      "fr": {
+        "original": "Quick Fingers I",
+        "translation": "As de la gâchette I"
+      },
+      "ru": {
+        "original": "Quick Fingers I",
+        "translation": "Ловкие пальчики I"
+      }
+    }
+  },
+  "description": {
+    "text": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+    "data": {
+      "de": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "-10 % Nachladezeit bei allen Waffen / -10 % Munitionsvorrat für alle Waffen"
+      },
+      "pt": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "Tempo de recarregamento para todas as armas reduzido em 10% / Acervo de munição para todas as armas reduzido em 10%"
+      },
+      "es": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "-10% tiempo de recarga para todas las armas / -10% reserva de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "Temps de rechargement (toutes armes confondues) : - 10 % / Munitions (toutes armes confondues) : - 10 %"
+      },
+      "ru": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "Время перезарядки всего оружия сокращается на 10%. / Количество боеприпасов для всего оружия уменьшается на 10%."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Offensive",
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    }
+  },
+  "image": "shop_perk_off_quick_fingers",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_off_quick_fingers_1"
+  ],
+  "price_virtual": 500
+}

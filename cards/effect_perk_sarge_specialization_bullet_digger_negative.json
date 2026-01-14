@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_sarge_specialization_bullet_digger_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "mining_bonus": -0.2
+    }
+  }
+}

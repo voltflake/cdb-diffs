@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_kill_9_brains",
+  "scope": "public",
+  "name": {
+    "text": "Defense Breacher - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Destruidor de Defesas - Várias Partidas"
+      },
+      "de": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Verteidigungsbrecher - Multimatch"
+      },
+      "fr": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Briseur de barrages (multi)"
+      },
+      "es": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Defensa quebrantada"
+      },
+      "ru": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Разрушитель (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Kill 3 Brains Role Heroes over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Matar 3 heróis no papel de Mente num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Töte 3 Genie-Helden in egal wie vielen Matchen."
+      },
+      "fr": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Tuer 3 héros de la classe « Cerveaux » (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Mata a 3 personajes de clase Inteligencia en una o más partidas"
+      },
+      "ru": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Убей 3 вражеских героев «Голова» за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "kill",
+  "counters": [
+    {
+      "type": "score",
+      "score": "kill_brains"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_kira_portal": 150
+  }
+}

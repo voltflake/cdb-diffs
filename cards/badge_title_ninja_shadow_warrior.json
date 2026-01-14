@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_ninja_shadow_warrior",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Shadow Warrior",
+    "data": {
+      "ru": {
+        "original": "Shadow Warrior",
+        "translation": "Воин тени"
+      },
+      "es": {
+        "original": "Shadow Warrior",
+        "translation": "Guerrero de las sombras"
+      },
+      "de": {
+        "original": "Shadow Warrior",
+        "translation": "Schattenkrieger"
+      },
+      "pt": {
+        "original": "Shadow Warrior",
+        "translation": "Guerreiro das Sombras"
+      },
+      "fr": {
+        "original": "Shadow Warrior",
+        "translation": "Guerrier de l'ombre"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_sarge_grenade_blast_1",
+  "scope": "public",
+  "name": {
+    "text": "Grenade Blast I",
+    "data": {
+      "fr": {
+        "original": "Grenade Blast I",
+        "translation": "Explosion contrôlée I"
+      },
+      "es": {
+        "original": "Grenade Blast I",
+        "translation": "Esquirlas de granada I"
+      },
+      "ru": {
+        "original": "Grenade Blast I",
+        "translation": "Взрыв гранаты I"
+      },
+      "de": {
+        "original": "Grenade Blast I",
+        "translation": "Granateneinschlag I"
+      },
+      "pt": {
+        "original": "Grenade Blast I",
+        "translation": "Granada Explosiva I"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the radius of the Frag Grenade Active Ability explosion by 0.5 / Increases Frag Grenade Active Ability cooldown by 3 seconds",
+    "data": {
+      "fr": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 0.5 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "Grenade à fragmentation – Portée de l'explosion : +0,5 / Grenade à fragmentation – Temps de rechargement : +5 sec."
+      },
+      "es": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 0.5 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "+0,5 espacios radio de explosión de la destreza Granada / +5 segundos tiempo de recarga de la destreza Granada"
+      },
+      "ru": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 0.5 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус взрыва при использовании активной способности Осколочная граната на 0.5 / Повышает время перезарядки активной способности Осколочная граната на 5 сек."
+      },
+      "de": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 0.5 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "+0,5 Radiuserweiterung der Explosion der aktiven Fähigkeit 'Splittergranate' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Splittergranate'"
+      },
+      "pt": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 0.5 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta o raio da explosão da habilidade ativa Granada de Fragmentação em 0.5 / Aumenta o tempo de espera da Habilidade Ativa Granada de Fragmentação em 5 segundos"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_sarge_grenade_blast",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_sarge_grenade_blast_1"
+  ],
+  "price_virtual": 1500
+}

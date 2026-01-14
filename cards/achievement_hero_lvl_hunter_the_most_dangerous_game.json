@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_hero_lvl_hunter_the_most_dangerous_game",
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_hunter_the_most_dangerous_game",
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_hunter": 100
+  },
+  "requires_stats_float": {}
+}

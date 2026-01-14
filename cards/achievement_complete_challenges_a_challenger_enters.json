@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_complete_challenges_a_challenger_enters",
+  "scope": "public",
+  "steam_tag": "achievement_complete_challenges_a_challenger_enters",
+  "requires_stats_int": {
+    "int_challendes_completed": 3
+  },
+  "requires_stats_float": {}
+}

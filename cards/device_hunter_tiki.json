@@ -1,0 +1,76 @@
+{
+  "category": "device",
+  "_id": "device_hunter_tiki",
+  "scope": "public",
+  "icon": "block_tiki",
+  "group_key": "device_group_hunter_tiki",
+  "name": {
+    "text": "Tiki Head",
+    "data": {
+      "ru": {
+        "original": "Tiki Head",
+        "translation": "Стреляющая голова"
+      },
+      "es": {
+        "original": "Tiki Head",
+        "translation": "Cabeza tiki"
+      },
+      "de": {
+        "original": "Tiki Head",
+        "translation": "Tiki-Kopf"
+      },
+      "pt": {
+        "original": "Tiki Head",
+        "translation": "Cabeça Tiki"
+      },
+      "fr": {
+        "original": "Tiki Head",
+        "translation": "Totem tiki"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Особый блок. Автоматически стреляет дротиками малой дальности по навесной траектории, вызывая у врага кровотечение, дезориентируя и показывая его на радаре."
+      },
+      "es": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Dispara dardos que desorientan y dañan al enemigo y revelan su posición en el radar."
+      },
+      "de": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Heldenblock. Feuert Pfeile auf kurze Distanz ab, die Gegner zum Bluten bringen, verwirren und auf dem Radar erscheinen lassen."
+      },
+      "pt": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Bloco de herói. Dispara automaticamente dardos de curto alcance que desorientam o alvo, causando sangramento e fazendo com que ele apareça no radar."
+      },
+      "fr": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Bloc spécial. Lance automatiquement des fléchettes de courte portée, causant saignements et désorientation, et faisant apparaître la cible sur le radar."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": true,
+  "ghost_radius": 5,
+  "ghost_sector": 30,
+  "device_levels": [
+    "unit_device_hunter_tiki_lvl01",
+    "unit_device_hunter_tiki_lvl02",
+    "unit_device_hunter_tiki_lvl03",
+    "unit_device_hunter_tiki_lvl04",
+    "unit_device_hunter_tiki_lvl05",
+    "unit_device_hunter_tiki_lvl06",
+    "unit_device_hunter_tiki_lvl07",
+    "unit_device_hunter_tiki_lvl08",
+    "unit_device_hunter_tiki_lvl09",
+    "unit_device_hunter_tiki_lvl10"
+  ]
+}

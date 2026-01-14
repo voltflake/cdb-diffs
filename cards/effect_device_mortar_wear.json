@@ -1,0 +1,18 @@
+{
+  "category": "effect",
+  "_id": "effect_device_mortar_wear",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "duration": 1,
+  "labels": [
+    "dot_mechanic"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "bleeding": 25
+    }
+  }
+}

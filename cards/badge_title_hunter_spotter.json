@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_hunter_spotter",
+  "scope": "public",
+  "icon": "progress_hunter_title1",
+  "name": {
+    "text": "Spotter",
+    "data": {
+      "ru": {
+        "original": "Spotter",
+        "translation": "Меткий стрелок"
+      },
+      "es": {
+        "original": "Spotter",
+        "translation": "Francotirador"
+      },
+      "de": {
+        "original": "Spotter",
+        "translation": "Adlerauge"
+      },
+      "pt": {
+        "original": "Spotter",
+        "translation": "Espreitador"
+      },
+      "fr": {
+        "original": "Spotter",
+        "translation": "Guetteur"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

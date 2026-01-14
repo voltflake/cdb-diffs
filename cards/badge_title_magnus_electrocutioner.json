@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_magnus_electrocutioner",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Electrocutioner",
+    "data": {
+      "ru": {
+        "original": "Electrocutioner",
+        "translation": "Электроманьяк"
+      },
+      "es": {
+        "original": "Electrocutioner",
+        "translation": "Electricista"
+      },
+      "de": {
+        "original": "Electrocutioner",
+        "translation": "Stromschläger"
+      },
+      "pt": {
+        "original": "Electrocutioner",
+        "translation": "Eletrocutor"
+      },
+      "fr": {
+        "original": "Electrocutioner",
+        "translation": "Électrocuteur"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

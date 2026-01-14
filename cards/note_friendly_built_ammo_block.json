@@ -1,0 +1,32 @@
+{
+  "category": "notification",
+  "_id": "note_friendly_built_ammo_block",
+  "scope": "public",
+  "small_notify_text": {
+    "text": "<PLAYER> has built",
+    "data": {
+      "ru": {
+        "original": "<PLAYER> has built",
+        "translation": "<PLAYER> строит"
+      },
+      "es": {
+        "original": "<PLAYER> has built",
+        "translation": "<PLAYER> construyó"
+      },
+      "de": {
+        "original": "<PLAYER> has built",
+        "translation": "<PLAYER> baute"
+      },
+      "pt": {
+        "original": "<PLAYER> has built",
+        "translation": "<PLAYER> construiu"
+      },
+      "fr": {
+        "original": "<PLAYER> has built",
+        "translation": "<PLAYER> a construit"
+      }
+    }
+  },
+  "world_notify_icon": "activityscroll_ammoblock",
+  "show_on_kill_scroll": true
+}

@@ -1,0 +1,68 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_chest_tier_2",
+  "scope": "public",
+  "name": {
+    "text": "Gold Bounty Block",
+    "data": {
+      "de": {
+        "original": "Gold Bounty Block",
+        "translation": "Gold-Beute-Block"
+      },
+      "fr": {
+        "original": "Gold Bounty Block",
+        "translation": "Bloc de butin d'or"
+      },
+      "es": {
+        "original": "Gold Bounty Block",
+        "translation": "Regabloque de oro"
+      },
+      "pt": {
+        "original": "Gold Bounty Block",
+        "translation": "Bloco Premiado Ouro"
+      },
+      "ru": {
+        "original": "Gold Bounty Block",
+        "translation": "Золотой блок наживы"
+      }
+    }
+  },
+  "description": {
+    "text": "Follow the yellow block road! \n \nThis Gold Bounty Block gives up to 800 Dust to spend on your Block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+    "data": {
+      "de": {
+        "original": "Follow the yellow block road! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Folge dem Blockweg des Goldes! \n\nEin Gold-Beute-Block bringt dir zwischen 150 und 300 Kies zum Verbessern deiner Blöcke ein und dazu noch eine Chance auf neue Blöcke, Helden und Skins!"
+      },
+      "fr": {
+        "original": "Follow the yellow block road! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Suivez la route des blocs jaunes ! \n \nUn bloc d'or confère entre 150 et 300 grains de poussière pour débloquer des améliorations de blocs ! Vous aurez aussi une chance de rafler de nouveaux blocs, héros ou apparences !"
+      },
+      "pt": {
+        "original": "Follow the yellow block road! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Siga a estrada de tijolos amarelos! \n \nEste bloco premiado de ouro pode dar entre 150 e 300 de poeira para gastar em melhorias para blocos, além de uma chance de obter novos blocos, heróis ou visuais!"
+      },
+      "es": {
+        "original": "Follow the yellow block road! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "¡Sigue la senda de los ladrillos dorados!\n\nEste regabloque de oro brinda entre 150 y 300 partes de polvo que podrás gastar en mejoras de bloques, además de chances de conseguir nuevos bloques, personajes y aspectos."
+      },
+      "ru": {
+        "original": "Follow the yellow block road! \n \nThis Gold Bounty Block can give you between 150 and 300 Dust for your block upgrades, along with a chance of getting New Blocks, Heroes, or Skins!",
+        "translation": "Иди по дороге из желтых кирпичей! \n \nЭтот золотой блок наживы может дать тебе в награду от 150 до 300 ед. пыли для улучшения блоков, при этом есть шанс получить новые блоки, героев или варианты внешности!"
+      }
+    }
+  },
+  "short_description": {
+    "text": "",
+    "data": {}
+  },
+  "image": "shop_chest_gold",
+  "featured_image": "shop_chest_gold",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "loot_crate_uncommon"
+  ],
+  "price_real": 200
+}

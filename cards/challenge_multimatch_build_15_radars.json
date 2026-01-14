@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_build_15_radars",
+  "scope": "public",
+  "name": {
+    "text": "Telecom Network - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Rede de Telecomunicações - Várias Partidas"
+      },
+      "de": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Gut vernetzt - Multimatch"
+      },
+      "fr": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Réseaux de télécom (multi)"
+      },
+      "es": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Red de telecomunicaciones"
+      },
+      "ru": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Да будет связь (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 9 Radar Blocks over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Construir 9 blocos de radar num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Platzier 9 Radare in egal wie vielen Matchen."
+      },
+      "fr": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Placer 9 radars (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Coloca 9 radares en una o más partidas"
+      },
+      "ru": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Установи 9 радаров за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_radar_cogwheel"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_radar"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_radar_engineer"
+    }
+  ],
+  "total_value_required": 9,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_radar": 200
+  }
+}

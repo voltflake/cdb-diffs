@@ -1,0 +1,18 @@
+{
+  "category": "effect",
+  "_id": "effect_device_djinn_lamp_cloud_lvl04",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 5,
+    "interval_effects": [],
+    "interval": 0.33,
+    "constant_effects": [
+      "effect_device_djinn_lamp_cloud_damage_lvl04"
+    ]
+  }
+}

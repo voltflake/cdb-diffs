@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_sandbag",
+  "scope": "public",
+  "icon": "block_dirt_player",
+  "group_key": "device_group_block_sandbag",
+  "name": {
+    "text": "Sandbag",
+    "data": {
+      "ru": {
+        "original": "Sandbag",
+        "translation": "Мешок с песком"
+      },
+      "es": {
+        "original": "Sandbag",
+        "translation": "Arena"
+      },
+      "de": {
+        "original": "Sandbag",
+        "translation": "Sandsack"
+      },
+      "pt": {
+        "original": "Sandbag",
+        "translation": "Saco de Areia"
+      },
+      "fr": {
+        "original": "Sandbag",
+        "translation": "Bloc de sable"
+      }
+    }
+  },
+  "description": {
+    "text": "Building Block. The most durable of the building blocks. Stack'em up soldier!",
+    "data": {
+      "ru": {
+        "original": "Building Block. The most durable of the building blocks. Stack'em up soldier!",
+        "translation": "Блок. Самый прочный строительный блок. Готовим укрытие, солдат!"
+      },
+      "es": {
+        "original": "Building Block. The most durable of the building blocks. Stack'em up soldier!",
+        "translation": "Es el bloque más duradero."
+      },
+      "de": {
+        "original": "Building Block. The most durable of the building blocks. Stack'em up soldier!",
+        "translation": "Baublock. Hält am längsten von allen Blöcken. Fang schon mal mit dem Stapeln an, Soldat!"
+      },
+      "pt": {
+        "original": "Building Block. The most durable of the building blocks. Stack'em up soldier!",
+        "translation": "Bloco de construção. O mais resistente dos blocos de construção. Comece a empilhar, soldado!"
+      },
+      "fr": {
+        "original": "Building Block. The most durable of the building blocks. Stack'em up soldier!",
+        "translation": "Bloc de construction. Le plus résistant de tous. Allez, soldat, au boulot, ils ne s'empileront pas tout seuls !"
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_sandbag_lvl01",
+    "block_sandbag_lvl02",
+    "block_sandbag_lvl03",
+    "block_sandbag_lvl04",
+    "block_sandbag_lvl05",
+    "block_sandbag_lvl06",
+    "block_sandbag_lvl07",
+    "block_sandbag_lvl08",
+    "block_sandbag_lvl09",
+    "block_sandbag_lvl10"
+  ]
+}

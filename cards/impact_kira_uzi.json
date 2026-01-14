@@ -1,0 +1,11 @@
+{
+  "category": "impact",
+  "_id": "impact_kira_uzi",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/KiraUziHit",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/KiraUziHit",
+  "impact_type": "bullet",
+  "affect_material": true,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

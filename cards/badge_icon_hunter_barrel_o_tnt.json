@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_hunter_barrel_o_tnt",
+  "scope": "public",
+  "icon": "progress_hunter_item_prog50",
+  "name": {
+    "text": "Barrel O' TNT",
+    "data": {
+      "ru": {
+        "original": "Barrel O' TNT",
+        "translation": "Бочка с взрывчаткой"
+      },
+      "es": {
+        "original": "Barrel O' TNT",
+        "translation": "Barril de TNT"
+      },
+      "de": {
+        "original": "Barrel O' TNT",
+        "translation": "TNT-Fass"
+      },
+      "pt": {
+        "original": "Barrel O' TNT",
+        "translation": "Dinamite"
+      },
+      "fr": {
+        "original": "Barrel O' TNT",
+        "translation": "Baril d'explosifs"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

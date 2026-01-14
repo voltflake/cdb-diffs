@@ -1,0 +1,35 @@
+{
+  "category": "notification",
+  "_id": "note_command_help_supply_drop",
+  "scope": "public",
+  "small_notify_text": {
+    "text": "<PLAYER>: Help get the Supply Drop",
+    "data": {
+      "ru": {
+        "original": "<PLAYER>: Help get the Supply Drop",
+        "translation": "<PLAYER>: Помогите взять ящик с ресурсами"
+      },
+      "es": {
+        "original": "<PLAYER>: Help get the Supply Drop",
+        "translation": "<PLAYER>: ¡Ayuden a obtener los suministros!"
+      },
+      "de": {
+        "original": "<PLAYER>: Help get the Supply Drop",
+        "translation": "<PLAYER>: Helft bei der Nachschubkiste!"
+      },
+      "pt": {
+        "original": "<PLAYER>: Help get the Supply Drop",
+        "translation": "<PLAYER>: Ajude a pegar os suprimentos de paraquedas"
+      },
+      "fr": {
+        "original": "<PLAYER>: Help get the Supply Drop",
+        "translation": "<PLAYER> : aidez-moi à récupérer le largage de matériel"
+      }
+    }
+  },
+  "world_notify_icon": "wsi_help",
+  "player_notify_sound": "command_needs_help",
+  "minimap_notify_prefab": "Help",
+  "show_on_kill_scroll": false,
+  "range": 15
+}

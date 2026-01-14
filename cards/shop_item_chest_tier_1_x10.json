@@ -1,0 +1,77 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_chest_tier_1_x10",
+  "scope": "public",
+  "name": {
+    "text": "Silver Bounty Blocks x10",
+    "data": {
+      "de": {
+        "original": "Silver Bounty Blocks x10",
+        "translation": "Silber-Beute-Block x10"
+      },
+      "fr": {
+        "original": "Silver Bounty Blocks x10",
+        "translation": "Bloc de butin d'argent x10"
+      },
+      "es": {
+        "original": "Silver Bounty Blocks x10",
+        "translation": "10 regabloques de plata"
+      },
+      "pt": {
+        "original": "Silver Bounty Blocks x10",
+        "translation": "Bloco Premiado Prata x10"
+      },
+      "ru": {
+        "original": "Silver Bounty Blocks x10",
+        "translation": "Серебр. блок наживы x10"
+      }
+    }
+  },
+  "description": {
+    "text": "Get 10 Silver Bounty Blocks at once! \n \nThis Silver Bounty Block gives up to 300 Dust to spend on your Block upgrades, with a chance of getting new Blocks, Heroes, or Skins!",
+    "data": {
+      "de": {
+        "original": "Get 10 Silver Bounty Blocks at once! \n \nThis Silver Bounty Block can award you with up to 90 Dust to spend on upgrading your Block upgrades, with a chance of getting new Blocks, Heroes, or Skins!",
+        "translation": "Hol dir mit einem Schlag 10 Silber-Beute-Blöcke! \n\nEin Silber-Beute-Block bringt dir bis zu 90 Kies zum Verbessern deiner Blöcke ein und dazu noch eine Chance auf neue Blöcke, Helden und Skins!"
+      },
+      "fr": {
+        "original": "Get 10 Silver Bounty Blocks at once! \n \nThis Silver Bounty Block can award you with up to 90 Dust to spend on upgrading your Block upgrades, with a chance of getting new Blocks, Heroes, or Skins!",
+        "translation": "Raflez 10 blocs d'un coup ! \n \nUn bloc d'argent confère jusqu'à 90 grains de poussière permettant de débloquer des améliorations de blocs ! Vous aurez aussi une chance de rafler de nouveaux blocs, héros ou apparences !"
+      },
+      "pt": {
+        "original": "Get 10 Silver Bounty Blocks at once! \n \nThis Silver Bounty Block can award you with up to 90 Dust to spend on upgrading your Block upgrades, with a chance of getting new Blocks, Heroes, or Skins!",
+        "translation": "Obtenha 10 blocos premiados prata de uma vez! \n \nEste bloco premiado de prata pode lhe dar até 90 de poeira para gastar em melhorias para os seus blocos, com uma chance de obter novos blocos, heróis ou visuais!"
+      },
+      "es": {
+        "original": "Get 10 Silver Bounty Blocks at once! \n \nThis Silver Bounty Block can award you with up to 90 Dust to spend on upgrading your Block upgrades, with a chance of getting new Blocks, Heroes, or Skins!",
+        "translation": "¡Adquiere 10 regabloques de plata!\n\nEste regabloque de plata brinda hasta 90 partes de polvo que podrás gastar en mejoras de bloques, además de chances de conseguir nuevos bloques, personajes y aspectos."
+      },
+      "ru": {
+        "original": "Get 10 Silver Bounty Blocks at once! \n \nThis Silver Bounty Block can award you with up to 90 Dust to spend on upgrading your Block upgrades, with a chance of getting new Blocks, Heroes, or Skins!",
+        "translation": "Получи сразу 10 серебряных блоков наживы! \n \nЭтот серебряный блок наживы может дать тебе в награду до 90 ед. пыли для улучшения блоков, при этом есть шанс получить новые блоки, героев или варианты внешности!"
+      }
+    }
+  },
+  "short_description": {
+    "text": "",
+    "data": {}
+  },
+  "image": "shop_chest_silver",
+  "featured_image": "shop_chest_silver",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common",
+    "loot_crate_common"
+  ],
+  "price_virtual": 25000
+}

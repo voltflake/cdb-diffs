@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_down_rabbit_hole",
+  "scope": "public",
+  "steam_tag": "achievement_down_rabbit_hole",
+  "requires_stats_int": {
+    "int_mine_blocks": 1
+  },
+  "requires_stats_float": {}
+}

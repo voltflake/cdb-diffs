@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_boxer_s1",
+  "scope": "public",
+  "prefab": "Prefabs/Units/SweetScienceS1",
+  "fps_prefab": "Prefabs/Player/SweetSciencePlayerS1",
+  "icon_portrait": "portrait_sweetscience",
+  "icon_portrait_profile": "shop_boxer",
+  "bundle": "character_sweetscience",
+  "fps_bundle": "fps_sweetscience_s1",
+  "name": {
+    "text": "King of the Ring",
+    "data": {
+      "fr": {
+        "original": "King of the Ring",
+        "translation": "Roi du ring"
+      },
+      "es": {
+        "original": "King of the Ring",
+        "translation": "Rey del cuadrilátero"
+      },
+      "de": {
+        "original": "King of the Ring",
+        "translation": "König des Rings"
+      },
+      "pt": {
+        "original": "King of the Ring",
+        "translation": "Rei do Ringue"
+      },
+      "ru": {
+        "original": "King of the Ring",
+        "translation": "Король ринга"
+      }
+    }
+  },
+  "hero_key": "unit_hero_boxer",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "science_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "science_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sweetscience"
+  }
+}

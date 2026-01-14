@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_build_40_heroblock",
+  "scope": "public",
+  "name": {
+    "text": "Working Class Heroes - Daily",
+    "data": {
+      "pt": {
+        "original": "Working Class Heroes - Daily",
+        "translation": "Heróis da Classe Trabalhadora - Diário"
+      },
+      "de": {
+        "original": "Working Class Heroes - Daily",
+        "translation": "Held bei der Arbeit - Täglich"
+      },
+      "fr": {
+        "original": "Working Class Heroes - Daily",
+        "translation": "Stakhanovisme (quotidien)"
+      },
+      "es": {
+        "original": "Working Class Heroes - Daily",
+        "translation": "Trabajadores incansables"
+      },
+      "ru": {
+        "original": "Working Class Heroes - Daily",
+        "translation": "Рабочий класс (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Build as many Hero Blocks as you can before the timer runs out (Goal: 15)",
+    "data": {
+      "pt": {
+        "original": "Build as many Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Construir o máximo de blocos de herói que conseguir antes do tempo acabar (Objetivo: 15)"
+      },
+      "de": {
+        "original": "Build as many Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Platzier vor Ablauf der Zeit so viele Heldenblöcke, wie du schaffst (Ziel: 15)."
+      },
+      "fr": {
+        "original": "Build as many Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Placer le plus de blocs spéciaux avant la fin du chrono (objectif : 15 blocs)."
+      },
+      "es": {
+        "original": "Build as many Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Coloca 15 bloques propios de cada personaje antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Build as many Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Сооруди максимум особых блоков (минимум 15) за отведенное время"
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "score",
+      "score": "hero_blocks_built"
+    }
+  ],
+  "total_value_required": 15,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_kreepy_box": 300
+  }
+}

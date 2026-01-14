@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_practice_makes_perfect",
+  "scope": "public",
+  "steam_tag": "achievement_practice_makes_perfect",
+  "requires_stats_int": {
+    "int_player_tutorial_comleted": 1
+  },
+  "requires_stats_float": {}
+}

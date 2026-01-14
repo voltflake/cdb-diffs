@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_trondson_s1",
+  "scope": "public",
+  "prefab": "Prefabs/Units/TrondsonS1",
+  "fps_prefab": "Prefabs/Player/TrondsonPlayerS1",
+  "icon_portrait": "portrait_trondsonS1",
+  "icon_portrait_profile": "shop_trondson_s1",
+  "bundle": "character_trondson",
+  "fps_bundle": "fps_trondson_s1",
+  "name": {
+    "text": "Trondson",
+    "data": {
+      "fr": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "es": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "de": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "pt": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "ru": {
+        "original": "Trondson",
+        "translation": "Трондсон"
+      }
+    }
+  },
+  "hero_key": "unit_hero_trondson",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

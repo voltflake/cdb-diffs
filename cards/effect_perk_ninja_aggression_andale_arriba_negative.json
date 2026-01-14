@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_ninja_aggression_andale_arriba_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "resource_bonus": -0.05
+    }
+  }
+}

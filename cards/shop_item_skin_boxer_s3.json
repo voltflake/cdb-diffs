@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_boxer_s3",
+  "scope": "public",
+  "name": {
+    "text": "Tribal Science",
+    "data": {
+      "de": {
+        "original": "Tribal Science",
+        "translation": "Tribal-Science"
+      },
+      "pt": {
+        "original": "Tribal Science",
+        "translation": "Ciência Tribal"
+      },
+      "es": {
+        "original": "Tribal Science",
+        "translation": "Tatuajes tribales"
+      },
+      "fr": {
+        "original": "Tribal Science",
+        "translation": "Science tribale"
+      },
+      "ru": {
+        "original": "Tribal Science",
+        "translation": "Древний Science"
+      }
+    }
+  },
+  "description": {
+    "text": "When he's not creating mechanical marvels for the battlefield, Sweet's a bit of a world traveler. After several months in the South Pacific he's come back looking rather magnificent.",
+    "data": {
+      "de": {
+        "original": "When he's not creating mechanical marvels for the battlefield, Sweet's a bit of a world traveler. After several months in the South Pacific he's come back looking rather magnificent.",
+        "translation": "Wenn er nicht gerade mechanische Wunderwerke für das Schlachtfeld entwickelt, reist Sweet gerne durch die Welt. Nach mehreren Monaten im Südpazifik ist er ziemlich beeindruckend zurückgekehrt."
+      },
+      "pt": {
+        "original": "When he's not creating mechanical marvels for the battlefield, Sweet's a bit of a world traveler. After several months in the South Pacific he's come back looking rather magnificent.",
+        "translation": "Quando ele não está criando maravilhas mecânicas para o campo de batalha, Sweet Science gosta de viajar. Depois de alguns meses no Pacífico Sul, ele voltou com visual bem legal."
+      },
+      "es": {
+        "original": "When he's not creating mechanical marvels for the battlefield, Sweet's a bit of a world traveler. After several months in the South Pacific he's come back looking rather magnificent.",
+        "translation": "Luego de pasar varios meses en una isla del Pacífico Sur, Sweet Science decidió llevarse esa experiencia impresa en la piel. Los resultados están a la vista."
+      },
+      "fr": {
+        "original": "When he's not creating mechanical marvels for the battlefield, Sweet's a bit of a world traveler. After several months in the South Pacific he's come back looking rather magnificent.",
+        "translation": "Lorsqu'il n'est pas occupé à concevoir des bijoux de technologie militaire, Sweet adore voyager. Après plusieurs mois passés dans le Pacifique Sud, il est de retour avec un look des plus glorieux."
+      },
+      "ru": {
+        "original": "When he's not creating mechanical marvels for the battlefield, Sweet's a bit of a world traveler. After several months in the South Pacific he's come back looking rather magnificent.",
+        "translation": "Когда Sweet Science отдыхает от работы — создания своих боевых шедевров, он путешествует. Погостив несколько месяцев на островах Тихого океана, он набрался сил и выглядит на все сто."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_boxer_s3",
+  "featured_image": "shop_boxer_s3_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_boxer_s3"
+  ],
+  "dependency": "unit_hero_boxer",
+  "price_real": 300
+}

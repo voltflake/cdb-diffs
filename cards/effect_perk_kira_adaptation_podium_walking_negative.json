@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_kira_adaptation_podium_walking_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_gain": -0.2
+    }
+  }
+}

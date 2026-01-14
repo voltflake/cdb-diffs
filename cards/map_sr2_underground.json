@@ -1,0 +1,192 @@
+{
+  "category": "map",
+  "_id": "map_sr2_underground",
+  "scope": "public",
+  "name": {
+    "text": "(Draft) Underground",
+    "data": {
+      "ru": {
+        "original": "(Draft) Underground",
+        "translation": "(Draft) Underground"
+      },
+      "es": {
+        "original": "(Draft) Underground",
+        "translation": "(DRAFT) Underground"
+      },
+      "de": {
+        "original": "(Draft) Underground",
+        "translation": "(Draft) Underground"
+      },
+      "pt": {
+        "original": "(Draft) Underground",
+        "translation": "(Draft) Underground"
+      },
+      "fr": {
+        "original": "(Draft) Underground",
+        "translation": "(Draft) Underground"
+      }
+    }
+  },
+  "description": {
+    "text": "(Draft) One Base.",
+    "data": {
+      "ru": {
+        "original": "(Draft) One Base.",
+        "translation": "(Draft) One Base."
+      },
+      "es": {
+        "original": "(Draft) One Base.",
+        "translation": "(DRAFT) Un núcleo."
+      },
+      "de": {
+        "original": "(Draft) One Base.",
+        "translation": "(Draft) Eine Basis."
+      },
+      "pt": {
+        "original": "(Draft) One Base.",
+        "translation": "(Draft) Uma Base."
+      },
+      "fr": {
+        "original": "(Draft) One Base.",
+        "translation": "(Draft) Une base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-underground",
+  "large_image": "Gui/Maps/arena-underground",
+  "data": {
+    "version": 27,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 170,
+        "g": 170,
+        "b": 170,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 18.5,
+          "y": 15,
+          "z": 14.5
+        },
+        "direction": "front",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 125.5,
+          "y": 15,
+          "z": 49.5
+        },
+        "direction": "back",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 18.5,
+          "y": 15,
+          "z": 50.5
+        },
+        "direction": "back",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 125.5,
+          "y": 15,
+          "z": 14.5
+        },
+        "direction": "front",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 37,
+          "y": 10,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 103,
+          "y": 10,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 72,
+          "y": 12,
+          "z": 17
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 72,
+          "y": 12,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "",
+      "render": "Sunset",
+      "plane": "WaterPlane",
+      "plane_position": 0,
+      "kill_position": 0,
+      "barrier_1_team_1": 62.5,
+      "barrier_1_team_2": 81.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 144.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 144,
+      "y": 48,
+      "z": 64
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

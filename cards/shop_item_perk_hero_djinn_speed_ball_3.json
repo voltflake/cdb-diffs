@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_djinn_speed_ball_3",
+  "scope": "public",
+  "name": {
+    "text": "Speed Ball III",
+    "data": {
+      "fr": {
+        "original": "Speed Ball III",
+        "translation": "Orbe véloce III"
+      },
+      "es": {
+        "original": "Speed Ball III",
+        "translation": "Bola rápida III"
+      },
+      "ru": {
+        "original": "Speed Ball III",
+        "translation": "Заряд скорости III"
+      },
+      "de": {
+        "original": "Speed Ball III",
+        "translation": "Tempoball III"
+      },
+      "pt": {
+        "original": "Speed Ball III",
+        "translation": "Velocidade Máxima III"
+      }
+    }
+  },
+  "description": {
+    "text": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 30% less damage",
+    "data": {
+      "fr": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "Rancune d'ifrit – Vitesse de déplacement : +100 % / Rancune d'ifrit – Dégâts (action secondaire) : -15 %"
+      },
+      "es": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "+100% velocidad de ataque secundario de Venganza del ifrit / -15% daño de ataque secundario Venganza del ifrit"
+      },
+      "ru": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "Если при использовании способности «Гнев ифрита» стрельба ведется в альтернативном режиме, скорострельность повышается на 100%. / Но при этом выстрелы причиняют врагу на 15% меньше вреда."
+      },
+      "de": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "+100 % Tempo beim alternativen Angriff von Ifrits Rache / -15 % Schaden durch den alternativen Angriff (Explosion)"
+      },
+      "pt": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "O tiro secundário do Rancor de Ifrit fica 100% mais rápido / O tiro secundário do Rancor de Ifrit causa 15% a menos de dano"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_djinn_speed_ball",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_djinn_speed_ball_3"
+  ],
+  "dependency": "perk_hero_djinn_speed_ball_2",
+  "price_virtual": 11000
+}

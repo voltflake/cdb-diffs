@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_generic_caltrops_kreepy",
+  "scope": "public",
+  "icon": "block_caltrops_kreepy",
+  "group_key": "device_group_generic_caltrops",
+  "name": {
+    "text": "Jacks Caltrops",
+    "data": {
+      "ru": {
+        "original": "Jacks Caltrops",
+        "translation": "Шипы-чертики"
+      },
+      "es": {
+        "original": "Jacks Caltrops",
+        "translation": "Abrojos plásticos"
+      },
+      "de": {
+        "original": "Jacks Caltrops",
+        "translation": "Jacks Krähenfüße"
+      },
+      "pt": {
+        "original": "Jacks Caltrops",
+        "translation": "Estrepes de Brinquedo"
+      },
+      "fr": {
+        "original": "Jacks Caltrops",
+        "translation": "Chausse-trapes clownesques"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. They might look fun and cheerful, but they'll damage Heroes that stand on them the same as any other Caltrops.",
+    "data": {
+      "ru": {
+        "original": "Device Block. They might look fun and cheerful, but they'll damage Heroes that stand on them the same as any other Caltrops.",
+        "translation": "Устройство. На вид они кажутся забавными и веселыми, но наступающим на них героям придется так же плохо, как и в случае с другими шипами."
+      },
+      "es": {
+        "original": "Device Block. They might look fun and cheerful, but they'll damage Heroes that stand on them the same as any other Caltrops.",
+        "translation": "De iguales características que los abrojos normales, pese a su aspecto diferente."
+      },
+      "de": {
+        "original": "Device Block. They might look fun and cheerful, but they'll damage Heroes that stand on them the same as any other Caltrops.",
+        "translation": "Geräteblock. Sie mögen nach einer Menge Spaß aussehen, jedoch fügen sie Helden gleichermaßen Schaden zu wie herkömmliche Krähenfüße."
+      },
+      "pt": {
+        "original": "Device Block. They might look fun and cheerful, but they'll damage Heroes that stand on them the same as any other Caltrops.",
+        "translation": "Bloco de dispositivo. Podem parecer divertidos, mas causam danos nos heróis da mesma forma que os outros estrepes."
+      },
+      "fr": {
+        "original": "Device Block. They might look fun and cheerful, but they'll damage Heroes that stand on them the same as any other Caltrops.",
+        "translation": "Dispositif. Elles ont peut-être l'air rigolotes comme ça, mais elles infligeront des dégâts aux héros qui poseront le pied dessus comme les chausse-trapes ordinaires."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_caltrops_kreepy_lvl01",
+    "block_caltrops_kreepy_lvl02",
+    "block_caltrops_kreepy_lvl03",
+    "block_caltrops_kreepy_lvl04",
+    "block_caltrops_kreepy_lvl05",
+    "block_caltrops_kreepy_lvl06",
+    "block_caltrops_kreepy_lvl07",
+    "block_caltrops_kreepy_lvl08",
+    "block_caltrops_kreepy_lvl09",
+    "block_caltrops_kreepy_lvl10"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_player_lvl_witness_me",
+  "scope": "public",
+  "steam_tag": "achievement_player_lvl_witness_me",
+  "requires_stats_int": {
+    "int_player_lvl": 100
+  },
+  "requires_stats_float": {}
+}

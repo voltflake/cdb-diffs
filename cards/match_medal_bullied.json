@@ -1,0 +1,60 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_bullied",
+  "scope": "public",
+  "icon": "medal_brain",
+  "name": {
+    "text": "Bullied!",
+    "data": {
+      "ru": {
+        "original": "Bullied!",
+        "translation": "Жертва силачей"
+      },
+      "es": {
+        "original": "Bullied!",
+        "translation": "Víctima de los forzudos"
+      },
+      "de": {
+        "original": "Bullied!",
+        "translation": "Totale Schikane!"
+      },
+      "pt": {
+        "original": "Bullied!",
+        "translation": "Intimidado!"
+      },
+      "fr": {
+        "original": "Bullied!",
+        "translation": "Souffre-douleur"
+      }
+    }
+  },
+  "description": {
+    "text": "Lost lunch money to brawn heroes!",
+    "data": {
+      "ru": {
+        "original": "Lost lunch money to brawn heroes!",
+        "translation": "Мускулистые герои отобрали у тебя деньги на обед!"
+      },
+      "es": {
+        "original": "Lost lunch money to brawn heroes!",
+        "translation": "¡Los pandilleros te dieron una paliza!"
+      },
+      "de": {
+        "original": "Lost lunch money to brawn heroes!",
+        "translation": "Die Muskelprotze haben dir wohl dein Taschengeld geklaut!"
+      },
+      "pt": {
+        "original": "Lost lunch money to brawn heroes!",
+        "translation": "Os valentões levaram seu dinheiro do almoço!"
+      },
+      "fr": {
+        "original": "Lost lunch money to brawn heroes!",
+        "translation": "Les héros musclés vous ont mis une raclée."
+      }
+    }
+  },
+  "server_counters": {
+    "killed_by_brawn": 20,
+    "damaged_by_brawn": 1
+  }
+}

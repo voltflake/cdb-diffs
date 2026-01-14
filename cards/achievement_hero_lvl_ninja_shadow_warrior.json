@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_hero_lvl_ninja_shadow_warrior",
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_ninja_shadow_warrior",
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_ninja": 100
+  },
+  "requires_stats_float": {}
+}

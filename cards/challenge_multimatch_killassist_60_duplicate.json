@@ -1,0 +1,76 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_killassist_60_duplicate",
+  "scope": "public",
+  "name": {
+    "text": "Suppressing Fire - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Fogo Supressor - Várias Partidas"
+      },
+      "de": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Unterstützungsfeuer - Multimatch"
+      },
+      "fr": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Tir de couverture (multi)"
+      },
+      "es": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Fuego contra fuego"
+      },
+      "ru": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Из всех орудий (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Get 30 kills or assists against enemy Heroes over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Obter 30 abates ou assistências contra heróis inimigos num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Erreiche 30 Kills oder Assists in egal wie vielen Matchen."
+      },
+      "fr": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Faire 30 victimes directement ou indirectement (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Mata a 30 jugadores o brinda 30 asistencias en una o más partidas"
+      },
+      "ru": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Убей или помоги убить 30 вражеских героев за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "killassist",
+  "counters": [
+    {
+      "type": "score",
+      "score": "kills"
+    },
+    {
+      "type": "score",
+      "score": "assists"
+    }
+  ],
+  "total_value_required": 30,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_thorn_bush": 200
+  }
+}

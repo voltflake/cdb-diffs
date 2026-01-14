@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_scores_adventurer",
+  "scope": "public",
+  "steam_tag": "achievement_scores_adventurer",
+  "requires_stats_int": {
+    "int_player_scores": 15000
+  },
+  "requires_stats_float": {}
+}

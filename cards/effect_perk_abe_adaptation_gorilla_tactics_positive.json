@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_abe_adaptation_gorilla_tactics_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "cof_bonus": 0.2
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_world_builder_pos_1",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "build_cost_reduction": 0.1
+    }
+  }
+}

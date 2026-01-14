@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_astro_s1",
+  "scope": "public",
+  "prefab": "Prefabs/Units/AstroGirlS1",
+  "fps_prefab": "Prefabs/Player/AstroGirlPlayerS1",
+  "icon_portrait": "portrait_astrogirl",
+  "icon_portrait_profile": "shop_astarella",
+  "bundle": "character_astrogirl",
+  "fps_bundle": "fps_astrogirl_s1",
+  "name": {
+    "text": "Interstellar Astarella",
+    "data": {
+      "es": {
+        "original": "Interstellar Astarella",
+        "translation": "Interestelar"
+      },
+      "de": {
+        "original": "Interstellar Astarella",
+        "translation": "Interstellar Astarella"
+      },
+      "fr": {
+        "original": "Interstellar Astarella",
+        "translation": "Interstellaire"
+      },
+      "pt": {
+        "original": "Interstellar Astarella",
+        "translation": "Astarella Interestelar"
+      },
+      "ru": {
+        "original": "Interstellar Astarella",
+        "translation": "Межзвездная Astarella"
+      }
+    }
+  },
+  "hero_key": "unit_hero_astro",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "astro_learning"
+  },
+  "lockin_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "astro_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_astrogirl"
+  }
+}

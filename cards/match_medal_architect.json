@@ -1,0 +1,59 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_architect",
+  "scope": "public",
+  "icon": "medal_architect",
+  "name": {
+    "text": "Architect",
+    "data": {
+      "ru": {
+        "original": "Architect",
+        "translation": "Архитектор"
+      },
+      "es": {
+        "original": "Architect",
+        "translation": "Arquitecto"
+      },
+      "de": {
+        "original": "Architect",
+        "translation": "Architekt"
+      },
+      "pt": {
+        "original": "Architect",
+        "translation": "Arquiteto"
+      },
+      "fr": {
+        "original": "Architect",
+        "translation": "Architecte"
+      }
+    }
+  },
+  "description": {
+    "text": "You are a one person construction crew!",
+    "data": {
+      "ru": {
+        "original": "You are a one person construction crew!",
+        "translation": "Тобой можно целую бригаду строителей заменить!"
+      },
+      "es": {
+        "original": "You are a one person construction crew!",
+        "translation": "¡El gremio de la construcción te adora!"
+      },
+      "de": {
+        "original": "You are a one person construction crew!",
+        "translation": "Du bist dein eigener Bautrupp!"
+      },
+      "pt": {
+        "original": "You are a one person construction crew!",
+        "translation": "Você é uma equipe de obra de um homem só!"
+      },
+      "fr": {
+        "original": "You are a one person construction crew!",
+        "translation": "La construction n'a pas de secrets pour vous."
+      }
+    }
+  },
+  "server_counters": {
+    "blocks_built_resource": 1
+  }
+}

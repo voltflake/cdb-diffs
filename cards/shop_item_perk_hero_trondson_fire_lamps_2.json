@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_trondson_fire_lamps_2",
+  "scope": "public",
+  "name": {
+    "text": "Fire Lamps II",
+    "data": {
+      "fr": {
+        "original": "Fire Lamps II",
+        "translation": "Lampes de feu II"
+      },
+      "es": {
+        "original": "Fire Lamps II",
+        "translation": "Faroles de fuego II"
+      },
+      "ru": {
+        "original": "Fire Lamps II",
+        "translation": "Огненные светильники II"
+      },
+      "de": {
+        "original": "Fire Lamps II",
+        "translation": "Feuerlampen II"
+      },
+      "pt": {
+        "original": "Fire Lamps II",
+        "translation": "Lâmpadas de Fogo II"
+      }
+    }
+  },
+  "description": {
+    "text": "Adds a Burning effect to the Kobold Lamps that lasts for 5 seconds / Reduces max ammo pool of Kobold Lamps by 2",
+    "data": {
+      "fr": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 3 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Lampes Kobold – Durée de combustion : +3 sec. / Lampes Kobold – Munitions max. : -1"
+      },
+      "es": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 3 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "+3 segundos duración del efecto incendiario de los faroles kobold / -1 reserva de municiones máxima de los faroles kobold"
+      },
+      "ru": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 3 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Добавляет эффект горения к кобольдовым фонарям на 3 сек. / Снижает максимальное количество доступных кобольдовых фонарей на 1"
+      },
+      "de": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 3 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Fügt der Kobold-Lampe für 3 Sekunden einen Brenneffekt zu / -1 max. Munitionsvorrat der Kobold-Lampen"
+      },
+      "pt": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 3 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Adiciona um efeito flamejante às Lâmpadas de Kobold que dura 3 segundos / Reduz o acervo de munição máximo das Lâmpadas de Kobold em 1"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_trondson_fire_lamps",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_trondson_fire_lamps_2"
+  ],
+  "dependency": "perk_hero_trondson_fire_lamps_1",
+  "price_virtual": 5000
+}

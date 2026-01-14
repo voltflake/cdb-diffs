@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_scores_ace",
+  "scope": "public",
+  "steam_tag": "achievement_scores_ace",
+  "requires_stats_int": {
+    "int_player_scores": 75000
+  },
+  "requires_stats_float": {}
+}

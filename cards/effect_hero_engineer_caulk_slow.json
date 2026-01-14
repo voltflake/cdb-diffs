@@ -1,0 +1,36 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_engineer_caulk_slow",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_slow",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 15,
+  "duration": 2,
+  "labels": [
+    "soft_control"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": -0.5,
+      "sprint_speed": -0.5,
+      "jump_height": -0.5,
+      "dash_time": 0.25,
+      "dash_distance": -0.25
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

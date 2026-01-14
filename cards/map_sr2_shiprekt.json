@@ -1,0 +1,420 @@
+{
+  "category": "map",
+  "_id": "map_sr2_shiprekt",
+  "scope": "public",
+  "name": {
+    "text": "(DRAFT) Shiprekt",
+    "data": {
+      "en": {
+        "original": "",
+        "translation": ""
+      },
+      "de": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "pt": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "fr": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "es": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "ru": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      }
+    }
+  },
+  "description": {
+    "text": "(DRAFT) The dankest ships around.",
+    "data": {
+      "en": {
+        "original": "",
+        "translation": ""
+      },
+      "de": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Da sieht man ja vor lauter Schiffen den Ozean nicht mehr."
+      },
+      "pt": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Os navios mais maneiros das redondezas."
+      },
+      "fr": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Une armada de navires échoués."
+      },
+      "es": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Un lugar lleno de barcos sombríos."
+      },
+      "ru": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) The dankest ships around."
+      }
+    }
+  },
+  "image": "Gui/Maps/map_stronghold",
+  "large_image": "Gui/Maps/map_stronghold",
+  "data": {
+    "version": 183,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 160,
+        "g": 160,
+        "b": 160,
+        "a": 255
+      },
+      {
+        "r": 202,
+        "g": 245,
+        "b": 253,
+        "a": 255
+      },
+      {
+        "r": 71,
+        "g": 98,
+        "b": 21,
+        "a": 255
+      },
+      {
+        "r": 222,
+        "g": 116,
+        "b": 237,
+        "a": 255
+      },
+      {
+        "r": 182,
+        "g": 41,
+        "b": 45,
+        "a": 255
+      },
+      {
+        "r": 247,
+        "g": 215,
+        "b": 140,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 25.5,
+          "y": 29,
+          "z": 64.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 169.5,
+          "y": 29,
+          "z": 64.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 169,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 91
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 67,
+          "y": 13,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 13,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 7,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 10.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 10.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 89.5,
+          "y": 10.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 10.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 108.5,
+          "y": 10.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 106.5,
+          "y": 10.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 12.5,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 12.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 135.5,
+          "y": 12.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 135.5,
+          "y": 12.5,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_island_assault",
+      "render": "DaytimeCold",
+      "plane": "WaterPlane",
+      "plane_position": 3.2,
+      "kill_position": 0,
+      "barrier_1_team_1": 93.5,
+      "barrier_1_team_2": 102.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 196.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 196,
+      "y": 64,
+      "z": 128
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

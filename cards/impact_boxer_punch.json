@@ -1,0 +1,11 @@
+{
+  "category": "impact",
+  "_id": "impact_boxer_punch",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/SSToolHit",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/SSToolHit",
+  "impact_type": "melee",
+  "affect_material": true,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

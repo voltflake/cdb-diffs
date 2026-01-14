@@ -1,0 +1,94 @@
+{
+  "category": "block",
+  "_id": "block_sandbag_abe_lvl01",
+  "scope": "public",
+  "build_time": 1,
+  "base_cost": 15,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 765,
+  "visual": {
+    "type": "cube",
+    "icon": "block_sandbag_abe",
+    "name": {
+      "text": "Winter Camo Sandbag",
+      "data": {
+        "pt": {
+          "original": "Winter Camo Sandbag",
+          "translation": "Saco de Areia Camuflado de Inverno"
+        },
+        "es": {
+          "original": "Winter Camo Sandbag",
+          "translation": "Arena camuflada invernal"
+        },
+        "de": {
+          "original": "Winter Camo Sandbag",
+          "translation": "Winter-Tarnsandsack"
+        },
+        "fr": {
+          "original": "Winter Camo Sandbag",
+          "translation": "Bloc de sable camouflé d'hiver"
+        },
+        "ru": {
+          "original": "Winter Camo Sandbag",
+          "translation": "Зимний камуфляжный мешок с песком"
+        }
+      }
+    },
+    "material": "material_sandbag",
+    "collider": "solid",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "texture_indices": [
+      [
+        46,
+        37,
+        45,
+        45,
+        45,
+        45
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "transparent": false,
+  "light_transparent": false,
+  "skylight_transparent": false,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 150,
+    "toughness": 6,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "block",
+  "reward": {
+    "player_reward": 8,
+    "enemy_reward": 8,
+    "mining": true
+  }
+}

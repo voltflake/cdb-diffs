@@ -1,0 +1,76 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_build_30_beartrap",
+  "scope": "public",
+  "name": {
+    "text": "Where's The Honey - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Cadê o Mel? - Várias Partidas"
+      },
+      "de": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Wo ist der Honig? - Multimatch"
+      },
+      "fr": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "La peau de l'ours (multi)"
+      },
+      "es": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Trampas para osos"
+      },
+      "ru": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Кто съел весь мед? (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 30 Bear Trap Blocks",
+    "data": {
+      "pt": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Construir 30 blocos de armadilha para ursos"
+      },
+      "de": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Platzier 30 Bärenfallen."
+      },
+      "fr": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Placer 30 pièges à ours."
+      },
+      "es": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Coloca 30 trampas metálicas"
+      },
+      "ru": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Сооруди 30 медвежьих капканов"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_bear_trap"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_bear_trap_astro"
+    }
+  ],
+  "total_value_required": 30,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_bear_trap": 200
+  }
+}

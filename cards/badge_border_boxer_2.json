@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_boxer_2",
+  "scope": "public",
+  "icon": "progress_boxer_border2",
+  "name": {
+    "text": "Mustachioed",
+    "data": {
+      "ru": {
+        "original": "Mustachioed",
+        "translation": "Усатая смерть"
+      },
+      "es": {
+        "original": "Mustachioed",
+        "translation": "Cinturón de campeón"
+      },
+      "de": {
+        "original": "Mustachioed",
+        "translation": "Schnurrbärtig"
+      },
+      "pt": {
+        "original": "Mustachioed",
+        "translation": "Embigodado"
+      },
+      "fr": {
+        "original": "Mustachioed",
+        "translation": "Moustachu"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

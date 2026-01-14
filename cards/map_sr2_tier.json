@@ -1,0 +1,268 @@
+{
+  "category": "map",
+  "_id": "map_sr2_tier",
+  "scope": "public",
+  "name": {
+    "text": "(DRAFT) Tier",
+    "data": {
+      "ru": {
+        "original": "(DRAFT) Tier",
+        "translation": "(DRAFT) Tier"
+      },
+      "es": {
+        "original": "(DRAFT) Tier",
+        "translation": "(DRAFT) Tier"
+      },
+      "de": {
+        "original": "(DRAFT) Tier",
+        "translation": "(DRAFT) Rang"
+      },
+      "fr": {
+        "original": "(DRAFT) Tier",
+        "translation": "(DRAFT) Tier"
+      },
+      "pt": {
+        "original": "(DRAFT) Tier",
+        "translation": "(DRAFT) Tier"
+      }
+    }
+  },
+  "description": {
+    "text": "(DRAFT)",
+    "data": {
+      "ru": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "es": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "de": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "fr": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "pt": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-blockageddon",
+  "large_image": "Gui/Maps/arena-blockageddon",
+  "data": {
+    "version": 36,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 48,
+        "g": 48,
+        "b": 48,
+        "a": 255
+      },
+      {
+        "r": 74,
+        "g": 74,
+        "b": 74,
+        "a": 255
+      },
+      {
+        "r": 98,
+        "g": 98,
+        "b": 98,
+        "a": 255
+      },
+      {
+        "r": 228,
+        "g": 179,
+        "b": 27,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 128,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 185,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 167,
+        "g": 251,
+        "b": 247,
+        "a": 255
+      },
+      {
+        "r": 224,
+        "g": 167,
+        "b": 248,
+        "a": 255
+      },
+      {
+        "r": 182,
+        "g": 182,
+        "b": 182,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 32.5,
+          "y": 12,
+          "z": 31.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 171.5,
+          "y": 12,
+          "z": 31.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 26,
+          "y": 19,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 75,
+          "y": 10,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 174,
+          "y": 19,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 10,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 22,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 22,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 22,
+          "z": 2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_the_bridge",
+      "render": "DaytimeWarm",
+      "plane": "WaterPlane",
+      "plane_position": 5.3,
+      "kill_position": 0.8,
+      "barrier_1_team_1": 88.5,
+      "barrier_1_team_2": 115.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 204,
+      "y": 64,
+      "z": 64
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

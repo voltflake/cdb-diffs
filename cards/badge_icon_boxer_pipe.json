@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_boxer_pipe",
+  "scope": "public",
+  "icon": "progress_boxer_item2",
+  "name": {
+    "text": "Gentleman's Pipe",
+    "data": {
+      "ru": {
+        "original": "Gentleman's Pipe",
+        "translation": "Трубка джентльмена"
+      },
+      "es": {
+        "original": "Gentleman's Pipe",
+        "translation": "Pipa"
+      },
+      "de": {
+        "original": "Gentleman's Pipe",
+        "translation": "Elegante Pfeife"
+      },
+      "pt": {
+        "original": "Gentleman's Pipe",
+        "translation": "Cachimbo"
+      },
+      "fr": {
+        "original": "Gentleman's Pipe",
+        "translation": "Pipe de gentleman"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

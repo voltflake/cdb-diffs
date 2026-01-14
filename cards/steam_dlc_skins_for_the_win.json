@@ -1,0 +1,40 @@
+{
+  "category": "steam_dlc_item",
+  "_id": "steam_dlc_skins_for_the_win",
+  "scope": "public",
+  "dlc_id": 335250,
+  "message": {
+    "text": "All Skins from the \"Skins for the Win\" downloadable content pack have been added to your account!",
+    "data": {
+      "es": {
+        "original": "All Skins from the \"Skins for the Win\" downloadable content pack have been added to your account!",
+        "translation": "Se añadió a tu cuenta el contenido del paquete «Skins for the Win»."
+      },
+      "de": {
+        "original": "All Skins from the \"Skins for the Win\" downloadable content pack have been added to your account!",
+        "translation": "Alle Skins des DLC 'Skins for the Win' wurden deinem Konto hinzugefügt!"
+      },
+      "fr": {
+        "original": "All Skins from the \"Skins for the Win\" downloadable content pack have been added to your account!",
+        "translation": "Toutes les apparences du contenu téléchargeable « Skins for the win » ont été ajoutées à votre compte !"
+      },
+      "ru": {
+        "original": "All Skins from the \"Skins for the Win\" downloadable content pack have been added to your account!",
+        "translation": "Вы получили все варианты внешности, входящие в загружаемый набор Skins for the Win!"
+      },
+      "pt": {
+        "original": "All Skins from the \"Skins for the Win\" downloadable content pack have been added to your account!",
+        "translation": "Todos os visuais do pacote de conteúdo para download \"Skins for the Win\" foram adicionados à sua conta!"
+      }
+    }
+  },
+  "money": {},
+  "items": [
+    "skin_cogwheel_s3",
+    "skin_doc_eliza_s3",
+    "skin_engineer_s3",
+    "skin_ninja_s3",
+    "skin_sarge_stone_s3",
+    "skin_hunter_s3"
+  ]
+}

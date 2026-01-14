@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_cogwheel_gears",
+  "scope": "public",
+  "icon": "progress_cogwheel_border1",
+  "name": {
+    "text": "Grinding Gears",
+    "data": {
+      "ru": {
+        "original": "Grinding Gears",
+        "translation": "Вращающиеся шестеренки"
+      },
+      "es": {
+        "original": "Grinding Gears",
+        "translation": "Engranajes grandes"
+      },
+      "de": {
+        "original": "Grinding Gears",
+        "translation": "Mahlgetriebe"
+      },
+      "pt": {
+        "original": "Grinding Gears",
+        "translation": "Engrenagens Trituradoras"
+      },
+      "fr": {
+        "original": "Grinding Gears",
+        "translation": "Rouages"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

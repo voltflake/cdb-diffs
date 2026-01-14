@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_destroy_devices",
+  "scope": "public",
+  "name": {
+    "text": "Luddite - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Luddite - Multimatch",
+        "translation": "Ludita - Várias Partidas"
+      },
+      "de": {
+        "original": "Luddite - Multimatch",
+        "translation": "Technikfeind - Multimatch"
+      },
+      "fr": {
+        "original": "Luddite - Multimatch",
+        "translation": "Technophobe (multi)"
+      },
+      "es": {
+        "original": "Luddite - Multimatch",
+        "translation": "Viva el ludismo"
+      },
+      "ru": {
+        "original": "Luddite - Multimatch",
+        "translation": "Ретроград (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Destroy 9 enemy Device Blocks over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Destruir 9 blocos de dispositivos inimigos num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Zerstör in egal wie vielen Matchen 9 gegnerische Geräteblöcke."
+      },
+      "fr": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Détruire 9 dispositifs ennemis (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Destruye 9 dispositivos enemigos en una o más partidas"
+      },
+      "ru": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Уничтожь 9 вражеских устройств за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "destroy",
+  "counters": [
+    {
+      "type": "score",
+      "score": "devices_destroyed"
+    }
+  ],
+  "total_value_required": 9,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_nuke_bomb": 200
+  }
+}

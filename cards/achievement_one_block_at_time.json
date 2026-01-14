@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_one_block_at_time",
+  "scope": "public",
+  "steam_tag": "achievement_one_block_at_time",
+  "requires_stats_int": {
+    "int_build_blocks": 1
+  },
+  "requires_stats_float": {}
+}

@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_doc_eliza_s2",
+  "scope": "public",
+  "prefab": "Prefabs/Units/ElizaS2",
+  "fps_prefab": "Prefabs/Player/ElizaPlayerS2",
+  "icon_portrait": "portrait_eliza_nurse",
+  "icon_portrait_profile": "shop_eliza_s2",
+  "bundle": "character_eliza",
+  "fps_bundle": "fps_eliza_s2",
+  "name": {
+    "text": "Nurse Doolally",
+    "data": {
+      "fr": {
+        "original": "Nurse Doolally",
+        "translation": "Infirmière Doolaly"
+      },
+      "es": {
+        "original": "Nurse Doolally",
+        "translation": "Enfermera Doolally"
+      },
+      "de": {
+        "original": "Nurse Doolally",
+        "translation": "Schwester Doolally"
+      },
+      "pt": {
+        "original": "Nurse Doolally",
+        "translation": "Enfermeira Doolally"
+      },
+      "ru": {
+        "original": "Nurse Doolally",
+        "translation": "Сестра Doolally"
+      }
+    }
+  },
+  "hero_key": "unit_hero_doc_eliza",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "eliza_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "eliza_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_eliza"
+  }
+}

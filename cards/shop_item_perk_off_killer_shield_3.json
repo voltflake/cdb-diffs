@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_off_killer_shield_3",
+  "scope": "public",
+  "name": {
+    "text": "Killer Shield III",
+    "data": {
+      "de": {
+        "original": "Killer Shield III",
+        "translation": "Killerschild III"
+      },
+      "pt": {
+        "original": "Killer Shield III",
+        "translation": "Escudo Assassino III"
+      },
+      "es": {
+        "original": "Killer Shield III",
+        "translation": "Escudo mortal III"
+      },
+      "fr": {
+        "original": "Killer Shield III",
+        "translation": "Bouclier indestructible III"
+      },
+      "ru": {
+        "original": "Killer Shield III",
+        "translation": "Убойный щит III"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 20%",
+    "data": {
+      "de": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "+20 % Schildkraft für 5 Sek. nach Töten eines Gegners / -14 % auf Heileffekte"
+      },
+      "pt": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "Ganha 20% de proteção por 5 segundos ao matar um herói inimigo / Efeitos de cura reduzidos em 14%"
+      },
+      "es": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "+20% protección durante 5 segundos al matar a un enemigo / -14% efectos curativos"
+      },
+      "fr": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "Bouclier (par victime) : +20 % pendant 5 sec. / Effets de soins : -14 %"
+      },
+      "ru": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "+20% к крепости щита за убийство вражеского героя. / При этом эффективность лечения снижается на 14%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Offensive",
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    }
+  },
+  "image": "shop_perk_off_killer_shield",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_off_killer_shield_3"
+  ],
+  "dependency": "perk_off_killer_shield_2",
+  "price_virtual": 5000
+}

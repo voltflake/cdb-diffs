@@ -1,0 +1,84 @@
+{
+  "category": "block",
+  "_id": "block_force_gate_disco_lvl01",
+  "scope": "public",
+  "build_time": 0.7,
+  "base_cost": 30,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 695,
+  "visual": {
+    "type": "gate",
+    "icon": "block_force_gate_disco",
+    "name": {
+      "text": "Disco Force Gate",
+      "data": {
+        "pt": {
+          "original": "Disco Force Gate",
+          "translation": "Barreira de Força de Disco"
+        },
+        "es": {
+          "original": "Disco Force Gate",
+          "translation": "Campo de fuerza disco"
+        },
+        "de": {
+          "original": "Disco Force Gate",
+          "translation": "Discokraftfeld"
+        },
+        "fr": {
+          "original": "Disco Force Gate",
+          "translation": "Champ de force disco"
+        },
+        "ru": {
+          "original": "Disco Force Gate",
+          "translation": "Диско-силовое поле"
+        }
+      }
+    },
+    "material": "material_forcegate",
+    "collider": "none",
+    "materials": [
+      "BlockForcegate",
+      "BlockGradient"
+    ],
+    "texture_indices": [],
+    "decal_indices": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "can_be_passed_by_shot": true
+  },
+  "inside_screen_effect": "water",
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 2,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "ally",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": true,
+  "health": {
+    "max_health": 60,
+    "toughness": 2,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "block",
+  "reward": {
+    "player_reward": 25,
+    "enemy_reward": 25,
+    "mining": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_magnus_static_boots_static_pants_3",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/MagnusStaticBoots",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_sprint",
+    "constant_effects": [
+      "effect_hero_magnus_ammo_regen_static_pants_3"
+    ]
+  }
+}

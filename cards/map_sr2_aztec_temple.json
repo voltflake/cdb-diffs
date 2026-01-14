@@ -1,0 +1,380 @@
+{
+  "category": "map",
+  "_id": "map_sr2_aztec_temple",
+  "scope": "public",
+  "name": {
+    "text": "Aztec Temple",
+    "data": {
+      "es": {
+        "original": "Aztec Temple",
+        "translation": "Aztec Temple"
+      },
+      "fr": {
+        "original": "Aztec Temple",
+        "translation": "Aztec Temple"
+      },
+      "de": {
+        "original": "Aztec Temple",
+        "translation": "Aztec Temple"
+      },
+      "pt": {
+        "original": "Aztec Temple",
+        "translation": "Aztec Temple"
+      },
+      "ru": {
+        "original": "Aztec Temple",
+        "translation": "Aztec Temple"
+      }
+    }
+  },
+  "description": {
+    "text": "",
+    "data": {
+      "es": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "ru": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "pt": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      }
+    }
+  },
+  "image": "",
+  "large_image": "",
+  "data": {
+    "version": 136,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 108,
+        "g": 54,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 192,
+        "g": 192,
+        "b": 192,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 24.5,
+          "y": 21,
+          "z": 88.5
+        },
+        "direction": "back",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 24.5,
+          "y": 21,
+          "z": 15.5
+        },
+        "direction": "front",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 141.5,
+          "y": 21,
+          "z": 15.5
+        },
+        "direction": "front",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 141.5,
+          "y": 21,
+          "z": 88.5
+        },
+        "direction": "back",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 16.5,
+          "y": 30.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 25.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 25.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 22,
+          "y": 28,
+          "z": 50
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 30.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 24.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 21.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 149.5,
+          "y": 30.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 107.5,
+          "y": 25.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 107.5,
+          "y": 25.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 140,
+          "y": 28,
+          "z": 50
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 134.5,
+          "y": 30.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 107.5,
+          "y": 24.5,
+          "z": 82.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 109.5,
+          "y": 21.5,
+          "z": 25.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 27,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 27,
+          "z": 76
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 29,
+          "z": 52
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "",
+      "render": "Sunset",
+      "plane": "LavaPlane",
+      "plane_position": 6.6,
+      "kill_position": 6.7,
+      "barrier_1_team_1": 68.5,
+      "barrier_1_team_2": 97.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 166,
+      "y": 38,
+      "z": 104
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

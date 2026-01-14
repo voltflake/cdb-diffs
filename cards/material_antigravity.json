@@ -1,0 +1,22 @@
+{
+  "category": "material",
+  "_id": "material_antigravity",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_antigravity",
+  "impact_sound": {
+    "container_name": "blocks_antigravity",
+    "event_name": "impact"
+  },
+  "create_sound": {
+    "container_name": "blocks_antigravity",
+    "event_name": "place"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_antigravity",
+  "destroy_sound": {
+    "container_name": "blocks_antigravity",
+    "event_name": "destroy"
+  },
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_antigravity",
+  "block_falling_impact_sound": "Play_antigravity_impact",
+  "footstep_surface_name": "Stone"
+}

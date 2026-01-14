@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_hunter_mustache_cream",
+  "scope": "public",
+  "icon": "progress_hunter_item2",
+  "name": {
+    "text": "Mustache Cream",
+    "data": {
+      "ru": {
+        "original": "Mustache Cream",
+        "translation": "Крем для бритья"
+      },
+      "es": {
+        "original": "Mustache Cream",
+        "translation": "Crema de afeitar"
+      },
+      "de": {
+        "original": "Mustache Cream",
+        "translation": "Schnurrbartwachs"
+      },
+      "pt": {
+        "original": "Mustache Cream",
+        "translation": "Creme para Bigode"
+      },
+      "fr": {
+        "original": "Mustache Cream",
+        "translation": "Cire à moustache"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

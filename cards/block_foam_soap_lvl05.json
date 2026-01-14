@@ -1,0 +1,94 @@
+{
+  "category": "block",
+  "_id": "block_foam_soap_lvl05",
+  "scope": "public",
+  "build_time": 0.9,
+  "base_cost": 14,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 965,
+  "visual": {
+    "type": "cube",
+    "icon": "block_foam_s1",
+    "name": {
+      "text": "Soap Foam",
+      "data": {
+        "de": {
+          "original": "Soap Foam",
+          "translation": "Seifenschaum"
+        },
+        "pt": {
+          "original": "Soap Foam",
+          "translation": "Espuma de Sabão"
+        },
+        "es": {
+          "original": "Soap Foam",
+          "translation": "Espuma jabonosa"
+        },
+        "fr": {
+          "original": "Soap Foam",
+          "translation": "Mousse de savon"
+        },
+        "ru": {
+          "original": "Soap Foam",
+          "translation": "Мыльная пена"
+        }
+      }
+    },
+    "material": "material_foam",
+    "collider": "solid",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "texture_indices": [
+      [
+        42,
+        42,
+        42,
+        42,
+        42,
+        42
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "transparent": false,
+  "light_transparent": false,
+  "skylight_transparent": false,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 90,
+    "toughness": 5,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 60,
+  "device_type": "block",
+  "reward": {
+    "player_reward": 4,
+    "enemy_reward": 4,
+    "mining": true
+  }
+}

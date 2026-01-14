@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_kill_9_skills_duplicate",
+  "scope": "public",
+  "name": {
+    "text": "Killer Is Dead - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Killer Is Dead - Multimatch",
+        "translation": "O Matador Está Morto - Várias Partidas"
+      },
+      "de": {
+        "original": "Killer Is Dead - Multimatch",
+        "translation": "Nieder mit dem Killer - Multimatch"
+      },
+      "fr": {
+        "original": "Killer Is Dead - Multimatch",
+        "translation": "Tueur à gages (multi)"
+      },
+      "es": {
+        "original": "Killer Is Dead - Multimatch",
+        "translation": "Quien a hierro mata..."
+      },
+      "ru": {
+        "original": "Killer Is Dead - Multimatch",
+        "translation": "Смерть убийце (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Kill 3 Skill Role Heroes over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Kill 3 Skill Role Heroes over any number of matches",
+        "translation": "Matar 3 heróis no papel de Habilidade num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Kill 3 Skill Role Heroes over any number of matches",
+        "translation": "Töte 3 Profi-Helden in egal wie vielen Matchen."
+      },
+      "fr": {
+        "original": "Kill 3 Skill Role Heroes over any number of matches",
+        "translation": "Tuer 3 héros de la classe « Experts » (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Kill 3 Skill Role Heroes over any number of matches",
+        "translation": "Mata a 3 personajes de clase Destreza en una o más partidas"
+      },
+      "ru": {
+        "original": "Kill 3 Skill Role Heroes over any number of matches",
+        "translation": "Убей 3 вражеских героев «Умение» за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "kill",
+  "counters": [
+    {
+      "type": "score",
+      "score": "kill_skills"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_fire_trap": 200
+  }
+}

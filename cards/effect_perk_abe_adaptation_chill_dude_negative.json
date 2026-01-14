@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_abe_adaptation_chill_dude_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_cap": -0.15
+    }
+  }
+}

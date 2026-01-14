@@ -1,0 +1,266 @@
+{
+  "category": "map",
+  "_id": "map_sr2_the_last_bastion",
+  "scope": "public",
+  "name": {
+    "text": "Last Bastion",
+    "data": {
+      "ru": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "es": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "de": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "pt": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "fr": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      }
+    }
+  },
+  "description": {
+    "text": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+    "data": {
+      "ru": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "Никогда не сдавайся и не убегай, ведь это последний бастион! Два куба и база."
+      },
+      "es": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "¡Defiende el último bastión!\nDos generadores y un núcleo."
+      },
+      "de": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "Gebt niemals auf! Bei dieser letzten Bastion wird nicht desertiert! Zwei Generatoren und eine Basis."
+      },
+      "pt": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "O último dos bastiões! Dois Cubos e uma Base."
+      },
+      "fr": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "N'abandonnez jamais ! Interdiction de fuir et de déserter ce bastion ! Deux cubes et une base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-last-bastion-thumb",
+  "large_image": "Gui/Maps/arena-last-bastion-full",
+  "data": {
+    "version": 11,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 167,
+        "g": 251,
+        "b": 247,
+        "a": 255
+      },
+      {
+        "r": 224,
+        "g": 167,
+        "b": 248,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 84.5,
+          "y": 13,
+          "z": 39.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 261.5,
+          "y": 13,
+          "z": 40.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 307,
+          "y": 18,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 35,
+          "y": 18,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 173,
+          "y": 8,
+          "z": 61
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 173,
+          "y": 8,
+          "z": 19
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 142,
+          "y": 11,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 15,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 202,
+          "y": 11,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 244,
+          "y": 15,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 173,
+          "y": 13,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      }
+    ],
+    "cameras": [],
+    "triggers": [
+      {
+        "type": "box",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 346,
+          "y": 38,
+          "z": 80
+        },
+        "tag": "new_box",
+        "labels": [
+          "audio"
+        ]
+      }
+    ],
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion  ",
+      "render": "Night",
+      "plane": "LavaPlane",
+      "plane_position": 1.2,
+      "kill_position": 1.2,
+      "barrier_1_team_1": 157.5,
+      "barrier_1_team_2": 188.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 346,
+      "y": 38,
+      "z": 80
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

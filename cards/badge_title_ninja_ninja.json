@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_ninja_ninja",
+  "scope": "public",
+  "icon": "progress_ninja_title2",
+  "name": {
+    "text": "Ninja!",
+    "data": {
+      "ru": {
+        "original": "Ninja!",
+        "translation": "Ниндзя!"
+      },
+      "es": {
+        "original": "Ninja!",
+        "translation": "¡Ninja!"
+      },
+      "de": {
+        "original": "Ninja!",
+        "translation": "Ninja!"
+      },
+      "pt": {
+        "original": "Ninja!",
+        "translation": "Ninja!"
+      },
+      "fr": {
+        "original": "Ninja!",
+        "translation": "Ninja !"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

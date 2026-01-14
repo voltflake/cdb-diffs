@@ -1,0 +1,51 @@
+{
+  "category": "hero_class",
+  "_id": "hero_class_brains",
+  "scope": "public",
+  "icon": "",
+  "type": "brains",
+  "name": {
+    "text": "Brains",
+    "data": {
+      "ru": {
+        "original": "Brains",
+        "translation": "Голова"
+      },
+      "es": {
+        "original": "Brains",
+        "translation": "Inteligencia"
+      },
+      "de": {
+        "original": "Brains",
+        "translation": "Genie"
+      },
+      "pt": {
+        "original": "Brains",
+        "translation": "Mente"
+      },
+      "fr": {
+        "original": "Brains",
+        "translation": "Cerveaux"
+      }
+    }
+  },
+  "heroes_height": 1.4,
+  "available_devices": [
+    "device_block_crate",
+    "device_block_brick",
+    "device_block_antigravity",
+    "device_block_foam",
+    "device_block_thorn_bush",
+    "device_block_glue",
+    "device_block_sandbag",
+    "device_block_force_gate",
+    "device_generic_bomb",
+    "device_generic_large_bomb",
+    "device_generic_nuke_bomb",
+    "device_generic_piggy_bank",
+    "device_generic_cannon",
+    "device_generic_ammo_resupply",
+    "device_generic_heal_station",
+    "device_generic_fire_trap"
+  ]
+}

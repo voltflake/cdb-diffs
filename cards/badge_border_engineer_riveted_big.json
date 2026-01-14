@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_engineer_riveted_big",
+  "scope": "public",
+  "icon": "progress_engineer_border2",
+  "name": {
+    "text": "Girders",
+    "data": {
+      "ru": {
+        "original": "Girders",
+        "translation": "Балкоукладчик"
+      },
+      "es": {
+        "original": "Girders",
+        "translation": "Vigas"
+      },
+      "de": {
+        "original": "Girders",
+        "translation": "Balken"
+      },
+      "pt": {
+        "original": "Girders",
+        "translation": "Viga de Aço"
+      },
+      "fr": {
+        "original": "Girders",
+        "translation": "Poutrelles"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

@@ -1,0 +1,87 @@
+{
+  "category": "block",
+  "_id": "block_leaf",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 12,
+  "visual": {
+    "type": "slope",
+    "icon": "block_leaves",
+    "name": {
+      "text": "Leaves",
+      "data": {
+        "de": {
+          "original": "Leaves",
+          "translation": "Blätter"
+        },
+        "pt": {
+          "original": "Leaves",
+          "translation": "Folhas"
+        },
+        "es": {
+          "original": "Leaves",
+          "translation": "Hojas"
+        },
+        "fr": {
+          "original": "Leaves",
+          "translation": "Feuilles"
+        },
+        "ru": {
+          "original": "Leaves",
+          "translation": "Листья"
+        }
+      }
+    },
+    "material": "material_greenleaves",
+    "collider": "solid",
+    "materials": [
+      "BlockLeaf"
+    ],
+    "texture_indices": [
+      [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 2,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 1,
+    "toughness": 0,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none"
+}

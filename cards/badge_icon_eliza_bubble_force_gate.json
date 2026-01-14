@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_eliza_bubble_force_gate",
+  "scope": "public",
+  "icon": "progress_eliza_item_prog50",
+  "name": {
+    "text": "Bubble Force Gate",
+    "data": {
+      "ru": {
+        "original": "Bubble Force Gate",
+        "translation": "Пузырчатое силовое поле"
+      },
+      "es": {
+        "original": "Bubble Force Gate",
+        "translation": "Campo de fuerza burbuja"
+      },
+      "de": {
+        "original": "Bubble Force Gate",
+        "translation": "Luftblasenkraftfeld"
+      },
+      "pt": {
+        "original": "Bubble Force Gate",
+        "translation": "Barreira de Força de Bolhas"
+      },
+      "fr": {
+        "original": "Bubble Force Gate",
+        "translation": "Champ de force bullaire"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

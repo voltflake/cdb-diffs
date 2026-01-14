@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_kill_15_brains",
+  "scope": "public",
+  "name": {
+    "text": "Defense Breacher - Daily",
+    "data": {
+      "pt": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Destruidor de Defesas - Diário"
+      },
+      "de": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Verteidigungsbrecher - Täglich"
+      },
+      "fr": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Briseur de barrages (quotidien)"
+      },
+      "es": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Defensa quebrantada"
+      },
+      "ru": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Разрушитель (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+    "data": {
+      "pt": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Matar o máximo de heróis no papel de Mente que conseguir antes do tempo acabar (Objetivo: 5)"
+      },
+      "de": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Töte vor Ablauf der Zeit so viele Genie-Helden, wie du schaffst (Ziel: 5)."
+      },
+      "fr": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Tuer le plus de héros de la classe « Cerveaux » avant la fin du chrono (objectif : 5 victimes)."
+      },
+      "es": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Mata a 5 personajes de clase Inteligencia antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Убей максимум героев «Голова» (минимум 5) за отведенное время"
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 100,
+  "label": "kill",
+  "counters": [
+    {
+      "type": "score",
+      "score": "kill_brains"
+    }
+  ],
+  "total_value_required": 5,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_kira_portal": 300
+  }
+}

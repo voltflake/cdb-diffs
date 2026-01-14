@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_fleet_footed_pos_2",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.1,
+      "sprint_speed": 0.1
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "category": "achievement",
+  "_id": "achievement_class_lvl_swiss_army_knife",
+  "scope": "public",
+  "steam_tag": "achievement_class_lvl_swiss_army_knife",
+  "requires_stats_int": {
+    "int_class_lvl_hero_class_skills": 10,
+    "int_class_lvl_hero_class_brawn": 10,
+    "int_class_lvl_hero_class_brains": 10
+  },
+  "requires_stats_float": {}
+}

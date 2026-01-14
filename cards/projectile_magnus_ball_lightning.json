@@ -1,0 +1,33 @@
+{
+  "category": "projectile",
+  "_id": "projectile_magnus_ball_lightning",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/MagnusBallLightningProjectile",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "gravity": 10,
+    "no_penetration": true,
+    "timeout": 2.4,
+    "hit_on_timeout": false,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "AttachmentNode_BallLightning",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 4
+  },
+  "unit_attachment": {
+    "name": "AttachmentNode_BallLightning",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 10
+  }
+}

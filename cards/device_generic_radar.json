@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_radar",
+  "scope": "public",
+  "icon": "block_radar",
+  "group_key": "device_group_generic_radar",
+  "name": {
+    "text": "Radar",
+    "data": {
+      "ru": {
+        "original": "Radar",
+        "translation": "Радар"
+      },
+      "es": {
+        "original": "Radar",
+        "translation": "Radar"
+      },
+      "de": {
+        "original": "Radar",
+        "translation": "Radar"
+      },
+      "pt": {
+        "original": "Radar",
+        "translation": "Radar"
+      },
+      "fr": {
+        "original": "Radar",
+        "translation": "Radar"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Reveals enemies and Devices.  Useful at the front lines or as part of your defense.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Reveals enemies and Devices.  Useful at the front lines or as part of your defense.",
+        "translation": "Устройство. Показывает врагов и устройства. Пригодится и на линии фронта, и в защите."
+      },
+      "es": {
+        "original": "Device Block. Reveals enemies and Devices.  Useful at the front lines or as part of your defense.",
+        "translation": "Detecta la posición de los enemigos y sus dispositivos. Útil como estrategia ofensiva o defensiva."
+      },
+      "de": {
+        "original": "Device Block. Reveals enemies and Devices.  Useful at the front lines or as part of your defense.",
+        "translation": "Geräteblock. Entlarvt Gegner und Geräte. Sehr nützlich an der Front oder als Teil deiner Verteidigung."
+      },
+      "pt": {
+        "original": "Device Block. Reveals enemies and Devices.  Useful at the front lines or as part of your defense.",
+        "translation": "Bloco de dispositivo. Revela inimigos e dispositivos. Útil em linhas de frente ou como parte de sua defesa."
+      },
+      "fr": {
+        "original": "Device Block. Reveals enemies and Devices.  Useful at the front lines or as part of your defense.",
+        "translation": "Dispositif. Révèle la présence d'ennemis et de dispositifs. Utile sur les lignes de front ou comme élément de défense."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 8,
+  "device_levels": [
+    "unit_device_generic_radar_lvl01",
+    "unit_device_generic_radar_lvl02",
+    "unit_device_generic_radar_lvl03",
+    "unit_device_generic_radar_lvl04",
+    "unit_device_generic_radar_lvl05",
+    "unit_device_generic_radar_lvl06",
+    "unit_device_generic_radar_lvl07",
+    "unit_device_generic_radar_lvl08",
+    "unit_device_generic_radar_lvl09",
+    "unit_device_generic_radar_lvl10"
+  ]
+}

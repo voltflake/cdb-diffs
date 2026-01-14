@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_magnus_thundercloud",
+  "scope": "public",
+  "icon": "progress_magnus_item1",
+  "name": {
+    "text": "Thundercloud",
+    "data": {
+      "ru": {
+        "original": "Thundercloud",
+        "translation": "Грозовое облако"
+      },
+      "es": {
+        "original": "Thundercloud",
+        "translation": "Tormenta eléctrica"
+      },
+      "de": {
+        "original": "Thundercloud",
+        "translation": "Gewitterwolke"
+      },
+      "pt": {
+        "original": "Thundercloud",
+        "translation": "Nuvem de Trovoada"
+      },
+      "fr": {
+        "original": "Thundercloud",
+        "translation": "Cumulonimbus"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

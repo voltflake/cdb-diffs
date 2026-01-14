@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_def_walk_it_off_1",
+  "scope": "public",
+  "name": {
+    "text": "Walk It Off I",
+    "data": {
+      "de": {
+        "original": "Walk It Off I",
+        "translation": "Und weiter geht's I"
+      },
+      "pt": {
+        "original": "Walk It Off I",
+        "translation": "Fazendo o Quilo I"
+      },
+      "es": {
+        "original": "Walk It Off I",
+        "translation": "Salir airoso I"
+      },
+      "fr": {
+        "original": "Walk It Off I",
+        "translation": "Même pas mal I"
+      },
+      "ru": {
+        "original": "Walk It Off I",
+        "translation": "Спиной к взрыву I"
+      }
+    }
+  },
+  "description": {
+    "text": "Take 15% less damage from splash damage and explosions / Movement speed is 15% slower",
+    "data": {
+      "es": {
+        "original": "Take 15% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "-15% daño por explosiones / -5% velocidad de desplazamiento"
+      },
+      "ru": {
+        "original": "Take 15% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "+15% к защите от взрывов и атак, причиняющих массовый урон. / Скорость передвижения снижается на 5%."
+      },
+      "de": {
+        "original": "Take 15% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "-15 % Schaden durch Explosionen und Flächenschaden / -5 % Bewegungstempo"
+      },
+      "fr": {
+        "original": "Take 15% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "Dégâts subis (zone et explosions) : -15 % / Vitesse de déplacement : -5 %"
+      },
+      "pt": {
+        "original": "Take 15% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "Dano de estilhaço e explosões reduzido em 15% / Velocidade de movimento reduzida em 5%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Defensive",
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    }
+  },
+  "image": "shop_perk_def_walk_it_off",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_def_walk_it_off_1"
+  ],
+  "price_virtual": 500
+}

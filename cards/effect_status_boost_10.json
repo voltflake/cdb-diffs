@@ -1,0 +1,36 @@
+{
+  "category": "effect",
+  "_id": "effect_status_boost_10",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/AstroAbilitySpeedBuff",
+  "prefab_player": "Prefabs/Effects/Constant/Player/AstroAbilitySpeedBuff",
+  "sound_for_player": {
+    "container_name": "character_sfx_astrogirl",
+    "start_event_name": "speed_boost_loop_start",
+    "end_event_name": "speed_boost_loop_end"
+  },
+  "sound_for_unit": {
+    "container_name": "character_sfx_astrogirl",
+    "start_event_name": "speed_boost_loop_start",
+    "end_event_name": "speed_boost_loop_end"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_boosted",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "scores": 10,
+  "duration": 10,
+  "labels": [
+    "buff_mobility"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.5,
+      "sprint_speed": 0.5,
+      "jump_height": 1
+    }
+  }
+}

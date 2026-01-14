@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_engineer_specialization_the_yellow_brick_road_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_reload": -0.5
+    }
+  }
+}

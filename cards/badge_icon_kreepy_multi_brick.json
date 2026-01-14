@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_kreepy_multi_brick",
+  "scope": "public",
+  "icon": "progress_kreepy_item_prog10",
+  "name": {
+    "text": "Multi-Brick",
+    "data": {
+      "ru": {
+        "original": "Multi-Brick",
+        "translation": "Мультикирпич"
+      },
+      "es": {
+        "original": "Multi-Brick",
+        "translation": "Ladrillo multicolor"
+      },
+      "de": {
+        "original": "Multi-Brick",
+        "translation": "Multibausteine"
+      },
+      "pt": {
+        "original": "Multi-Brick",
+        "translation": "Multitijolo"
+      },
+      "fr": {
+        "original": "Multi-Brick",
+        "translation": "Multi-briques"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

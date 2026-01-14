@@ -1,0 +1,506 @@
+{
+  "category": "map",
+  "_id": "map_sr2_phaeton_complex",
+  "scope": "public",
+  "name": {
+    "text": "Phaeton Complex",
+    "data": {
+      "es": {
+        "original": "Phaeton Complex",
+        "translation": "Phaeton Complex"
+      },
+      "fr": {
+        "original": "Phaeton Complex",
+        "translation": "Phaeton Complex"
+      },
+      "de": {
+        "original": "Phaeton Complex",
+        "translation": "Phaeton Complex"
+      },
+      "pt": {
+        "original": "Phaeton Complex",
+        "translation": "Phaeton Complex"
+      },
+      "ru": {
+        "original": "Phaeton Complex",
+        "translation": "Phaeton Complex"
+      }
+    }
+  },
+  "description": {
+    "text": "What's being worked on in this secret complex is anyone's guess. However, the strike teams raiding it seem to think there's something of value inside. Two Cubes and a Base.",
+    "data": {
+      "es": {
+        "original": "What's being worked on in this secret complex is anyone's guess. However, the strike teams raiding it seem to think there's something of value inside. Two Cubes and a Base.",
+        "translation": "Muy pocos conocen las investigaciones secretas que se esconden en este complejo.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "What's being worked on in this secret complex is anyone's guess. However, the strike teams raiding it seem to think there's something of value inside. Two Cubes and a Base.",
+        "translation": "Nul ne sait ce qui se trame dans ce complexe secret, mais les équipes qui s'y affrontent semblent penser qu'il cache quelque chose de valeur. Deux cubes et une base."
+      },
+      "de": {
+        "original": "What's being worked on in this secret complex is anyone's guess. However, the strike teams raiding it seem to think there's something of value inside. Two Cubes and a Base.",
+        "translation": "Woran in dieser Geheimanlage gearbeitet wird, weiß keiner so genau, aber es wird gemunkelt, dass etwas Wertvolles in ihr verborgen liegt. Zwei Generatoren und eine Basis."
+      },
+      "ru": {
+        "original": "What's being worked on in this secret complex is anyone's guess. However, the strike teams raiding it seem to think there's something of value inside. Two Cubes and a Base.",
+        "translation": "Над чем работают в этом секретном комплексе, остается только догадываться. Однако ударные группы, совершающие рейд на него, похоже, считают, что там есть что-то ценное. Два куба и база."
+      },
+      "pt": {
+        "original": "What's being worked on in this secret complex is anyone's guess. However, the strike teams raiding it seem to think there's something of value inside. Two Cubes and a Base.",
+        "translation": "O propósito destas instalações secretas é secreto. Porém, as equipes que as invadem parecem acreditar que há algo de valor lá dentro. Dois Cubos e uma Base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-phaeton-complex-thumb",
+  "large_image": "Gui/Maps/arena-phaeton-complex-full",
+  "data": {
+    "version": 233,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 255,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 140,
+        "g": 198,
+        "b": 197,
+        "a": 255
+      },
+      {
+        "r": 155,
+        "g": 155,
+        "b": 155,
+        "a": 255
+      },
+      {
+        "r": 192,
+        "g": 192,
+        "b": 192,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 87,
+        "g": 87,
+        "b": 87,
+        "a": 255
+      },
+      {
+        "r": 160,
+        "g": 160,
+        "b": 160,
+        "a": 255
+      },
+      {
+        "r": 34,
+        "g": 221,
+        "b": 179,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 91.5,
+          "y": 34,
+          "z": 65.5
+        },
+        "direction": "back",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 160.5,
+          "y": 34,
+          "z": 65.5
+        },
+        "direction": "back",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 95,
+          "y": 19,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 91,
+          "y": 23,
+          "z": 92
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 33,
+          "z": 99
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 41,
+          "z": 99
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 32,
+          "z": 66
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 24,
+          "z": 24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 29,
+          "z": 14.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 29,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 15,
+          "y": 16,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 155,
+          "y": 19,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 159,
+          "y": 23,
+          "z": 92
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 233,
+          "y": 16,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_scifi_exterior",
+      "render": "Sunset",
+      "plane": "AcidPlane",
+      "plane_position": 3.5,
+      "kill_position": 3.5,
+      "barrier_1_team_1": 105.5,
+      "barrier_1_team_2": 146.5,
+      "barrier_2_team_1": 105.5,
+      "barrier_2_team_2": 147.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 252,
+      "y": 58,
+      "z": 110
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

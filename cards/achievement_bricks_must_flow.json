@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_bricks_must_flow",
+  "scope": "public",
+  "steam_tag": "achievement_bricks_must_flow",
+  "requires_stats_int": {
+    "int_accumulate_resources_in_single_match": 10000
+  },
+  "requires_stats_float": {}
+}

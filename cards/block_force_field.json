@@ -1,0 +1,90 @@
+{
+  "category": "block",
+  "_id": "block_force_field",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 44,
+  "visual": {
+    "type": "gate",
+    "icon": "block_force_field",
+    "name": {
+      "text": "Force Field",
+      "data": {
+        "pt": {
+          "original": "Force Field",
+          "translation": "Campo de Força"
+        },
+        "es": {
+          "original": "Force Field",
+          "translation": "Campo de fuerza"
+        },
+        "fr": {
+          "original": "Force Field",
+          "translation": "Champ de force"
+        },
+        "de": {
+          "original": "Force Field",
+          "translation": "Kraftfeld"
+        },
+        "ru": {
+          "original": "Force Field",
+          "translation": "Силовое поле"
+        }
+      }
+    },
+    "material": "material_forcegate",
+    "collider": "none",
+    "materials": [
+      "BlockForcegate",
+      "BlockGradient"
+    ],
+    "texture_indices": [],
+    "decal_indices": [
+      16
+    ]
+  },
+  "inside_screen_effect": "water",
+  "description": {
+    "text": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+    "data": {
+      "es": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Se usa para las salidas de los sectores de reaparición.\nDurabilidad: indestructible."
+      },
+      "de": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Sie werden für die Ausgänge von Spawnräumen verwendet.\nBelastbarkeit: Unzerstörbar"
+      },
+      "fr": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Placé à la sortie des salles contenant des points d'apparition.\nRésistance : indestructible."
+      },
+      "pt": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Usado para as saídas das Salas de Ressurgimento.\nDurabilidade: Indestrutível"
+      },
+      "ru": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Используется для обустройства выходов из комнат возрождения.\nСтепень прочности: неразрушимый"
+      }
+    }
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 2,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": false,
+  "can_stay_in_air": false,
+  "passable": "ally",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none"
+}

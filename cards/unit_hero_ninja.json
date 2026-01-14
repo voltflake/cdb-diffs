@@ -1,0 +1,990 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_ninja",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Units/Ninja",
+  "killscore_icon": "",
+  "name": {
+    "text": "O.P. 'Juan' Shinobi ",
+    "data": {
+      "ru": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      },
+      "es": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      },
+      "de": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      },
+      "pt": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. \"Juan\" Shinobi"
+      },
+      "fr": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "player_select_seargent",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 100,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_ninja",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_ninja",
+      "icon_portrait_levelup": "levelup_ninja_sk2",
+      "description": {
+        "text": "Difficulty: Advanced",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          }
+        }
+      },
+      "long_description": {
+        "text": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+        "data": {
+          "ru": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Juan — мастер передвижения с уникальными возможностями лазания и сверхъестественной телепортации. Он постоянно появляется из ниоткуда! Подобравшись достаточно близко, он может перебить своей катаной целый взвод. O.P. принципиально не использует огнестрельное оружие, но его сюрикены смертельно опасны, так что будьте осторожны!"
+          },
+          "es": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Este asesino silencioso puede escalar muros como una araña y, gracias a sus poderes sobrenaturales, puede teletransportarse dejando una bomba de humo tras su paso."
+          },
+          "de": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Juan ist ein Meister der Bewegung und verfügt über einzigartige Kletter- und Teleportationsfähigkeiten. Man sieht ihn nicht kommen! Kill Bill war gestern, jetzt sind deine Gegner dran! Er ist vielleicht ein Attentäter ohne Gewehr, aber seine Ninja-Sterne sind kein Spielzeug, also aufgepasst!"
+          },
+          "pt": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Juan é um mestre do movimento, rápido como uma lebre e com habilidades de escalação e teleporte sobrenaturais: ele aparece do nada! Sua katana é capaz de fatiar qualquer um que se aproxime demais. O.P é um assassino silencioso, e aquelas estrelas ninjas não são de brinquedo! Fique alerta!"
+          },
+          "fr": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Maître des déplacements, Juan a le pied agile et peut gravir les murs et se téléporter grâce à des pouvoirs surnaturels : il peut surgir de n'importe où ! Il réduira au silence tous les héros qui s'approchent trop près de son katana. O.P. est peut-être un assassin furtif, mais ses shurikens sont des plus tranchants, alors soyez sur vos gardes !"
+          }
+        }
+      },
+      "learning_video": "hero_op.ogg",
+      "message": {
+        "text": "No-Gun Assassin",
+        "data": {
+          "ru": {
+            "original": "No-Gun Assassin",
+            "translation": "Бесшумный убийца"
+          },
+          "es": {
+            "original": "No-Gun Assassin",
+            "translation": "Asesino silencioso"
+          },
+          "de": {
+            "original": "No-Gun Assassin",
+            "translation": "Attentäter ohne Gewehr"
+          },
+          "pt": {
+            "original": "No-Gun Assassin",
+            "translation": "Assassino Silencioso"
+          },
+          "fr": {
+            "original": "No-Gun Assassin",
+            "translation": "Assassin furtif"
+          }
+        }
+      },
+      "focus": {
+        "text": "Slayer | Range | Utility",
+        "data": {
+          "ru": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Убийца | Дальний бой | Универсальность"
+          },
+          "es": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Utilidad | Alcance | Exterminio"
+          },
+          "de": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Berserker | Distanz | Versorgung"
+          },
+          "pt": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Extermínio | Ataque à Distância | Utilitários"
+          },
+          "fr": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Dégâts | Portée | Support"
+          }
+        }
+      },
+      "difficulty": "medium",
+      "toughness": 0.5,
+      "mobility": 0.8,
+      "construction": 0.7,
+      "passive_ability": {
+        "icon": "passive_shadow_wallclimb",
+        "name": {
+          "text": "Wall Climbing",
+          "data": {
+            "ru": {
+              "original": "Wall Climbing",
+              "translation": "Стенолаз"
+            },
+            "es": {
+              "original": "Wall Climbing",
+              "translation": "Antigravedad"
+            },
+            "de": {
+              "original": "Wall Climbing",
+              "translation": "Kletterpartie"
+            },
+            "pt": {
+              "original": "Wall Climbing",
+              "translation": "Escalar Paredes"
+            },
+            "fr": {
+              "original": "Wall Climbing",
+              "translation": "Antigravité"
+            }
+          }
+        },
+        "description": {
+          "text": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+          "data": {
+            "ru": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "Сила тяжести ― это для неудачников! Удерживай кнопку бега и направляйся к стене, чтобы начать взбираться на нее."
+            },
+            "es": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "¡Desafía las leyes de la gravedad! Trepa muros al correr."
+            },
+            "de": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "Schwerkraft ist was für Verlierer! Halte die Rennentaste gedrückt und renn auf eine Wand zu, um sie hochzuklettern."
+            },
+            "pt": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "Gravidade é para os fracos! Segure o botão de arrancada e corra contra uma parede para começar a escalar."
+            },
+            "fr": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "La gravité, c'est pour les nuls ! Maintenez la touche de course enfoncée et courrez vers un mur pour l'escalader."
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_vanish",
+        "name": {
+          "text": "Vanish",
+          "data": {
+            "ru": {
+              "original": "Vanish",
+              "translation": "Исчезновение"
+            },
+            "es": {
+              "original": "Vanish",
+              "translation": "Desaparecer"
+            },
+            "de": {
+              "original": "Vanish",
+              "translation": "Verschwinden"
+            },
+            "pt": {
+              "original": "Vanish",
+              "translation": "Desaparecer"
+            },
+            "fr": {
+              "original": "Vanish",
+              "translation": "Disparition"
+            }
+          }
+        },
+        "description": {
+          "text": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+          "data": {
+            "ru": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "O.P. исчезает под прикрытием дымовой завесы и телепортируется к своему порталу ниндзя. При этом у него восстанавливается немного здоровья и патронов."
+            },
+            "es": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Lanza una bomba y se teletransporta al torii más cercano. Repone parcialmente la salud y otorga municiones."
+            },
+            "de": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Hinterlässt eine explosive Ninja-Bombe und teleportiert dich zu seinem Ninja-Schrein. Füllt auch etwas Gesundheit und Munition wieder auf."
+            },
+            "pt": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Solta uma Bomba Ninja explosiva e se teleporta para o seu Santuário Ninja. Recupera alguns pontos de vida e munição."
+            },
+            "fr": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Téléportez-vous à votre temple ninja en laissant une bombe ninja explosive derrière vous. Vous récupérerez également des points de vie et des munitions."
+            }
+          }
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes"
+    },
+    "skins": [
+      "skin_ninja_s2",
+      "skin_ninja_s1",
+      "skin_ninja_s3",
+      "skin_ninja_s4",
+      "skin_ninja_s5",
+      "skin_ninja_s6"
+    ],
+    "class": "hero_class_skills",
+    "gears": [
+      "gear_ninja_shuko",
+      "gear_ninja_katana_and_teleport",
+      "gear_ninja_shuriken"
+    ],
+    "special_devices": [
+      "device_ninja_nest"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_generic_caltrops",
+      "device_generic_bomb",
+      "device_block_bounce",
+      "device_block_fast_movement"
+    ],
+    "active_ability_key": "ability_ninja_vanish",
+    "passive": [
+      "effect_hero_ninja_wall_climb"
+    ],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 1,
+    "run_speed": 4.5,
+    "jump_speed": 2,
+    "sprint_speed": 8,
+    "swim_speed": 2.25,
+    "swim_sprint_speed": 4,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: Shadow & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Звание: Тень, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Titre : Ombre furtive, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Título: Sombra e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Título: Sombra asesina\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Titel: Der Schatten & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_shadow"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Eyes in the Dark & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Значок: Глаза во тьме, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Insigne : Vision nocturne, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Distintivo: Olhos no Escuro e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Distinción: Shuriken\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Abzeichen: Shuriken & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_ninja_eyes"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: Dragon Sash",
+          "data": {
+            "ru": {
+              "original": "Border: Dragon Sash",
+              "translation": "Рамка: Дракон"
+            },
+            "fr": {
+              "original": "Border: Dragon Sash",
+              "translation": "Bordure : Parure du dragon"
+            },
+            "pt": {
+              "original": "Border: Dragon Sash",
+              "translation": "Borda: Cinturão de Dragão"
+            },
+            "es": {
+              "original": "Border: Dragon Sash",
+              "translation": "Borde: Cinta oriental"
+            },
+            "de": {
+              "original": "Border: Dragon Sash",
+              "translation": "Rahmen: Drache"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_ninja_sash"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Ninja! & Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Звание: Ниндзя!, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Titre : Ninja !, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Título: Ninja! e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Título: ¡Ninja!\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Titel: Ninja! & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_ninja"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: Ninja Shrine ",
+          "data": {
+            "ru": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Значок: портал ниндзя "
+            },
+            "fr": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Insigne : Temple ninja"
+            },
+            "pt": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Distintivo: Santuário Ninja"
+            },
+            "es": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Distinción: Torii"
+            },
+            "de": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Abzeichen: Ninja-Schrein"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_ninja_shinto_shrine"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: Shhh-Shhh-Shuriken",
+          "data": {
+            "ru": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Рамка: Сю-сю-сюрикен"
+            },
+            "fr": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Bordure : Shhh-Shhh-shuriken"
+            },
+            "pt": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Borda: Estrela Ninja"
+            },
+            "es": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Borde: Shurikens"
+            },
+            "de": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Rahmen: Shhh-Shhh-shuriken"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_ninja_shinto_shrine"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: Master Assassin ",
+          "data": {
+            "ru": {
+              "original": "Title: Master Assassin ",
+              "translation": "Звание: Умелый убийца "
+            },
+            "fr": {
+              "original": "Title: Master Assassin ",
+              "translation": "Titre : Maître assassin"
+            },
+            "pt": {
+              "original": "Title: Master Assassin ",
+              "translation": "Título: Assassino Mestre"
+            },
+            "es": {
+              "original": "Title: Master Assassin ",
+              "translation": "Título: Oriental letal"
+            },
+            "de": {
+              "original": "Title: Master Assassin ",
+              "translation": "Titel: Meister-Assassine"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_master_assassin"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+          "data": {
+            "ru": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: бамбуковый ящик, значок, бонус золота: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Caisse en bambous, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Caixote de Bambu, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Caja de bambú\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Bambuskiste, Abzeichen & 1.000 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_ninja",
+          "badge_icon_ninja_bamboo_crate"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Acelerador shoji\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Accélérateur shoji, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Placa Aceleradora Shoji, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: ускоритель седзи, значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Shoji-Beschleunigungsblock-Landmine, Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_fast_movement_ninja",
+          "badge_icon_ninja_shoji_speed_block",
+          "badge_title_ninja_way_of_the_ninja"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_ninja_100",
+          "badge_title_ninja_shadow_warrior"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

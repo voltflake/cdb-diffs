@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_engineer_specialization_hit_like_a_ton_of_bricks_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "kill_resource_bonus": 0.4
+    }
+  }
+}

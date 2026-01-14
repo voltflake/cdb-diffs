@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_roly_s3",
+  "scope": "public",
+  "prefab": "Prefabs/Units/RolyPolyS3",
+  "fps_prefab": "Prefabs/Player/RolyPolyPlayerS3",
+  "icon_portrait": "portrait_roly_polyS3",
+  "icon_portrait_profile": "shop_roly_s1",
+  "bundle": "character_roly",
+  "fps_bundle": "fps_roly_s3",
+  "name": {
+    "text": "Roly Poly Shake Shake",
+    "data": {
+      "fr": {
+        "original": "Roly Poly Shake Shake",
+        "translation": "Boule à neige"
+      },
+      "es": {
+        "original": "Roly Poly Shake Shake",
+        "translation": "Bola invernal"
+      },
+      "de": {
+        "original": "Roly Poly Shake Shake",
+        "translation": "Roly Poly Shake Shake"
+      },
+      "pt": {
+        "original": "Roly Poly Shake Shake",
+        "translation": "Roly Poly Bate Bate"
+      },
+      "ru": {
+        "original": "Roly Poly Shake Shake",
+        "translation": "Roly Poly Shake Shake"
+      }
+    }
+  },
+  "hero_key": "unit_hero_roly",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

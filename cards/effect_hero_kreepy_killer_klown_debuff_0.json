@@ -1,0 +1,26 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_kreepy_killer_klown_debuff_0",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "Prefabs/Effects/Constant/Player/KreepyKillerKlownDebuff",
+  "sound_for_player": {
+    "container_name": "character_sfx_kreepy",
+    "start_event_name": "ability_loop_start",
+    "end_event_name": "ability_loop_end"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_kreepy",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "duration": 5,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "sway": 15
+    }
+  }
+}

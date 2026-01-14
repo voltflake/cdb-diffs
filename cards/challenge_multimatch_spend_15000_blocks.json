@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_spend_15000_blocks",
+  "scope": "public",
+  "name": {
+    "text": "Bricklayer - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Pedreiro - Várias Partidas"
+      },
+      "de": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Bausteinfan - Multimatch"
+      },
+      "fr": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Maçon (multi)"
+      },
+      "es": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Constructor excelso"
+      },
+      "ru": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Кирпичных дел мастер (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Gastar 1.500 tijolos em blocos de construção num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Verwende in egal wie vielen Matchen 1.500 Bausteine auf Baublöcke."
+      },
+      "fr": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Dépenser 1 500 briques en blocs de construction (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Gasta 1500 cubos en bloques de construcción en una o más partidas"
+      },
+      "ru": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Потрать 1500 кирпичей на строительные блоки за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "spend",
+  "counters": [
+    {
+      "type": "score",
+      "score": "blocks_built_resource"
+    }
+  ],
+  "total_value_required": 1500,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_sandbag": 200
+  }
+}

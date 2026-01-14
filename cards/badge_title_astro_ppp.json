@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_astro_ppp",
+  "scope": "public",
+  "icon": "progress_astro_title2",
+  "name": {
+    "text": "Pew Pew Pew",
+    "data": {
+      "ru": {
+        "original": "Pew Pew Pew",
+        "translation": "Пиу-пиу-пиу!"
+      },
+      "es": {
+        "original": "Pew Pew Pew",
+        "translation": "¡Pium, pium!"
+      },
+      "de": {
+        "original": "Pew Pew Pew",
+        "translation": "Pew Pew Pew"
+      },
+      "pt": {
+        "original": "Pew Pew Pew",
+        "translation": "Zap Zap Zap"
+      },
+      "fr": {
+        "original": "Pew Pew Pew",
+        "translation": "Pan Pan Pan"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

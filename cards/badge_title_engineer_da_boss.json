@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_engineer_da_boss",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Da Boss",
+    "data": {
+      "ru": {
+        "original": "Da Boss",
+        "translation": "Босс"
+      },
+      "es": {
+        "original": "Da Boss",
+        "translation": "El jefe"
+      },
+      "de": {
+        "original": "Da Boss",
+        "translation": "Du bist der Boss!"
+      },
+      "pt": {
+        "original": "Da Boss",
+        "translation": "Chefão"
+      },
+      "fr": {
+        "original": "Da Boss",
+        "translation": "Ze big boss"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

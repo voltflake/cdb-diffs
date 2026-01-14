@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_thorn_bush",
+  "scope": "public",
+  "icon": "block_thorn_bush",
+  "group_key": "device_group_block_thorn_bush",
+  "name": {
+    "text": "Poison Bush",
+    "data": {
+      "ru": {
+        "original": "Poison Bush",
+        "translation": "Ядовитый куст"
+      },
+      "es": {
+        "original": "Poison Bush",
+        "translation": "Arbustos venenosos"
+      },
+      "de": {
+        "original": "Poison Bush",
+        "translation": "Giftbusch"
+      },
+      "pt": {
+        "original": "Poison Bush",
+        "translation": "Arbusto Venenoso"
+      },
+      "fr": {
+        "original": "Poison Bush",
+        "translation": "Buisson vénéneux"
+      }
+    }
+  },
+  "description": {
+    "text": "Building Block. Poisons enemies but lets friends pass through unharmed.",
+    "data": {
+      "ru": {
+        "original": "Building Block. Poisons enemies but lets friends pass through unharmed.",
+        "translation": "Строительный блок. Отравляет врагов, но друзей пропускает невредимыми."
+      },
+      "es": {
+        "original": "Building Block. Poisons enemies but lets friends pass through unharmed.",
+        "translation": "Daña a los enemigos pero deja pasar a los aliados."
+      },
+      "de": {
+        "original": "Building Block. Poisons enemies but lets friends pass through unharmed.",
+        "translation": "Baublock. Vergiftet Gegner und lässt Freunde unbeschadet durch."
+      },
+      "pt": {
+        "original": "Building Block. Poisons enemies but lets friends pass through unharmed.",
+        "translation": "Bloco de construção. Envenena inimigos, mas deixa amigos passarem ilesos."
+      },
+      "fr": {
+        "original": "Building Block. Poisons enemies but lets friends pass through unharmed.",
+        "translation": "Bloc de construction. Il empoisonne vos ennemis mais laisse passer vos alliés sans une égratignure."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_thorn_bush_lvl01",
+    "block_thorn_bush_lvl02",
+    "block_thorn_bush_lvl03",
+    "block_thorn_bush_lvl04",
+    "block_thorn_bush_lvl05",
+    "block_thorn_bush_lvl06",
+    "block_thorn_bush_lvl07",
+    "block_thorn_bush_lvl08",
+    "block_thorn_bush_lvl09",
+    "block_thorn_bush_lvl10"
+  ]
+}

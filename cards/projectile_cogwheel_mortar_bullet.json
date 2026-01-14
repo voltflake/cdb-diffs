@@ -1,0 +1,15 @@
+{
+  "category": "projectile",
+  "_id": "projectile_cogwheel_mortar_bullet",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/ArtilleryBullet",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "gravity": 10,
+    "no_penetration": true,
+    "timeout": 60,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  }
+}

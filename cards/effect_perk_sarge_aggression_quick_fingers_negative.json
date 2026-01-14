@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_sarge_aggression_quick_fingers_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_pool": -0.2
+    }
+  }
+}

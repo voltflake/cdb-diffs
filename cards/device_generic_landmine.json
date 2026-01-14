@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_landmine",
+  "scope": "public",
+  "icon": "block_landmine",
+  "group_key": "device_group_generic_landmine",
+  "name": {
+    "text": "Land Mine",
+    "data": {
+      "ru": {
+        "original": "Land Mine",
+        "translation": "Мина"
+      },
+      "es": {
+        "original": "Land Mine",
+        "translation": "Mina terrestre"
+      },
+      "de": {
+        "original": "Land Mine",
+        "translation": "Landmine"
+      },
+      "pt": {
+        "original": "Land Mine",
+        "translation": "Mina Terrestre"
+      },
+      "fr": {
+        "original": "Land Mine",
+        "translation": "Mine terrestre"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Detonates when an enemy gets close, or takes damage, shredding anything caught in the blast.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Detonates when an enemy gets close, or takes damage, shredding anything caught in the blast.",
+        "translation": "Устройство. Срабатывает при приближении врага или повреждении. Рвет на клочки все, что попадает в радиус действия взрывной волны."
+      },
+      "es": {
+        "original": "Device Block. Detonates when an enemy gets close, or takes damage, shredding anything caught in the blast.",
+        "translation": "Destroza todo lo que está dentro de su onda expansiva cuando se acerca un enemigo o al ser dañada."
+      },
+      "de": {
+        "original": "Device Block. Detonates when an enemy gets close, or takes damage, shredding anything caught in the blast.",
+        "translation": "Geräteblock. Detoniert, wenn sie beschädigt wird oder Gegner ihr zu nahe kommen, und zerfetzt alles im Explosionsradius."
+      },
+      "pt": {
+        "original": "Device Block. Detonates when an enemy gets close, or takes damage, shredding anything caught in the blast.",
+        "translation": "Bloco de dispositivo. É detonada quando um inimigo se aproxima ou sofre dano, estilhaçando tudo que é atingido pela explosão."
+      },
+      "fr": {
+        "original": "Device Block. Detonates when an enemy gets close, or takes damage, shredding anything caught in the blast.",
+        "translation": "Dispositif. Se déclenche à l'approche d'un ennemi ou si elle subit des dégâts, et détruit tout en explosant."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "ghost_radius": 2,
+  "device_levels": [
+    "unit_device_generic_landmine_lvl01",
+    "unit_device_generic_landmine_lvl02",
+    "unit_device_generic_landmine_lvl03",
+    "unit_device_generic_landmine_lvl04",
+    "unit_device_generic_landmine_lvl05",
+    "unit_device_generic_landmine_lvl06",
+    "unit_device_generic_landmine_lvl07",
+    "unit_device_generic_landmine_lvl08",
+    "unit_device_generic_landmine_lvl09",
+    "unit_device_generic_landmine_lvl10"
+  ]
+}

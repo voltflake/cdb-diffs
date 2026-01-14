@@ -1,0 +1,226 @@
+{
+  "category": "map",
+  "_id": "map_sr2_monkey_house",
+  "scope": "public",
+  "name": {
+    "text": "(DRAFT) Monkey House",
+    "data": {
+      "ru": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "es": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "de": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "fr": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "pt": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      }
+    }
+  },
+  "description": {
+    "text": "(DRAFT) ",
+    "data": {
+      "ru": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "es": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "de": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT) "
+      },
+      "fr": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "pt": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      }
+    }
+  },
+  "image": "Gui/Maps/valentine",
+  "large_image": "Gui/Maps/valentine",
+  "data": {
+    "version": 14,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 196,
+        "g": 196,
+        "b": 196,
+        "a": 255
+      },
+      {
+        "r": 167,
+        "g": 251,
+        "b": 247,
+        "a": 255
+      },
+      {
+        "r": 224,
+        "g": 167,
+        "b": 248,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 11.5,
+          "y": 9,
+          "z": 41.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 124.5,
+          "y": 9,
+          "z": 42.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 9,
+          "y": 14,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 123,
+          "y": 14,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 28,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 29,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 28,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 46,
+          "y": 26,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 88,
+          "y": 26,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "render": "Sunset",
+      "plane": "",
+      "plane_position": 2,
+      "kill_position": 1.6,
+      "barrier_1_team_1": 54.5,
+      "barrier_1_team_2": 81.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 136,
+      "y": 64,
+      "z": 84
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

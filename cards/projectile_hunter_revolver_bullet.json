@@ -1,0 +1,31 @@
+{
+  "category": "projectile",
+  "_id": "projectile_hunter_revolver_bullet",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/LongshotRevolverBullet",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "timeout": 0.1,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "AttachmentNode_Revolver",
+    "offset": {
+      "x": 0,
+      "y": 0.6,
+      "z": 0.17
+    },
+    "chase_distance": 30
+  },
+  "unit_attachment": {
+    "name": "AttachmentNode_Revolver",
+    "offset": {
+      "x": 0,
+      "y": 0.158,
+      "z": 1.854
+    },
+    "chase_distance": 30
+  }
+}

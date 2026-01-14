@@ -1,0 +1,242 @@
+{
+  "category": "map",
+  "_id": "map_sr2_lake_house",
+  "scope": "public",
+  "name": {
+    "text": "Lake House",
+    "data": {
+      "es": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "fr": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "de": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "pt": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "ru": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      }
+    }
+  },
+  "description": {
+    "text": "Close quarters combat inside of the house. One Cube and a Base.",
+    "data": {
+      "es": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Combate en un espacio reducido.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Un combat au corps à corps entre les murs. Deux cubes et une base."
+      },
+      "de": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Nahkampf im Hausinneren. Ein Generator und eine Basis."
+      },
+      "ru": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Ближний бой внутри дома. Один куб и база."
+      },
+      "pt": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Combate à queima-roupa dentro de uma casa. Um Cubo e uma Base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-lake-house-thumb",
+  "large_image": "Gui/Maps/arena-lake-house-full",
+  "data": {
+    "version": 60,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 128,
+        "g": 128,
+        "b": 128,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 14.5,
+          "y": 14,
+          "z": 35.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 189.5,
+          "y": 14,
+          "z": 35.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 83,
+          "y": 22,
+          "z": 35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 35,
+          "y": 16,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 6,
+          "z": 36
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 23,
+          "z": 8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 23,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 12,
+          "z": 2.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 12,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 22,
+          "z": 35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 165,
+          "y": 16,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion",
+      "render": "DaytimeCold",
+      "plane": "WaterPlane",
+      "plane_position": 5.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 91.5,
+      "barrier_1_team_2": 112.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 204,
+      "y": 44,
+      "z": 72
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_boxer_s2",
+  "scope": "public",
+  "prefab": "Prefabs/Units/SweetScienceS2",
+  "fps_prefab": "Prefabs/Player/SweetSciencePlayerS2",
+  "icon_portrait": "portrait_sweetscience_converted",
+  "icon_portrait_profile": "shop_boxer_s2",
+  "bundle": "character_sweetscience",
+  "fps_bundle": "fps_sweetscience_s2",
+  "name": {
+    "text": "Not-So-Sweet Science",
+    "data": {
+      "fr": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Dr Sweet & M. Science"
+      },
+      "es": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Sweet Science azulado"
+      },
+      "de": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Not-So-Sweet Science"
+      },
+      "pt": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Desastre Científico"
+      },
+      "ru": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Злюка Science"
+      }
+    }
+  },
+  "hero_key": "unit_hero_boxer",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "science_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "science_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sweetscience"
+  }
+}

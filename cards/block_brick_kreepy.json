@@ -1,0 +1,93 @@
+{
+  "category": "block",
+  "_id": "block_brick_kreepy",
+  "scope": "public",
+  "build_time": 0.25,
+  "base_cost": 8,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 82,
+  "visual": {
+    "type": "cube",
+    "icon": "block_brick_kreepy",
+    "name": {
+      "text": "Multi-Brick",
+      "data": {
+        "de": {
+          "original": "Multi-Brick",
+          "translation": "Multibausteine"
+        },
+        "pt": {
+          "original": "Multi-Brick",
+          "translation": "Multitijolo"
+        },
+        "es": {
+          "original": "Multi-Brick",
+          "translation": "Ladrillo multicolor"
+        },
+        "fr": {
+          "original": "Multi-Brick",
+          "translation": "Multi-briques"
+        },
+        "ru": {
+          "original": "Multi-Brick",
+          "translation": "Мультикирпич"
+        }
+      }
+    },
+    "material": "material_brick",
+    "collider": "solid",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "texture_indices": [
+      [
+        55,
+        55,
+        54,
+        54,
+        54,
+        54
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "transparent": false,
+  "light_transparent": false,
+  "skylight_transparent": false,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 100,
+    "toughness": 6,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "block",
+  "reward": {
+    "player_reward": 4,
+    "mining": true
+  }
+}

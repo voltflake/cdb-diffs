@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_brick_engineer",
+  "scope": "public",
+  "icon": "block_brick_engineer",
+  "group_key": "device_group_block_brick",
+  "name": {
+    "text": "Concrete Slabs",
+    "data": {
+      "ru": {
+        "original": "Concrete Slabs",
+        "translation": "Бетонная плита"
+      },
+      "es": {
+        "original": "Concrete Slabs",
+        "translation": "Bloques de hormigón"
+      },
+      "de": {
+        "original": "Concrete Slabs",
+        "translation": "Betonplatten"
+      },
+      "pt": {
+        "original": "Concrete Slabs",
+        "translation": "Lajotas de Concreto"
+      },
+      "fr": {
+        "original": "Concrete Slabs",
+        "translation": "Plaques de béton"
+      }
+    }
+  },
+  "description": {
+    "text": "World Block. Industrial strength block suitable for building walls or floors with.",
+    "data": {
+      "ru": {
+        "original": "World Block. Industrial strength block suitable for building walls or floors with.",
+        "translation": "Обычный блок. Блок в промышленном исполнении, подходящий для строительства стен или полов."
+      },
+      "es": {
+        "original": "World Block. Industrial strength block suitable for building walls or floors with.",
+        "translation": "Bloque industrial ideal para construir muros o pisos."
+      },
+      "de": {
+        "original": "World Block. Industrial strength block suitable for building walls or floors with.",
+        "translation": "Weltenblock. Besonders standfeste Blöcke, mit denen man Wände und Böden bauen kann."
+      },
+      "pt": {
+        "original": "World Block. Industrial strength block suitable for building walls or floors with.",
+        "translation": "Bloco do mundo. Bloco de resistência industrial adequado para construir chão ou paredes."
+      },
+      "fr": {
+        "original": "World Block. Industrial strength block suitable for building walls or floors with.",
+        "translation": "Bloc d'environnement. Bloc de qualité industrielle idéal pour construire des murs ou des sols."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_brick_engineer_lvl01",
+    "block_brick_engineer_lvl02",
+    "block_brick_engineer_lvl03",
+    "block_brick_engineer_lvl04",
+    "block_brick_engineer_lvl05",
+    "block_brick_engineer_lvl06",
+    "block_brick_engineer_lvl07",
+    "block_brick_engineer_lvl08",
+    "block_brick_engineer_lvl09",
+    "block_brick_engineer_lvl10"
+  ]
+}

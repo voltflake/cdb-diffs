@@ -1,0 +1,60 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_conqueror",
+  "scope": "public",
+  "icon": "medal_destroyer",
+  "name": {
+    "text": "Conqueror",
+    "data": {
+      "ru": {
+        "original": "Conqueror",
+        "translation": "Завоеватель"
+      },
+      "es": {
+        "original": "Conqueror",
+        "translation": "Conquistador"
+      },
+      "de": {
+        "original": "Conqueror",
+        "translation": "Bezwinger"
+      },
+      "pt": {
+        "original": "Conqueror",
+        "translation": "Conquistador"
+      },
+      "fr": {
+        "original": "Conqueror",
+        "translation": "Conquérant"
+      }
+    }
+  },
+  "description": {
+    "text": "The Khan always conquers his objectives!",
+    "data": {
+      "ru": {
+        "original": "The Khan always conquers his objectives!",
+        "translation": "Хан всегда завоевывает то, что желает!"
+      },
+      "es": {
+        "original": "The Khan always conquers his objectives!",
+        "translation": "¡Acabaste con los objetivos!"
+      },
+      "de": {
+        "original": "The Khan always conquers his objectives!",
+        "translation": "Der Khan erobert immer seine Ziele!"
+      },
+      "pt": {
+        "original": "The Khan always conquers his objectives!",
+        "translation": "Sempre conquistando seus objetivos!"
+      },
+      "fr": {
+        "original": "The Khan always conquers his objectives!",
+        "translation": "Le Khan conquiert toujours ses objectifs."
+      }
+    }
+  },
+  "server_counters": {
+    "damage_base": 1,
+    "damage_shield": 1
+  }
+}

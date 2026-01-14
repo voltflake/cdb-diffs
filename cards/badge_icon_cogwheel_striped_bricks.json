@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_cogwheel_striped_bricks",
+  "scope": "public",
+  "icon": "progress_cogwheel_item_prog10",
+  "name": {
+    "text": "Striped Bricks",
+    "data": {
+      "ru": {
+        "original": "Striped Bricks",
+        "translation": "Полосатые кирпичи"
+      },
+      "es": {
+        "original": "Striped Bricks",
+        "translation": "Ladrillo a rayas"
+      },
+      "de": {
+        "original": "Striped Bricks",
+        "translation": "Gestreifte Bausteine"
+      },
+      "pt": {
+        "original": "Striped Bricks",
+        "translation": "Tijolos Listrados"
+      },
+      "fr": {
+        "original": "Striped Bricks",
+        "translation": "Briques à rayures"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

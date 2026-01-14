@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_cogwheel_gears",
+  "scope": "public",
+  "icon": "progress_cogwheel_item1",
+  "name": {
+    "text": "Turning Gears",
+    "data": {
+      "ru": {
+        "original": "Turning Gears",
+        "translation": "Вращающиеся шестерни"
+      },
+      "es": {
+        "original": "Turning Gears",
+        "translation": "Engranajes"
+      },
+      "de": {
+        "original": "Turning Gears",
+        "translation": "Zahnräder"
+      },
+      "pt": {
+        "original": "Turning Gears",
+        "translation": "Engrenagens"
+      },
+      "fr": {
+        "original": "Turning Gears",
+        "translation": "Engrenages"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

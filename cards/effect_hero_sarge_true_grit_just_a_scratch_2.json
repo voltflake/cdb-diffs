@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_sarge_true_grit_just_a_scratch_2",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "on_low_health",
+    "health_threshold": 0.3,
+    "constant_effects": [
+      "effect_hero_sarge_regen_health_just_a_scratch_2"
+    ]
+  }
+}

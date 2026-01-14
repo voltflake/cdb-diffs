@@ -1,0 +1,33 @@
+{
+  "category": "effect",
+  "_id": "effect_test_on_fall",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "on_fall",
+    "force_only": true,
+    "min_height": 1,
+    "effect": {
+      "type": "splash_damage",
+      "damage": {
+        "player_damage": 100,
+        "world_damage": 50,
+        "objective_damage": 0,
+        "mining": false,
+        "melee": false,
+        "ignore_invincibility": false,
+        "ignore_defences": false
+      },
+      "radius": 3,
+      "targeting": {
+        "affected_units": [],
+        "affected_team": "opponent",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_kira_on_kill_thrills_for_days_2",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_kill",
+    "effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": [
+        "effect_hero_kira_kill_thrill_thrills_for_days_2"
+      ]
+    }
+  }
+}

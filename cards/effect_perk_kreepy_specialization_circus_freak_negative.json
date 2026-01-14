@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_kreepy_specialization_circus_freak_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "build_cost_reduction": -0.2
+    }
+  }
+}

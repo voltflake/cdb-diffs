@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_build_10_caltrops",
+  "scope": "public",
+  "name": {
+    "text": "[Draft] Watch Your Steps",
+    "data": {
+      "pt": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Olhe onde Pisa"
+      },
+      "de": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Pass auf, wo du hintrittst!"
+      },
+      "fr": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Regardez où vous mettez les pieds !"
+      },
+      "es": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[DRAFT] Cuidado donde pisas"
+      },
+      "ru": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Смотри под ноги"
+      }
+    }
+  },
+  "description": {
+    "text": "[Draft] Build 10 Caltrops Blocks",
+    "data": {
+      "pt": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Construir 10 blocos de estrepes"
+      },
+      "de": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Platzier 10 Krähenfüße."
+      },
+      "fr": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Placer 10 chausse-trapes."
+      },
+      "es": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[DRAFT] Coloca 10 abrojos"
+      },
+      "ru": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Сооруди 10 ловушек с шипами"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_caltrops"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_caltrops_astro"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_caltrops_kreepy"
+    }
+  ],
+  "total_value_required": 10,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_caltrops": 100
+  }
+}

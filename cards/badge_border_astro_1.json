@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_astro_1",
+  "scope": "public",
+  "icon": "progress_astro_border1",
+  "name": {
+    "text": "It's full of stars",
+    "data": {
+      "ru": {
+        "original": "It's full of stars",
+        "translation": "Звездопад"
+      },
+      "es": {
+        "original": "It's full of stars",
+        "translation": "Estrellas"
+      },
+      "de": {
+        "original": "It's full of stars",
+        "translation": "So viele Sterne"
+      },
+      "pt": {
+        "original": "It's full of stars",
+        "translation": "Cheio de Estrelas"
+      },
+      "fr": {
+        "original": "It's full of stars",
+        "translation": "Étoile filante"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

@@ -1,0 +1,114 @@
+{
+  "category": "block",
+  "_id": "block_caltrops_lvl03",
+  "scope": "public",
+  "base_cost": 50,
+  "level": 1,
+  "killscore_icon": "icon_killscore_rockspikes",
+  "block_id": 907,
+  "visual": {
+    "type": "prefab",
+    "material": "material_metal",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_caltrops",
+        "name": {
+          "text": "Caltrops",
+          "data": {
+            "de": {
+              "original": "Caltrops",
+              "translation": "Krähenfüße"
+            },
+            "pt": {
+              "original": "Caltrops",
+              "translation": "Estrepes"
+            },
+            "es": {
+              "original": "Caltrops",
+              "translation": "Abrojos"
+            },
+            "fr": {
+              "original": "Caltrops",
+              "translation": "Chausse-trapes"
+            },
+            "ru": {
+              "original": "Caltrops",
+              "translation": "Шипы"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Caltrops",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": false,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      }
+    ],
+    "face_align": false,
+    "rotation": false
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": false,
+  "grounded": true,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": true,
+  "health": {
+    "max_health": 15,
+    "toughness": 3,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 5,
+  "device_type": "device",
+  "reward": {
+    "player_reward": 25,
+    "enemy_reward": 25,
+    "mining": true
+  },
+  "special": {
+    "type": "inside_effect",
+    "trigger_team": "opponent",
+    "interval_effect": {
+      "effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 7.5,
+          "world_damage": 0,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": true,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "targeting": {
+          "affected_units": [
+            "player"
+          ],
+          "affected_team": "opponent",
+          "caster_owned_only": false,
+          "ignore_caster": false
+        }
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "interval": 0.33
+  }
+}

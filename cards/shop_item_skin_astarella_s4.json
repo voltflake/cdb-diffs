@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_astarella_s4",
+  "scope": "public",
+  "name": {
+    "text": "Electricella",
+    "data": {
+      "de": {
+        "original": "Electricella",
+        "translation": "Electricella"
+      },
+      "pt": {
+        "original": "Electricella",
+        "translation": "Eletricella"
+      },
+      "es": {
+        "original": "Electricella",
+        "translation": "Electricella"
+      },
+      "fr": {
+        "original": "Electricella",
+        "translation": "Électricella"
+      },
+      "ru": {
+        "original": "Electricella",
+        "translation": "Электричелла"
+      }
+    }
+  },
+  "description": {
+    "text": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+    "data": {
+      "de": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Hol deine Leuchtstäbe raus, denn in diesem elektrisierten Ensemble ist Astarella immer bereit für eine Blockparty!"
+      },
+      "pt": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Saquem seus bastões fluorescentes - Astarella está pronta para uma rave nesta roupa elétrica!"
+      },
+      "es": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Donde haya una fiesta electrónica, allí estará Astarella para bailar toda la noche hasta que la echen de la discoteca."
+      },
+      "fr": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Sortez vos bâtons fluo : Astarella est prête à faire la fête !"
+      },
+      "ru": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Доставайте светящиеся палочки: Astarella готова исполнить свой электрический номер на бис."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_astarella_s4",
+  "featured_image": "shop_astarella_s4_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_astro_s4"
+  ],
+  "dependency": "unit_hero_astro",
+  "price_real": 300
+}

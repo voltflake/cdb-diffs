@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_cogwheel_heavier_metal_3",
+  "scope": "public",
+  "name": {
+    "text": "Heavier Metal III",
+    "data": {
+      "fr": {
+        "original": "Heavier Metal III",
+        "translation": "Acier trempé III"
+      },
+      "es": {
+        "original": "Heavier Metal III",
+        "translation": "Metal más pesado III"
+      },
+      "ru": {
+        "original": "Heavier Metal III",
+        "translation": "Крепкая броня III"
+      },
+      "de": {
+        "original": "Heavier Metal III",
+        "translation": "Heavier Metal III"
+      },
+      "pt": {
+        "original": "Heavier Metal III",
+        "translation": "Metal ainda mais Pesado III"
+      }
+    }
+  },
+  "description": {
+    "text": "Health increased by 20% / Movement speed decreased by 15%",
+    "data": {
+      "fr": {
+        "original": "Health increased by 20% / Movement speed decreased by 18%",
+        "translation": "Points de vie : +20 % / Vitesse de déplacement : -18 %"
+      },
+      "es": {
+        "original": "Health increased by 20% / Movement speed decreased by 18%",
+        "translation": "+20% salud / -18% velocidad de desplazamiento"
+      },
+      "ru": {
+        "original": "Health increased by 20% / Movement speed decreased by 18%",
+        "translation": "+20% к здоровью. / При этом скорость передвижения снижается на 18%."
+      },
+      "de": {
+        "original": "Health increased by 20% / Movement speed decreased by 18%",
+        "translation": "+20 % Gesundheit / -18 % Bewegungstempo"
+      },
+      "pt": {
+        "original": "Health increased by 20% / Movement speed decreased by 18%",
+        "translation": "Pontos de vida aumentados em 20% / Velocidade de movimento reduzida em 18%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_cogwheel_heavier_metal",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_cogwheel_heavier_metal_3"
+  ],
+  "dependency": "perk_hero_cogwheel_heavier_metal_2",
+  "price_virtual": 11000
+}

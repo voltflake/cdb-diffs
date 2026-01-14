@@ -1,0 +1,65 @@
+{
+  "category": "block",
+  "_id": "block_lowgrass",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 20,
+  "visual": {
+    "type": "highgrass",
+    "icon": "block_lowgrass",
+    "name": {
+      "text": "Short Grass",
+      "data": {
+        "de": {
+          "original": "Short Grass",
+          "translation": "Kurzes Gras"
+        },
+        "pt": {
+          "original": "Short Grass",
+          "translation": "Grama Baixa"
+        },
+        "es": {
+          "original": "Short Grass",
+          "translation": "Césped corto"
+        },
+        "fr": {
+          "original": "Short Grass",
+          "translation": "Herbe rase"
+        },
+        "ru": {
+          "original": "Short Grass",
+          "translation": "Невысокая трава"
+        }
+      }
+    },
+    "material": "material_lowgrass",
+    "collider": "none",
+    "materials": [
+      "BlockGrassNoShadow"
+    ],
+    "texture_indices": [
+      [
+        3,
+        4
+      ]
+    ]
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": false,
+  "grounded": true,
+  "replaceable": true,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": true,
+  "can_swim": false,
+  "has_team": false,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none"
+}

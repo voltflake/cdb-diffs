@@ -1,0 +1,18 @@
+{
+  "category": "material",
+  "_id": "material_base",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/CommonCoreHit",
+  "impact_sound": {
+    "container_name": "base_sfx",
+    "event_name": "hit"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/CommonCoreCinemaDestroy",
+  "destroy_sound": {
+    "container_name": "base_sfx",
+    "event_name": "destroy"
+  },
+  "block_center_effect": "",
+  "block_falling_impact_sound": "",
+  "footstep_surface_name": "Metal"
+}

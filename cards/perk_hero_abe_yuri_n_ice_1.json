@@ -1,0 +1,91 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_abe_yuri_n_ice_1",
+  "scope": "public",
+  "icon": "shop_perk_hero_abe_yuri_n_ice",
+  "name": {
+    "text": "Yuri 'n Ice",
+    "data": {
+      "es": {
+        "original": "Yuri 'n Ice",
+        "translation": "Hielo inderretible"
+      },
+      "ru": {
+        "original": "Yuri 'n Ice",
+        "translation": "Ледяная стена"
+      },
+      "de": {
+        "original": "Yuri 'n Ice",
+        "translation": "Yury 'n Ice"
+      },
+      "fr": {
+        "original": "Yuri 'n Ice",
+        "translation": "Ice Ice Baby"
+      },
+      "pt": {
+        "original": "Yuri 'n Ice",
+        "translation": "Quebrando o Gelo"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+    "data": {
+      "es": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "+1 espacio radio de la destreza Avalancha / +5 segundos tiempo de recarga de la destreza Avalancha"
+      },
+      "ru": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Yury Лавина на 1 / Повышает время перезарядки активной способности Лавина на 5 сек."
+      },
+      "de": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "+1 Flächenerweiterung der aktiven Fähigkeit 'Lawine' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Lawine'"
+      },
+      "fr": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Avalanche – Portée : +1 / Avalanche – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Avalanche de Yuri em 1 / Aumenta o tempo de espera da Habilidade Ativa Avalanche em 5 segundos"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "yuri_n_ice",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_abe",
+  "perk_mods": [
+    {
+      "type": "ability",
+      "replace_ability": "ability_abe_avalanche_1"
+    }
+  ]
+}

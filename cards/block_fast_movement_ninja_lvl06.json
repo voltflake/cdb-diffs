@@ -1,0 +1,90 @@
+{
+  "category": "block",
+  "_id": "block_fast_movement_ninja_lvl06",
+  "scope": "public",
+  "build_time": 0.2,
+  "base_cost": 23,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 685,
+  "visual": {
+    "type": "prefab",
+    "material": "material_metal",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_movement_ninja",
+        "name": {
+          "text": "Shoji Speed Block",
+          "data": {
+            "pt": {
+              "original": "Shoji Speed Block",
+              "translation": "Placa Aceleradora Shoji"
+            },
+            "es": {
+              "original": "Shoji Speed Block",
+              "translation": "Acelerador shoji"
+            },
+            "de": {
+              "original": "Shoji Speed Block",
+              "translation": "Shoji-Beschleunigungsblock"
+            },
+            "fr": {
+              "original": "Shoji Speed Block",
+              "translation": "Accélérateur shoji"
+            },
+            "ru": {
+              "original": "Shoji Speed Block",
+              "translation": "Ускоритель седзи"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/FastMovementBlockNinja",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": false,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      }
+    ],
+    "face_align": false,
+    "rotation": false
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": false,
+  "grounded": true,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 50,
+    "toughness": 1,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "device",
+  "reward": {
+    "player_reward": 13,
+    "enemy_reward": 13,
+    "mining": false
+  },
+  "special": {
+    "type": "fast_movement",
+    "distance": 11,
+    "time": 0.7
+  }
+}

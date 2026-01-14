@@ -1,0 +1,95 @@
+{
+  "category": "unit",
+  "_id": "unit_device_trondson_torpedo",
+  "scope": "public",
+  "build_time": 1,
+  "base_cost": 300,
+  "level": 1,
+  "prefab": "Prefabs/Devices/TrondsonTorpedo02",
+  "killscore_icon": "icon_killscore_trondson_torpedo",
+  "name": {
+    "text": "Tunneling Torpedo",
+    "data": {
+      "ru": {
+        "original": "Tunneling Torpedo",
+        "translation": "Несущаяся торпеда"
+      },
+      "es": {
+        "original": "Tunneling Torpedo",
+        "translation": "Torpedo excavador"
+      },
+      "de": {
+        "original": "Tunneling Torpedo",
+        "translation": "Tunnel-Torpedo"
+      },
+      "pt": {
+        "original": "Tunneling Torpedo",
+        "translation": "Torpedo Penetrante"
+      },
+      "fr": {
+        "original": "Tunneling Torpedo",
+        "translation": "Torpille lourde"
+      }
+    }
+  },
+  "icon_map_editor": "block_trondson_torpedo_1",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": false,
+  "can_rotate": true,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 30,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    }
+  },
+  "labels": [],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 3,
+    "gravity": 10
+  },
+  "device_type": "hero",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "drill",
+    "start_delay": 0,
+    "move_speed": 5,
+    "hit_interval": 0.5,
+    "hits_limit": 200,
+    "hit_effect": {
+      "type": "damage",
+      "damage": {
+        "player_damage": 10,
+        "world_damage": 10,
+        "objective_damage": 0,
+        "mining": false,
+        "melee": false,
+        "ignore_invincibility": false,
+        "ignore_defences": false
+      },
+      "crit_modifier": 1
+    },
+    "death_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": []
+    }
+  }
+}

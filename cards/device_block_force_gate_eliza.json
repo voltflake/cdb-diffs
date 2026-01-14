@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_force_gate_eliza",
+  "scope": "public",
+  "icon": "block_force_gate_eliza",
+  "group_key": "device_group_block_force_gate",
+  "name": {
+    "text": "Bubble Force Gate",
+    "data": {
+      "ru": {
+        "original": "Bubble Force Gate",
+        "translation": "Пузырчатое силовое поле"
+      },
+      "es": {
+        "original": "Bubble Force Gate",
+        "translation": "Campo de fuerza burbuja"
+      },
+      "de": {
+        "original": "Bubble Force Gate",
+        "translation": "Luftblasenkraftfeld"
+      },
+      "pt": {
+        "original": "Bubble Force Gate",
+        "translation": "Barreira de Força de Bolhas"
+      },
+      "fr": {
+        "original": "Bubble Force Gate",
+        "translation": "Champ de force bullaire"
+      }
+    }
+  },
+  "description": {
+    "text": "Blocks all bullets and lets through friends, blocks enemies. Just like force gates, but bubblier.",
+    "data": {
+      "ru": {
+        "original": "Blocks all bullets and lets through friends, blocks enemies. Just like force gates, but bubblier.",
+        "translation": "Блокирует все пули и врагов, но пропускает друзей. То же самое силовое поле, но с шариками."
+      },
+      "es": {
+        "original": "Blocks all bullets and lets through friends, blocks enemies. Just like force gates, but bubblier.",
+        "translation": "Bloquea el ingreso de balas y enemigos, pero deja acceder a tus compañeros de equipo. ¡La puerta perfecta para tu guarida!"
+      },
+      "de": {
+        "original": "Blocks all bullets and lets through friends, blocks enemies. Just like force gates, but bubblier.",
+        "translation": "Stoppt Kugeln und Feinde, lässt Freunde jedoch durch. Genau wie Kraftfeldblöcke, nur mit Luftblasen!"
+      },
+      "pt": {
+        "original": "Blocks all bullets and lets through friends, blocks enemies. Just like force gates, but bubblier.",
+        "translation": "Bloqueia todas as balas e inimigos, mas deixa passar os amigos. Igual à barreira de força, só que cheia de bolhas."
+      },
+      "fr": {
+        "original": "Blocks all bullets and lets through friends, blocks enemies. Just like force gates, but bubblier.",
+        "translation": "Bloque les projectiles, mais laisse passer les alliés en refoulant les ennemis. C'est un champ de force, avec des bulles en plus."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_force_gate_eliza_lvl01",
+    "block_force_gate_eliza_lvl02",
+    "block_force_gate_eliza_lvl03",
+    "block_force_gate_eliza_lvl04",
+    "block_force_gate_eliza_lvl05",
+    "block_force_gate_eliza_lvl06",
+    "block_force_gate_eliza_lvl07",
+    "block_force_gate_eliza_lvl08",
+    "block_force_gate_eliza_lvl09",
+    "block_force_gate_eliza_lvl10"
+  ]
+}

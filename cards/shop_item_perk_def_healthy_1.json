@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_def_healthy_1",
+  "scope": "public",
+  "name": {
+    "text": "Healthy I",
+    "data": {
+      "de": {
+        "original": "Healthy I",
+        "translation": "Voll gesund I"
+      },
+      "pt": {
+        "original": "Healthy I",
+        "translation": "Que Saúde I"
+      },
+      "es": {
+        "original": "Healthy I",
+        "translation": "Salud I"
+      },
+      "fr": {
+        "original": "Healthy I",
+        "translation": "Bon pied, bon œil I"
+      },
+      "ru": {
+        "original": "Healthy I",
+        "translation": "Здоровяк I"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 5% default Hero health pool / Default movement speed is slower by 5%",
+    "data": {
+      "de": {
+        "original": "Gain 15% base Hero health pool / Healing effects are reduced by 10%",
+        "translation": "+15 % Standardgesundheit / -10 % Heileffekte"
+      },
+      "pt": {
+        "original": "Gain 15% base Hero health pool / Healing effects are reduced by 10%",
+        "translation": "Ganha 15% no total de pontos de vida do herói / Efeitos de cura são reduzidos em 10%"
+      },
+      "es": {
+        "original": "Gain 15% base Hero health pool / Healing effects are reduced by 10%",
+        "translation": "+15% reserva de salud base / -10% efectos curativos"
+      },
+      "fr": {
+        "original": "Gain 15% base Hero health pool / Healing effects are reduced by 10%",
+        "translation": "Points de vie de base : +15 % / Effets de soins : -10 %"
+      },
+      "ru": {
+        "original": "Gain 15% base Hero health pool / Healing effects are reduced by 10%",
+        "translation": "+15% к общему запасу здоровья. / Эффективность лечения снижается на 10%."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Defensive",
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    }
+  },
+  "image": "shop_perk_def_healthy",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_def_healthy_1"
+  ],
+  "price_virtual": 500
+}

@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_astro_s2",
+  "scope": "public",
+  "prefab": "Prefabs/Units/AstroGirlS2",
+  "fps_prefab": "Prefabs/Player/AstroGirlPlayerS2",
+  "icon_portrait": "portrait_astrogirlS2",
+  "icon_portrait_profile": "shop_astarella_s2",
+  "bundle": "character_astrogirl",
+  "fps_bundle": "fps_astrogirl_s2",
+  "name": {
+    "text": "Cosmic Casual Astarella",
+    "data": {
+      "fr": {
+        "original": "Cosmic Casual Astarella",
+        "translation": "Pyjama cosmique"
+      },
+      "es": {
+        "original": "Cosmic Casual Astarella",
+        "translation": "Pijama cósmico"
+      },
+      "de": {
+        "original": "Cosmic Casual Astarella",
+        "translation": "Lässiger Luftraum Astarella"
+      },
+      "pt": {
+        "original": "Cosmic Casual Astarella",
+        "translation": "Astarella Casual Cósmico"
+      },
+      "ru": {
+        "original": "Cosmic Casual Astarella",
+        "translation": "Astarella в космобинезоне"
+      }
+    }
+  },
+  "hero_key": "unit_hero_astro",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "astro_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "astro_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_astrogirl"
+  }
+}

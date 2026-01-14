@@ -1,0 +1,33 @@
+{
+  "category": "effect",
+  "_id": "effect_status_shielded_90",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_pos_type": "positive",
+    "icon_form_type": "square"
+  },
+  "positive": true,
+  "duration": 90,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "self",
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_status_shielded"
+    ],
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_ninja_master_assassin",
+  "scope": "public",
+  "icon": "progress_ninja_title3",
+  "name": {
+    "text": "Master Assassin",
+    "data": {
+      "ru": {
+        "original": "Master Assassin",
+        "translation": "Умелый убийца"
+      },
+      "es": {
+        "original": "Master Assassin",
+        "translation": "Oriental letal"
+      },
+      "de": {
+        "original": "Master Assassin",
+        "translation": "Meister-Assassine"
+      },
+      "pt": {
+        "original": "Master Assassin",
+        "translation": "Assassino Mestre"
+      },
+      "fr": {
+        "original": "Master Assassin",
+        "translation": "Maître assassin"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

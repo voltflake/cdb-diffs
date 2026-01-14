@@ -1,0 +1,97 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_magnus_s5",
+  "scope": "public",
+  "name": {
+    "text": "Vander Jack",
+    "data": {
+      "de": {
+        "original": "Vander Jack",
+        "translation": "Vander Jack"
+      },
+      "pt": {
+        "original": "Vander Jack",
+        "translation": "Vander Abóbora"
+      },
+      "es": {
+        "original": "Vander Jack",
+        "translation": "Vander Jack"
+      },
+      "fr": {
+        "original": "Vander Jack",
+        "translation": "Épouvander"
+      },
+      "ru": {
+        "original": "Vander Jack",
+        "translation": "Vander Jack"
+      }
+    }
+  },
+  "description": {
+    "text": "Have you heard the legend of Blocky Hollow? Tales are told of the ghost of a Hessian trooper who had his head shot off by a stray cannonball. He's back in search of his head, but a handy pumpkin will have to suffice. Pumpkins conduct electricity, right? Of course they do. ",
+    "data": {
+      "de": {
+        "original": "Have you heard the legend of Blocky Hollow? Tales are told of the ghost of a Hessian trooper who had his head shot off by a stray cannonball. He's back in search of his head, but a handy pumpkin will have to suffice. Pumpkins conduct electricity, right? Of course they do. ",
+        "translation": "Hast du schon von der Legende von Blocky Hollow gehört? Man erzählt sich von einem hessischen Reiter, der seinen Kopf durch eine Kanonenkugel verloren hat. Nun ist er zurück, um sich seinen Kopf zurückzuholen, doch zunächst wird ein Kürbis ausreichen müssen. Die leiten doch Elektrizität, oder? Aber natürlich tun sie das!"
+      },
+      "pt": {
+        "original": "Have you heard the legend of Blocky Hollow? Tales are told of the ghost of a Hessian trooper who had his head shot off by a stray cannonball. He's back in search of his head, but a handy pumpkin will have to suffice. Pumpkins conduct electricity, right? Of course they do. ",
+        "translation": "Conta-se uma lenda sobre um soldado fantasma que foi decapitado por uma bala de canhão perdida. Ele está de volta em busca de sua cabeça, mas enquanto não encontra, uma abóbora quebra o galho. As abóboras conduzem eletricidade, né? É claro que conduzem."
+      },
+      "es": {
+        "original": "Have you heard the legend of Blocky Hollow? Tales are told of the ghost of a Hessian trooper who had his head shot off by a stray cannonball. He's back in search of his head, but a handy pumpkin will have to suffice. Pumpkins conduct electricity, right? Of course they do. ",
+        "translation": "¿Escuchaste alguna vez la leyenda del jinete sin cabeza? Cuenta la historia que un antiguo soldado fue decapitado por una bala de cañón durante una batalla y desde entonces su espíritu cabalga por las noches en busca de su cabeza. Es por eso que ahora usa una calabaza por cabeza. Además, las calabazas conducen la electricidad, ¿no?"
+      },
+      "fr": {
+        "original": "Have you heard the legend of Blocky Hollow? Tales are told of the ghost of a Hessian trooper who had his head shot off by a stray cannonball. He's back in search of his head, but a handy pumpkin will have to suffice. Pumpkins conduct electricity, right? Of course they do. ",
+        "translation": "La légende de Blocky Hollow, ça vous dit quelque chose ? On raconte que le fantôme d'un cavalier hessois, décapité par un boulet de canon perdu, est de retour à la recherche de sa tête, mais une citrouille fera bien l'affaire. Ça conduit bien l'électricité une citrouille, non ?"
+      },
+      "ru": {
+        "original": "Have you heard the legend of Blocky Hollow? Tales are told of the ghost of a Hessian trooper who had his head shot off by a stray cannonball. He's back in search of his head, but a handy pumpkin will have to suffice. Pumpkins conduct electricity, right? Of course they do. ",
+        "translation": "Знаешь страшилку про Тыквенного призрака? Говорят, это душа убитого гессенского воина, которому оторвало голову шальным ядром. Он ищет свою голову, а пока нацепил вместо нее тыкву. А тыквы проводят электричество, да? Ну, конечно, да."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_magnus_s5",
+  "featured_image": "shop_magnus_s5_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_magnus_s5"
+  ],
+  "dependency": "unit_hero_magnus",
+  "price_real": 300,
+  "promotion": {
+    "from": "2015-12-01T10:40:47",
+    "to": "2015-12-10T10:40:47",
+    "real_discount": 0.5,
+    "virtual_discount": 0
+  }
+}

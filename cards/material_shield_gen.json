@@ -1,0 +1,18 @@
+{
+  "category": "material",
+  "_id": "material_shield_gen",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/CommonCubeHit",
+  "impact_sound": {
+    "container_name": "shield_generator_sfx",
+    "event_name": "hit"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/CommonCubeDestroy",
+  "destroy_sound": {
+    "container_name": "shield_generator_sfx",
+    "event_name": "destroy"
+  },
+  "block_center_effect": "",
+  "block_falling_impact_sound": "",
+  "footstep_surface_name": "Metal"
+}

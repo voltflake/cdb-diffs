@@ -1,0 +1,1605 @@
+{
+  "category": "map",
+  "_id": "map_tt_genie",
+  "scope": "public",
+  "name": {
+    "text": "Path to Light",
+    "data": {
+      "pt": {
+        "original": "Path to Light",
+        "translation": "Path to Light"
+      },
+      "es": {
+        "original": "Path to Light",
+        "translation": "Sendero hacia la luz"
+      },
+      "de": {
+        "original": "Path to Light",
+        "translation": "Weg des Lichts"
+      },
+      "ru": {
+        "original": "Path to Light",
+        "translation": "Path to Light"
+      },
+      "fr": {
+        "original": "Path to Light",
+        "translation": "Path to Light"
+      }
+    }
+  },
+  "description": {
+    "text": "",
+    "data": {}
+  },
+  "image": "",
+  "large_image": "",
+  "data": {
+    "version": 255,
+    "schema": 4,
+    "match": "time_trial",
+    "color_palette": [
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 163,
+        "g": 99,
+        "b": 3,
+        "a": 255
+      },
+      {
+        "r": 242,
+        "g": 190,
+        "b": 83,
+        "a": 255
+      },
+      {
+        "r": 232,
+        "g": 247,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 235,
+        "g": 254,
+        "b": 236,
+        "a": 255
+      },
+      {
+        "r": 252,
+        "g": 235,
+        "b": 218,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 17.5,
+          "y": 18,
+          "z": 50.5
+        },
+        "direction": "right",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 94.5,
+          "y": 24.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 91.5,
+          "y": 33.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 84.5,
+          "y": 25.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 37.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 35.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 32.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 32.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 33.5,
+          "z": 43.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 69.5,
+          "y": 33.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 67.5,
+          "y": 35.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 35.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 32.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 53.5,
+          "y": 32.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 32.5,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 32.5,
+          "z": 49.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 35.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 35.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 33.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 44.5,
+          "z": 49.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 16.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 40.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 59.5,
+          "y": 49.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 45.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 45.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 67.5,
+          "y": 51.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 70.5,
+          "y": 53.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 53.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 79.5,
+          "y": 53.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 79.5,
+          "y": 53.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 77.5,
+          "y": 54.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 26.5,
+          "y": 45.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 26.5,
+          "y": 45.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 57.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 57.5,
+          "z": 49.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 93.5,
+          "y": 55.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 55.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 53.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 53.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 32.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 29.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 30.5,
+          "z": 38.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 66.5,
+          "y": 30.5,
+          "z": 37.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 65.5,
+          "y": 35.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 32.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 55.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 51.5,
+          "z": 40.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 84.5,
+          "y": 53.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 55.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 48.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 49.5,
+          "y": 49.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 46.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 48.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 43.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 45.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 76.5,
+          "y": 54.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 83.5,
+          "y": 54.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 83.5,
+          "y": 54.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 93.5,
+          "y": 24.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 32.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 30.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 65.5,
+          "y": 30.5,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 42.5,
+          "y": 32.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 37.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 53.5,
+          "y": 32.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 32.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 55.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 90,
+          "y": 56,
+          "z": 50
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 33,
+          "z": 50
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 31,
+          "y": 46,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 88.5,
+          "y": 55.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 74.5,
+          "y": 32.5,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 69.5,
+          "y": 30.5,
+          "z": 38.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 32.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 32.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 33.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 70.5,
+          "y": 31.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 32.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 70.5,
+          "y": 31.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 53.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "",
+      "render": "Sunset",
+      "plane": "LavaPlane",
+      "plane_position": 3.5,
+      "kill_position": 3.5,
+      "barrier_1_team_1": 78.5,
+      "barrier_1_team_2": 80.5,
+      "barrier_2_team_1": 66.5,
+      "barrier_2_team_2": 93.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 160,
+      "y": 70,
+      "z": 100
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

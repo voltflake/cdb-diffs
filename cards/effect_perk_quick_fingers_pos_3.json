@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_quick_fingers_pos_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_reload": 0.3
+    }
+  }
+}

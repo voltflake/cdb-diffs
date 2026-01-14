@@ -1,0 +1,48 @@
+{
+  "category": "effect",
+  "_id": "effect_device_djinn_lamp_cloud_damage_lvl01",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_acidclouddamage",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 15,
+  "labels": [
+    "dot_organic"
+  ],
+  "effect": {
+    "type": "interval",
+    "interval": 0.33,
+    "interval_effects": [
+      {
+        "type": "damage",
+        "damage": {
+          "player_damage": 5,
+          "world_damage": 0,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "interrupt": {
+          "recall": true
+        },
+        "impact": "impact_acid"
+      }
+    ],
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

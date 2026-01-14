@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_trondson_torpedo",
+  "scope": "public",
+  "icon": "block_trondson_torpedo_1",
+  "group_key": "device_group_trondson_torpedo",
+  "name": {
+    "text": "Tunnelling Torpedo",
+    "data": {
+      "ru": {
+        "original": "Tunnelling Torpedo",
+        "translation": "Несущаяся торпеда"
+      },
+      "es": {
+        "original": "Tunnelling Torpedo",
+        "translation": "Torpedo excavador"
+      },
+      "de": {
+        "original": "Tunnelling Torpedo",
+        "translation": "Tunnel-Torpedo"
+      },
+      "pt": {
+        "original": "Tunnelling Torpedo",
+        "translation": "Torpedo Penetrante"
+      },
+      "fr": {
+        "original": "Tunnelling Torpedo",
+        "translation": "Torpille lourde"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Digs a tunnel into the surface it is built against before exploding as it runs out of power.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Digs a tunnel into the surface it is built against before exploding as it runs out of power.",
+        "translation": "Особый блок. Пробивает тоннель в том месте, где установлена, и взрывается, как только закончилась энергия."
+      },
+      "es": {
+        "original": "Hero Block. Digs a tunnel into the surface it is built against before exploding as it runs out of power.",
+        "translation": "Cava un túnel y luego explota al quedarse sin energía."
+      },
+      "de": {
+        "original": "Hero Block. Digs a tunnel into the surface it is built against before exploding as it runs out of power.",
+        "translation": "Heldenblock. Gräbt einen Tunnel in die Oberfläche, auf der er platziert wurde, bevor er explodiert."
+      },
+      "pt": {
+        "original": "Hero Block. Digs a tunnel into the surface it is built against before exploding as it runs out of power.",
+        "translation": "Bloco de herói. Escava um túnel na superfície contra a qual ele é construído, explodindo quando fica sem energia."
+      },
+      "fr": {
+        "original": "Hero Block. Digs a tunnel into the surface it is built against before exploding as it runs out of power.",
+        "translation": "Bloc spécial. Cette torpille creuse un petit tunnel dans la surface sur laquelle elle a été placée avant d'exploser lorsqu'elle est déchargée."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "unit_device_trondson_torpedo_lvl01",
+    "unit_device_trondson_torpedo_lvl02",
+    "unit_device_trondson_torpedo_lvl03",
+    "unit_device_trondson_torpedo_lvl04",
+    "unit_device_trondson_torpedo_lvl05",
+    "unit_device_trondson_torpedo_lvl06",
+    "unit_device_trondson_torpedo_lvl07",
+    "unit_device_trondson_torpedo_lvl08",
+    "unit_device_trondson_torpedo_lvl09",
+    "unit_device_trondson_torpedo_lvl10"
+  ]
+}

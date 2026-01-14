@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_killer_ammo_pos_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_kill",
+    "effect": {
+      "type": "add_ammo_percent",
+      "fraction": 0.45
+    }
+  }
+}

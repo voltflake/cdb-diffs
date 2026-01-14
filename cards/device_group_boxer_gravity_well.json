@@ -1,0 +1,43 @@
+{
+  "category": "device_group",
+  "_id": "device_group_boxer_gravity_well",
+  "scope": "public",
+  "is_upgradable": true,
+  "block_category": "hero",
+  "devices": [
+    "device_boxer_gravity_well"
+  ],
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "rubble_key": "rubble_boxer_gravity_well",
+  "upgradable_stats": {
+    "build_time": "{build_time}",
+    "base_cost": "{base_cost}",
+    "max_health": "{data.trigger_effect.unit_key->health.health.max_health}",
+    "player_reward": "{data.trigger_effect.unit_key->health.kill_reward.player_reward}",
+    "lifetime": "{data.trigger_effect.unit_key->lifetime}",
+    "explosion_damage": "{data.trigger_effect.unit_key->init_effects[0]->effect.effect.damage.player_damage}",
+    "explosion_radius": "{data.trigger_effect.unit_key->init_effects[0]->effect.effect.radius}",
+    "pull_radius": "{data.trigger_effect.unit_key->enabled_effects[0]->effect.outer_radius}"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_crate_ninja",
+  "scope": "public",
+  "icon": "block_planks_ninja",
+  "group_key": "device_group_block_crate",
+  "name": {
+    "text": "Bamboo Crate",
+    "data": {
+      "ru": {
+        "original": "Bamboo Crate",
+        "translation": "Бамбуковый ящик"
+      },
+      "es": {
+        "original": "Bamboo Crate",
+        "translation": "Caja de bambú"
+      },
+      "de": {
+        "original": "Bamboo Crate",
+        "translation": "Bambuskiste"
+      },
+      "pt": {
+        "original": "Bamboo Crate",
+        "translation": "Caixote de Bambu"
+      },
+      "fr": {
+        "original": "Bamboo Crate",
+        "translation": "Caisse en bambous"
+      }
+    }
+  },
+  "description": {
+    "text": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+    "data": {
+      "ru": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Блок. Дешевый блок. Обладает стандартным количеством очков жизни, но не особо прочен. Используется для быстрого сооружения укрытия или постройки ступеней."
+      },
+      "es": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Frágil y barata. Ideal para construir escaleras o defensas rápidamente."
+      },
+      "de": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Baublock. Ein günstiger Block mit normalen Trefferpunkten, der jedoch nicht sehr zäh ist. Super für schnellen Sichtlinienschutz oder Treppen."
+      },
+      "pt": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Bloco de construção. Bloco de baixo custo com pontos de vida normais, mas pouca durabilidade. Ótimo para montar escadas ou obstruir a visão dos inimigos rapidamente."
+      },
+      "fr": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Bloc de construction. Un bloc à bas coût aux points de vie standard, mais peu résistant. Idéal pour se couvrir ou bâtir un escalier."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_crate_ninja_lvl01",
+    "block_crate_ninja_lvl02",
+    "block_crate_ninja_lvl03",
+    "block_crate_ninja_lvl04",
+    "block_crate_ninja_lvl05",
+    "block_crate_ninja_lvl06",
+    "block_crate_ninja_lvl07",
+    "block_crate_ninja_lvl08",
+    "block_crate_ninja_lvl09",
+    "block_crate_ninja_lvl10"
+  ]
+}

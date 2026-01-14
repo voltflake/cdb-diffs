@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_fast_restock_pos_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_gain": 0.2,
+      "ammo_gain": 0.2
+    }
+  }
+}

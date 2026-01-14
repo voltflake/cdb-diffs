@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_kira_s4",
+  "scope": "public",
+  "prefab": "Prefabs/Units/KiraS4",
+  "fps_prefab": "Prefabs/Player/KiraPlayerS4",
+  "icon_portrait": "portrait_kiraS4",
+  "icon_portrait_profile": "shop_kira_s4",
+  "bundle": "character_kira",
+  "fps_bundle": "fps_kira_s4",
+  "name": {
+    "text": "Gothi-chan",
+    "data": {
+      "fr": {
+        "original": "Gothi-chan",
+        "translation": "Gothi-chan"
+      },
+      "es": {
+        "original": "Gothi-chan",
+        "translation": "Kira gótica"
+      },
+      "de": {
+        "original": "Gothi-chan",
+        "translation": "Gothi-chan"
+      },
+      "pt": {
+        "original": "Gothi-chan",
+        "translation": "Góti-chan"
+      },
+      "ru": {
+        "original": "Gothi-chan",
+        "translation": "Gothi-chan"
+      }
+    }
+  },
+  "hero_key": "unit_hero_kira",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

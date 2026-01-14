@@ -1,0 +1,99 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_astro_go_go_go_2",
+  "scope": "public",
+  "icon": "shop_perk_hero_astro_go_go_go",
+  "name": {
+    "text": "Go Go Go!",
+    "data": {
+      "es": {
+        "original": "Go Go Go!",
+        "translation": "No te detengas"
+      },
+      "ru": {
+        "original": "Go Go Go!",
+        "translation": "Вперед и только вперед!"
+      },
+      "de": {
+        "original": "Go Go Go!",
+        "translation": "Los, los, los!"
+      },
+      "fr": {
+        "original": "Go Go Go!",
+        "translation": "Vitesse supraluminique"
+      },
+      "pt": {
+        "original": "Go Go Go!",
+        "translation": "Abre o Gás"
+      }
+    }
+  },
+  "description": {
+    "text": "Movement speed increased by 10% / Health decreased by 10%",
+    "data": {
+      "es": {
+        "original": "Movement speed increased by 10% / Health decreased by 10%",
+        "translation": "+10% velocidad de desplazamiento / -10% salud"
+      },
+      "ru": {
+        "original": "Movement speed increased by 10% / Health decreased by 10%",
+        "translation": "+10% к скорости передвижения. / При этом теряется 10% здоровья."
+      },
+      "de": {
+        "original": "Movement speed increased by 10% / Health decreased by 10%",
+        "translation": "+10 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "fr": {
+        "original": "Movement speed increased by 10% / Health decreased by 10%",
+        "translation": "Vitesse de déplacement : +10 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 10% / Health decreased by 10%",
+        "translation": "Velocidade de movimento aumentada em 10% / Pontos de vida reduzidos em 10%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "go_go_go",
+  "level": 2,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_astro",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_go_go_go_pos_2"
+      ]
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_go_go_go_neg_2"
+      ]
+    }
+  ]
+}

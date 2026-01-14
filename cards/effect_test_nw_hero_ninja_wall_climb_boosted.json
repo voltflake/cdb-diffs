@@ -1,0 +1,17 @@
+{
+  "category": "effect",
+  "_id": "effect_test_nw_hero_ninja_wall_climb_boosted",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [
+    "buff_mobility"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "wall_climb": 12
+    }
+  }
+}

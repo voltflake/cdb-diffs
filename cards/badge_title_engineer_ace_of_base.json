@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_engineer_ace_of_base",
+  "scope": "public",
+  "icon": "progress_engineer_title3",
+  "name": {
+    "text": "Ace of Base",
+    "data": {
+      "ru": {
+        "original": "Ace of Base",
+        "translation": "Козырный туз"
+      },
+      "es": {
+        "original": "Ace of Base",
+        "translation": "Albañil experto"
+      },
+      "de": {
+        "original": "Ace of Base",
+        "translation": "Ace of Base"
+      },
+      "pt": {
+        "original": "Ace of Base",
+        "translation": "Ás do Alicerce"
+      },
+      "fr": {
+        "original": "Ace of Base",
+        "translation": "Chef de la base"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

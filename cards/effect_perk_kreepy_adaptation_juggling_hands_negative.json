@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_kreepy_adaptation_juggling_hands_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "mining_bonus": -0.3
+    }
+  }
+}

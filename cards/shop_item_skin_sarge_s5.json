@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_sarge_s5",
+  "scope": "public",
+  "name": {
+    "text": "Camo Sarge",
+    "data": {
+      "de": {
+        "original": "Camo Sarge",
+        "translation": "Tarnsarge"
+      },
+      "pt": {
+        "original": "Camo Sarge",
+        "translation": "Sarge Camuflado"
+      },
+      "es": {
+        "original": "Camo Sarge",
+        "translation": "Soldado camuflado"
+      },
+      "fr": {
+        "original": "Camo Sarge",
+        "translation": "Camoufl' Sarge"
+      },
+      "ru": {
+        "original": "Camo Sarge",
+        "translation": "Sarge в камуфляже"
+      }
+    }
+  },
+  "description": {
+    "text": "Sarge has seem some action as we know. He's been dragged backwards through the mud, and is ready to get down and dirty on his foes. ",
+    "data": {
+      "de": {
+        "original": "Sarge has seem some action as we know. He's been dragged backwards through the mud, and is ready to get down and dirty on his foes. ",
+        "translation": "Sarge hat schon ziemlich viel Action miterlebt. Ein bisschen Schlamm kann ihn nicht aufhalten, jetzt sind deine Gegner dran!"
+      },
+      "pt": {
+        "original": "Sarge has seem some action as we know. He's been dragged backwards through the mud, and is ready to get down and dirty on his foes. ",
+        "translation": "Como sabemos, Sarge já passou por maus bocados em batalha. Ele foi arrastado de costas pela lama, e está pronto para jogar sujo com seus inimigos."
+      },
+      "es": {
+        "original": "Sarge has seem some action as we know. He's been dragged backwards through the mud, and is ready to get down and dirty on his foes. ",
+        "translation": "A este recluta no le avergüenza pintarse la cara ni arrastrarse por el lodo como solía hacerlo en sus épocas de soldado raso."
+      },
+      "fr": {
+        "original": "Sarge has seem some action as we know. He's been dragged backwards through the mud, and is ready to get down and dirty on his foes. ",
+        "translation": "Sarge a des kilomètres au compteur. Il est prêt à ramper dans la boue et à en faire voir de toutes les couleurs à ses ennemis."
+      },
+      "ru": {
+        "original": "Sarge has seem some action as we know. He's been dragged backwards through the mud, and is ready to get down and dirty on his foes. ",
+        "translation": "Sarge прошел курс молодого бойца и даже успел хлебнуть лиха, когда его тащили за волосы по грязи. Теперь он хочет отыграться на своих врагах."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Heroic Skin",
+    "data": {
+      "de": {
+        "original": "Heroic Skin",
+        "translation": "Heldenhafter Skin"
+      },
+      "pt": {
+        "original": "Heroic Skin",
+        "translation": "Visual Heroico"
+      },
+      "es": {
+        "original": "Heroic Skin",
+        "translation": "Aspecto heroico"
+      },
+      "fr": {
+        "original": "Heroic Skin",
+        "translation": "Apparence héroïque"
+      },
+      "ru": {
+        "original": "Heroic Skin",
+        "translation": "Героическая внешность"
+      }
+    }
+  },
+  "image": "shop_sarge_s5",
+  "featured_image": "shop_sarge_s5_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_sarge_stone_s5"
+  ],
+  "dependency": "unit_hero_sarge_stone",
+  "price_real": 150
+}

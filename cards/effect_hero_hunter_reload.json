@@ -1,0 +1,23 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_hunter_reload",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_quickreload",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 5,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_reload": 1
+    }
+  }
+}

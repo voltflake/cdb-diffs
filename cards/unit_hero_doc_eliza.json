@@ -1,0 +1,989 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_doc_eliza",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Units/Eliza",
+  "killscore_icon": "",
+  "name": {
+    "text": "'Doc' Eliza Doolally",
+    "data": {
+      "ru": {
+        "original": "'Doc' Eliza Doolally",
+        "translation": "'Doc' Eliza Doolally"
+      },
+      "es": {
+        "original": "'Doc' Eliza Doolally",
+        "translation": "'Doc' Eliza Doolally"
+      },
+      "de": {
+        "original": "'Doc' Eliza Doolally",
+        "translation": "'Doc' Eliza Doolally"
+      },
+      "pt": {
+        "original": "'Doc' Eliza Doolally",
+        "translation": "\"Doc\" Eliza Doolally"
+      },
+      "fr": {
+        "original": "'Doc' Eliza Doolally",
+        "translation": "'Doc' Eliza Doolally"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "player_select_seargent",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 100,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_eliza",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_eliza",
+      "icon_portrait_levelup": "levelup_eliza_sk1",
+      "description": {
+        "text": "Difficulty: Intermediate",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Сложность: любитель"
+          },
+          "es": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Nivel: Intermedio"
+          },
+          "de": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Schwierigkeit: Mittel"
+          },
+          "pt": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Dificuldade: Intermediária"
+          },
+          "fr": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Difficulté : intermédiaire"
+          }
+        }
+      },
+      "long_description": {
+        "text": "Eliza studied toxicology; however, her real breakthroughs came after-hours specialising in the weaponization of household cleaning products. All those vapours got to her brain and now she’s a PhD in AoE. She don’t play fair, she plays chemical warfare.",
+        "data": {
+          "ru": {
+            "original": "Eliza studied toxicology; however, her real breakthroughs came after-hours specialising in the weaponization of household cleaning products. All those vapours got to her brain and now she’s a PhD in AoE. She don’t play fair, she plays chemical warfare.",
+            "translation": "Eliza изучала токсикологию, но реального прорыва она добилась во внеурочное время, специализируясь на превращении в оружие бытовых чистящих средств. Их испарения добрались до ее мозга, и теперь она стала доктором ликвидационных наук. Играть честно она просто не умеет. Какой смысл, если уже начала использовать химическое оружие?"
+          },
+          "es": {
+            "original": "Eliza studied toxicology; however, her real breakthroughs came after-hours specialising in the weaponization of household cleaning products. All those vapours got to her brain and now she’s a PhD in AoE. She don’t play fair, she plays chemical warfare.",
+            "translation": "La doctora Eliza Doolally pudo haber ganado un premio Nobel, pero prefirió sumarse a la filas del mal y desatar una guerra química. Uno de sus artilugios macabros son las granadas de gas, útiles para llegar a lugares de difícil acceso. Su destreza pasiva demuestra que su cinismo no tiene límites: ¡incluso al morir sigue haciéndole daño a sus enemigos! Sin embargo, no todo es destrucción para ella, ya que también inventó una poción milagrosa para curar a sus compañeros heridos."
+          },
+          "de": {
+            "original": "Eliza studied toxicology; however, her real breakthroughs came after-hours specialising in the weaponization of household cleaning products. All those vapours got to her brain and now she’s a PhD in AoE. She don’t play fair, she plays chemical warfare.",
+            "translation": "Eliza hat Toxikologie studiert, aber ihr wahrer Durchbruch gelang ihr bei der Umfunktionierung von Putzmitteln zu Waffen. All diese Dämpfe steigen einem zu Kopf! Sie ist jetzt eine wahre Doktorin der Zerstörung. Fairness kennt sie bei ihrer chemischen Kriegsführung nicht."
+          },
+          "pt": {
+            "original": "Eliza studied toxicology; however, her real breakthroughs came after-hours specialising in the weaponization of household cleaning products. All those vapours got to her brain and now she’s a PhD in AoE. She don’t play fair, she plays chemical warfare.",
+            "translation": "Eliza estudou toxicologia, mas seus maiores avanços científicos vieram de seu tempo livre, quando se especializou em transformar produtos de limpeza em armas letais. Todos aqueles vapores foram para seu cérebro, e agora ela é Ph.D. em Área de Efeito. Ela não joga limpo, ela gosta é de uma guerra química."
+          },
+          "fr": {
+            "original": "Eliza studied toxicology; however, her real breakthroughs came after-hours specialising in the weaponization of household cleaning products. All those vapours got to her brain and now she’s a PhD in AoE. She don’t play fair, she plays chemical warfare.",
+            "translation": "Eliza a étudié la toxicologie, mais c'est pendant son temps libre qu'elle a fait de vraies découvertes, en transformant des produits ménagers en armes de guerre. Toutes ces vapeurs ont fini par lui atteindre le cerveau, et elle est devenue la reine du labo. Avec elle, le combat se fait à coups de grenades chimiques."
+          }
+        }
+      },
+      "learning_video": "hero_eliza.ogg",
+      "message": {
+        "text": "The Ph.D of AoE",
+        "data": {
+          "ru": {
+            "original": "The Ph.D of AoE",
+            "translation": "Доктор ликвидационных наук"
+          },
+          "es": {
+            "original": "The Ph.D of AoE",
+            "translation": "Científica loca"
+          },
+          "de": {
+            "original": "The Ph.D of AoE",
+            "translation": "Dr. der Zerstörung"
+          },
+          "pt": {
+            "original": "The Ph.D of AoE",
+            "translation": "A Ph.D. em Área de Efeito"
+          },
+          "fr": {
+            "original": "The Ph.D of AoE",
+            "translation": "Reine du labo"
+          }
+        }
+      },
+      "focus": {
+        "text": "Utility | Slayer | Range",
+        "data": {
+          "ru": {
+            "original": "Utility | Slayer | Range",
+            "translation": "Универсальность | Убийца | Дальний бой"
+          },
+          "es": {
+            "original": "Utility | Slayer | Range",
+            "translation": "Utilidad | Exterminio | Alcance"
+          },
+          "de": {
+            "original": "Utility | Slayer | Range",
+            "translation": "Versorgung | Berserker| Distanz"
+          },
+          "pt": {
+            "original": "Utility | Slayer | Range",
+            "translation": "Utilitários | Extermínio | Ataque à Distância"
+          },
+          "fr": {
+            "original": "Utility | Slayer | Range",
+            "translation": "Support | Dégâts | Portée"
+          }
+        }
+      },
+      "difficulty": "easy",
+      "toughness": 0.5,
+      "mobility": 0.5,
+      "construction": 0.5,
+      "passive_ability": {
+        "icon": "passive_eliza_explode",
+        "name": {
+          "text": "Last Laugh",
+          "data": {
+            "ru": {
+              "original": "Last Laugh",
+              "translation": "Прощальный привет"
+            },
+            "es": {
+              "original": "Last Laugh",
+              "translation": "Nube de gas"
+            },
+            "de": {
+              "original": "Last Laugh",
+              "translation": "Wer zuletzt lacht"
+            },
+            "pt": {
+              "original": "Last Laugh",
+              "translation": "Último Suspiro"
+            },
+            "fr": {
+              "original": "Last Laugh",
+              "translation": "Hilarité fatale"
+            }
+          }
+        },
+        "description": {
+          "text": "Eliza leaves behind a poisonous gas cloud on death.",
+          "data": {
+            "ru": {
+              "original": "Eliza leaves behind a poisonous gas cloud on death.",
+              "translation": "Когда Eliza умирает, после нее остается облако ядовитого газа."
+            },
+            "es": {
+              "original": "Eliza leaves behind a poisonous gas cloud on death.",
+              "translation": "Deja una nube de gas venenoso al morir."
+            },
+            "de": {
+              "original": "Eliza leaves behind a poisonous gas cloud on death.",
+              "translation": "Bei ihrem Tod hinterlässt Eliza eine giftige Gaswolke."
+            },
+            "pt": {
+              "original": "Eliza leaves behind a poisonous gas cloud on death.",
+              "translation": "Eliza solta uma nuvem de gás venenoso ao morrer."
+            },
+            "fr": {
+              "original": "Eliza leaves behind a poisonous gas cloud on death.",
+              "translation": "Eliza laisse derrière elle un nuage de gaz toxique en mourant."
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_miraclecure",
+        "name": {
+          "text": "Miracle Cure",
+          "data": {
+            "ru": {
+              "original": "Miracle Cure",
+              "translation": "Чудесное лекарство"
+            },
+            "es": {
+              "original": "Miracle Cure",
+              "translation": "Cura milagrosa"
+            },
+            "de": {
+              "original": "Miracle Cure",
+              "translation": "Wunderheilung"
+            },
+            "pt": {
+              "original": "Miracle Cure",
+              "translation": "Cura Milagrosa"
+            },
+            "fr": {
+              "original": "Miracle Cure",
+              "translation": "Remède miracle"
+            }
+          }
+        },
+        "description": {
+          "text": "Applies regenerative medicine to Eliza and nearby teammates.",
+          "data": {
+            "ru": {
+              "original": "Applies regenerative medicine to Eliza and nearby teammates.",
+              "translation": "Eliza и ближайшие участники команды получают восстанавливающее здоровье лекарство."
+            },
+            "es": {
+              "original": "Applies regenerative medicine to Eliza and nearby teammates.",
+              "translation": "Aplica una medicina regenerativa a Eliza y los aliados cercanos."
+            },
+            "de": {
+              "original": "Applies regenerative medicine to Eliza and nearby teammates.",
+              "translation": "Heilt Eliza und nahe Verbündete."
+            },
+            "pt": {
+              "original": "Applies regenerative medicine to Eliza and nearby teammates.",
+              "translation": "Aplica remédios regenerativos em Eliza e companheiros de equipe por perto."
+            },
+            "fr": {
+              "original": "Applies regenerative medicine to Eliza and nearby teammates.",
+              "translation": "Soigne Eliza et ses coéquipiers à proximité."
+            }
+          }
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes"
+    },
+    "skins": [
+      "skin_doc_eliza_s1",
+      "skin_doc_eliza_s2",
+      "skin_doc_eliza_s3",
+      "skin_doc_eliza_s4",
+      "skin_doc_eliza_s5"
+    ],
+    "class": "hero_class_brains",
+    "gears": [
+      "gear_doc_eliza_acid_washer",
+      "gear_doc_eliza_bubble_gun",
+      "gear_doc_eliza_chem_grenade"
+    ],
+    "special_devices": [
+      "device_eliza_acid_trap"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_block_force_gate",
+      "device_generic_fire_trap",
+      "device_generic_heal_station",
+      "device_generic_ammo_resupply"
+    ],
+    "active_ability_key": "ability_eliza_miracle_cure_0",
+    "passive": [
+      "effect_hero_doc_eliza_acid_cloud_on_death"
+    ],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 1,
+    "run_speed": 3.5,
+    "jump_speed": 2,
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: Nerd & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Звание: Зануда, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Titre : Intello, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Título: Crânio e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Título: Nerd\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Titel: Nerd & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_eliza_nerd"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Значок: очки Eliza, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Insigne : Lunettes d'Eliza, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Distintivo: Óculos de Eliza e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Distinción: Gafas de protección\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Abzeichen: Elizas Brille & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_eliza_glasses"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: Acid Bubble",
+          "data": {
+            "ru": {
+              "original": "Border: Acid Bubble",
+              "translation": "Рамка: Кислотная лихорадка"
+            },
+            "fr": {
+              "original": "Border: Acid Bubble",
+              "translation": "Bordure : Bulles d'acide"
+            },
+            "pt": {
+              "original": "Border: Acid Bubble",
+              "translation": "Borda: Bolha Ácida"
+            },
+            "es": {
+              "original": "Border: Acid Bubble",
+              "translation": "Borde: Burbujas de ácido"
+            },
+            "de": {
+              "original": "Border: Acid Bubble",
+              "translation": "Rahmen: Säurekugel"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_eliza_goo"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Unstable & Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Звание: Изменчивая натура, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Titre : L'instable, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Título: Instável e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Título: Inestable\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Titel: Instabil & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_eliza_unstable"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: Chem Grenades",
+          "data": {
+            "ru": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Значок: химическая граната"
+            },
+            "fr": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Insigne : Grenades chimiques"
+            },
+            "pt": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Distintivo: Granadas Químicas"
+            },
+            "es": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Distinción: Granadas químicas"
+            },
+            "de": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Abzeichen: Chemiegranaten"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_eliza_gas_grenades"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: DNA",
+          "data": {
+            "ru": {
+              "original": "Border: DNA",
+              "translation": "Рамка: ДНК"
+            },
+            "fr": {
+              "original": "Border: DNA",
+              "translation": "Bordure : ADN"
+            },
+            "pt": {
+              "original": "Border: DNA",
+              "translation": "Borda: DNA"
+            },
+            "es": {
+              "original": "Border: DNA",
+              "translation": "Borde: ADN"
+            },
+            "de": {
+              "original": "Border: DNA",
+              "translation": "Rahmen: DNS"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_eliza_cells"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: PhD in AoE",
+          "data": {
+            "ru": {
+              "original": "Title: PhD in AoE",
+              "translation": "Звание: Доктор ликвидационных наук"
+            },
+            "fr": {
+              "original": "Title: PhD in AoE",
+              "translation": "Titre : Pro du labo"
+            },
+            "pt": {
+              "original": "Title: PhD in AoE",
+              "translation": "Título: Ph.D. em Área de Efeito"
+            },
+            "es": {
+              "original": "Title: PhD in AoE",
+              "translation": "Título: Científica loca"
+            },
+            "de": {
+              "original": "Title: PhD in AoE",
+              "translation": "Titel: Dr. der Zerstörung"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_eliza_phd"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+          "data": {
+            "ru": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: ящик с химикатами, значок, бонус золота: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Caisse chimique, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Caixote Químico, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Caja química\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Chemische Kiste, Abzeichen & 1.000 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_eliza",
+          "badge_icon_eliza_chemical_crate"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Campo de fuerza burbuja\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Champ de force bullaire, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Barreira de Força de Bolhas, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: пузырчатое силовое поле, значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Luftblasenkraftfeld, Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_force_gate_eliza",
+          "badge_icon_eliza_bubble_force_gate",
+          "badge_title_eliza_having_a_gas"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_eliza_100",
+          "badge_title_eliza_professor_of_pain"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

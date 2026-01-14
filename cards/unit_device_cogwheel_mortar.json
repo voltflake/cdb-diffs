@@ -1,0 +1,83 @@
+{
+  "category": "unit",
+  "_id": "unit_device_cogwheel_mortar",
+  "scope": "public",
+  "build_time": 4,
+  "base_cost": 200,
+  "cost_inc_per_unit": 200,
+  "level": 1,
+  "prefab": "Prefabs/Devices/Mortar",
+  "killscore_icon": "icon_killscore_mortarsprocket",
+  "name": {
+    "text": "Mortar",
+    "data": {
+      "ru": {
+        "original": "Mortar",
+        "translation": "Мортира"
+      },
+      "es": {
+        "original": "Mortar",
+        "translation": "Mortero"
+      },
+      "de": {
+        "original": "Mortar",
+        "translation": "Granatwerfer"
+      },
+      "pt": {
+        "original": "Mortar",
+        "translation": "Morteiro"
+      },
+      "fr": {
+        "original": "Mortar",
+        "translation": "Mortier"
+      }
+    }
+  },
+  "icon_map_editor": "killscroll_turret_icon",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 500,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 100,
+      "mining": true
+    }
+  },
+  "labels": [
+    "repairable"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "detach",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "hero",
+  "init_effects": [
+    "effect_device_immunity_bleed"
+  ],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "mortar",
+    "angle": 80,
+    "projectile_key": "projectile_cogwheel_mortar_bullet"
+  }
+}

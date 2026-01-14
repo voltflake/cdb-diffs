@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_hunter_s1",
+  "scope": "public",
+  "prefab": "Prefabs/Units/LongshotS1",
+  "fps_prefab": "Prefabs/Player/LongshotPlayerS1",
+  "icon_portrait": "portrait_longshot",
+  "icon_portrait_profile": "shop_hunter",
+  "bundle": "character_longshot",
+  "fps_bundle": "fps_longshot_s1",
+  "name": {
+    "text": "Explorer Nigel",
+    "data": {
+      "fr": {
+        "original": "Explorer Nigel",
+        "translation": "Explorateur"
+      },
+      "es": {
+        "original": "Explorer Nigel",
+        "translation": "Explorador"
+      },
+      "de": {
+        "original": "Explorer Nigel",
+        "translation": "Entdecker Nigel"
+      },
+      "pt": {
+        "original": "Explorer Nigel",
+        "translation": "Tony Explorador"
+      },
+      "ru": {
+        "original": "Explorer Nigel",
+        "translation": "Разведчик Nigel"
+      }
+    }
+  },
+  "hero_key": "unit_hero_hunter",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "nigel_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "nigel_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_hunter"
+  }
+}

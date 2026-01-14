@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_cogwheel_mortar",
+  "scope": "public",
+  "icon": "block_artillery",
+  "group_key": "device_group_cogwheel_mortar",
+  "name": {
+    "text": "Mortar",
+    "data": {
+      "ru": {
+        "original": "Mortar",
+        "translation": "Мортира"
+      },
+      "es": {
+        "original": "Mortar",
+        "translation": "Mortero"
+      },
+      "de": {
+        "original": "Mortar",
+        "translation": "Granatwerfer"
+      },
+      "pt": {
+        "original": "Mortar",
+        "translation": "Morteiro"
+      },
+      "fr": {
+        "original": "Mortar",
+        "translation": "Mortier"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Fires explosive bombs in a high arc when Cogwheel uses his Active Ability. The more you build, the more they cost.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Fires explosive bombs in a high arc when Cogwheel uses his Active Ability. The more you build, the more they cost.",
+        "translation": "Особый блок. Стреляет разрывными бомбами по навесной траектории, когда Cogwheel применяет свою активную способность. Стоимость зависит от количества уже построенных мортир."
+      },
+      "es": {
+        "original": "Hero Block. Fires explosive bombs in a high arc when Cogwheel uses his Active Ability. The more you build, the more they cost.",
+        "translation": "Cañones que se activan con la destreza activa de Cogwheel. Cuantos más coloques, más caros son."
+      },
+      "de": {
+        "original": "Hero Block. Fires explosive bombs in a high arc when Cogwheel uses his Active Ability. The more you build, the more they cost.",
+        "translation": "Heldenblock. Feuern in hohem Bogen Bomben ab, wenn Cogwheel seine aktive Fähigkeit verwendet. Je mehr du baust, desto teurer werden sie."
+      },
+      "pt": {
+        "original": "Hero Block. Fires explosive bombs in a high arc when Cogwheel uses his Active Ability. The more you build, the more they cost.",
+        "translation": "Bloco de herói. Lança bombas em trajetória alta em arco com a habilidade ativa de Cogwheel. Quanto mais você constrói, maior é seu custo."
+      },
+      "fr": {
+        "original": "Hero Block. Fires explosive bombs in a high arc when Cogwheel uses his Active Ability. The more you build, the more they cost.",
+        "translation": "Bloc spécial. Lance des bombes explosives à la trajectoire courbe avec la capacité active de Cogwheel. Plus vous en placez, plus ils sont coûteux en ressources."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "device_levels": [
+    "unit_device_cogwheel_mortar_lvl01",
+    "unit_device_cogwheel_mortar_lvl02",
+    "unit_device_cogwheel_mortar_lvl03",
+    "unit_device_cogwheel_mortar_lvl04",
+    "unit_device_cogwheel_mortar_lvl05",
+    "unit_device_cogwheel_mortar_lvl06",
+    "unit_device_cogwheel_mortar_lvl07",
+    "unit_device_cogwheel_mortar_lvl08",
+    "unit_device_cogwheel_mortar_lvl09",
+    "unit_device_cogwheel_mortar_lvl10"
+  ]
+}

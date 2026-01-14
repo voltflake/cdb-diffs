@@ -1,0 +1,141 @@
+{
+  "category": "unit",
+  "_id": "unit_device_hunter_tiki_lvl02",
+  "scope": "public",
+  "build_time": 2,
+  "base_cost": 150,
+  "cost_inc_per_unit": 25,
+  "level": 1,
+  "prefab": "Prefabs/Devices/Tiki",
+  "killscore_icon": "icon_killscore_tiki",
+  "name": {
+    "text": "Tiki Head",
+    "data": {
+      "ru": {
+        "original": "Tiki Head",
+        "translation": "Стреляющая голова"
+      },
+      "es": {
+        "original": "Tiki Head",
+        "translation": "Cabeza tiki"
+      },
+      "de": {
+        "original": "Tiki Head",
+        "translation": "Tiki-Kopf"
+      },
+      "pt": {
+        "original": "Tiki Head",
+        "translation": "Cabeça Tiki"
+      },
+      "fr": {
+        "original": "Tiki Head",
+        "translation": "Totem tiki"
+      }
+    }
+  },
+  "icon_map_editor": "block_tiki",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": true,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 125,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 75,
+      "enemy_reward": 75,
+      "mining": true
+    }
+  },
+  "labels": [
+    "repairable"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "detach",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "hero",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_wood",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "turret",
+    "requires_target": true,
+    "azimuth_angle": 30,
+    "zenith_angle": 80,
+    "attack_range": 5,
+    "spinup_time": 0,
+    "pre_attack_time": 0,
+    "attack_time": 1,
+    "projectile_key": "projectile_hunter_tiki_dart",
+    "projectile_speed": 100,
+    "cone_of_fire": {
+      "angle": 0,
+      "max_bloom": 0,
+      "crouch_mod": 0,
+      "move_mod": 0,
+      "jump_mod": 0,
+      "reset_delay": 0,
+      "reset_speed": 0
+    },
+    "bullets": {
+      "count": 4,
+      "angle": 20
+    },
+    "predict_target_movement": true,
+    "prediction_modifier": 2,
+    "hit_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "damage",
+          "damage": {
+            "player_damage": 2,
+            "world_damage": 5,
+            "objective_damage": 0,
+            "mining": false,
+            "melee": false,
+            "ignore_invincibility": false,
+            "ignore_defences": false
+          },
+          "crit_modifier": 1,
+          "targeting": {
+            "affected_team": "opponent",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          }
+        }
+      ],
+      "constant": [
+        "effect_status_dizzy_tiki_lvl01",
+        "effect_status_slow_tiki_lvl01",
+        "effect_hero_hunter_spot_prey",
+        "effect_status_bleed_tiki_lvl01",
+        "effect_status_poison_tiki_lvl01"
+      ],
+      "targeting": {
+        "affected_team": "opponent",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "impact": "impact_bullet_common"
+    }
+  }
+}

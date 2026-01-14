@@ -1,0 +1,571 @@
+{
+  "category": "map",
+  "_id": "map_sr2_sphinx",
+  "scope": "public",
+  "name": {
+    "text": "Jinxed Sphinx",
+    "data": {
+      "es": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      },
+      "fr": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      },
+      "de": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      },
+      "pt": {
+        "original": "Jinxed Sphinx",
+        "translation": "Esfinge Amaldiçoada"
+      },
+      "ru": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      }
+    }
+  },
+  "description": {
+    "text": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+    "data": {
+      "es": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Arena, tesoros ancestrales y la maldición de una momia.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Les sables mouvants ont révélé un site antique, où les héros peuvent jouer à cache-cache parmi les monuments pharaoniques. Deux cubes et une base."
+      },
+      "de": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Die Wüste hat einen uralten Ort mit formidablen Monumenten offenbart! Zwei Generatoren und eine Basis."
+      },
+      "ru": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Пески расступились и открыли древнее место, на котором герои могут сражаться среди внушительных монументов. Два куба и база. "
+      },
+      "pt": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "O movimento das areias revelou um local antigo, onde os heróis batalham em cima e em volta de monumentos formidáveis. Dois Cubos e uma Base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-jinxed-sphinx-thumb",
+  "large_image": "Gui/Maps/arena-jinxed-sphinx-full",
+  "data": {
+    "version": 151,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 96,
+        "g": 209,
+        "b": 234,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 55,
+        "b": 55,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 128,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 187,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 15,
+        "b": 15,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 191,
+        "b": 191,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 187,
+        "b": 119,
+        "a": 255
+      },
+      {
+        "r": 175,
+        "g": 139,
+        "b": 16,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 210,
+        "b": 166,
+        "a": 255
+      },
+      {
+        "r": 219,
+        "g": 176,
+        "b": 4,
+        "a": 255
+      },
+      {
+        "r": 243,
+        "g": 226,
+        "b": 12,
+        "a": 255
+      },
+      {
+        "r": 192,
+        "g": 192,
+        "b": 192,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 20.5,
+          "y": 26,
+          "z": 67.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 231.5,
+          "y": 26,
+          "z": 67.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 64,
+          "y": 21,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 44,
+          "y": 19,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 20,
+          "z": 40.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 8,
+          "z": 18
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 18,
+          "z": 120
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 12,
+          "z": 97
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 23,
+          "z": 97
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 38,
+          "z": 120
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 8,
+          "z": 27
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 11,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 27,
+          "y": 20,
+          "z": 105
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 186,
+          "y": 21,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 204,
+          "y": 19,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 223,
+          "y": 20,
+          "z": 105
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "",
+      "render": "DaytimeWarm",
+      "plane": "WaterPlane",
+      "plane_position": 6.5,
+      "kill_position": 3.5,
+      "barrier_1_team_1": 106.5,
+      "barrier_1_team_2": 145.5,
+      "barrier_2_team_1": 105.5,
+      "barrier_2_team_2": 147.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25,
+      "build_time": 300
+    },
+    "size": {
+      "x": 252,
+      "y": 48,
+      "z": 132
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

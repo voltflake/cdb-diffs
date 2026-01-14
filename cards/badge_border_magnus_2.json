@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_magnus_2",
+  "scope": "public",
+  "icon": "progress_magnus_border2",
+  "name": {
+    "text": "Tesla Towers",
+    "data": {
+      "ru": {
+        "original": "Tesla Towers",
+        "translation": "Башни Тесла"
+      },
+      "es": {
+        "original": "Tesla Towers",
+        "translation": "Rayos eléctricos"
+      },
+      "de": {
+        "original": "Tesla Towers",
+        "translation": "Teslaspulen"
+      },
+      "pt": {
+        "original": "Tesla Towers",
+        "translation": "Torres de Tesla"
+      },
+      "fr": {
+        "original": "Tesla Towers",
+        "translation": "Tours Tesla"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

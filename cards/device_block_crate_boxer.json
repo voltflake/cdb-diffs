@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_crate_boxer",
+  "scope": "public",
+  "icon": "block_planks_ss",
+  "group_key": "device_group_block_crate",
+  "name": {
+    "text": "Achtung Crate",
+    "data": {
+      "ru": {
+        "original": "Achtung Crate",
+        "translation": "Ящик с надписью «Achtung»"
+      },
+      "es": {
+        "original": "Achtung Crate",
+        "translation": "Caja achtung"
+      },
+      "de": {
+        "original": "Achtung Crate",
+        "translation": "Achtung Kiste"
+      },
+      "pt": {
+        "original": "Achtung Crate",
+        "translation": "Caixote de Achtung"
+      },
+      "fr": {
+        "original": "Achtung Crate",
+        "translation": "Caisse « Achtung »"
+      }
+    }
+  },
+  "description": {
+    "text": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+    "data": {
+      "ru": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Блок. Дешевый блок. Обладает стандартным количеством очков жизни, но не особо прочен. Используется для быстрого сооружения укрытия или постройки ступеней."
+      },
+      "es": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Frágil y barata. Ideal para construir escaleras o defensas rápidamente."
+      },
+      "de": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Baublock. Ein günstiger Block mit normalen Trefferpunkten, der jedoch nicht sehr zäh ist. Super für schnellen Sichtlinienschutz oder Treppen."
+      },
+      "pt": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Bloco de construção. Bloco de baixo custo com pontos de vida normais, mas pouca durabilidade. Ótimo para montar escadas ou obstruir a visão dos inimigos rapidamente."
+      },
+      "fr": {
+        "original": "Building Block. Low cost block, has standard hit points but not a lot of toughness. Makes for great quick line of sight cover or stairs.",
+        "translation": "Bloc de construction. Un bloc à bas coût aux points de vie standard, mais peu résistant. Idéal pour se couvrir ou bâtir un escalier."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_crate_boxer_lvl01",
+    "block_crate_boxer_lvl02",
+    "block_crate_boxer_lvl03",
+    "block_crate_boxer_lvl04",
+    "block_crate_boxer_lvl05",
+    "block_crate_boxer_lvl06",
+    "block_crate_boxer_lvl07",
+    "block_crate_boxer_lvl08",
+    "block_crate_boxer_lvl09",
+    "block_crate_boxer_lvl10"
+  ]
+}

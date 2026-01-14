@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_engineer_wider_1",
+  "scope": "public",
+  "name": {
+    "text": "Wider I",
+    "data": {
+      "fr": {
+        "original": "Wider I",
+        "translation": "Et que ça saute I"
+      },
+      "es": {
+        "original": "Wider I",
+        "translation": "Labores extendidas I"
+      },
+      "ru": {
+        "original": "Wider I",
+        "translation": "Шире I"
+      },
+      "de": {
+        "original": "Wider I",
+        "translation": "Weiter I"
+      },
+      "pt": {
+        "original": "Wider I",
+        "translation": "Amplitude I"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 2 / Increases Active Ability cooldown by 5 seconds",
+    "data": {
+      "fr": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 2 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Construction express – Portée : +2 / Construction express – Temps de rechargement : +5 sec."
+      },
+      "es": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 2 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+2 espacios radio de la destreza Construcción rápida / +5 segundos tiempo de recarga de la destreza activa"
+      },
+      "ru": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 2 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Tony Быстрее, выше, сильнее на 2 / Повышает время перезарядки активной способности на 5 сек."
+      },
+      "de": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 2 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+2 Radiuserweiterung von Tonys aktiver Fähigkeit 'Besser, schneller, härter!' / +5 Sekunden Aufladezeit der aktiven Fähigkeit"
+      },
+      "pt": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 2 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Veloz e Furioso de Tony em 2 / Aumenta o tempo de espera da Habilidade Ativa em 5 segundos"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_engineer_wider",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_engineer_wider_1"
+  ],
+  "price_virtual": 1500
+}

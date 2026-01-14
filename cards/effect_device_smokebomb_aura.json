@@ -1,0 +1,19 @@
+{
+  "category": "effect",
+  "_id": "effect_device_smokebomb_aura",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "duration": 8,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 5,
+    "interval_effects": [],
+    "interval": 1,
+    "constant_effects": [
+      "effect_status_dizzy"
+    ]
+  }
+}

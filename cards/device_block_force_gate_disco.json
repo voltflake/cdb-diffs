@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_force_gate_disco",
+  "scope": "public",
+  "icon": "block_force_gate_disco",
+  "group_key": "device_group_block_force_gate",
+  "name": {
+    "text": "Disco Force Gate",
+    "data": {
+      "ru": {
+        "original": "Disco Force Gate",
+        "translation": "Диско-силовое поле"
+      },
+      "es": {
+        "original": "Disco Force Gate",
+        "translation": "Campo de fuerza disco"
+      },
+      "de": {
+        "original": "Disco Force Gate",
+        "translation": "Discokraftfeld"
+      },
+      "pt": {
+        "original": "Disco Force Gate",
+        "translation": "Barreira de Força de Disco"
+      },
+      "fr": {
+        "original": "Disco Force Gate",
+        "translation": "Champ de force disco"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Keep enemies out of your parties while letting your friends in. Just like the standard Force Gate, this also stops bullets.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Keep enemies out of your parties while letting your friends in. Just like the standard Force Gate, this also stops bullets.",
+        "translation": "Устройство. На твою вечеринку придут только друзья, а врагам проход будет закрыт. Как и обычное силовое поле, оно также останавливает пули."
+      },
+      "es": {
+        "original": "Device Block. Keep enemies out of your parties while letting your friends in. Just like the standard Force Gate, this also stops bullets.",
+        "translation": "Bloquea el ingreso de balas y enemigos, pero deja acceder a tus compañeros de equipo."
+      },
+      "de": {
+        "original": "Device Block. Keep enemies out of your parties while letting your friends in. Just like the standard Force Gate, this also stops bullets.",
+        "translation": "Geräteblock. Lade Freunde zur Party ein, Gegner sind jedoch nicht erlaubt. Hält wie jedes Kraftfeld Kugeln auf."
+      },
+      "pt": {
+        "original": "Device Block. Keep enemies out of your parties while letting your friends in. Just like the standard Force Gate, this also stops bullets.",
+        "translation": "Bloco de dispositivo. Mantenha os inimigos fora da sua festa, sem impedir os amigos. Funciona como as barreiras de força normais. Também impede a passagem de balas."
+      },
+      "fr": {
+        "original": "Device Block. Keep enemies out of your parties while letting your friends in. Just like the standard Force Gate, this also stops bullets.",
+        "translation": "Dispositif. Laisse passer vos amis, mais empêche vos ennemis de ruiner la fête. Comme les champs de force ordinaires, il arrête aussi les balles."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_force_gate_disco_lvl01",
+    "block_force_gate_disco_lvl02",
+    "block_force_gate_disco_lvl03",
+    "block_force_gate_disco_lvl04",
+    "block_force_gate_disco_lvl05",
+    "block_force_gate_disco_lvl06",
+    "block_force_gate_disco_lvl07",
+    "block_force_gate_disco_lvl08",
+    "block_force_gate_disco_lvl09",
+    "block_force_gate_disco_lvl10"
+  ]
+}

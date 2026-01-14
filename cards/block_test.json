@@ -1,0 +1,89 @@
+{
+  "category": "block",
+  "_id": "block_test",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 19,
+  "visual": {
+    "type": "slope",
+    "icon": "block_test",
+    "name": {
+      "text": "Debug",
+      "data": {
+        "de": {
+          "original": "Debug",
+          "translation": "Debug"
+        },
+        "pt": {
+          "original": "Debug",
+          "translation": "Debug"
+        },
+        "es": {
+          "original": "Debug",
+          "translation": "Depurar"
+        },
+        "fr": {
+          "original": "Debug",
+          "translation": "Debug"
+        },
+        "ru": {
+          "original": "Debug",
+          "translation": "Debug"
+        }
+      }
+    },
+    "material": "material_stone",
+    "collider": "solid",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "texture_indices": [
+      [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "transparent": true,
+  "light_transparent": false,
+  "skylight_transparent": false,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 600,
+    "toughness": 25,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none",
+  "reward": {
+    "player_reward": 11,
+    "mining": true
+  }
+}

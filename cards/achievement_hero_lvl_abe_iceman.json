@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_hero_lvl_abe_iceman",
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_abe_iceman",
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_abe": 100
+  },
+  "requires_stats_float": {}
+}

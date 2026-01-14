@@ -1,0 +1,18 @@
+{
+  "category": "material",
+  "_id": "material_sand",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_sand",
+  "impact_sound": {
+    "container_name": "blocks_sand",
+    "event_name": "impact"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_sand",
+  "destroy_sound": {
+    "container_name": "blocks_sand",
+    "event_name": "destroy"
+  },
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_sand",
+  "block_falling_impact_sound": "Play_sand_impact",
+  "footstep_surface_name": "Sand"
+}

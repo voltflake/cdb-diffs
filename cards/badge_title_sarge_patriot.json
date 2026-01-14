@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_sarge_patriot",
+  "scope": "public",
+  "icon": "progress_sarge_title2",
+  "name": {
+    "text": "Patriot",
+    "data": {
+      "ru": {
+        "original": "Patriot",
+        "translation": "Патриот"
+      },
+      "es": {
+        "original": "Patriot",
+        "translation": "Patriota"
+      },
+      "de": {
+        "original": "Patriot",
+        "translation": "Patriot"
+      },
+      "pt": {
+        "original": "Patriot",
+        "translation": "Patriota"
+      },
+      "fr": {
+        "original": "Patriot",
+        "translation": "Patriote"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

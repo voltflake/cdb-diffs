@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_build_5_largebombs",
+  "scope": "public",
+  "name": {
+    "text": "Madder Bomber",
+    "data": {
+      "pt": {
+        "original": "Madder Bomber",
+        "translation": "Bombardeiro Loucão"
+      },
+      "de": {
+        "original": "Madder Bomber",
+        "translation": "Mächtiger Badabumm"
+      },
+      "fr": {
+        "original": "Madder Bomber",
+        "translation": "Grenadier cinglé"
+      },
+      "es": {
+        "original": "Madder Bomber",
+        "translation": "Bombardero muy loco"
+      },
+      "ru": {
+        "original": "Madder Bomber",
+        "translation": "Бомбоманьяк"
+      }
+    }
+  },
+  "description": {
+    "text": "Build a Large Bomb Block",
+    "data": {
+      "pt": {
+        "original": "Build a Large Bomb Block",
+        "translation": "Construir um bloco de bomba grande"
+      },
+      "de": {
+        "original": "Build a Large Bomb Block",
+        "translation": "Platzier 1 große Bombe."
+      },
+      "fr": {
+        "original": "Build a Large Bomb Block",
+        "translation": "Placer une bombe."
+      },
+      "es": {
+        "original": "Build a Large Bomb Block",
+        "translation": "Coloca una bomba"
+      },
+      "ru": {
+        "original": "Build a Large Bomb Block",
+        "translation": "Заложи 3 больших бомбы"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_large_bomb_hunter"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_large_bomb"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_large_bomb_gift_wrapped"
+    }
+  ],
+  "total_value_required": 1,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_large_bomb": 100
+  }
+}

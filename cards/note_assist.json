@@ -1,0 +1,31 @@
+{
+  "category": "notification",
+  "_id": "note_assist",
+  "scope": "public",
+  "small_notify_text": {
+    "text": "Assist on <PLAYER>",
+    "data": {
+      "ru": {
+        "original": "Assist on <PLAYER>",
+        "translation": "Помог убить <PLAYER>"
+      },
+      "es": {
+        "original": "Assist on <PLAYER>",
+        "translation": "Ayuden a <PLAYER>"
+      },
+      "de": {
+        "original": "Assist on <PLAYER>",
+        "translation": "Assist bei <PLAYER>!"
+      },
+      "pt": {
+        "original": "Assist on <PLAYER>",
+        "translation": "Assistência em <PLAYER>"
+      },
+      "fr": {
+        "original": "Assist on <PLAYER>",
+        "translation": "Vous avez aidé à tuer <PLAYER> !"
+      }
+    }
+  },
+  "show_on_kill_scroll": true
+}

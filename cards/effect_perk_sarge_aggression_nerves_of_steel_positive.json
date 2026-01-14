@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_sarge_aggression_nerves_of_steel_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "cof_bonus": 0.3
+    }
+  }
+}

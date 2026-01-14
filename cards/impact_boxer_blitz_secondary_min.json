@@ -1,0 +1,19 @@
+{
+  "category": "impact",
+  "_id": "impact_boxer_blitz_secondary_min",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/SSBlitzSecondaryMinHit",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/SSBlitzSecondaryMinHit",
+  "hit_for_player_sound": {
+    "container_name": "ss_blitz",
+    "event_name": "impact_secondary/player"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "ss_blitz",
+    "event_name": "impact_secondary/unit"
+  },
+  "impact_type": "melee",
+  "affect_material": true,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

@@ -1,0 +1,50 @@
+{
+  "category": "unit",
+  "_id": "unit_device_djinn_rebuild",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Devices/RebuildBlock",
+  "killscore_icon": "",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 200,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 200,
+      "mining": true
+    }
+  },
+  "labels": [
+    "repairable"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "destroy",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [
+    "effect_device_rebuild_aura"
+  ],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}

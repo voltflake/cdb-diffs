@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_ninja_s4",
+  "scope": "public",
+  "prefab": "Prefabs/Units/NinjaS4",
+  "fps_prefab": "Prefabs/Player/NinjaPlayerS4",
+  "icon_portrait": "portrait_ninjaS4",
+  "icon_portrait_profile": "shop_ninja_s4",
+  "bundle": "character_ninja",
+  "fps_bundle": "fps_ninja_s4",
+  "name": {
+    "text": "Fixie Juan",
+    "data": {
+      "fr": {
+        "original": "Fixie Juan",
+        "translation": "Fixie Juan"
+      },
+      "es": {
+        "original": "Fixie Juan",
+        "translation": "Juan ciclista"
+      },
+      "de": {
+        "original": "Fixie Juan",
+        "translation": "Fixie Juan"
+      },
+      "pt": {
+        "original": "Fixie Juan",
+        "translation": "Juan de Bicicleta"
+      },
+      "ru": {
+        "original": "Fixie Juan",
+        "translation": "Fixie Juan"
+      }
+    }
+  },
+  "hero_key": "unit_hero_ninja",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "ninja_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "ninja_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_ninja"
+  }
+}

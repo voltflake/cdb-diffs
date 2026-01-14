@@ -1,0 +1,44 @@
+{
+  "category": "device_group",
+  "_id": "device_group_hunter_tiki",
+  "scope": "public",
+  "is_upgradable": true,
+  "block_category": "hero",
+  "devices": [
+    "device_hunter_tiki"
+  ],
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "rubble_key": "rubble_hunter_tiki",
+  "upgradable_stats": {
+    "max_health": "{health.health.max_health}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "build_time": "{build_time}",
+    "base_cost": "{base_cost}",
+    "cost_inc_per_unit": "{cost_inc_per_unit}",
+    "dizzy_duration": "{data.hit_effect.constant[0]->duration}",
+    "slow_duration": "{data.hit_effect.constant[1]->duration}",
+    "bleed_duration": "{data.hit_effect.constant[3]->duration}",
+    "poison_duration": "{data.hit_effect.constant[4]->duration}"
+  }
+}

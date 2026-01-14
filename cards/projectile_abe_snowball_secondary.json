@@ -1,0 +1,32 @@
+{
+  "category": "projectile",
+  "_id": "projectile_abe_snowball_secondary",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/AbeSnowballSecondaryProjectile",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "gravity": 10,
+    "timeout": 2,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "AttachmentNode_RightHand",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 8
+  },
+  "unit_attachment": {
+    "name": "AttachmentNode_SnowBall",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 5
+  }
+}

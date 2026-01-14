@@ -1,0 +1,41 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_djinn_jinx_dizzy",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericDizzy",
+  "prefab_player": "Prefabs/Effects/Constant/Unit/GenericDizzy",
+  "sound_for_player": {
+    "container_name": "character_sfx_djinn",
+    "start_event_name": "ability/projectile_impact_start",
+    "end_event_name": "ability/projectile_impact_end"
+  },
+  "sound_for_unit": {
+    "container_name": "character_sfx_djinn",
+    "start_event_name": "ability/projectile_impact_start",
+    "end_event_name": "ability/projectile_impact_end"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_jinxdizzy",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 15,
+  "labels": [
+    "soft_control"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "sway": 50
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

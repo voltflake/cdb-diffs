@@ -1,0 +1,102 @@
+{
+  "category": "block",
+  "_id": "block_banana_peel",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "icon_killscore_flame",
+  "block_id": 65,
+  "visual": {
+    "type": "prefab",
+    "material": "material_banana_peel",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_fire",
+        "name": {
+          "text": "Fire",
+          "data": {
+            "pt": {
+              "original": "Fire",
+              "translation": "Fogo"
+            },
+            "es": {
+              "original": "Fire",
+              "translation": "Fuego"
+            },
+            "de": {
+              "original": "Fire",
+              "translation": "Feuer"
+            },
+            "fr": {
+              "original": "Fire",
+              "translation": "Feu"
+            },
+            "ru": {
+              "original": "Fire",
+              "translation": "Пламя"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/BananaPeel",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": false,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      }
+    ],
+    "face_align": false,
+    "rotation": false
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": false,
+  "grounded": true,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": true,
+  "can_swim": false,
+  "has_team": true,
+  "health": {
+    "max_health": 25,
+    "toughness": 0,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none",
+  "special": {
+    "type": "inside_effect",
+    "trigger_team": "opponent",
+    "enter_effect": {
+      "effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "slip",
+            "distance_from": 5,
+            "distance_to": 8,
+            "time": 0.3,
+            "rotation_time": 0.2,
+            "direction_angle_random": 240,
+            "impact": "impact_kreepy_banana_peel"
+          }
+        ],
+        "constant": []
+      },
+      "target_self": false,
+      "target_unit": true
+    }
+  }
+}

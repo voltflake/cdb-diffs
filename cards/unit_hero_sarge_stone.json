@@ -1,0 +1,990 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_sarge_stone",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Units/Sergeant",
+  "killscore_icon": "",
+  "name": {
+    "text": "Sergeant 'Sarge' Stone",
+    "data": {
+      "ru": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      },
+      "es": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      },
+      "de": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      },
+      "pt": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant \"Sarge\" Stone"
+      },
+      "fr": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "player_select_seargent",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 150,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_sergeant_freedomfighter",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_sarge",
+      "icon_portrait_levelup": "levelup_sarge_sk1",
+      "description": {
+        "text": "Difficulty: Starter ",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Starter ",
+            "translation": "Сложность: новичок"
+          },
+          "es": {
+            "original": "Difficulty: Starter ",
+            "translation": "Nivel: Básico"
+          },
+          "de": {
+            "original": "Difficulty: Starter ",
+            "translation": "Schwierigkeit: Leicht"
+          },
+          "pt": {
+            "original": "Difficulty: Starter ",
+            "translation": "Dificuldade: Iniciante"
+          },
+          "fr": {
+            "original": "Difficulty: Starter ",
+            "translation": "Difficulté : débutant"
+          }
+        }
+      },
+      "long_description": {
+        "text": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+        "data": {
+          "ru": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Пусть он не самый умный, зато уж точно самый крутой. Sarge знает толк в увечьях, поэтому не стоит попадаться у него на пути. Кстати, это не просто спонсируемая государством машина для убийств, которой промыли мозги, ведь он умеет также создавать точки возрождения."
+          },
+          "es": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Stone siempre está dispuesto a colocarse al frente de las líneas enemigas y arriesgar su vida por la patria y por su equipo. Su arsenal de explosivos no deja nada librado al azar: lanzacohetes, granadas y C4. ¡Si explota, él lo tiene!"
+          },
+          "de": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Er ist nicht der Hellste, dafür aber definitiv der Härteste. Sarge kann einen ordentlich fertigmachen, wenn man es zulässt. Aber er ist nicht bloß eine staatlich geförderte und kontrollierte Tötungsmaschine, er kann auch Respawnfelder platzieren!"
+          },
+          "pt": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Ele pode não ser o mais astuto, mas é, sem dúvida, o mais durão. Sarge joga sal na ferida, então não deixe ele chegar perto. Além de ser uma máquina mortífera sem igual, ele sabe montar pontos de ressurgimento também!"
+          },
+          "fr": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Ce n'est pas une lumière, mais c'est l'un des plus costauds. Sarge est une vraie terreur, mais ne vous laissez pas faire. Cette machine à tuer au service du gouvernement peut aussi placer des points d'apparition !"
+          }
+        }
+      },
+      "learning_video": "hero_sarge.ogg",
+      "message": {
+        "text": "Truly Offensive Soldier",
+        "data": {
+          "ru": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Солдат до мозга костей"
+          },
+          "es": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Soldado despiadado"
+          },
+          "de": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Superoffensiver Soldat"
+          },
+          "pt": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Soldado Ofensivo de Verdade"
+          },
+          "fr": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Va-t-en-guerre"
+          }
+        }
+      },
+      "focus": {
+        "text": "Destruction | Range | Resilience",
+        "data": {
+          "ru": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Разрушение | Дальний бой | Жизнестойкость"
+          },
+          "es": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destrucción | Alcance | Resistencia"
+          },
+          "de": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Zerstörung | Distanz | Robustheit"
+          },
+          "pt": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destruição | Ataque à Distância | Resistência"
+          },
+          "fr": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destruction | Portée | Résistance"
+          }
+        }
+      },
+      "difficulty": "easy",
+      "toughness": 0.75,
+      "mobility": 0.5,
+      "construction": 0.3,
+      "passive_ability": {
+        "icon": "passive_longshot_bully",
+        "name": {
+          "text": "True Grit ",
+          "data": {
+            "ru": {
+              "original": "True Grit ",
+              "translation": "Стойкость"
+            },
+            "es": {
+              "original": "True Grit ",
+              "translation": "Pleno coraje"
+            },
+            "de": {
+              "original": "True Grit ",
+              "translation": "Wahre Hartnäckigkeit"
+            },
+            "pt": {
+              "original": "True Grit ",
+              "translation": "Coragem Pura"
+            },
+            "fr": {
+              "original": "True Grit ",
+              "translation": "Second souffle"
+            }
+          }
+        },
+        "description": {
+          "text": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+          "data": {
+            "ru": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Сержант быстро залечивает раны, когда у него остается мало здоровья. Вставай и возвращайся в бой, солдат!"
+            },
+            "es": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Regenera su nivel de salud cuando está bajo."
+            },
+            "de": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Sarges Gesundheit wird wiederhergestellt, wenn sie zu stark absinkt. Aufstehen und weiterkämpfen, Soldat!"
+            },
+            "pt": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Sarge ativa sua função de regeneração quando seus pontos de vida estão baixos. Levante-se e lute, soldado!"
+            },
+            "fr": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "La santé de Sarge se régénère lorsque son nombre de points de vie est bas. On se relève et on repart au combat, soldat !"
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_grenade",
+        "name": {
+          "text": "Frag Grenade",
+          "data": {
+            "ru": {
+              "original": "Frag Grenade",
+              "translation": "Осколочная граната"
+            },
+            "es": {
+              "original": "Frag Grenade",
+              "translation": "Granada"
+            },
+            "de": {
+              "original": "Frag Grenade",
+              "translation": "Splittergranate"
+            },
+            "pt": {
+              "original": "Frag Grenade",
+              "translation": "Granada de Fragmentação"
+            },
+            "fr": {
+              "original": "Frag Grenade",
+              "translation": "Grenade à fragmentation"
+            }
+          }
+        },
+        "description": {
+          "text": "Throws a deadly grenade. Fire in the hole! ",
+          "data": {
+            "ru": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Герой бросает смертоносную гранату. Всем в укрытие!"
+            },
+            "es": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Lanza una granada letal."
+            },
+            "de": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Wirf eine tödliche Granate. Die Lunte brennt!"
+            },
+            "pt": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Lança uma granada fatal. Fogo!"
+            },
+            "fr": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Lancez une grenade mortelle. Ça va péter !"
+            }
+          }
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes"
+    },
+    "skins": [
+      "skin_sarge_stone_s1",
+      "skin_sarge_stone_s2",
+      "skin_sarge_stone_s3",
+      "skin_sarge_stone_s4",
+      "skin_sarge_stone_s5",
+      "skin_sarge_stone_s6"
+    ],
+    "class": "hero_class_brawn",
+    "gears": [
+      "gear_sarge_stone_shovel",
+      "gear_sarge_stone_m60",
+      "gear_sarge_stone_rocket_launcher"
+    ],
+    "special_devices": [
+      "device_sarge_bomb"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_landmine",
+      "device_generic_respawn_point",
+      "device_generic_radar"
+    ],
+    "active_ability_key": "ability_sarge_frag_grenade",
+    "passive": [
+      "effect_hero_sarge_true_grit"
+    ],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 1,
+    "run_speed": 3.25,
+    "jump_speed": 2,
+    "sprint_speed": 6.5,
+    "swim_speed": 1.5,
+    "swim_sprint_speed": 3,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: Leadstorm & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: Leadstorm & Gold Bars: 100",
+              "translation": "Звание: Свинцовый дождь, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: Leadstorm & Gold Bars: 100",
+              "translation": "Titre : Plomb en rafales, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Leadstorm & Gold Bars: 100",
+              "translation": "Título: Tempestade de Bala e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: Leadstorm & Gold Bars: 100",
+              "translation": "Título: Lluvia de plomo\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: Leadstorm & Gold Bars: 100",
+              "translation": "Titel: Frontkämpfer & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_leadstorm"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Ammo Box & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Ammo Box & Gold Bars: 100",
+              "translation": "Значок: коробка с боеприпасами, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Ammo Box & Gold Bars: 100",
+              "translation": "Insigne : Boîte de munitions, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Ammo Box & Gold Bars: 100",
+              "translation": "Distintivo: Caixa de Munição e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Ammo Box & Gold Bars: 100",
+              "translation": "Distinción: Cartuchera\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Ammo Box & Gold Bars: 100",
+              "translation": "Abzeichen, Munitionsbox & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_sarge_ammo"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: Bandolier ",
+          "data": {
+            "ru": {
+              "original": "Border: Bandolier ",
+              "translation": "Рамка: Патронташ "
+            },
+            "fr": {
+              "original": "Border: Bandolier ",
+              "translation": "Bordure : Cartouchière"
+            },
+            "pt": {
+              "original": "Border: Bandolier ",
+              "translation": "Borda: Cartucheira"
+            },
+            "es": {
+              "original": "Border: Bandolier ",
+              "translation": "Borde: Cinturón de balas"
+            },
+            "de": {
+              "original": "Border: Bandolier ",
+              "translation": "Rahmen: Patronengurt"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_sarge_bandolier"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Patriot & Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Title: Patriot & Gold Bars: 200",
+              "translation": "Звание: Патриот, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Patriot & Gold Bars: 200",
+              "translation": "Titre : Patriote, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Patriot & Gold Bars: 200",
+              "translation": "Título: Patriota e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Patriot & Gold Bars: 200",
+              "translation": "Título: Patriota\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Patriot & Gold Bars: 200",
+              "translation": "Titel: Patriot & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_patriot"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: Medal",
+          "data": {
+            "ru": {
+              "original": "Badge: Medal",
+              "translation": "Значок: медаль"
+            },
+            "fr": {
+              "original": "Badge: Medal",
+              "translation": "Insigne : Médaille"
+            },
+            "pt": {
+              "original": "Badge: Medal",
+              "translation": "Distintivo: Medalha"
+            },
+            "es": {
+              "original": "Badge: Medal",
+              "translation": "Distinción: Medalla"
+            },
+            "de": {
+              "original": "Badge: Medal",
+              "translation": "Abzeichen: Medaille"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_sarge_medal"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: Stars and Stripes",
+          "data": {
+            "fr": {
+              "original": "Border: Stars and Stripes",
+              "translation": "Bordure : Bannière étoilée"
+            },
+            "pt": {
+              "original": "Border: Stars and Stripes",
+              "translation": "Borda: Estrelas e Insígnias"
+            },
+            "es": {
+              "original": "Border: Stars and Stripes",
+              "translation": "Borde: Condecoraciones"
+            },
+            "de": {
+              "original": "Border: Stars and Stripes",
+              "translation": "Rahmen: Stars and Stripes"
+            },
+            "ru": {
+              "original": "Border: Stars and Stripes",
+              "translation": "Рамка: Звезды и полосы"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_sarge_stars_and_stripes"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: One Man Army",
+          "data": {
+            "ru": {
+              "original": "Title: One Man Army",
+              "translation": "Звание: На все руки мастер"
+            },
+            "fr": {
+              "original": "Title: One Man Army",
+              "translation": "Titre : L'invincible"
+            },
+            "pt": {
+              "original": "Title: One Man Army",
+              "translation": "Título: Exército de Um Homem Só"
+            },
+            "es": {
+              "original": "Title: One Man Army",
+              "translation": "Título: Ejército de un solo hombre"
+            },
+            "de": {
+              "original": "Title: One Man Army",
+              "translation": "Titel: Ein-Held-Armee"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_one_man_army"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: Camo Sandbag, Badge & Gold Bars: 1,000",
+          "data": {
+            "ru": {
+              "original": "Block Skin: Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: камуфляжный мешок с песком, значок, бонус золота: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Bloc de sable camouflé, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Saco de Areia Camuflado, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Arena camuflada\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Tarnsandsack, Abzeichen & 1.000 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_sandbag_sarge",
+          "badge_icon_sarge_camo_sandbag"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Beacon Respawn Pad, Badge, Title & Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Block Skin: Beacon Respawn Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Leucht-Respawnfeld, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Beacon Respawn Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Bloque de reaparición señalizado\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "pt": {
+              "original": "Block Skin: Beacon Respawn Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Farol de Ressurgimento, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Beacon Respawn Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: платформа возрождения с маяком, значок, звание, бонус золота: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Beacon Respawn Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Point de réapparition balisé, Insigne, Titre, Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_respawn_point_sarge",
+          "badge_icon_sarge_beacon_respawn_pad",
+          "badge_title_sarge_in_the_army_now"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title, & Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "pt": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "fr": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_sarge_100",
+          "badge_title_sarge_master_sergeant"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_fire_trap",
+  "scope": "public",
+  "icon": "block_magmamine",
+  "group_key": "device_group_generic_fire_trap",
+  "name": {
+    "text": "Fire Trap",
+    "data": {
+      "ru": {
+        "original": "Fire Trap",
+        "translation": "Огненная ловушка"
+      },
+      "es": {
+        "original": "Fire Trap",
+        "translation": "Trampa ígnea"
+      },
+      "de": {
+        "original": "Fire Trap",
+        "translation": "Feuerfalle"
+      },
+      "pt": {
+        "original": "Fire Trap",
+        "translation": "Armadilha de Fogo"
+      },
+      "fr": {
+        "original": "Fire Trap",
+        "translation": "Piège incendiaire"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Triggers when an enemy gets close or takes damage. The explosion sets heroes on fire and creates a burning field.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Triggers when an enemy gets close or takes damage. The explosion sets heroes on fire and creates a burning field.",
+        "translation": "Устройство. Срабатывает при приближении врага или повреждении. Взрыв поджигает врагов и создает горящую область."
+      },
+      "es": {
+        "original": "Device Block. Triggers when an enemy gets close or takes damage. The explosion sets heroes on fire and creates a burning field.",
+        "translation": "Incinera todo lo que está a su alrededor cuando se acerca un enemigo o al ser dañada."
+      },
+      "de": {
+        "original": "Device Block. Triggers when an enemy gets close or takes damage. The explosion sets heroes on fire and creates a burning field.",
+        "translation": "Geräteblock. Explodiert, wenn sie beschädigt wird oder Gegner ihr zu nahe kommen, steckt diese in Brand und hinterlässt ein brennendes Feld."
+      },
+      "pt": {
+        "original": "Device Block. Triggers when an enemy gets close or takes damage. The explosion sets heroes on fire and creates a burning field.",
+        "translation": "Bloco de dispositivo. Ativada quando um inimigo se aproxima ou sofre dano. A explosão toca fogo nos inimigos e cria um campo flamejante."
+      },
+      "fr": {
+        "original": "Device Block. Triggers when an enemy gets close or takes damage. The explosion sets heroes on fire and creates a burning field.",
+        "translation": "Dispositif. S'active à l'approche d'un ennemi ou s'il subit des dégâts. Les héros s'embrasent et un champ de flammes se crée."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "ghost_radius": 2,
+  "device_levels": [
+    "unit_device_generic_fire_trap_lvl01",
+    "unit_device_generic_fire_trap_lvl02",
+    "unit_device_generic_fire_trap_lvl03",
+    "unit_device_generic_fire_trap_lvl04",
+    "unit_device_generic_fire_trap_lvl05",
+    "unit_device_generic_fire_trap_lvl06",
+    "unit_device_generic_fire_trap_lvl07",
+    "unit_device_generic_fire_trap_lvl08",
+    "unit_device_generic_fire_trap_lvl09",
+    "unit_device_generic_fire_trap_lvl10"
+  ]
+}

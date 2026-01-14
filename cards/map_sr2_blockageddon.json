@@ -1,0 +1,298 @@
+{
+  "category": "map",
+  "_id": "map_sr2_blockageddon",
+  "scope": "public",
+  "name": {
+    "text": "Blockageddon",
+    "data": {
+      "ru": {
+        "original": "Blockageddon",
+        "translation": "Blockageddon"
+      },
+      "es": {
+        "original": "Blockageddon",
+        "translation": "Blockageddon"
+      },
+      "de": {
+        "original": "Blockageddon",
+        "translation": "Blockageddon"
+      },
+      "fr": {
+        "original": "Blockageddon",
+        "translation": "Blockageddon"
+      },
+      "pt": {
+        "original": "Blockageddon",
+        "translation": "Blockageddon"
+      }
+    }
+  },
+  "description": {
+    "text": "Five Heroes of the ablockalypse now fight in this arena. One Cube and a Base.",
+    "data": {
+      "ru": {
+        "original": "Five Heroes of the ablockalypse now fight in this arena. One Cube and a Base.",
+        "translation": "Пять Героев Апокалипсиса теперь сражаются на этой арене. Один Куб и База."
+      },
+      "es": {
+        "original": "Five Heroes of the ablockalypse now fight in this arena. One Cube and a Base.",
+        "translation": "Enfrenta a los héroes del ablocalipsis.\nUn generador y un núcleo."
+      },
+      "de": {
+        "original": "Five Heroes of the ablockalypse now fight in this arena. One Cube and a Base.",
+        "translation": "Ab jetzt kämpfen die fünf Helden der Ablockalypse in dieser Arena. Ein Generator und eine Basis."
+      },
+      "fr": {
+        "original": "Five Heroes of the ablockalypse now fight in this arena. One Cube and a Base.",
+        "translation": "Le terrain idéal pour une lutte entre les cinq héros de l'ablocalypse. Un cube et une base."
+      },
+      "pt": {
+        "original": "Five Heroes of the ablockalypse now fight in this arena. One Cube and a Base.",
+        "translation": "Cinco Heróis do Ablocalipse agora lutam nesta arena. Um Cubo e uma Base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-blockgeddon-thumb",
+  "large_image": "Gui/Maps/arena-blockgeddon-full",
+  "data": {
+    "version": 59,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 192,
+        "g": 192,
+        "b": 192,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 18.5,
+          "y": 10,
+          "z": 47.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 133.5,
+          "y": 10,
+          "z": 48.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 77,
+          "y": 11,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 75,
+          "y": 11,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 18,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 46,
+          "y": 18,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 25,
+          "z": 4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 25,
+          "z": 92
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 89.5,
+          "y": 9,
+          "z": 91.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 9,
+          "z": 91.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 9,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 89.5,
+          "y": 9,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 14,
+          "y": 15,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 104,
+          "y": 18,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 134,
+          "y": 15,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_kollosus",
+      "render": "DaytimeWarm",
+      "plane": "LavaPlane",
+      "plane_position": 0.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 59.5,
+      "barrier_1_team_2": 92.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 152,
+      "y": 40,
+      "z": 96
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

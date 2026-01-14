@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_def_toe_ball_heel_knee_2",
+  "scope": "public",
+  "name": {
+    "text": "Toe, Ball, Heel, Knee II",
+    "data": {
+      "de": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Sanfte Landung II"
+      },
+      "pt": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Cai, Cai, Balão II"
+      },
+      "es": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Caída libre II"
+      },
+      "fr": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Roulé-boulé II"
+      },
+      "ru": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Кошачьи лапки II"
+      }
+    }
+  },
+  "description": {
+    "text": "Take 60% less fall damage / Reduce default Hero health pool by 6%",
+    "data": {
+      "de": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "-65 % Fallschaden / -10 % Bewegungstempo"
+      },
+      "pt": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "Dano de queda reduzido em 65% / Velocidade de movimento reduzida em 10%"
+      },
+      "es": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "-65% daño por caída / -10% velocidad de desplazamiento"
+      },
+      "fr": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "Dégâts en cas de chute : - 65 % / Vitesse de déplacement : - 10 %"
+      },
+      "ru": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "+65% к защите от травм при падении. / Скорость передвижения снижается на 10%."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Defensive",
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    }
+  },
+  "image": "shop_perk_def_ball_heel_knee",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_def_toe_ball_heel_knee_2"
+  ],
+  "dependency": "perk_def_toe_ball_heel_knee_1",
+  "price_virtual": 2500
+}

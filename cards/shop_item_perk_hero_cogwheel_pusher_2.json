@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_cogwheel_pusher_2",
+  "scope": "public",
+  "name": {
+    "text": "Pusher II",
+    "data": {
+      "fr": {
+        "original": "Pusher II",
+        "translation": "Canonnade II"
+      },
+      "es": {
+        "original": "Pusher II",
+        "translation": "Sacudón II"
+      },
+      "ru": {
+        "original": "Pusher II",
+        "translation": "Пинок II"
+      },
+      "de": {
+        "original": "Pusher II",
+        "translation": "Gute Reise! II"
+      },
+      "pt": {
+        "original": "Pusher II",
+        "translation": "Pressão II"
+      }
+    }
+  },
+  "description": {
+    "text": "Cannon knockback is 40% more powerful / Cannon has 20% less ammo",
+    "data": {
+      "fr": {
+        "original": "Cannon knockback is 40% more powerful / Cannon has 15% less ammo",
+        "translation": "Canon – Effet de recul : +40 % / Canon – Munitions : -15 %"
+      },
+      "es": {
+        "original": "Cannon knockback is 40% more powerful / Cannon has 15% less ammo",
+        "translation": "+40% daño de Cañón / -15% municiones de Cañón"
+      },
+      "ru": {
+        "original": "Cannon knockback is 40% more powerful / Cannon has 15% less ammo",
+        "translation": "При стрельбе из пушки врага будет отбрасывать на 40% дальше. / Боекомплект будет на 15% меньше."
+      },
+      "de": {
+        "original": "Cannon knockback is 40% more powerful / Cannon has 15% less ammo",
+        "translation": "+40 % Trefferwucht durch Kanonen / -15 % Kanonenmunition"
+      },
+      "pt": {
+        "original": "Cannon knockback is 40% more powerful / Cannon has 15% less ammo",
+        "translation": "O efeito de arremesso do Canhão é 40% mais poderoso / O Canhão possui 15% a menos de munição"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_cogwheel_pusher",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_cogwheel_pusher_2"
+  ],
+  "dependency": "perk_hero_cogwheel_pusher_1",
+  "price_virtual": 5000
+}

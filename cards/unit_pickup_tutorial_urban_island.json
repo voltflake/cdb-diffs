@@ -1,0 +1,72 @@
+{
+  "category": "unit",
+  "_id": "unit_pickup_tutorial_urban_island",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Pickups/pickup_tutorial",
+  "killscore_icon": "",
+  "name": {
+    "text": "Tutorial urbal island",
+    "data": {
+      "fr": {
+        "original": "Tutorial urbal island",
+        "translation": "Didacticiel - Île urbaine"
+      },
+      "es": {
+        "original": "Tutorial urbal island",
+        "translation": "Tutorial isla urbal"
+      },
+      "ru": {
+        "original": "Tutorial urbal island",
+        "translation": "Учебный городской остров"
+      },
+      "de": {
+        "original": "Tutorial urbal island",
+        "translation": "Einführung - Städtische Insel"
+      },
+      "pt": {
+        "original": "Tutorial urbal island",
+        "translation": "Ilha urbana do tutorial"
+      }
+    }
+  },
+  "pivot_type": "point_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "labels": [
+    "tutorial_checkpoint"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_none",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "pickup",
+    "pickup_on_use": false,
+    "fall_speed": 10,
+    "take_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "add_ammo",
+          "amount": 4
+        }
+      ],
+      "constant": [
+        "effect_status_regen_health_5s"
+      ],
+      "impact": "impact_pickup_tutorial"
+    }
+  }
+}

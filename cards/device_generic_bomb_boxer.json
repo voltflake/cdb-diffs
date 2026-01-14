@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_bomb_boxer",
+  "scope": "public",
+  "icon": "block_bomb_ss",
+  "group_key": "device_group_generic_bomb",
+  "name": {
+    "text": "Science's Dynamite",
+    "data": {
+      "ru": {
+        "original": "Science's Dynamite",
+        "translation": "Динамит Science"
+      },
+      "es": {
+        "original": "Science's Dynamite",
+        "translation": "Dinamita de Science"
+      },
+      "de": {
+        "original": "Science's Dynamite",
+        "translation": "Sciences Dynamit"
+      },
+      "pt": {
+        "original": "Science's Dynamite",
+        "translation": "Dinamite de Science"
+      },
+      "fr": {
+        "original": "Science's Dynamite",
+        "translation": "Dynamite de Sweet"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Устройство. Взрывается, когда срабатывает таймер. Можно уничтожить инструментом еще до взрыва, если передумаешь."
+      },
+      "es": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Explota tras una cuenta regresiva. Si cambias de parecer, puedes destruirla con tu herramienta antes de la detonación."
+      },
+      "de": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Geräteblock. Explodiert nach einem Countdown. Zerstör es mit deinem Werkzeug, wenn du deine Meinung änderst."
+      },
+      "pt": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Bloco de dispositivo. Explode depois de uma contagem regressiva. Destrua-a com sua ferramenta antes de ser detonada se mudar de ideia."
+      },
+      "fr": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Dispositif. Explose après un certain temps. À détruire à coups d'outil avant détonation si vous changez d'avis."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "ghost_radius": 3,
+  "device_levels": [
+    "unit_device_generic_bomb_boxer_lvl01",
+    "unit_device_generic_bomb_boxer_lvl02",
+    "unit_device_generic_bomb_boxer_lvl03",
+    "unit_device_generic_bomb_boxer_lvl04",
+    "unit_device_generic_bomb_boxer_lvl05",
+    "unit_device_generic_bomb_boxer_lvl06",
+    "unit_device_generic_bomb_boxer_lvl07",
+    "unit_device_generic_bomb_boxer_lvl08",
+    "unit_device_generic_bomb_boxer_lvl09",
+    "unit_device_generic_bomb_boxer_lvl10"
+  ]
+}

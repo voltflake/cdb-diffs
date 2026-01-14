@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_nerves_of_steel_neg_1",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "ammo_regen": -0.2
+    }
+  }
+}

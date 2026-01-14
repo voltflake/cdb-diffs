@@ -1,0 +1,244 @@
+{
+  "category": "gear",
+  "_id": "gear_cogwheel_cannon_arm_pusher_2",
+  "scope": "public",
+  "prefab": "mortar",
+  "icon": "weaponicon_cogwheel_W2",
+  "killscore_icon": "icon_killscore_mortar",
+  "name": {
+    "text": "Cannon",
+    "data": {
+      "ru": {
+        "original": "Cannon",
+        "translation": "Пушка"
+      },
+      "es": {
+        "original": "Cannon",
+        "translation": "Cañón"
+      },
+      "de": {
+        "original": "Cannon",
+        "translation": "Handkanone"
+      },
+      "pt": {
+        "original": "Cannon",
+        "translation": "Canhão"
+      },
+      "fr": {
+        "original": "Cannon",
+        "translation": "Canon"
+      }
+    }
+  },
+  "description": {
+    "text": "Fires an explosive cannonball with a ballistic arc. <BINDING_CAST2> triggers a point blank explosion.",
+    "data": {
+      "ru": {
+        "original": "Fires an explosive cannonball with a ballistic arc. <BINDING_CAST2> triggers a point blank explosion.",
+        "translation": "Стреляет разрывным ядром, летящим по баллистической траектории. Нажатие <BINDING_CAST2> позволяет стрелять прямой наводкой."
+      },
+      "es": {
+        "original": "Fires an explosive cannonball with a ballistic arc. <BINDING_CAST2> triggers a point blank explosion.",
+        "translation": "<BINDING_CAST1> para disparar a largo alcance en forma de parábola. <BINDING_CAST2> para disparar a quemarropa."
+      },
+      "de": {
+        "original": "Fires an explosive cannonball with a ballistic arc. <BINDING_CAST2> triggers a point blank explosion.",
+        "translation": "Feuert eine Kanonenkugel im ballistischen Bogen ab. Die <BINDING_CAST2> löst direkt vor dir eine Explosion aus."
+      },
+      "pt": {
+        "original": "Fires an explosive cannonball with a ballistic arc. <BINDING_CAST2> triggers a point blank explosion.",
+        "translation": "Atira uma bala de canhão explosiva em trajetória balística. <BINDING_CAST2> ativa uma explosão à queima-roupa."
+      },
+      "fr": {
+        "original": "Fires an explosive cannonball with a ballistic arc. <BINDING_CAST2> triggers a point blank explosion.",
+        "translation": "Lance un boulet de canon explosif à la trajectoire courbe. L'action secondaire (<BINDING_CAST2>) vous permet de déclencher une explosion à bout portant."
+      }
+    }
+  },
+  "animation_tag": "Mortar",
+  "primary_fire_icon": "cogwheel_icon_W2_mortar",
+  "render_fov": 30,
+  "pickup_time": 0.5,
+  "drop_time": 0,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 32,
+        "base_regen": 2
+      }
+    }
+  ],
+  "cone_of_fire": {
+    "angle": 2,
+    "max_bloom": 5,
+    "crouch_mod": 1,
+    "move_mod": 3,
+    "jump_mod": 15,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "reticles": [
+    {
+      "type": "hashed_crosshair",
+      "application": "opponent_only",
+      "preview_damage_range": 60,
+      "preview_max_range": 60,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 35,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_cogwheel_cannon_arm_primary",
+        "min_speed": 35
+      },
+      "recoil": {
+        "angle": 180,
+        "angle_variance": 45,
+        "clearance": 0,
+        "magnitude": 8,
+        "magnitude_variance": 2,
+        "first_modifier": 1,
+        "recovery": 15,
+        "horizontal_tolerance": 20,
+        "vertical_tolerance": 25,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "splash_damage",
+            "damage": {
+              "player_damage": 15,
+              "world_damage": 15,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "radius": 3,
+            "unit_inst_effects": [],
+            "unit_const_effects": [],
+            "impact": "impact_explosion_mortar_primary"
+          },
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 15,
+              "world_damage": 15,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1
+          },
+          {
+            "type": "knockback",
+            "force": 8.4,
+            "midair_force": 8.4,
+            "effect_range": 3,
+            "linear_falloff": true,
+            "affect_caster": true
+          }
+        ],
+        "constant": []
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 1
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 1.5,
+      "hit_on_out_of_range": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "recoil": {
+        "angle": 180,
+        "angle_variance": 45,
+        "clearance": 0,
+        "magnitude": 8,
+        "magnitude_variance": 2,
+        "first_modifier": 1,
+        "recovery": 15,
+        "horizontal_tolerance": 20,
+        "vertical_tolerance": 25,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "splash_damage",
+            "damage": {
+              "player_damage": 30,
+              "world_damage": 30,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "radius": 1.5,
+            "unit_inst_effects": [],
+            "unit_const_effects": [],
+            "targeting": {
+              "affected_team": "both",
+              "caster_owned_only": false,
+              "ignore_caster": true
+            },
+            "impact": "impact_explosion_mortar_secondary"
+          },
+          {
+            "type": "knockback",
+            "force": 9.8,
+            "midair_force": 9.8,
+            "effect_range": 1,
+            "linear_falloff": true,
+            "affect_caster": true
+          }
+        ],
+        "constant": []
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 1
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "category": "effect",
+  "_id": "effect_status_stunned",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSAbilityStunned",
+  "prefab_player": "Prefabs/Effects/Constant/Unit/SSAbilityStunned",
+  "gui_info": {
+    "icon": "gameplayeffects_stunned",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 15,
+  "duration": 1,
+  "labels": [
+    "hard_control"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "root": 1,
+      "disarm": 1
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

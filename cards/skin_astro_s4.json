@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_astro_s4",
+  "scope": "public",
+  "prefab": "Prefabs/Units/AstroGirlS4",
+  "fps_prefab": "Prefabs/Player/AstroGirlPlayerS4",
+  "icon_portrait": "portrait_astrogirlS4",
+  "icon_portrait_profile": "shop_astarella_s4",
+  "bundle": "character_astrogirl",
+  "fps_bundle": "fps_astrogirl_s4",
+  "name": {
+    "text": "Electricella",
+    "data": {
+      "fr": {
+        "original": "Electricella",
+        "translation": "Électricella"
+      },
+      "es": {
+        "original": "Electricella",
+        "translation": "Electricella"
+      },
+      "de": {
+        "original": "Electricella",
+        "translation": "Electricella"
+      },
+      "pt": {
+        "original": "Electricella",
+        "translation": "Eletricella"
+      },
+      "ru": {
+        "original": "Electricella",
+        "translation": "Электричелла"
+      }
+    }
+  },
+  "hero_key": "unit_hero_astro",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "astro_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "astro_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_astrogirl"
+  }
+}

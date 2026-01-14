@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_engineer_super_rivet_gun_3",
+  "scope": "public",
+  "name": {
+    "text": "Super Rivet Gun III",
+    "data": {
+      "fr": {
+        "original": "Super Rivet Gun III",
+        "translation": "Super fusil à rivets III"
+      },
+      "es": {
+        "original": "Super Rivet Gun III",
+        "translation": "Superpistola de remaches III"
+      },
+      "ru": {
+        "original": "Super Rivet Gun III",
+        "translation": "Супердробовик III"
+      },
+      "de": {
+        "original": "Super Rivet Gun III",
+        "translation": "Supernietpistole III"
+      },
+      "pt": {
+        "original": "Super Rivet Gun III",
+        "translation": "Superpistola de Rebite III"
+      }
+    }
+  },
+  "description": {
+    "text": "Rivet Gun fires 3 extra rivets per shot / All build times increased by 20%",
+    "data": {
+      "fr": {
+        "original": "Rivet Gun fires 6 extra rivets per shot / All build times increased by 15%",
+        "translation": "Fusil à rivets – Projectiles tirés (par coup) : +6 / Temps de construction (tous) : +15 %"
+      },
+      "es": {
+        "original": "Rivet Gun fires 6 extra rivets per shot / All build times increased by 15%",
+        "translation": "+6 municiones de pistola de remaches / +15% tiempo de construcción"
+      },
+      "ru": {
+        "original": "Rivet Gun fires 6 extra rivets per shot / All build times increased by 15%",
+        "translation": "В каждом выстреле дробовика на 6 дробей больше. / Время создания увеличено на 15%."
+      },
+      "de": {
+        "original": "Rivet Gun fires 6 extra rivets per shot / All build times increased by 15%",
+        "translation": "+6 extra Nieten pro Schuss mit der Nietpistole / +15 % auf alle Bauzeiten"
+      },
+      "pt": {
+        "original": "Rivet Gun fires 6 extra rivets per shot / All build times increased by 15%",
+        "translation": "A Pistola de Rebite dispara 6 rebites adicionais por tiro / Todos os tempos de construção aumentam em 15%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_engineer_super_rivet_gun",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_engineer_super_rivet_gun_3"
+  ],
+  "dependency": "perk_hero_engineer_super_rivet_gun_2",
+  "price_virtual": 11000
+}

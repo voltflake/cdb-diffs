@@ -1,0 +1,983 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_trondson",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Units/Trondson",
+  "killscore_icon": "",
+  "name": {
+    "text": "Trondson",
+    "data": {
+      "ru": {
+        "original": "Trondson",
+        "translation": "Трондсон"
+      },
+      "es": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "de": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "pt": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "fr": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "player_select_seargent",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 100,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_trondsonS1",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_trondson_s1",
+      "icon_portrait_levelup": "levelup_trondson_sk1",
+      "description": {
+        "text": "Difficulty: Intermediate",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Сложность: любитель"
+          },
+          "es": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Nivel: Intermedio"
+          },
+          "de": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Schwierigkeit: Mittel"
+          },
+          "pt": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Dificuldade: Intermediária"
+          },
+          "fr": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Difficulté : intermédiaire"
+          }
+        }
+      },
+      "long_description": {
+        "text": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+        "data": {
+          "ru": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Trondson, неугодный наследник трона, полвека был надеждой банды байкеров «Сыновья закона и порядка», и во всех подробностях изучил, что значит быть настоящим гномом. Trondson превосходен в работе, которая требует точности, и в механике. Он сам делает инструменты и оружие, изобретая неожиданные трюки, связанные как с атакой, так и с защитой."
+          },
+          "es": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Trondson es el miembro más joven de una dinastía de enanos vikingos motoqueros. Se especializa en trabajos mecánicos y de precisión y puede resultar un gran aliado tanto en ataque como en defensa."
+          },
+          "de": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Als unwürdiger Erbfolger des Throns ist Trondson schon seit 50 Jahren Anwerber der Bikergang Sons of Law & Order und lernt, wie man ein richtiger Zwerg wird. Trondson glänzt vor allem mit Präzision und Handwerkswissen. Er baut seine eigenen Werkzeuge und Waffen und hat ein paar unerwartete Tricks für die Offensive und Defensive auf Lager."
+          },
+          "pt": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Um herdeiro inadequado para o trono, Trondson tem tentado fazer parte da gangue de motoqueiros Filhos da Lei e da Ordem há 50 anos, aprendendo os truques do ofício de um anão de verdade. Trondson é um expert em trabalhos de alta precisão e mecânica. Ele até mesmo constrói suas próprias ferramentas de escavação e armas, oferecendo truques inesperados tanto para ofensiva quanto defensiva."
+          },
+          "fr": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Héritier écarté du trône, Trondson est un membre emblématique du club de bikers Sons of Law & Order depuis 50 ans : c'est là qu'il apprend ce que c'est d'être un nain, un vrai. Trondson excelle dans le travail de précision et en mécanique. Il a conçu ses propres outils et armes, et a plus d'un tour dans son sac en attaque et défense."
+          }
+        }
+      },
+      "message": {
+        "text": "Who runs the world? Dwarves!",
+        "data": {
+          "ru": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Кто правит миром? Гномы!"
+          },
+          "es": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Enano megalómano"
+          },
+          "de": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Hier geht es Schlag auf Schlag!"
+          },
+          "pt": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Quem governa o mundo? Anões!"
+          },
+          "fr": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Qui c'est les plus forts ? Les nains !"
+          }
+        }
+      },
+      "focus": {
+        "text": "Construction | Utility | Destruction",
+        "data": {
+          "ru": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Строительство | Универсальность | Разрушение"
+          },
+          "es": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Construcción | Utilidad | Destrucción"
+          },
+          "de": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Aufbau | Versorgung | Zerstörung"
+          },
+          "pt": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Construção | Utilitários | Destruição"
+          },
+          "fr": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Construction | Support | Destruction"
+          }
+        }
+      },
+      "difficulty": "medium",
+      "toughness": 0.3,
+      "mobility": 0.5,
+      "construction": 0.7,
+      "passive_ability": {
+        "icon": "passive_trondson_tunnel_rat",
+        "name": {
+          "text": "Tunnel Rat",
+          "data": {
+            "ru": {
+              "original": "Tunnel Rat",
+              "translation": "Тоннельная крыса"
+            },
+            "es": {
+              "original": "Tunnel Rat",
+              "translation": "Rata de túnel"
+            },
+            "de": {
+              "original": "Tunnel Rat",
+              "translation": "Tunnelratte"
+            },
+            "pt": {
+              "original": "Tunnel Rat",
+              "translation": "Rato de Túnel"
+            },
+            "fr": {
+              "original": "Tunnel Rat",
+              "translation": "Rat de tunnel"
+            }
+          }
+        },
+        "description": {
+          "text": "Trondson crawls more quickly than other Heroes when he's crouched.",
+          "data": {
+            "ru": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "В приседе Trondson ползает быстрее прочих героев."
+            },
+            "es": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Al agacharse, Trondson avanza más rápido que los demás personajes."
+            },
+            "de": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Trondson kriecht schneller als alle anderen Helden, wenn er sich duckt."
+            },
+            "pt": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Trondson engatinha mais rápido do que os outros heróis quando se agacha."
+            },
+            "fr": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Trondson se déplace plus rapidement que tous les autres héros lorsqu'il rampe."
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_trondson",
+        "name": {
+          "text": "Heigh-Ho!",
+          "data": {
+            "ru": {
+              "original": "Heigh-Ho!",
+              "translation": "Хей-хо!"
+            },
+            "es": {
+              "original": "Heigh-Ho!",
+              "translation": "¡Hey, ho!"
+            },
+            "de": {
+              "original": "Heigh-Ho!",
+              "translation": "Heigh-Ho!"
+            },
+            "pt": {
+              "original": "Heigh-Ho!",
+              "translation": "Escavando e Cantando!"
+            },
+            "fr": {
+              "original": "Heigh-Ho!",
+              "translation": "Appel de la mine"
+            }
+          }
+        },
+        "description": {
+          "text": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+          "data": {
+            "ru": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson и участники команды рядом с ним наносят больше урона, когда копают сквозь блоки."
+            },
+            "es": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson y sus compañeros de equipo cercanos provocan más daño al romper cubos."
+            },
+            "de": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson und nahe Teamkollegen richten mehr Schaden an, wenn sie sich durch Blöcke graben."
+            },
+            "pt": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson e companheiros de equipe por perto causam mais dano ao escavar blocos."
+            },
+            "fr": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson et ses coéquipiers à proximité infligent davantage de dégâts lorsqu'ils détruisent des blocs."
+            }
+          }
+        }
+      }
+    },
+    "skins": [
+      "skin_trondson_s1",
+      "skin_trondson_s2",
+      "skin_trondson_s3"
+    ],
+    "class": "hero_class_brains",
+    "gears": [
+      "gear_trondson_vibro_shovel",
+      "gear_trondson_sonic_staff",
+      "gear_trondson_kobold_lamps"
+    ],
+    "special_devices": [
+      "device_trondson_torpedo"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_fire_trap",
+      "device_generic_heal_station",
+      "device_generic_ammo_resupply"
+    ],
+    "active_ability_key": "ability_trondson_heigh_ho_0",
+    "passive": [],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 3,
+    "run_speed": 3.5,
+    "jump_speed": 2,
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: Tunnel Rat & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Звание: Тоннельная крыса, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Titre : Rat de tunnel, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Título: Rato de Túnel e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Título: Rata de túnel\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Titel: Tunnelratte & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_tunnel_rat"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Значок: Быстрая торпеда, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Insigne : Torpille lourde, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Distintivo: Torpedo Penetrante e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Distinción: Torpedo excavador\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Abzeichen: Tunnel-Torpedo & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_trondson_lamp"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: Leather",
+          "data": {
+            "ru": {
+              "original": "Border: Leather",
+              "translation": "Рамка: Кожа"
+            },
+            "fr": {
+              "original": "Border: Leather",
+              "translation": "Bordure : Cuir"
+            },
+            "pt": {
+              "original": "Border: Leather",
+              "translation": "Borda: Couro"
+            },
+            "es": {
+              "original": "Border: Leather",
+              "translation": "Borde: Cuero"
+            },
+            "de": {
+              "original": "Border: Leather",
+              "translation": "Rahmen: Leder"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_trondson_1"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Heigh-ho! & Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Звание: Хей-хо!, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Titre : Hey ho !, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Título: Escavando e Cantando e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Título: ¡Hey, ho!\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Titel: Heigh-ho! & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_norse_force"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: Kobold Lamps",
+          "data": {
+            "ru": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Значок: Кобольдовые фонари"
+            },
+            "fr": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Insigne : Lampes Kobold"
+            },
+            "pt": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Distintivo: Lâmpadas de Kobold"
+            },
+            "es": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Distinción: Faroles kobold"
+            },
+            "de": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Abzeichen: Kobold-Lampen"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_trondson_torpedo"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: Tunnel",
+          "data": {
+            "fr": {
+              "original": "Border: Tunnel",
+              "translation": "Bordure : Tunnel"
+            },
+            "pt": {
+              "original": "Border: Tunnel",
+              "translation": "Borda: Túnel"
+            },
+            "es": {
+              "original": "Border: Tunnel",
+              "translation": "Borde: Túnel"
+            },
+            "de": {
+              "original": "Border: Tunnel",
+              "translation": "Rahmen: Tunnel"
+            },
+            "ru": {
+              "original": "Border: Tunnel",
+              "translation": "Рамка: Тоннель"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_trondson_2"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: Digging Deep",
+          "data": {
+            "ru": {
+              "original": "Title: Digging Deep",
+              "translation": "Звание: Глубоко копаем"
+            },
+            "fr": {
+              "original": "Title: Digging Deep",
+              "translation": "Titre : Pelleteuse"
+            },
+            "pt": {
+              "original": "Title: Digging Deep",
+              "translation": "Título: Indo a Fundo"
+            },
+            "es": {
+              "original": "Title: Digging Deep",
+              "translation": "Título: Cavando profundo"
+            },
+            "de": {
+              "original": "Title: Digging Deep",
+              "translation": "Titel: Tiefgründig"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_heigh_ho"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+          "data": {
+            "ru": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: замшелый кирпич, значок, бонус золота: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques moussues, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolo com Musgo, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo con musgo\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Moosbausteine, Abzeichen & 1.000 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_trondson",
+          "badge_icon_trondson_brick"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Messingheilstation, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Bloque curativo de latón\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "pt": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Estação de Cura de Latão, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: латунный лечебный блок, значок, звание, бонус золота: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Station de soins en cuivre, Insigne, Titre, Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_heal_station_trondson",
+          "badge_icon_trondson_heal",
+          "badge_title_trondson_digging_deep"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title, & Gold Bars: 500",
+          "data": {
+            "de": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "pt": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "fr": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_trondson_100",
+          "badge_title_trondson_dwarven_prince"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

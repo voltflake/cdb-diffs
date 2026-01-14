@@ -1,0 +1,125 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_magnus_static_pants_1",
+  "scope": "public",
+  "icon": "shop_perk_hero_magnus_static_pants",
+  "name": {
+    "text": "Static Pants",
+    "data": {
+      "es": {
+        "original": "Static Pants",
+        "translation": "Pantalones electroestáticos"
+      },
+      "ru": {
+        "original": "Static Pants",
+        "translation": "Наэлектризованные штаны"
+      },
+      "de": {
+        "original": "Static Pants",
+        "translation": "Statikhosen"
+      },
+      "fr": {
+        "original": "Static Pants",
+        "translation": "L'électricité dans la peau"
+      },
+      "pt": {
+        "original": "Static Pants",
+        "translation": "Calças Estáticas"
+      }
+    }
+  },
+  "description": {
+    "text": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 25%",
+    "data": {
+      "es": {
+        "original": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 30%",
+        "translation": "+20% regeneración de municiones al correr / -30% velocidad de cambio de arma"
+      },
+      "ru": {
+        "original": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 30%",
+        "translation": "Во время бега запас боеприпасов будет восполняться на 20% быстрее. / Смена оружия будет занимать на 30% дольше времени."
+      },
+      "de": {
+        "original": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 30%",
+        "translation": "+20 % Munitionserneuerung beim Rennen / +30 % Waffenwechselzeit"
+      },
+      "fr": {
+        "original": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 30%",
+        "translation": "Munitions récupérées (mode course) : +20 % / Temps de changement d'arme : +30 %"
+      },
+      "pt": {
+        "original": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 30%",
+        "translation": "Regeneração de munição ao dar arrancadas aumentada em 20% / Tempo de troca de armas aumentado em 30%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "static_pants",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_magnus",
+  "perk_mods": [
+    {
+      "type": "passive",
+      "replace_effects": [
+        "effect_hero_magnus_static_boots_static_pants_1"
+      ]
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_static_pants_neg_1"
+      ]
+    },
+    {
+      "type": "device",
+      "replace_from": [
+        "device_block_ice",
+        "device_astro_orbital_beacon",
+        "device_boxer_gravity_well",
+        "device_cogwheel_mortar",
+        "device_djinn_lamp",
+        "device_eliza_acid_trap",
+        "device_engineer_turret",
+        "device_hunter_tiki",
+        "device_kira_portal",
+        "device_kreepy_box",
+        "device_ninja_nest",
+        "device_roly_toxic_waste",
+        "device_sarge_bomb",
+        "device_generic_respawn_point",
+        "device_generic_respawn_point_sarge",
+        "device_generic_radar",
+        "device_generic_radar_cogwheel",
+        "device_generic_radar_engineer",
+        "device_block_bounce",
+        "device_block_fast_movement"
+      ],
+      "replace_to": "device_block_crate"
+    }
+  ]
+}

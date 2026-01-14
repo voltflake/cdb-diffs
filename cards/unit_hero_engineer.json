@@ -1,0 +1,989 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_engineer",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Units/Engineer",
+  "killscore_icon": "",
+  "name": {
+    "text": "Anthony 'Tony' Turretto",
+    "data": {
+      "ru": {
+        "original": "Anthony 'Tony' Turretto",
+        "translation": "Anthony 'Tony' Turretto"
+      },
+      "es": {
+        "original": "Anthony 'Tony' Turretto",
+        "translation": "Anthony 'Tony' Turretto"
+      },
+      "de": {
+        "original": "Anthony 'Tony' Turretto",
+        "translation": "Anthony 'Tony' Turretto"
+      },
+      "pt": {
+        "original": "Anthony 'Tony' Turretto",
+        "translation": "Anthony \"Tony\" Turretto"
+      },
+      "fr": {
+        "original": "Anthony 'Tony' Turretto",
+        "translation": "Anthony 'Tony' Turretto"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "player_select_engineer",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 100,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_engineer",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_tony",
+      "icon_portrait_levelup": "levelup_tony_sk1",
+      "description": {
+        "text": "Difficulty: Starter",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Starter",
+            "translation": "Сложность: новичок"
+          },
+          "es": {
+            "original": "Difficulty: Starter",
+            "translation": "Nivel: Básico"
+          },
+          "de": {
+            "original": "Difficulty: Starter",
+            "translation": "Schwierigkeit: Leicht"
+          },
+          "pt": {
+            "original": "Difficulty: Starter",
+            "translation": "Dificuldade: Iniciante"
+          },
+          "fr": {
+            "original": "Difficulty: Starter",
+            "translation": "Difficulté : débutant"
+          }
+        }
+      },
+      "long_description": {
+        "text": "Just like Mamma’s cooking Anthony knows every good job is all about preparation. Tony’s your man when it comes to defending home base but he don’t mind playing out of position if his crew need him to crack heads and redefine the front line.",
+        "data": {
+          "ru": {
+            "original": "Just like Mamma’s cooking Anthony knows every good job is all about preparation. Tony’s your man when it comes to defending home base but he don’t mind playing out of position if his crew need him to crack heads and redefine the front line.",
+            "translation": "Главное в работе — это подготовиться к ней. Это Tony узнал от мамы, которая прекрасно готовила. Именно Tony лучше всего подходит для обороны вашей базы, но он не против поработать и в другой должности, и, если надо, проломить пару черепов или укрепить линию фронта."
+          },
+          "es": {
+            "original": "Just like Mamma’s cooking Anthony knows every good job is all about preparation. Tony’s your man when it comes to defending home base but he don’t mind playing out of position if his crew need him to crack heads and redefine the front line.",
+            "translation": "Al igual que las recetas de su mamá, Tony sabe que todo trabajo requiere preparación detallada. Es por eso que se destaca en crear defensas y bases de avanzada, pero tampoco le molesta ayudar en el ataque si es necesario."
+          },
+          "de": {
+            "original": "Just like Mamma’s cooking Anthony knows every good job is all about preparation. Tony’s your man when it comes to defending home base but he don’t mind playing out of position if his crew need him to crack heads and redefine the front line.",
+            "translation": "Tony weiß, dass - genau wie beim Frikadellenrezept seiner Mutter - die Vorbereitung das A und O ist. Er ist genau der Richtige für die Verteidigung eurer Basis, hat aber auch nichts dagegen, seiner Crew mal dabei zu helfen, ein paar Blockköpfe aufzubrechen und die Frontlinie vorzurücken."
+          },
+          "pt": {
+            "original": "Just like Mamma’s cooking Anthony knows every good job is all about preparation. Tony’s your man when it comes to defending home base but he don’t mind playing out of position if his crew need him to crack heads and redefine the front line.",
+            "translation": "Assim como a receita de almôndegas da mamma, Tony sabe que um trabalho bem feito precisa de preparo. Ele é ótimo na criação de defesas para a sua base, mas não se importa em mudar de posição se sua equipe precisa que ele saia quebrando crânios e redefinindo a linha de frente."
+          },
+          "fr": {
+            "original": "Just like Mamma’s cooking Anthony knows every good job is all about preparation. Tony’s your man when it comes to defending home base but he don’t mind playing out of position if his crew need him to crack heads and redefine the front line.",
+            "translation": "Comme Maman disait toujours pour la cuisine, tout est dans la préparation, et Anthony le sait bien. Il en connaît un rayon côté défense de la base, et n'hésitera pas à monter à l'assaut si ses coéquipiers ont besoin de son aide pour repousser les ennemis ou redéfinir la ligne de front."
+          }
+        }
+      },
+      "learning_video": "hero_tony.ogg",
+      "message": {
+        "text": "Union Made, Professional Grade",
+        "data": {
+          "ru": {
+            "original": "Union Made, Professional Grade",
+            "translation": "Профессиональный строитель"
+          },
+          "es": {
+            "original": "Union Made, Professional Grade",
+            "translation": "Constructor profesional"
+          },
+          "de": {
+            "original": "Union Made, Professional Grade",
+            "translation": "Der Baumeister vom Block"
+          },
+          "pt": {
+            "original": "Union Made, Professional Grade",
+            "translation": "Construtor Profissional"
+          },
+          "fr": {
+            "original": "Union Made, Professional Grade",
+            "translation": "Syndicaliste jusqu'au bout des ongles"
+          }
+        }
+      },
+      "focus": {
+        "text": "Construction | Utility",
+        "data": {
+          "ru": {
+            "original": "Construction | Utility",
+            "translation": "Строительство | Универсальность"
+          },
+          "es": {
+            "original": "Construction | Utility",
+            "translation": "Construcción | Utilidad"
+          },
+          "de": {
+            "original": "Construction | Utility",
+            "translation": "Bauen | Versorgung"
+          },
+          "pt": {
+            "original": "Construction | Utility",
+            "translation": "Construção | Utilitários"
+          },
+          "fr": {
+            "original": "Construction | Utility",
+            "translation": "Construction | Support"
+          }
+        }
+      },
+      "difficulty": "hard",
+      "toughness": 0.4,
+      "mobility": 0.5,
+      "construction": 0.5,
+      "passive_ability": {
+        "icon": "passive_cyrus_littlebuddy",
+        "name": {
+          "text": "Hard Hat",
+          "data": {
+            "ru": {
+              "original": "Hard Hat",
+              "translation": "Защитная каска"
+            },
+            "es": {
+              "original": "Hard Hat",
+              "translation": "Casco de construcción"
+            },
+            "de": {
+              "original": "Hard Hat",
+              "translation": "Schutzhelm"
+            },
+            "pt": {
+              "original": "Hard Hat",
+              "translation": "Capacete"
+            },
+            "fr": {
+              "original": "Hard Hat",
+              "translation": "Casque de chantier"
+            }
+          }
+        },
+        "description": {
+          "text": "The hero is Shielded (50% damage taken) while building.",
+          "data": {
+            "ru": {
+              "original": "The hero is Shielded (50% damage taken) while building.",
+              "translation": "При строительстве герой ЗАЩИЩЕН (получаемый урон снижается на 50%)."
+            },
+            "es": {
+              "original": "The hero is Shielded (50% damage taken) while building.",
+              "translation": "Reduce 50% el daño recibido al construir."
+            },
+            "de": {
+              "original": "The hero is Shielded (50% damage taken) while building.",
+              "translation": "Der Held ist beim Bauen geschützt (erlittener Schaden liegt bei 50 %)."
+            },
+            "pt": {
+              "original": "The hero is Shielded (50% damage taken) while building.",
+              "translation": "Este herói está Protegido (redução de 50% em danos recebidos) enquanto constrói."
+            },
+            "fr": {
+              "original": "The hero is Shielded (50% damage taken) while building.",
+              "translation": "Le héros bénéficie d'une protection (réduction de 50 % des dégâts subis) lorsqu'il construit."
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_rushbuild",
+        "name": {
+          "text": "Better, Faster, Stronger",
+          "data": {
+            "ru": {
+              "original": "Better, Faster, Stronger",
+              "translation": "Быстрее, лучше, сильнее"
+            },
+            "es": {
+              "original": "Better, Faster, Stronger",
+              "translation": "Construcción rápida"
+            },
+            "de": {
+              "original": "Better, Faster, Stronger",
+              "translation": "Besser, schneller, härter!"
+            },
+            "pt": {
+              "original": "Better, Faster, Stronger",
+              "translation": "Veloz e Furioso"
+            },
+            "fr": {
+              "original": "Better, Faster, Stronger",
+              "translation": "Construction express"
+            }
+          }
+        },
+        "description": {
+          "text": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
+          "data": {
+            "ru": {
+              "original": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
+              "translation": "Tony и находящиеся рядом товарищи станут быстрее, а огневая мощь стоящих рядом турелей — заметно увеличится."
+            },
+            "es": {
+              "original": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
+              "translation": "Acelera la velocidad de construcción para Tony y sus aliados cercanos y aumenta la potencia de sus torretas."
+            },
+            "de": {
+              "original": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
+              "translation": "Buffs beschleunigen Tony und nahe Verbündete. Gefechtstürme um Tony herum teilen mehr Schaden aus."
+            },
+            "pt": {
+              "original": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
+              "translation": "Aumenta a velocidade de construção de Tony e de aliados próximos e aprimora torres de tiro perto de Tony, causando danos adicionais."
+            },
+            "fr": {
+              "original": "Buffs build speed for Tony and nearby allies and buffs Lil' Buddy turrets around Tony with bonus damage.",
+              "translation": "La vitesse de construction de Tony et de ses alliés à proximité est augmentée. Les dégâts des tourelles près de Tony sont augmentés."
+            }
+          }
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes"
+    },
+    "skins": [
+      "skin_engineer_s1",
+      "skin_engineer_s2",
+      "skin_engineer_s3",
+      "skin_engineer_s4",
+      "skin_engineer_s5"
+    ],
+    "class": "hero_class_brains",
+    "gears": [
+      "gear_engineer_drill",
+      "gear_engineer_rivet_gun",
+      "gear_engineer_caulk_gun"
+    ],
+    "special_devices": [
+      "device_engineer_turret"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_block_glue",
+      "device_generic_heal_station",
+      "device_generic_ammo_resupply"
+    ],
+    "active_ability_key": "ability_engineer_betterfasterstronger",
+    "passive": [
+      "effect_hero_engineer_hard_hat"
+    ],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 1,
+    "run_speed": 3.5,
+    "jump_speed": 2,
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: Safety First & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Звание: Безопасность превыше всего, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Titre : Sécurité maximale, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Título: Segurança em 1° Lugar e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Título: Obrero ejemplar\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Titel: Sicherheitsfreund & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_engineer_safety_first"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Hard Hat & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Значок: защитная каска, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Insigne : Casque de chantier, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Distintivo: Capacete de Segurança e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Distinción: Casco de construcción\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Abzeichen: Schutzhelm & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_engineer_hard_hat"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: Hazardous",
+          "data": {
+            "ru": {
+              "original": "Border: Hazardous",
+              "translation": "Рамка: Сама опасность"
+            },
+            "fr": {
+              "original": "Border: Hazardous",
+              "translation": "Bordure : Attention, chantier"
+            },
+            "pt": {
+              "original": "Border: Hazardous",
+              "translation": "Borda: Tóxico"
+            },
+            "es": {
+              "original": "Border: Hazardous",
+              "translation": "Borde: Cintas de peligro"
+            },
+            "de": {
+              "original": "Border: Hazardous",
+              "translation": "Rahmen: Gefährlich"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_engineer_riveted"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Foreman & Gold Bars 200",
+          "data": {
+            "ru": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Звание: Бригадир, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Titre : Contremaître, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Título: Contramestre e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Título: Capataz\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Titel: Baumeister & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_engineer_foreman"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: NY Hot Dog",
+          "data": {
+            "ru": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Значок: хот-дог"
+            },
+            "fr": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Insigne : Hot dog"
+            },
+            "pt": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Distintivo: Cachorro Quente"
+            },
+            "es": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Distinción: Comida rápida"
+            },
+            "de": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Abzeichen: NY-Hotdog"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_engineer_hot_dog"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: Girders",
+          "data": {
+            "fr": {
+              "original": "Border: Girders",
+              "translation": "Bordure : Poutrelles"
+            },
+            "pt": {
+              "original": "Border: Girders",
+              "translation": "Borda: Viga de Aço"
+            },
+            "es": {
+              "original": "Border: Girders",
+              "translation": "Borde: Vigas"
+            },
+            "de": {
+              "original": "Border: Girders",
+              "translation": "Rahmen: Balken"
+            },
+            "ru": {
+              "original": "Border: Girders",
+              "translation": "Рамка: Балкоукладчик"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_engineer_riveted_big"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: Ace of Base",
+          "data": {
+            "ru": {
+              "original": "Title: Ace of Base",
+              "translation": "Звание: Козырный туз"
+            },
+            "fr": {
+              "original": "Title: Ace of Base",
+              "translation": "Titre : Chef de la base"
+            },
+            "pt": {
+              "original": "Title: Ace of Base",
+              "translation": "Título: Ás do Alicerce"
+            },
+            "es": {
+              "original": "Title: Ace of Base",
+              "translation": "Título: Albañil experto"
+            },
+            "de": {
+              "original": "Title: Ace of Base",
+              "translation": "Titel: Ace of Base"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_engineer_ace_of_base"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+          "data": {
+            "ru": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: белый кирпич, значок, бонус золота: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques blanches, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolos Brancos, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo blanco\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Weiße Bausteine, Abzeichen & 1.000 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_concrete",
+          "badge_icon_engineer_white_bricks"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Caja de municiones acme\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Caisse de munitions Acme, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Caixa de Munição Acme, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: улучшенный ящик с боеприпасами, значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Kojoten-Munitionskiste, Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_ammo_resupply_engineer",
+          "badge_icon_engineer_acme_ammo_crate",
+          "badge_title_engineer_man_at_work"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_engineer_100",
+          "badge_title_engineer_da_boss"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

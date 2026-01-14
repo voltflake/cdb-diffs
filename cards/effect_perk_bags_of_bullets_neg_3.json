@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_bags_of_bullets_neg_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_reload": -0.2
+    }
+  }
+}

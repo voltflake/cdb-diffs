@@ -1,0 +1,17 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_boxer_reactive_ammo",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "scores": 1,
+  "labels": [],
+  "effect": {
+    "type": "on_damage_taken",
+    "effect": {
+      "type": "add_ammo",
+      "amount": 0.25
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "category": "gear",
+  "_id": "gear_magnus_electric_shovel",
+  "scope": "public",
+  "prefab": "tool",
+  "icon": "weaponicon_vandergraaf_tool",
+  "killscore_icon": "icon_killscore_vandergraaftool",
+  "name": {
+    "text": "Static Shovel",
+    "data": {
+      "ru": {
+        "original": "Static Shovel",
+        "translation": "Электролопата"
+      },
+      "es": {
+        "original": "Static Shovel",
+        "translation": "Pala eléctrica"
+      },
+      "de": {
+        "original": "Static Shovel",
+        "translation": "Statikschaufel"
+      },
+      "pt": {
+        "original": "Static Shovel",
+        "translation": "Pá Estática"
+      },
+      "fr": {
+        "original": "Static Shovel",
+        "translation": "Pelle statique"
+      }
+    }
+  },
+  "description": {
+    "text": "Vander shapes electricity into an effective shovel. Use it to dig, build and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+    "data": {
+      "ru": {
+        "original": "Vander shapes electricity into an effective shovel. Use it to dig, build and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Vander пользуется электричеством, как лопатой, ― копает, а также строит и уничтожает объекты. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      },
+      "es": {
+        "original": "Vander shapes electricity into an effective shovel. Use it to dig, build and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "de": {
+        "original": "Vander shapes electricity into an effective shovel. Use it to dig, build and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Seine nützliche Schaufel formt Vander aus Elektrizität. Du kannst sie auch nutzen, um Blöcke und Angriffsziele zu vernichten. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "pt": {
+        "original": "Vander shapes electricity into an effective shovel. Use it to dig, build and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Vander usa eletricidade para dar forma a uma pá eficaz. Use-a para cavar, construir e destruir objetivos. <BINDING_CAST1> para cavar, <BINDING_CAST2> para construir."
+      },
+      "fr": {
+        "original": "Vander shapes electricity into an effective shovel. Use it to dig, build and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Vander utilise le courant électrique pour se fabriquer une pelle. Utilisez-la pour creuser, construire et attaquer les objectifs. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "vandergraaf_icon_tool",
+  "render_fov": 30,
+  "pickup_time": 0.5,
+  "drop_time": 0,
+  "equip_effects": [],
+  "reticles": [
+    {
+      "type": "dot",
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 3,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 5,
+          "world_damage": 25,
+          "objective_damage": 15,
+          "mining": true,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "impact": "impact_melee_common"
+      },
+      "timing": {
+        "attack_time": 0.3
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "build",
+      "range": 3,
+      "lock": "movement_and_rotation",
+      "show_ghost": true,
+      "cast_on_release": false,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "timing": {
+        "attack_time": 0
+      },
+      "build_modifier": 1,
+      "auto_switch": true
+    }
+  ]
+}

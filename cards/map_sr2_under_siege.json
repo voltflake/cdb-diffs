@@ -1,0 +1,268 @@
+{
+  "category": "map",
+  "_id": "map_sr2_under_siege",
+  "scope": "public",
+  "name": {
+    "text": "[DRAFT] Under Siege",
+    "data": {
+      "ru": {
+        "original": "[DRAFT] Under Siege",
+        "translation": "[DRAFT] Under Siege"
+      },
+      "es": {
+        "original": "[DRAFT] Under Siege",
+        "translation": "[DRAFT] Under Siege"
+      },
+      "de": {
+        "original": "[DRAFT] Under Siege",
+        "translation": "[DRAFT] Under Siege"
+      },
+      "pt": {
+        "original": "[DRAFT] Under Siege",
+        "translation": "[DRAFT] Under Siege"
+      },
+      "fr": {
+        "original": "[DRAFT] Under Siege",
+        "translation": "[DRAFT] Under Siege"
+      }
+    }
+  },
+  "description": {
+    "text": "[DRAFT]",
+    "data": {
+      "ru": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "es": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "pt": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[DRAFT]",
+        "translation": "[DRAFT]"
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-block-docks",
+  "large_image": "Gui/Maps/arena-block-docks",
+  "data": {
+    "version": 115,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 48,
+        "g": 48,
+        "b": 48,
+        "a": 255
+      },
+      {
+        "r": 74,
+        "g": 74,
+        "b": 74,
+        "a": 255
+      },
+      {
+        "r": 98,
+        "g": 98,
+        "b": 98,
+        "a": 255
+      },
+      {
+        "r": 228,
+        "g": 179,
+        "b": 27,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 128,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 185,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 167,
+        "g": 251,
+        "b": 247,
+        "a": 255
+      },
+      {
+        "r": 224,
+        "g": 167,
+        "b": 248,
+        "a": 255
+      },
+      {
+        "r": 182,
+        "g": 182,
+        "b": 182,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 23.5,
+          "y": 16,
+          "z": 39.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 180.5,
+          "y": 16,
+          "z": 39.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 55,
+          "y": 16,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 24,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 195,
+          "y": 24,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 147,
+          "y": 16,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 20,
+          "z": 77
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 20,
+          "z": 3
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 33,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion",
+      "render": "Overcast",
+      "plane": "WaterPlane",
+      "plane_position": 4.5,
+      "kill_position": 0.8,
+      "barrier_1_team_1": 92.5,
+      "barrier_1_team_2": 111.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 204,
+      "y": 62,
+      "z": 80
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

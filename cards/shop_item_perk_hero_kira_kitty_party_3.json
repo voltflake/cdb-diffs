@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_kira_kitty_party_3",
+  "scope": "public",
+  "name": {
+    "text": "Kitty Party III",
+    "data": {
+      "fr": {
+        "original": "Kitty Party III",
+        "translation": "Chat à sept vies III"
+      },
+      "es": {
+        "original": "Kitty Party III",
+        "translation": "Refugio para gatitos III"
+      },
+      "ru": {
+        "original": "Kitty Party III",
+        "translation": "Котопульта III"
+      },
+      "de": {
+        "original": "Kitty Party III",
+        "translation": "Kitty-Party III"
+      },
+      "pt": {
+        "original": "Kitty Party III",
+        "translation": "Gatos pra todo Lado III"
+      }
+    }
+  },
+  "description": {
+    "text": "Kitty Launcher clip size increased by 3 / Kitty Launcher reload time increased by 30%",
+    "data": {
+      "fr": {
+        "original": "Kitty Launcher clip size increased by 3 / Kitty Launcher reload time increased by 30%",
+        "translation": "Lance-miaou – Capacité du chargeur : +3 / Lance-miaou – Temps de rechargement : +30 %"
+      },
+      "es": {
+        "original": "Kitty Launcher clip size increased by 3 / Kitty Launcher reload time increased by 30%",
+        "translation": "+3 municiones de Lanzagatitos / +30% tiempo de recarga de Lanzagatitos"
+      },
+      "ru": {
+        "original": "Kitty Launcher clip size increased by 3 / Kitty Launcher reload time increased by 30%",
+        "translation": "+3 к размеру обоймы для кошкомета. / +30% ко времени перезарядки кошкомета."
+      },
+      "de": {
+        "original": "Kitty Launcher clip size increased by 3 / Kitty Launcher reload time increased by 30%",
+        "translation": "+3 Magazinplätze für den Kitty-Werfer / +30 % Nachladezeit beim Kitty-Werfer"
+      },
+      "pt": {
+        "original": "Kitty Launcher clip size increased by 3 / Kitty Launcher reload time increased by 30%",
+        "translation": "Tamanhos de pente de balas para o Lançador de Gatinho aumentados em 3 / Tempo de recarregamento do Lançador de Gatinho aumentado em 30%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_kira_kitty_party",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_kira_kitty_party_3"
+  ],
+  "dependency": "perk_hero_kira_kitty_party_2",
+  "price_virtual": 11000
+}

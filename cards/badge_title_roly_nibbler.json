@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_roly_nibbler",
+  "scope": "public",
+  "icon": "progress_roly_title1",
+  "name": {
+    "text": "Nibbler",
+    "data": {
+      "ru": {
+        "original": "Nibbler",
+        "translation": "Острозубая"
+      },
+      "es": {
+        "original": "Nibbler",
+        "translation": "Roedor corroedor"
+      },
+      "de": {
+        "original": "Nibbler",
+        "translation": "Knabberer"
+      },
+      "pt": {
+        "original": "Nibbler",
+        "translation": "Roedora"
+      },
+      "fr": {
+        "original": "Nibbler",
+        "translation": "Crunch crunch"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

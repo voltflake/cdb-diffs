@@ -1,0 +1,72 @@
+{
+  "category": "block",
+  "_id": "block_antigravity_lvl05",
+  "scope": "public",
+  "build_time": 0.15,
+  "base_cost": 190,
+  "level": 5,
+  "killscore_icon": "",
+  "block_id": 1026,
+  "visual": {
+    "type": "prefab",
+    "icon": "block_antigravity",
+    "name": {
+      "text": "Block Cloud",
+      "data": {}
+    },
+    "material": "material_antigravity",
+    "collider": "solid",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "prefabs": [
+      {
+        "icon": "block_antigravity",
+        "name": {
+          "text": "Block Cloud",
+          "data": {}
+        },
+        "prefab": "Prefabs/Blocks/BlockCloud",
+        "mirror": "square",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": true,
+        "is_left": true,
+        "is_forward": true,
+        "is_back": true
+      }
+    ],
+    "face_align": true,
+    "rotation": true
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 15,
+    "toughness": 1,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "block",
+  "reward": {
+    "player_reward": 5,
+    "enemy_reward": 3,
+    "mining": true
+  }
+}

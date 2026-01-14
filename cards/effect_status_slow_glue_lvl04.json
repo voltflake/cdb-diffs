@@ -1,0 +1,36 @@
+{
+  "category": "effect",
+  "_id": "effect_status_slow_glue_lvl04",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_slow",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 25,
+  "duration": 3,
+  "labels": [
+    "soft_control"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": -0.65,
+      "sprint_speed": -0.65,
+      "jump_height": -0.65,
+      "dash_time": 0.25,
+      "dash_distance": -0.35
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

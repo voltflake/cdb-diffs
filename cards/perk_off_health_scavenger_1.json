@@ -1,0 +1,93 @@
+{
+  "category": "perk",
+  "_id": "perk_off_health_scavenger_1",
+  "scope": "public",
+  "icon": "shop_perk_off_health_scavenger",
+  "name": {
+    "text": "Health Scavenger",
+    "data": {
+      "es": {
+        "original": "Health Scavenger",
+        "translation": "Recursos de salud"
+      },
+      "ru": {
+        "original": "Health Scavenger",
+        "translation": "Стервятник"
+      },
+      "de": {
+        "original": "Health Scavenger",
+        "translation": "Gesundheit!"
+      },
+      "fr": {
+        "original": "Health Scavenger",
+        "translation": "Rapace"
+      },
+      "pt": {
+        "original": "Health Scavenger",
+        "translation": "Viciado em Cura"
+      }
+    }
+  },
+  "description": {
+    "text": "10% extra healing from all sources / Default health reduced by 5%",
+    "data": {
+      "es": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+10% curación adicional de cualquier origen / -5% salud base"
+      },
+      "ru": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Герой сможет восстанавливать (все источники) на 10% больше здоровья. / При этом общий запас здоровья снижается на 5%."
+      },
+      "de": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+10 % Heilung von allen Quellen / -5 % Standardgesundheit"
+      },
+      "fr": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Points de vie régénérés (toutes sources confondues) : +10 % / Points de vie de base : -5 %"
+      },
+      "pt": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "10% a mais de cura de todas as fontes / Pontos de vida padrão reduzidos em 5%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "health_scavenger",
+  "level": 1,
+  "slot_type": "offensive",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_health_scavenger_pos_1",
+        "effect_perk_health_scavenger_neg_1"
+      ]
+    }
+  ]
+}

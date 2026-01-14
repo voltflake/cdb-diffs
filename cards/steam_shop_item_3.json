@@ -1,0 +1,64 @@
+{
+  "category": "steam_shop_item",
+  "_id": "steam_shop_item_3",
+  "scope": "public",
+  "item_id": 3,
+  "quantity": 1,
+  "cost": {
+    "USD": 999,
+    "RUB": 24900,
+    "GBP": 699,
+    "MXN": 10999,
+    "CAD": 1099,
+    "AUD": 1149,
+    "EUR": 999,
+    "BRL": 1999,
+    "JPY": 98000,
+    "MYR": 2300,
+    "NZD": 1199,
+    "NOK": 7000,
+    "PHP": 31995,
+    "SGD": 1050,
+    "THB": 21900,
+    "TRY": 1800,
+    "UAH": 5900,
+    "CHF": 1000,
+    "CNY": 3600,
+    "COP": 2350000,
+    "HKD": 7500,
+    "IDR": 8999900,
+    "KRW": 1050000,
+    "PEN": 2795,
+    "SAR": 3300,
+    "TWD": 27800
+  },
+  "description": {
+    "text": "1150 Platinum Bar Package",
+    "data": {
+      "de": {
+        "original": "1150 Platinum Bar Package",
+        "translation": "Paket mit 1.150 Platinbarren"
+      },
+      "es": {
+        "original": "1150 Platinum Bar Package",
+        "translation": "Paquete de 1150 barras de platino"
+      },
+      "pt": {
+        "original": "1150 Platinum Bar Package",
+        "translation": "Pacote de 1150 Barras de Platina"
+      },
+      "fr": {
+        "original": "1150 Platinum Bar Package",
+        "translation": "Pack de 1 150 lingots de platine"
+      },
+      "ru": {
+        "original": "1150 Platinum Bar Package",
+        "translation": "1150 платиновых слитков"
+      }
+    }
+  },
+  "real_currency": 1150,
+  "icon": "real_3",
+  "most_popular": true,
+  "best_value": false
+}

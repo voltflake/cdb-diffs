@@ -1,0 +1,64 @@
+{
+  "category": "unit",
+  "_id": "unit_pickup_time_trial",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Pickups/pickup_tutorial",
+  "killscore_icon": "",
+  "name": {
+    "text": "Time Trial",
+    "data": {
+      "fr": {
+        "original": "Time Trial",
+        "translation": "Contre-la-montre"
+      },
+      "es": {
+        "original": "Time Trial",
+        "translation": "Modo contrarreloj"
+      },
+      "ru": {
+        "original": "Time Trial",
+        "translation": "Блиц-игра"
+      },
+      "de": {
+        "original": "Time Trial",
+        "translation": "Tempoherausforderung"
+      },
+      "pt": {
+        "original": "Time Trial",
+        "translation": "Contrarrelógio"
+      }
+    }
+  },
+  "indicator": {
+    "icon": "wsi_token"
+  },
+  "pivot_type": "point_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "labels": [],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_none",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "pickup",
+    "pickup_on_use": false,
+    "fall_speed": 10,
+    "take_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": [],
+      "impact": "impact_pickup_tutorial"
+    }
+  }
+}

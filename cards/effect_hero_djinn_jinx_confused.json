@@ -1,0 +1,41 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_djinn_jinx_confused",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/DjinnConfusionHand",
+  "prefab_player": "Prefabs/Effects/Constant/Unit/DjinnConfusionHand",
+  "sound_for_player": {
+    "container_name": "character_sfx_djinn",
+    "start_event_name": "ability/projectile_impact_start",
+    "end_event_name": "ability/projectile_impact_end"
+  },
+  "sound_for_unit": {
+    "container_name": "character_sfx_djinn",
+    "start_event_name": "ability/projectile_impact_start",
+    "end_event_name": "ability/projectile_impact_end"
+  },
+  "positive": false,
+  "scores": 15,
+  "labels": [
+    "confusion"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "confusion": 1
+    },
+    "targeting": {
+      "affected_units": [
+        "turret",
+        "mortar",
+        "landmine",
+        "bomb",
+        "common",
+        "tesla_coil"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

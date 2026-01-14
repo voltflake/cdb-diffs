@@ -1,0 +1,39 @@
+{
+  "category": "device_group",
+  "_id": "device_group_generic_piggy_bank",
+  "scope": "public",
+  "is_upgradable": true,
+  "block_category": "device",
+  "devices": [
+    "device_generic_piggy_bank"
+  ],
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "rubble_key": "rubble_generic_piggy_bank",
+  "upgradable_stats": {
+    "build_time": "{build_time}",
+    "base_cost": "{base_cost}",
+    "resource_per_interval": "{data.resource_per_interval}",
+    "cost_inc_per_unit": "{cost_inc_per_unit}"
+  }
+}

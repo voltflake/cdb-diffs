@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_win_brains_5_duplicate",
+  "scope": "public",
+  "name": {
+    "text": "Fortify - Daily",
+    "data": {
+      "pt": {
+        "original": "Fortify - Daily",
+        "translation": "Fortificar - Diário"
+      },
+      "de": {
+        "original": "Fortify - Daily",
+        "translation": "Verstärkung - Täglich"
+      },
+      "fr": {
+        "original": "Fortify - Daily",
+        "translation": "Roi des fortifs (quotidien)"
+      },
+      "es": {
+        "original": "Fortify - Daily",
+        "translation": "Hasta la victoria, con inteligencia"
+      },
+      "ru": {
+        "original": "Fortify - Daily",
+        "translation": "К обороне! (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Win as many matches with a Brains Role Hero as you can before the timer runs out (Goal: 3)",
+    "data": {
+      "pt": {
+        "original": "Win as many matches with a Brains Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Ganhar o máximo de partidas com um herói no papel de Mente antes do tempo acabar (Objetivo: 3)"
+      },
+      "de": {
+        "original": "Win as many matches with a Brains Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Gewinn vor Ablauf der Zeit so viele Matche als Genie-Held, wie du schaffst (Ziel: 3)."
+      },
+      "fr": {
+        "original": "Win as many matches with a Brains Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Remporter le plus de parties avec un héros de la classe « Cerveaux » avant la fin du chrono (objectif : 3 parties)."
+      },
+      "es": {
+        "original": "Win as many matches with a Brains Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Gana 3 partidas con personajes de clase Inteligencia antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Win as many matches with a Brains Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Выиграй максимум сражений (минимум 3) героем «Голова» за отведенное время"
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 100,
+  "label": "brains",
+  "counters": [
+    {
+      "type": "score",
+      "score": "win_brains"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_trondson_torpedo": 300
+  }
+}

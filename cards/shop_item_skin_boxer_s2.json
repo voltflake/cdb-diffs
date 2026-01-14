@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_boxer_s2",
+  "scope": "public",
+  "name": {
+    "text": "Not-So-Sweet Science",
+    "data": {
+      "de": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Not-So-Sweet Science"
+      },
+      "pt": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Desastre Científico"
+      },
+      "es": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Sweet Science azulado"
+      },
+      "fr": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Dr Sweet & M. Science"
+      },
+      "ru": {
+        "original": "Not-So-Sweet Science",
+        "translation": "Злюка Science"
+      }
+    }
+  },
+  "description": {
+    "text": "A scientific experiment gone wrong, someone made Sweet Science angry. Devastate the arena with this enraged blue monstrosity.",
+    "data": {
+      "de": {
+        "original": "A scientific experiment gone wrong, someone made Sweet Science angry. Devastate the arena with this enraged blue monstrosity.",
+        "translation": "Hier ist ein Experiment aber ganz schön schiefgegangen und Sweet Science ist ziemlich wütend. Zerstör die Arena mit dieser blauen Monstrosität!"
+      },
+      "pt": {
+        "original": "A scientific experiment gone wrong, someone made Sweet Science angry. Devastate the arena with this enraged blue monstrosity.",
+        "translation": "Com um experimento desastroso, alguém zangou Sweet Science. Devaste a arena com esta monstruosidade azulada."
+      },
+      "es": {
+        "original": "A scientific experiment gone wrong, someone made Sweet Science angry. Devastate the arena with this enraged blue monstrosity.",
+        "translation": "Un experimento fallido hizo que Sweet Science se convirtiera en lo que ya ves. Porque esta bestia es azul, como el mar azul..."
+      },
+      "fr": {
+        "original": "A scientific experiment gone wrong, someone made Sweet Science angry. Devastate the arena with this enraged blue monstrosity.",
+        "translation": "Suite à une expérience ratée, Sweet Science est devenu enragé. Dévastez l'arène au contrôle de cette monstruosité bleue."
+      },
+      "ru": {
+        "original": "A scientific experiment gone wrong, someone made Sweet Science angry. Devastate the arena with this enraged blue monstrosity.",
+        "translation": "Неудачный научный эксперимент породил на свет злого Sweet Science. Пройдитесь по арене этим безумным синим катком."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_boxer_s2",
+  "featured_image": "shop_boxer_s2_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_boxer_s2"
+  ],
+  "dependency": "unit_hero_boxer",
+  "price_real": 300
+}

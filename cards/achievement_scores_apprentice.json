@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_scores_apprentice",
+  "scope": "public",
+  "steam_tag": "achievement_scores_apprentice",
+  "requires_stats_int": {
+    "int_player_scores": 1000
+  },
+  "requires_stats_float": {}
+}

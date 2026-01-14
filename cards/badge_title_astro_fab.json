@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_astro_fab",
+  "scope": "public",
+  "icon": "progress_astro_title3",
+  "name": {
+    "text": "FAB",
+    "data": {
+      "ru": {
+        "original": "FAB",
+        "translation": "Просто космос"
+      },
+      "es": {
+        "original": "FAB",
+        "translation": "Muñeca estelar"
+      },
+      "de": {
+        "original": "FAB",
+        "translation": "FAB"
+      },
+      "pt": {
+        "original": "FAB",
+        "translation": "Fabuloso"
+      },
+      "fr": {
+        "original": "FAB",
+        "translation": "Sensass"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

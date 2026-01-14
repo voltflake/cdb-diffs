@@ -1,0 +1,14 @@
+{
+  "category": "projectile",
+  "_id": "projectile_device_cannon",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/CannonBall",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.05,
+    "no_penetration": true,
+    "timeout": 1,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  }
+}

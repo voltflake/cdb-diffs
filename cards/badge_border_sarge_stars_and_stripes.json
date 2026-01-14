@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_sarge_stars_and_stripes",
+  "scope": "public",
+  "icon": "progress_sarge_border2",
+  "name": {
+    "text": "Stars & Stripes",
+    "data": {
+      "ru": {
+        "original": "Stars & Stripes",
+        "translation": "Звезды и полосы"
+      },
+      "es": {
+        "original": "Stars & Stripes",
+        "translation": "Condecoraciones"
+      },
+      "de": {
+        "original": "Stars & Stripes",
+        "translation": "Stars & Stripes"
+      },
+      "pt": {
+        "original": "Stars & Stripes",
+        "translation": "Estrelas e Insígnias"
+      },
+      "fr": {
+        "original": "Stars & Stripes",
+        "translation": "Bannière étoilée"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_roly_armor_plated",
+  "scope": "public",
+  "icon": "progress_roly_border1",
+  "name": {
+    "text": "Hamstertrail",
+    "data": {
+      "ru": {
+        "original": "Hamstertrail",
+        "translation": "Хомячий след"
+      },
+      "es": {
+        "original": "Hamstertrail",
+        "translation": "Jaula para hamsters"
+      },
+      "de": {
+        "original": "Hamstertrail",
+        "translation": "Hamsterpfad"
+      },
+      "pt": {
+        "original": "Hamstertrail",
+        "translation": "Casinha de Roedor"
+      },
+      "fr": {
+        "original": "Hamstertrail",
+        "translation": "Cage à hamster"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

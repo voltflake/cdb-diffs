@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_eliza_cells",
+  "scope": "public",
+  "icon": "progress_eliza_border2",
+  "name": {
+    "text": "DNA",
+    "data": {
+      "ru": {
+        "original": "DNA",
+        "translation": "ДНК"
+      },
+      "es": {
+        "original": "DNA",
+        "translation": "ADN"
+      },
+      "de": {
+        "original": "DNA",
+        "translation": "DNS"
+      },
+      "pt": {
+        "original": "DNA",
+        "translation": "DNA"
+      },
+      "fr": {
+        "original": "DNA",
+        "translation": "ADN"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

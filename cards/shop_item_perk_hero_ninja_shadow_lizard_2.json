@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_ninja_shadow_lizard_2",
+  "scope": "public",
+  "name": {
+    "text": "Shadow Lizard II",
+    "data": {
+      "fr": {
+        "original": "Shadow Lizard II",
+        "translation": "Lézard des ombres II"
+      },
+      "es": {
+        "original": "Shadow Lizard II",
+        "translation": "Como una lagartija II"
+      },
+      "ru": {
+        "original": "Shadow Lizard II",
+        "translation": "Тень ящерицы II"
+      },
+      "de": {
+        "original": "Shadow Lizard II",
+        "translation": "Schattenechse II"
+      },
+      "pt": {
+        "original": "Shadow Lizard II",
+        "translation": "Lagarto Sombrio II"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the speed of the Wall Climb Passive Ability by 30%  / Decreases the amount of Healing of the Vanish Active Ability by 20%",
+    "data": {
+      "es": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "+30% velocidad de la destreza Antigravedad / -10 puntos de salud de la destreza activa Desaparecer"
+      },
+      "ru": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Увеличивает скорость пассивной способности Влезть по стенке на 30% / Уменьшает лечения от активной способности Исчезновение на 10 очков здоровья"
+      },
+      "de": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "+30 % Tempo der passiven Fähigkeit 'Kletterpartie' / -10 TP Heilung durch die aktive Fähigkeit 'Verschwinden'"
+      },
+      "fr": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Antigravité – Vitesse de déplacement : +30 % / Disparition – Points de vie récupérés : -10"
+      },
+      "pt": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Aumenta a velocidade da habilidade passiva Escalar Paredes em 30% / Diminui a quantia de cura proporcionada pela Habilidade Ativa Desaparecer em 10 Pontos de Vida"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_ninja_shadow_lizard",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_ninja_shadow_lizard_2"
+  ],
+  "dependency": "perk_hero_ninja_shadow_lizard_1",
+  "price_virtual": 5000
+}

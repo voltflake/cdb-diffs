@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_hunter_on_the_hunt",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "On the Hunt",
+    "data": {
+      "ru": {
+        "original": "On the Hunt",
+        "translation": "На охоте"
+      },
+      "es": {
+        "original": "On the Hunt",
+        "translation": "Empezó la cacería"
+      },
+      "de": {
+        "original": "On the Hunt",
+        "translation": "Auf der Lauer"
+      },
+      "pt": {
+        "original": "On the Hunt",
+        "translation": "Na Caça"
+      },
+      "fr": {
+        "original": "On the Hunt",
+        "translation": "Chasse gardée"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

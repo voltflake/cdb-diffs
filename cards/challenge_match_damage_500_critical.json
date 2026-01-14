@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_damage_500_critical",
+  "scope": "public",
+  "name": {
+    "text": "Tin Head",
+    "data": {
+      "pt": {
+        "original": "Tin Head",
+        "translation": "Cabeça de Lata"
+      },
+      "de": {
+        "original": "Tin Head",
+        "translation": "Blechkopf"
+      },
+      "fr": {
+        "original": "Tin Head",
+        "translation": "Du plomb dans la tête"
+      },
+      "es": {
+        "original": "Tin Head",
+        "translation": "Cabeza de metal"
+      },
+      "ru": {
+        "original": "Tin Head",
+        "translation": "Целься в голову"
+      }
+    }
+  },
+  "description": {
+    "text": "Deal 100 damage to enemy Heroes with headshots in a single match",
+    "data": {
+      "pt": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Causar 100 de dano em heróis inimigos com tiros na cabeça em uma única partida"
+      },
+      "de": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Richte in einem Match 100 Schadenspunkte bei Gegnern durch Headshots an."
+      },
+      "fr": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Infliger 100 points de dégâts aux héros ennemis par tirs en pleine tête en une partie."
+      },
+      "es": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Causa 100 puntos de daño mediante disparos a la cabeza en una partida"
+      },
+      "ru": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Нанеси 100 ед. урона вражеским героям в одном сражении. Стреляй только в голову."
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "damage",
+  "counters": [
+    {
+      "type": "score",
+      "score": "damage_player_critical_by_hero"
+    }
+  ],
+  "total_value_required": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_hunter_tiki": 75
+  }
+}

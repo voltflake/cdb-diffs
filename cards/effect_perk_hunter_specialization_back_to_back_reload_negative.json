@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_hunter_specialization_back_to_back_reload_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "fall_damage_reduction": -0.75
+    }
+  }
+}

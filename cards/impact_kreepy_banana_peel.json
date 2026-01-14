@@ -1,0 +1,17 @@
+{
+  "category": "impact",
+  "_id": "impact_kreepy_banana_peel",
+  "scope": "public",
+  "hit_for_player_sound": {
+    "container_name": "kreepy_banana",
+    "event_name": "player/tool1/slip"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "kreepy_banana",
+    "event_name": "unit/tool1/slip"
+  },
+  "impact_type": "none",
+  "affect_material": false,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

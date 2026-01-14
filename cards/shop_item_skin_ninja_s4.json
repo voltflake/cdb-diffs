@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_ninja_s4",
+  "scope": "public",
+  "name": {
+    "text": "Fixie Juan",
+    "data": {
+      "de": {
+        "original": "Fixie Juan",
+        "translation": "Fixie Juan"
+      },
+      "pt": {
+        "original": "Fixie Juan",
+        "translation": "Juan de Bicicleta"
+      },
+      "es": {
+        "original": "Fixie Juan",
+        "translation": "Juan ciclista"
+      },
+      "fr": {
+        "original": "Fixie Juan",
+        "translation": "Fixie Juan"
+      },
+      "ru": {
+        "original": "Fixie Juan",
+        "translation": "Fixie Juan"
+      }
+    }
+  },
+  "description": {
+    "text": "Special delivery!  From the far left-field of Blocksburg comes everyone's favourite hipster delivery service employee.  He's got Juan speed, and it’s super-fast!",
+    "data": {
+      "de": {
+        "original": "Special delivery!  From the far left-field of Blocksburg comes everyone's favourite hipster delivery service employee.  He's got Juan speed, and it’s super-fast!",
+        "translation": "Sonderlieferung! Tief aus Blocksburg kommt unser aller Lieblingshipsterlieferant. Und er ist super schnell!"
+      },
+      "pt": {
+        "original": "Special delivery!  From the far left-field of Blocksburg comes everyone's favourite hipster delivery service employee.  He's got Juan speed, and it’s super-fast!",
+        "translation": "Entrega especial! De Blocoburgo, vem o entregador mais descolado de todos. Ele viaja à velocidade de Juan - super rápido!"
+      },
+      "es": {
+        "original": "Special delivery!  From the far left-field of Blocksburg comes everyone's favourite hipster delivery service employee.  He's got Juan speed, and it’s super-fast!",
+        "translation": "Es el empleado del mes. Es el repartidor más rápido del juego. Tiene la velocidad de Juan y te dejará sin aliento."
+      },
+      "fr": {
+        "original": "Special delivery!  From the far left-field of Blocksburg comes everyone's favourite hipster delivery service employee.  He's got Juan speed, and it’s super-fast!",
+        "translation": "Livraison spéciale ! Du fin fond des quartiers branchés de Blocksville surgit le livreur hipster préféré de tous : rapide comme un Juan, il file comme le vent !"
+      },
+      "ru": {
+        "original": "Special delivery!  From the far left-field of Blocksburg comes everyone's favourite hipster delivery service employee.  He's got Juan speed, and it’s super-fast!",
+        "translation": "Срочная доставка! С дальних окраин Блоксбурга к нам прибыл любимый всеми хипстер, работающий в службе доставки. Он гоняет как Juan, а это очень быстро!"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_ninja_s4",
+  "featured_image": "shop_ninja_s4_featured",
+  "available_in_shop": false,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_ninja_s4"
+  ],
+  "dependency": "unit_hero_ninja",
+  "price_real": 300
+}

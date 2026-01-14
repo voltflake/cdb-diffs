@@ -1,0 +1,276 @@
+{
+  "category": "map",
+  "_id": "map_sr2_the_factory",
+  "scope": "public",
+  "name": {
+    "text": "Fun Factory",
+    "data": {
+      "ru": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "es": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "de": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "pt": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "fr": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      }
+    }
+  },
+  "description": {
+    "text": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+    "data": {
+      "ru": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Устройте в этой области промышленную революцию! Два куба и база."
+      },
+      "es": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "La cuna de la revolución industrial.\nDos generadores y un núcleo."
+      },
+      "de": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Startet in dieser Arena eine industrielle Revolution. Zwei Generatoren und eine Basis."
+      },
+      "pt": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Dê início a uma revolução industrial nesta arena. Dois Cubos e uma Base."
+      },
+      "fr": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "La révolution industrielle est en marche ! Deux cubes et une base."
+      }
+    }
+  },
+  "image": "Gui/Maps/arena-fun-factory-thumb",
+  "large_image": "Gui/Maps/arena-fun-factory-full",
+  "data": {
+    "version": 0,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 167,
+        "g": 251,
+        "b": 247,
+        "a": 255
+      },
+      {
+        "r": 224,
+        "g": 167,
+        "b": 248,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 8.5,
+          "y": 20,
+          "z": 28.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 249.5,
+          "y": 20,
+          "z": 28.5
+        },
+        "direction": "right",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 225,
+          "y": 18,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29,
+          "y": 18,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 16,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 16,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 26,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 16,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 88,
+          "y": 14,
+          "z": 17
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 168,
+          "y": 14,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 180,
+          "y": 16,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 40,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 40,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_factory",
+      "render": "Sunset",
+      "plane": "LavaPlane",
+      "plane_position": 0.3,
+      "kill_position": 0.4,
+      "barrier_1_team_1": 125.5,
+      "barrier_1_team_2": 132.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 258,
+      "y": 42,
+      "z": 56
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

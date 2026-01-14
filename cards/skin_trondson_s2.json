@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_trondson_s2",
+  "scope": "public",
+  "prefab": "Prefabs/Units/TrondsonS2",
+  "fps_prefab": "Prefabs/Player/TrondsonPlayerS2",
+  "icon_portrait": "portrait_trondsonS2",
+  "icon_portrait_profile": "shop_trondson_s2",
+  "bundle": "character_trondson",
+  "fps_bundle": "fps_trondson_s2",
+  "name": {
+    "text": "Fashion Collier Trondson",
+    "data": {
+      "fr": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Défilé de mine"
+      },
+      "es": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Minero a la moda"
+      },
+      "de": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Fashion Collier Trondson"
+      },
+      "pt": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Trondson Minerador Fashion"
+      },
+      "ru": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Модный рудокоп Trondson"
+      }
+    }
+  },
+  "hero_key": "unit_hero_trondson",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_astro_no_one_lives_forever_2",
+  "scope": "public",
+  "name": {
+    "text": "No One Lives Forever II",
+    "data": {
+      "fr": {
+        "original": "No One Lives Forever II",
+        "translation": "No One Lives Forever II"
+      },
+      "es": {
+        "original": "No One Lives Forever II",
+        "translation": "Nadie vive para siempre II"
+      },
+      "ru": {
+        "original": "No One Lives Forever II",
+        "translation": "Все мы смертны II"
+      },
+      "de": {
+        "original": "No One Lives Forever II",
+        "translation": "Niemand lebt ewig II"
+      },
+      "pt": {
+        "original": "No One Lives Forever II",
+        "translation": "Ninguém Vive Para Sempre II"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the clip size and ammo pool for the P.P.P. by 32% / Increases the P.P.P. reload time by 0.75 second",
+    "data": {
+      "fr": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 32% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "P.P.P. – Cartouche et munitions : +32 % / P.P.P. – Temps de rechargement : +0,5 sec."
+      },
+      "es": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 32% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "+32% cantidad de municiones de Pistolas galácticas / +0,5 segundos tiempo de recarga de Pistolas galácticas"
+      },
+      "ru": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 32% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "Увеличивает вместимость и количество боеприпасов для плазмомета на 32% / Увеличивает время перезарядки плазмомета на 0,5 сек."
+      },
+      "de": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 32% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "+32 % Magazinplätze und Munitionsvorrat für die P.P.P. / +0,5 Sekunden Nachladezeit der P.P.P."
+      },
+      "pt": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 32% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "Aumenta o tamanho do pente e a quantidade de munição para a P.P.P. em 32% / Aumenta o tempo de recarregamento da P.P.P em 0,5 segundos"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_astro_no_one_lives_forever",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_astro_no_one_lives_forever_2"
+  ],
+  "dependency": "perk_hero_astro_no_one_lives_forever_1",
+  "price_virtual": 5000
+}

@@ -1,0 +1,104 @@
+{
+  "category": "block",
+  "_id": "block_metal",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 10,
+  "visual": {
+    "type": "cube",
+    "icon": "block_metalbox",
+    "name": {
+      "text": "Metal",
+      "data": {
+        "de": {
+          "original": "Metal",
+          "translation": "Metall"
+        },
+        "pt": {
+          "original": "Metal",
+          "translation": "Metal"
+        },
+        "es": {
+          "original": "Metal",
+          "translation": "Metal"
+        },
+        "fr": {
+          "original": "Metal",
+          "translation": "Métal"
+        },
+        "ru": {
+          "original": "Metal",
+          "translation": "Металл"
+        }
+      }
+    },
+    "material": "material_metal_solid",
+    "collider": "solid",
+    "materials": [
+      "BlockBumpedReflective"
+    ],
+    "texture_indices": [
+      [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    ],
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "description": {
+    "text": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+    "data": {
+      "es": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Se usa para los muros de los sectores de reaparición.\nDurabilidad: indestructible."
+      },
+      "de": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Sie werden für die Wände von Spawnräumen verwendet.\nBelastbarkeit: Unzerstörbar"
+      },
+      "fr": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Utilisé pour les murs des salles contenant des points d'apparition.\nRésistance : indestructible."
+      },
+      "pt": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Usado para as paredes das Salas de Ressurgimento.\nDurabilidade: Indestrutível"
+      },
+      "ru": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Используется для возведения стен в комнатах возрождения.\nСтепень прочности: неразрушимый"
+      }
+    }
+  },
+  "transparent": false,
+  "light_transparent": false,
+  "skylight_transparent": false,
+  "light_fade": 0,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": false,
+  "can_stay_in_air": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none"
+}

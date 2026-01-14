@@ -1,0 +1,93 @@
+{
+  "category": "perk",
+  "_id": "perk_off_killer_shield_3",
+  "scope": "public",
+  "icon": "shop_perk_off_killer_shield",
+  "name": {
+    "text": "Killer Shield",
+    "data": {
+      "es": {
+        "original": "Killer Shield",
+        "translation": "Escudo mortal"
+      },
+      "ru": {
+        "original": "Killer Shield",
+        "translation": "Щит убийцы"
+      },
+      "de": {
+        "original": "Killer Shield",
+        "translation": "Killerschild"
+      },
+      "fr": {
+        "original": "Killer Shield",
+        "translation": "Bouclier indestructible"
+      },
+      "pt": {
+        "original": "Killer Shield",
+        "translation": "Escudo Assassino"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 20%",
+    "data": {
+      "es": {
+        "original": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "+50% escudo durante 5 segundos al matar a un enemigo / -10% efectos curativos"
+      },
+      "ru": {
+        "original": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "+50% к крепости щита за убийство вражеского героя. / При этом эффективность лечения снижается на 10%."
+      },
+      "de": {
+        "original": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "+50 % Schildkraft für 5 Sek. nach Töten eines Gegners / -10 % auf Heileffekte"
+      },
+      "fr": {
+        "original": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "Bouclier (par victime) : +50 % pendant 5 sec. / Effets de soins : -10 %"
+      },
+      "pt": {
+        "original": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "Ganha 50% de proteção por 5 segundos ao matar um herói inimigo / Efeitos de cura reduzidos em 10%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "killer_shield",
+  "level": 3,
+  "slot_type": "offensive",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_killer_shield_pos_3",
+        "effect_perk_killer_shield_neg_3"
+      ]
+    }
+  ]
+}

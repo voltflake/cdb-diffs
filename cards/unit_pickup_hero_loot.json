@@ -1,0 +1,70 @@
+{
+  "category": "unit",
+  "_id": "unit_pickup_hero_loot",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Pickups/pickup_health",
+  "killscore_icon": "",
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "labels": [],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "pickup",
+    "pickup_on_use": false,
+    "fall_speed": 10,
+    "timeout": 60,
+    "screen_effect": "Prefabs/Effects/Instant/GenericInstShield",
+    "take_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "heal",
+          "player_heal": 0,
+          "world_heal": 0,
+          "objective_heal": 0,
+          "forcefield_amount": 0,
+          "targeting": {
+            "affected_units": [
+              "player"
+            ],
+            "affected_team": "both",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          }
+        },
+        {
+          "type": "supply",
+          "amount": 1,
+          "targeting": {
+            "affected_units": [
+              "player"
+            ],
+            "affected_team": "both",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          }
+        }
+      ],
+      "constant": [
+        "effect_status_regen_health_5s"
+      ],
+      "impact": "impact_pickup_hero_loot"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_hero_lvl_kreepy_send_in_the_klown",
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_kreepy_send_in_the_klown",
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_kreepy": 50
+  },
+  "requires_stats_float": {}
+}

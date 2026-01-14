@@ -1,0 +1,60 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_rebel_without_a_cause",
+  "scope": "public",
+  "icon": "medal_fieldleader",
+  "name": {
+    "text": "Rebel without a Cause",
+    "data": {
+      "ru": {
+        "original": "Rebel without a Cause",
+        "translation": "Много шума из ничего"
+      },
+      "es": {
+        "original": "Rebel without a Cause",
+        "translation": "Rebelde sin causa"
+      },
+      "de": {
+        "original": "Rebel without a Cause",
+        "translation": "Rebell ohne Ziel"
+      },
+      "pt": {
+        "original": "Rebel without a Cause",
+        "translation": "Rebelde sem Causa"
+      },
+      "fr": {
+        "original": "Rebel without a Cause",
+        "translation": "Anticonformiste"
+      }
+    }
+  },
+  "description": {
+    "text": "Couldn't figure out which end of the tool to use!",
+    "data": {
+      "ru": {
+        "original": "Couldn't figure out which end of the tool to use!",
+        "translation": "Кто знает, как пользоваться инструментами?"
+      },
+      "es": {
+        "original": "Couldn't figure out which end of the tool to use!",
+        "translation": "¡No tenías ni idea de lo que hacías!"
+      },
+      "de": {
+        "original": "Couldn't figure out which end of the tool to use!",
+        "translation": "Welches Ende des Werkzeugs ist es wohl?"
+      },
+      "pt": {
+        "original": "Couldn't figure out which end of the tool to use!",
+        "translation": "Ficou sem saber qual lado da ferramenta usar."
+      },
+      "fr": {
+        "original": "Couldn't figure out which end of the tool to use!",
+        "translation": "Comme ça, on ne sait pas comment manier son outil ?"
+      }
+    }
+  },
+  "server_counters": {
+    "damage_base": 1,
+    "damage_shield": 1
+  }
+}

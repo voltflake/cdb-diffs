@@ -1,0 +1,991 @@
+{
+  "category": "unit",
+  "_id": "unit_hero_boxer",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Units/SweetScience",
+  "killscore_icon": "",
+  "name": {
+    "text": "Sweet Science",
+    "data": {
+      "ru": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "es": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "de": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "pt": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "fr": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      }
+    }
+  },
+  "minimap_type": "player",
+  "icon_map_editor": "player_select_seargent",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 150,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "player",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 50,
+      "team_reward": 50,
+      "mining": false
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_hero_loot",
+        "killer_relative_loot_team": "both"
+      }
+    }
+  },
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "fall_hit_modifier": 1,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_flesh",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "player",
+    "gui_info": {
+      "icon_portrait": "portrait_sweetscience",
+      "icon_portrait_background": "",
+      "icon_portrait_profile": "shop_boxer",
+      "icon_portrait_levelup": "levelup_sweetscience_sk1",
+      "description": {
+        "text": "Difficulty: Advanced",
+        "data": {
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          }
+        }
+      },
+      "long_description": {
+        "text": "Genius Bruiser Long Desc",
+        "data": {
+          "ru": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Гениальный боец (длинное описание)"
+          },
+          "es": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Boxeador exótico"
+          },
+          "de": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Genius Bruiser Long Desc"
+          },
+          "pt": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Gênio Brutal Desc. Longa"
+          },
+          "fr": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Brute de génie - Longue description"
+          }
+        }
+      },
+      "learning_video": "hero_boxer.ogg",
+      "message": {
+        "text": "Blinding ‘em with Science",
+        "data": {
+          "ru": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Ослепим их наукой"
+          },
+          "es": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Boxeador exótico"
+          },
+          "de": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Die Wissenschaft schafft's"
+          },
+          "pt": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Cegando com Ciência"
+          },
+          "fr": {
+            "original": "Blinding ‘em with Science",
+            "translation": "La science plein les yeux"
+          }
+        }
+      },
+      "focus": {
+        "text": "Mobility | Slayer | Resilience",
+        "data": {
+          "ru": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Мобильность | Убийца | Жизнестойкость"
+          },
+          "es": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Movilidad | Exterminio | Resistencia"
+          },
+          "de": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Mobilität | Berserker | Robustheit"
+          },
+          "pt": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Mobilidade | Extermínio | Resistência"
+          },
+          "fr": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Mobilité | Dégâts | Résistance"
+          }
+        }
+      },
+      "difficulty": "medium",
+      "toughness": 0.7,
+      "mobility": 0.7,
+      "construction": 0.7,
+      "passive_ability": {
+        "icon": "passive_sweetscience_shield",
+        "name": {
+          "text": "Kinetic Shield",
+          "data": {
+            "ru": {
+              "original": "Kinetic Shield",
+              "translation": "Кинетический щит"
+            },
+            "es": {
+              "original": "Kinetic Shield",
+              "translation": "Escudo cinético"
+            },
+            "de": {
+              "original": "Kinetic Shield",
+              "translation": "Kinetikschild"
+            },
+            "pt": {
+              "original": "Kinetic Shield",
+              "translation": "Escudo Cinético"
+            },
+            "fr": {
+              "original": "Kinetic Shield",
+              "translation": "Bouclier cinétique"
+            }
+          }
+        },
+        "description": {
+          "text": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+          "data": {
+            "ru": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science сможет восполнять боеприпасы при получении урона, а во время бега будет защищен щитом."
+            },
+            "es": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science recarga sus municiones al recibir daño y también se encuentra protegido al correr."
+            },
+            "de": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science füllt seine Munition wieder auf, wenn er Schaden nimmt. Beim Rennen ist er geschützt."
+            },
+            "pt": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science recarrega sua munição ao sofrer dano e fica PROTEGIDO ao dar arrancadas."
+            },
+            "fr": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science refait le plein de munitions en subissant des dégâts et bénéficie aussi d'une protection en courant."
+            }
+          }
+        }
+      },
+      "active_ability": {
+        "icon": "activeability_icon_sweetscience",
+        "name": {
+          "text": "Power Surge",
+          "data": {
+            "ru": {
+              "original": "Power Surge",
+              "translation": "Взрыв энергии"
+            },
+            "es": {
+              "original": "Power Surge",
+              "translation": "Refuerzo de potencia"
+            },
+            "de": {
+              "original": "Power Surge",
+              "translation": "Stromstoß"
+            },
+            "pt": {
+              "original": "Power Surge",
+              "translation": "Sobrecarga de Energia"
+            },
+            "fr": {
+              "original": "Power Surge",
+              "translation": "Surtension"
+            }
+          }
+        },
+        "description": {
+          "text": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+          "data": {
+            "ru": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Power Surge позволяет Sweet Science восстанавливать свое действие и ненадолго отключать вражеские устройства поблизости."
+            },
+            "es": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Cura a Sweet Science y desactiva los dispositivos enemigos cercanos durante un breve período."
+            },
+            "de": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Stromstoß heilt Sweet Science und deaktiviert für eine kurze Zeitspanne gegnerische Geräte in der Nähe."
+            },
+            "pt": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Sobrecarga de Energia cura Sweet Science e desativa os dispositivos inimigos por um curto período."
+            },
+            "fr": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Surtension guérit Sweet Science et désactive pendant un court laps de temps les dispositifs ennemis à proximité."
+            }
+          }
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes"
+    },
+    "skins": [
+      "skin_boxer_s1",
+      "skin_boxer_s2",
+      "skin_boxer_s3",
+      "skin_boxer_s4",
+      "skin_boxer_s5",
+      "skin_boxer_s6"
+    ],
+    "class": "hero_class_brawn",
+    "gears": [
+      "gear_boxer_hammer_fists",
+      "gear_boxer_blitz_stance",
+      "gear_boxer_graviton_stance"
+    ],
+    "special_devices": [
+      "device_boxer_gravity_well"
+    ],
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_bomb",
+      "device_generic_respawn_point",
+      "device_generic_radar"
+    ],
+    "active_ability_key": "ability_boxer_power_surge",
+    "passive": [
+      "effect_hero_boxer_kinetic_shield",
+      "effect_hero_boxer_reactive_ammo"
+    ],
+    "ground_acceleration_mod": 1,
+    "crouch_speed": 1,
+    "run_speed": 3.25,
+    "jump_speed": 2,
+    "sprint_speed": 6.5,
+    "swim_speed": 1.5,
+    "swim_sprint_speed": 3,
+    "jump_height": 1.1,
+    "init_resource_bonus": 1,
+    "drown_damage": 20,
+    "unlockables": {
+      "1": {
+        "description": {
+          "text": "Title: 10-Ton Fist & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Title: 10-Ton Fist & Gold Bars: 100",
+              "translation": "Звание: Мощный кулак, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Title: 10-Ton Fist & Gold Bars: 100",
+              "translation": "Titre : Poings de plomb, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: 10-Ton Fist & Gold Bars: 100",
+              "translation": "Título: Punho de 10 Toneladas e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Title: 10-Ton Fist & Gold Bars: 100",
+              "translation": "Título: Mano de piedra\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Title: 10-Ton Fist & Gold Bars: 100",
+              "translation": "Titel: 10-Tonnen-Faust & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_10_ton_fist"
+        ]
+      },
+      "2": {
+        "description": {
+          "text": "Badge: Gauntlet & Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Badge: Gauntlet & Gold Bars: 100",
+              "translation": "Значок: перчатка, бонус золота: 100"
+            },
+            "fr": {
+              "original": "Badge: Gauntlet & Gold Bars: 100",
+              "translation": "Insigne : Gants de compète, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Gauntlet & Gold Bars: 100",
+              "translation": "Distintivo: Manopla e Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Badge: Gauntlet & Gold Bars: 100",
+              "translation": "Distinción: Guante dorado\nBarras de oro: 100"
+            },
+            "de": {
+              "original": "Badge: Gauntlet & Gold Bars: 100",
+              "translation": "Abzeichen: Handschuhe & 100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_boxer_gauntlet"
+        ]
+      },
+      "3": {
+        "description": {
+          "text": "Border: The Champ",
+          "data": {
+            "ru": {
+              "original": "Border: The Champ",
+              "translation": "Рамка: Чемпион"
+            },
+            "fr": {
+              "original": "Border: The Champ",
+              "translation": "Bordure : Star du ring"
+            },
+            "pt": {
+              "original": "Border: The Champ",
+              "translation": "Borda: O Campeão"
+            },
+            "es": {
+              "original": "Border: The Champ",
+              "translation": "Borde: Cinturón a cuadros"
+            },
+            "de": {
+              "original": "Border: The Champ",
+              "translation": "Rahmen: Der Champ"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_boxer_1"
+        ]
+      },
+      "4": {
+        "description": {
+          "text": "Gold Bars: 100",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "text": "Title: Chess Boxer & Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Title: Chess Boxer & Gold Bars: 200",
+              "translation": "Звание: Удар конем, бонус золота: 200"
+            },
+            "fr": {
+              "original": "Title: Chess Boxer & Gold Bars: 200",
+              "translation": "Titre : Boxe intello, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Chess Boxer & Gold Bars: 200",
+              "translation": "Título: Boxeador do Xadrez e Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Title: Chess Boxer & Gold Bars: 200",
+              "translation": "Título: Peso pesado\nBarras de oro: 200"
+            },
+            "de": {
+              "original": "Title: Chess Boxer & Gold Bars: 200",
+              "translation": "Titel: Schachboxer & 200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_chess_boxer"
+        ]
+      },
+      "6": {
+        "description": {
+          "text": "Badge: Pipe",
+          "data": {
+            "ru": {
+              "original": "Badge: Pipe",
+              "translation": "Значок: труба"
+            },
+            "fr": {
+              "original": "Badge: Pipe",
+              "translation": "Insigne : Pipe de gentleman"
+            },
+            "pt": {
+              "original": "Badge: Pipe",
+              "translation": "Distintivo: Tubo"
+            },
+            "es": {
+              "original": "Badge: Pipe",
+              "translation": "Distinción: Pipa"
+            },
+            "de": {
+              "original": "Badge: Pipe",
+              "translation": "Abzeichen: Rohr"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_boxer_pipe"
+        ]
+      },
+      "7": {
+        "description": {
+          "text": "Border: Mustachioed",
+          "data": {
+            "ru": {
+              "original": "Border: Mustachioed",
+              "translation": "Рамка: Усатая смерть"
+            },
+            "fr": {
+              "original": "Border: Mustachioed",
+              "translation": "Bordure : Moustachu"
+            },
+            "pt": {
+              "original": "Border: Mustachioed",
+              "translation": "Borda: Embigodado"
+            },
+            "es": {
+              "original": "Border: Mustachioed",
+              "translation": "Borde: Cinturón de campeón"
+            },
+            "de": {
+              "original": "Border: Mustachioed",
+              "translation": "Rahmen: Schnurrbärtig"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_boxer_2"
+        ]
+      },
+      "8": {
+        "description": {
+          "text": "Gold Bars: 200",
+          "data": {
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "text": "Title: Genius Bruiser",
+          "data": {
+            "ru": {
+              "original": "Title: Genius Bruiser",
+              "translation": "Звание: Гениальный боец"
+            },
+            "fr": {
+              "original": "Title: Genius Bruiser",
+              "translation": "Titre : Brute de génie"
+            },
+            "pt": {
+              "original": "Title: Genius Bruiser",
+              "translation": "Título: Gênio Brutal"
+            },
+            "es": {
+              "original": "Title: Genius Bruiser",
+              "translation": "Título: Trompeador"
+            },
+            "de": {
+              "original": "Title: Genius Bruiser",
+              "translation": "Titel: Geniestreich"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_genius_bruiser"
+        ]
+      },
+      "10": {
+        "description": {
+          "text": "Block Skin: Achtung Crate, Badge & Gold Bars: 1,000",
+          "data": {
+            "ru": {
+              "original": "Block Skin: Achtung Crate, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: ящик с надписью «Achtung», значок, бонус золота: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Achtung Crate, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Caisse « Achtung », Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Achtung Crate, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Caixote de Achtung, Distintivo e Barras de Ouro: 1.000"
+            },
+            "es": {
+              "original": "Block Skin: Achtung Crate, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Caja achtung\nDistinción\nBarras de oro: 1000"
+            },
+            "de": {
+              "original": "Block Skin: Achtung Crate, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Achtung Kiste, Abzeichen & 1.000 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_boxer",
+          "badge_icon_boxer_achtung_crate"
+        ]
+      },
+      "20": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "text": "Block Skin: Science's Dynamite, Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Block Skin: Science's Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Dinamita de Science\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Science's Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Dynamite de Sweet, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Science's Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Dinamite de Science, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Science's Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: динамит Science, значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Block Skin: Science's Dynamite, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Sciences Dynamit, Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_bomb_boxer",
+          "badge_icon_boxer_sciences_dynamite",
+          "badge_title_boxer_contender"
+        ]
+      },
+      "60": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "text": "Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            },
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "text": "Badge, Title & Gold Bars: 500",
+          "data": {
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            },
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            }
+          }
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_boxer_100",
+          "badge_title_boxer_the_champ"
+        ]
+      },
+      "125": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "text": "Gold Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "text": "Gold Bars: 1500",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "text": "Diamond Bounty Block",
+          "data": {}
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
+        ]
+      }
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    }
+  }
+}

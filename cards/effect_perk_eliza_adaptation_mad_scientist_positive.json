@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_eliza_adaptation_mad_scientist_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "build_speed": 0.15
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_fountain_of_life",
+  "scope": "public",
+  "icon": "medal_combatsurgeon",
+  "name": {
+    "text": "Fountain of Life",
+    "data": {
+      "ru": {
+        "original": "Fountain of Life",
+        "translation": "Источник жизни"
+      },
+      "es": {
+        "original": "Fountain of Life",
+        "translation": "Fuente de vida"
+      },
+      "de": {
+        "original": "Fountain of Life",
+        "translation": "Quelle des Lebens"
+      },
+      "pt": {
+        "original": "Fountain of Life",
+        "translation": "Fonte da Vida"
+      },
+      "fr": {
+        "original": "Fountain of Life",
+        "translation": "Premiers soins"
+      }
+    }
+  },
+  "description": {
+    "text": "You are the hax healbot!",
+    "data": {
+      "ru": {
+        "original": "You are the hax healbot!",
+        "translation": "Ты — настоящая машина для лечения!"
+      },
+      "es": {
+        "original": "You are the hax healbot!",
+        "translation": "¡Eres la fuente regenerativa de tu equipo!"
+      },
+      "de": {
+        "original": "You are the hax healbot!",
+        "translation": "Wunderheilung gelungen!"
+      },
+      "pt": {
+        "original": "You are the hax healbot!",
+        "translation": "Você é o curandeiro da galera!"
+      },
+      "fr": {
+        "original": "You are the hax healbot!",
+        "translation": "Vous avez piraté le système de guérison ?"
+      }
+    }
+  },
+  "server_counters": {
+    "healed_by_hero": 1
+  }
+}

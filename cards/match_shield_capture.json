@@ -1,0 +1,186 @@
+{
+  "category": "match",
+  "_id": "match_shield_capture",
+  "scope": "public",
+  "name": {
+    "text": "Shield Capture",
+    "data": {
+      "ru": {
+        "original": "Shield Capture",
+        "translation": "Захват щита"
+      },
+      "es": {
+        "original": "Shield Capture",
+        "translation": "Captura el escudo"
+      },
+      "de": {
+        "original": "Shield Capture",
+        "translation": "Schilderoberung"
+      },
+      "pt": {
+        "original": "Shield Capture",
+        "translation": "Pega-Escudo"
+      },
+      "fr": {
+        "original": "Shield Capture",
+        "translation": "Capture de bouclier"
+      }
+    }
+  },
+  "friendly_fire": {
+    "direct_damage_reduction": 1,
+    "splash_damage_reduction": 0.5,
+    "self_splash_damage_reduction": 0,
+    "devices_mining_damage_reduction": 0,
+    "devices_direct_damage_reduction": 0.75,
+    "devices_splash_damage_reduction": 0.5,
+    "objectives_damage_reduction": 1
+  },
+  "respawn_logic": {
+    "base_respawn_time": 10,
+    "increment_sequence": [
+      {
+        "match_seconds": 900,
+        "respawn_time_inc_seconds": 10
+      },
+      {
+        "match_seconds": 900,
+        "respawn_time_inc_seconds": 10
+      }
+    ],
+    "increment_repeat_sequence": [],
+    "spawn_protection_seconds": 5,
+    "break_protection_on_action": true
+  },
+  "surrender_logic": {
+    "time_before_surrender": 0,
+    "voting_time": 30,
+    "time_between_voting": 60,
+    "min_votes": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 4
+    }
+  },
+  "supply_logic": {
+    "sequence": [
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_resource",
+        "drop_point_label": "drop_point_resource"
+      },
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_resource",
+        "drop_point_label": "drop_point_resource"
+      },
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_blockbuster_lite",
+        "drop_point_label": "drop_point_blockbuster"
+      },
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_resource",
+        "drop_point_label": "drop_point_resource"
+      },
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_blockbuster_classic",
+        "drop_point_label": "drop_point_blockbuster"
+      },
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_resource",
+        "drop_point_label": "drop_point_resource"
+      },
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_blockbuster_extreme",
+        "drop_point_label": "drop_point_blockbuster"
+      }
+    ],
+    "repeat_sequence": [
+      {
+        "seconds": 300,
+        "supply_unit_key": "unit_supply_blockbuster_uber",
+        "drop_point_label": "drop_point_blockbuster"
+      }
+    ],
+    "warning_seconds": 30,
+    "minimap_warning_seconds": 30,
+    "random_pos_offset": 0,
+    "spawn_height": 100
+  },
+  "init_resource": 4000,
+  "falling_blocks_logic": {
+    "apply_reward_to_whole_team": true,
+    "resource_coeff": 0.2,
+    "resource_cap": 1000
+  },
+  "kill_plain_logic": {
+    "damage": 500,
+    "damage_interval": 1
+  },
+  "radar_indication_time": 10,
+  "recall_duration": 10,
+  "hero_switch_logic": {
+    "resource_cost": 500,
+    "max_player_level": 9
+  },
+  "player_effects": [],
+  "stats": {
+    "stats": {
+      "earned": {
+        "resource_earned_total": 1
+      },
+      "built": {
+        "world_built_resource": 1,
+        "blocks_built_resource": 1,
+        "devices_built_resource": 1,
+        "hero_blocks_built_resource": 1
+      },
+      "destroyed": {
+        "blocks_destroyed_resource": 2,
+        "devices_destroyed_resource": 2,
+        "hero_blocks_destroyed_resource": 2
+      },
+      "objective": {
+        "damage_base": 1,
+        "damage_shield": 1
+      },
+      "block_assist": {
+        "damage_player_by_block": 1,
+        "heal_player_by_block": 1,
+        "buff_player_by_block": 1,
+        "debuff_player_by_block": 1
+      },
+      "kill": {
+        "kills": 1
+      },
+      "death": {
+        "deaths": 1
+      },
+      "assist": {
+        "assists": 1
+      }
+    },
+    "total": {
+      "earned": 1,
+      "built": 1,
+      "destroyed": 1,
+      "objective": 5,
+      "block_assist": 1,
+      "kill": 200,
+      "assist": 100
+    }
+  },
+  "data": {
+    "type": "shield_capture",
+    "use_map_build_time": true,
+    "build_1_time": 120,
+    "end_match_delay": 7
+  }
+}

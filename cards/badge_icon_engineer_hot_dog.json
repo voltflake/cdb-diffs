@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_engineer_hot_dog",
+  "scope": "public",
+  "icon": "progress_engineer_item2",
+  "name": {
+    "text": "NY Hot Dog",
+    "data": {
+      "ru": {
+        "original": "NY Hot Dog",
+        "translation": "Хот-дог"
+      },
+      "es": {
+        "original": "NY Hot Dog",
+        "translation": "Comida rápida"
+      },
+      "de": {
+        "original": "NY Hot Dog",
+        "translation": "NY-Hotdog"
+      },
+      "pt": {
+        "original": "NY Hot Dog",
+        "translation": "Cachorro Quente"
+      },
+      "fr": {
+        "original": "NY Hot Dog",
+        "translation": "Hot dog"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

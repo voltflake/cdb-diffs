@@ -1,0 +1,99 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_engineer_world_builder_3",
+  "scope": "public",
+  "icon": "shop_perk_hero_engineer_world_builder",
+  "name": {
+    "text": "World Builder",
+    "data": {
+      "es": {
+        "original": "World Builder",
+        "translation": "Creador de mundos"
+      },
+      "ru": {
+        "original": "World Builder",
+        "translation": "Глобальная застройка"
+      },
+      "de": {
+        "original": "World Builder",
+        "translation": "Weltenerbauer"
+      },
+      "fr": {
+        "original": "World Builder",
+        "translation": "Bâtisseur de l'extrême"
+      },
+      "pt": {
+        "original": "World Builder",
+        "translation": "Construtor Global"
+      }
+    }
+  },
+  "description": {
+    "text": "Build costs reduced by 20% / Health reduced by 15%",
+    "data": {
+      "es": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "-20% costo de construcción / -5% salud"
+      },
+      "ru": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "Стоимость строительства снизится на 20%. / При этом теряется 5% здоровья."
+      },
+      "de": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "-20 % Baukosten / -5 % Gesundheit"
+      },
+      "fr": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "Coûts de construction (tous) : -20 % / Points de vie : -5 %"
+      },
+      "pt": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "Custos de construção reduzidos em 20% / Pontos de vida reduzidos em 5%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "world_builder",
+  "level": 3,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_engineer",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_world_builder_pos_3"
+      ]
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_world_builder_neg_3"
+      ]
+    }
+  ]
+}

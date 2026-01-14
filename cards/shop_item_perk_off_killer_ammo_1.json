@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_off_killer_ammo_1",
+  "scope": "public",
+  "name": {
+    "text": "Killer Ammo I",
+    "data": {
+      "de": {
+        "original": "Killer Ammo I",
+        "translation": "Killermunition I"
+      },
+      "pt": {
+        "original": "Killer Ammo I",
+        "translation": "Munição Assassina I"
+      },
+      "es": {
+        "original": "Killer Ammo I",
+        "translation": "Munición mortal I"
+      },
+      "fr": {
+        "original": "Killer Ammo I",
+        "translation": "Artillerie lourde I"
+      },
+      "ru": {
+        "original": "Killer Ammo I",
+        "translation": "Убойные боеприпасы I"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 15% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+    "data": {
+      "de": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "+10 % Munition beim Töten eines Gegners / -10 % Munitionsvorrat für alle Waffen"
+      },
+      "pt": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "Ganha 10% de munição ao matar heróis inimigos / Acervo de munição para todas as armas reduzido em 10%"
+      },
+      "es": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "+10% municiones al matar enemigos / -10% reserva de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "Munitions récupérées (par victime) : +10 % / Munitions (toutes armes confondues) : -10 %"
+      },
+      "ru": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "+10% к боеприпасам, полученных при убийстве вражеского героя. / Количество боеприпасов для всего оружия уменьшится на 10%."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Offensive",
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    }
+  },
+  "image": "shop_perk_off_killer_ammo",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_off_killer_ammo_1"
+  ],
+  "price_virtual": 500
+}

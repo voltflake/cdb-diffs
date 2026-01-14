@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_magnus_s3",
+  "scope": "public",
+  "name": {
+    "text": "Vander Golf",
+    "data": {
+      "de": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "pt": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "es": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "fr": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "ru": {
+        "original": "Vander Golf",
+        "translation": "Vander ― фанат гольфа"
+      }
+    }
+  },
+  "description": {
+    "text": "What is a busy hero to do when all his foes have been vanquished? Play a relaxing round of golf. Obviously. ",
+    "data": {
+      "de": {
+        "original": "What is a busy hero to do when all his foes have been vanquished? Play a relaxing round of golf. Obviously. ",
+        "translation": "Wie verbringt ein schwerbeschäftigter Held seinen Feierabend, nachdem er alle Feinde bezwungen hat? Eine entspannte Runde Golf spielen. Ist doch klar."
+      },
+      "pt": {
+        "original": "What is a busy hero to do when all his foes have been vanquished? Play a relaxing round of golf. Obviously. ",
+        "translation": "O que faz um herói atarefado quando todos os seus inimigos foram derrotados? Joga um partida de golf, obviamente."
+      },
+      "es": {
+        "original": "What is a busy hero to do when all his foes have been vanquished? Play a relaxing round of golf. Obviously. ",
+        "translation": "¿Qué hacen los despiadados personajes del juego para relajarse luego de acabar con sus enemigos? Jugar una partida de golf, claro."
+      },
+      "fr": {
+        "original": "What is a busy hero to do when all his foes have been vanquished? Play a relaxing round of golf. Obviously. ",
+        "translation": "Que peut bien faire un héros affairé une fois qu'il a vaincu tous ses ennemis ? Une bonne petite partie de golf. Évidemment."
+      },
+      "ru": {
+        "original": "What is a busy hero to do when all his foes have been vanquished? Play a relaxing round of golf. Obviously. ",
+        "translation": "Как герою снять стресс после тяжелого трудового дня, особенно если все враги отправились на тот свет? Сыграть партию в гольф. Это же очевидно. "
+      }
+    }
+  },
+  "short_description": {
+    "text": "Excellent Skin",
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    }
+  },
+  "image": "shop_magnus_s3",
+  "featured_image": "shop_magnus_s3_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_magnus_s3"
+  ],
+  "dependency": "unit_hero_magnus",
+  "price_real": 300
+}

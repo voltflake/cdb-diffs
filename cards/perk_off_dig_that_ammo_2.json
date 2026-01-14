@@ -1,0 +1,93 @@
+{
+  "category": "perk",
+  "_id": "perk_off_dig_that_ammo_2",
+  "scope": "public",
+  "icon": "shop_perk_off_dig_that_ammo",
+  "name": {
+    "text": "Dig That Ammo",
+    "data": {
+      "es": {
+        "original": "Dig That Ammo",
+        "translation": "Cavar para municiones"
+      },
+      "ru": {
+        "original": "Dig That Ammo",
+        "translation": "Накопай боеприпасов"
+      },
+      "de": {
+        "original": "Dig That Ammo",
+        "translation": "Munitionsgraben"
+      },
+      "fr": {
+        "original": "Dig That Ammo",
+        "translation": "Creuser, c'est de la balle"
+      },
+      "pt": {
+        "original": "Dig That Ammo",
+        "translation": "Escava Essa Munição Aí"
+      }
+    }
+  },
+  "description": {
+    "text": "When digging blocks, earn 10% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 15%",
+    "data": {
+      "es": {
+        "original": "When digging blocks, earn 4% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 10%",
+        "translation": "+4% municiones al romper bloques (incluye modificadores de armas) / -10% reserva de municiones para todas las armas"
+      },
+      "ru": {
+        "original": "When digging blocks, earn 4% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 10%",
+        "translation": "+4% при раскопках (включая особые модификации для оружия) от количества кирпичей в боеприпасы / -10% количества боеприпасов для всего оружия"
+      },
+      "de": {
+        "original": "When digging blocks, earn 4% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 10%",
+        "translation": "4 % des Bausteinverdiensts als Munition beim Graben von Blöcken (inklusive eines waffenspezifischen Modifikators) / -10 % Munitionsvorrat für alle Waffen"
+      },
+      "fr": {
+        "original": "When digging blocks, earn 4% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 10%",
+        "translation": "Munitions récupérées par bloc détruit (selon l'arme) : 4 % des briques gagnées / Munitions (toutes armes confondues) : -10 %"
+      },
+      "pt": {
+        "original": "When digging blocks, earn 4% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 10%",
+        "translation": "Ao escavar blocos, ganha 4% (incluindo um modificador específico de cada arma) dos tijolos em munição / Acervo de munição de todas as armas reduzido em 10%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "dig_that_ammo",
+  "level": 2,
+  "slot_type": "offensive",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_dig_that_ammo_pos_2",
+        "effect_perk_dig_that_ammo_neg_2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_boxer_graviton_shield",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "shield": 1
+    }
+  }
+}

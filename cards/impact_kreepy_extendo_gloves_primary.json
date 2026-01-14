@@ -1,0 +1,19 @@
+{
+  "category": "impact",
+  "_id": "impact_kreepy_extendo_gloves_primary",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/KreepyExtendoGlovesPrimaryHit",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/KreepyExtendoGlovesPrimaryHit",
+  "hit_for_player_sound": {
+    "container_name": "kreepy_gloves",
+    "event_name": "player/impact"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "kreepy_gloves",
+    "event_name": "unit/impact"
+  },
+  "impact_type": "melee",
+  "affect_material": true,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

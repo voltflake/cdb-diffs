@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_hero_trondson",
+  "scope": "public",
+  "name": {
+    "text": "Trondson XIII",
+    "data": {
+      "de": {
+        "original": "Trondson XIII",
+        "translation": "Trondson XIII"
+      },
+      "pt": {
+        "original": "Trondson XIII",
+        "translation": "Trondson XIII"
+      },
+      "es": {
+        "original": "Trondson XIII",
+        "translation": "Trondson XIII"
+      },
+      "fr": {
+        "original": "Trondson XIII",
+        "translation": "Trondson XIII"
+      },
+      "ru": {
+        "original": "Trondson XIII",
+        "translation": "Trondson XIII"
+      }
+    }
+  },
+  "description": {
+    "text": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at precision work and mechanics. He build his on digging tools and weapons, offering unexpected tricks on offense as well as on defense.",
+    "data": {
+      "de": {
+        "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at precision work and mechanics. He build his on digging tools and weapons, offering unexpected tricks on offense as well as on defense.",
+        "translation": "Als unwürdiger Erbfolger des Throns ist Trondson schon seit 50 Jahren Anwerber der Bikergang Sons of Law & Order und lernt, wie man ein richtiger Zwerg wird. Trondson glänzt vor allem mit Präzision und Handwerkswissen. Er baut seine eigenen Werkzeuge und Waffen und hat ein paar unerwartete Tricks für die Offensive und Defensive auf Lager."
+      },
+      "pt": {
+        "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at precision work and mechanics. He build his on digging tools and weapons, offering unexpected tricks on offense as well as on defense.",
+        "translation": "Um herdeiro inadequado para o trono, Trondson tem tentado fazer parte da gangue de motoqueiros Filhos da Lei e da Ordem há 50 anos, aprendendo os truques do ofício de um anão de verdade. Trondson é um expert em trabalhos de precisão e mecânica. Ele constrói suas próprias ferramentas de escavação e armas, oferecendo truques inesperados tanto para ofensiva quanto defensiva."
+      },
+      "es": {
+        "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at precision work and mechanics. He build his on digging tools and weapons, offering unexpected tricks on offense as well as on defense.",
+        "translation": "Trondson es el miembro más joven de una dinastía de enanos vikingos motoqueros. Se especializa en trabajos mecánicos y de precisión y puede resultar un gran aliado tanto en ataque como en defensa."
+      },
+      "fr": {
+        "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at precision work and mechanics. He build his on digging tools and weapons, offering unexpected tricks on offense as well as on defense.",
+        "translation": "Héritier écarté du trône, Trondson est un membre emblématique du club de bikers Sons of Law & Order depuis 50 ans : c'est là qu'il apprend ce que c'est d'être un nain, un vrai. Trondson excelle dans le travail de précision et en mécanique. Il a conçu ses propres outils et armes, et a plus d'un tour dans son sac en attaque et défense."
+      },
+      "ru": {
+        "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at precision work and mechanics. He build his on digging tools and weapons, offering unexpected tricks on offense as well as on defense.",
+        "translation": "Trondson, неугодный наследник трона, полвека был надеждой банды байкеров «Сыновья закона и порядка», и во всех подробностях изучил, что значит быть настоящим гномом. Trondson превосходен в работе, которая требует точности, и в механике. Он сам делает инструменты и оружие, изобретая неожиданные трюки, связанные как с атакой, так и с защитой."
+      }
+    }
+  },
+  "short_description": {
+    "text": "<color=#cf9637>Brains</color> | Utility | Resilience | Construction",
+    "data": {
+      "de": {
+        "original": "<color=#cf9637>Brains</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Genie</color> | Versorgung | Robustheit | Aufbau"
+      },
+      "pt": {
+        "original": "<color=#cf9637>Brains</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Mente</color> | Utilitários | Resistência | Construção"
+      },
+      "es": {
+        "original": "<color=#cf9637>Brains</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Inteligencia</color> | Utilidad | Resistencia | Construcción"
+      },
+      "fr": {
+        "original": "<color=#cf9637>Brains</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Cerveaux</color> | Support | Résistance | Construction"
+      },
+      "ru": {
+        "original": "<color=#cf9637>Brains</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Мозги</color> | Универсальность | Жизнестойкость | Строительство"
+      }
+    }
+  },
+  "image": "shop_trondson_s1",
+  "featured_image": "shop_trondson_s1_featured",
+  "available_in_shop": true,
+  "is_new": true,
+  "free_to_try": false,
+  "items": [
+    "unit_hero_trondson"
+  ],
+  "price_real": 1600,
+  "price_virtual": 24000
+}

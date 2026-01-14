@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_booster_xp_14_day",
+  "scope": "public",
+  "name": {
+    "text": "14 Day XP Boost",
+    "data": {
+      "de": {
+        "original": "14 Day XP Boost",
+        "translation": "14 Tage EP-Boost"
+      },
+      "pt": {
+        "original": "14 Day XP Boost",
+        "translation": "Bônus de EXP de 14 Dias"
+      },
+      "es": {
+        "original": "14 Day XP Boost",
+        "translation": "Duplicador de PE - 14 días"
+      },
+      "fr": {
+        "original": "14 Day XP Boost",
+        "translation": "Booster d'XP (14 jours)"
+      },
+      "ru": {
+        "original": "14 Day XP Boost",
+        "translation": "Увеличение опыта на 14 дн."
+      }
+    }
+  },
+  "description": {
+    "text": "14 days of double XP gained in matches! Doubles all XP earned for 14 days from purchase. \n\nBooster effects do not stack. Purchasing multiple boosters will extend the time they are active.",
+    "data": {
+      "de": {
+        "original": "14 days of double XP gained in matches! Doubles all XP earned for 14 days from purchase. \n\nBooster effects do not stack. Purchasing multiple boosters will extend the time they are active.",
+        "translation": "14 Tage voller Doppel-EP bei Matchen! Für 14 Tage ab Kauf werden alle EP verdoppelt.\n\nBooster-Effekte verstärken sich nicht gegenseitig. Mehrere Booster verlängern die Zeit des Effekts."
+      },
+      "pt": {
+        "original": "14 days of double XP gained in matches! Doubles all XP earned for 14 days from purchase. \n\nBooster effects do not stack. Purchasing multiple boosters will extend the time they are active.",
+        "translation": "14 dias de EXP em dobro nas partidas! Dobra toda a EXP ganha por 14 dias a partir da compra.\n\nEfeitos de bônus não acumulam. A compra de vários bônus aumenta o tempo que ficam ativos."
+      },
+      "es": {
+        "original": "14 days of double XP gained in matches! Doubles all XP earned for 14 days from purchase. \n\nBooster effects do not stack. Purchasing multiple boosters will extend the time they are active.",
+        "translation": "¡Doble PE por 14 días! Duplica todos los PE ganados en partidas durante 14 días a partir de la fecha de compra.\nLos efectos de los duplicadores no son acumulables. Al comprar varios duplicadores se extenderá su período de actividad."
+      },
+      "fr": {
+        "original": "14 days of double XP gained in matches! Doubles all XP earned for 14 days from purchase. \n\nBooster effects do not stack. Purchasing multiple boosters will extend the time they are active.",
+        "translation": "14 jours de double XP pendant les parties ! Double la totalité de l'XP gagnée pendant 30 jours à compter de la date d'achat. \n\nLes effets des boosters ne sont pas cumulables. L'achat de plusieurs boosters prolongera leur durée d'activité."
+      },
+      "ru": {
+        "original": "14 days of double XP gained in matches! Doubles all XP earned for 14 days from purchase. \n\nBooster effects do not stack. Purchasing multiple boosters will extend the time they are active.",
+        "translation": "14 дней двойного опыта в матчах! В течение 14 дней с момента покупки получаемый опыт удваивается. \n\nЭффекты нескольких увеличений не складываются. При покупке нескольких увеличений продлевается время их действия."
+      }
+    }
+  },
+  "short_description": {
+    "text": "",
+    "data": {
+      "de": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Kraftpaket</color> | Versorgung | Robustheit | Aufbau"
+      },
+      "pt": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Força</color> | Utilitários | Resistência | Construção"
+      },
+      "es": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Fuerza</color> | Utilidad | Alcance | Construcción"
+      },
+      "fr": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Muscles</color> | Support | Résistance | Construction"
+      },
+      "ru": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Голова</color> | Универсальность | Жизнестойкость | Строительство"
+      }
+    }
+  },
+  "image": "shop_booster_14_xp",
+  "featured_image": "shop_booster_14_xp",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "booster_xp_doubler"
+  ],
+  "duration_hours": 336,
+  "price_real": 1316
+}

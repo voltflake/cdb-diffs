@@ -1,0 +1,1600 @@
+{
+  "category": "strings",
+  "_id": "strings_offline",
+  "scope": "public",
+  "strings": {
+    "error_debug_is_disabled_in_steam_client": {
+      "text": "ERROR: Debug is disabled in Steam client!",
+      "data": {
+        "ru": {
+          "original": "ERROR: Debug is disabled in Steam client!",
+          "translation": "ОШИБКА: в клиенте Steam отключен режим отладки."
+        },
+        "es": {
+          "original": "ERROR: Debug is disabled in Steam client!",
+          "translation": "ERROR: El modo de depuración no está habilitado en el cliente Steam."
+        },
+        "de": {
+          "original": "ERROR: Debug is disabled in Steam client!",
+          "translation": "FEHLER: Dieser Debug ist im Steam-Client deaktiviert!"
+        },
+        "pt": {
+          "original": "ERROR: Debug is disabled in Steam client!",
+          "translation": "ERRO: Debug não disponível no cliente do Steam!"
+        },
+        "fr": {
+          "original": "ERROR: Debug is disabled in Steam client!",
+          "translation": "ERREUR : le mode debug est désactivé dans le client Steam !"
+        }
+      }
+    },
+    "login_to_steam": {
+      "text": "Connecting to Steam...",
+      "data": {
+        "ru": {
+          "original": "Connecting to Steam...",
+          "translation": "Подключение к Steam..."
+        },
+        "es": {
+          "original": "Connecting to Steam...",
+          "translation": "Conectándose a Steam..."
+        },
+        "de": {
+          "original": "Connecting to Steam...",
+          "translation": "Verbindung zu Steam ..."
+        },
+        "pt": {
+          "original": "Connecting to Steam...",
+          "translation": "Conectando ao Steam..."
+        },
+        "fr": {
+          "original": "Connecting to Steam...",
+          "translation": "Connexion à Steam..."
+        }
+      }
+    },
+    "error_failed_to_initialize_steam": {
+      "text": "ERROR: Failed to initialize Steam.",
+      "data": {
+        "ru": {
+          "original": "ERROR: Failed to initialize Steam.",
+          "translation": "ОШИБКА: инициализация Steam не выполнена."
+        },
+        "es": {
+          "original": "ERROR: Failed to initialize Steam.",
+          "translation": "ERROR: No se pudo conectar a Steam."
+        },
+        "de": {
+          "original": "ERROR: Failed to initialize Steam.",
+          "translation": "FEHLER: Steam-Initialisierung fehlgeschlagen."
+        },
+        "pt": {
+          "original": "ERROR: Failed to initialize Steam.",
+          "translation": "ERRO: Não foi possível iniciar o Steam."
+        },
+        "fr": {
+          "original": "ERROR: Failed to initialize Steam.",
+          "translation": "ERREUR : échec de l'initialisation de Steam."
+        }
+      }
+    },
+    "error_you_don_t_logged_on_to_steam": {
+      "text": "You are not logged into your Steam Account. Please log into Steam and restart Block N Load.",
+      "data": {
+        "ru": {
+          "original": "You are not logged into your Steam Account. Please log into Steam and restart Block N Load.",
+          "translation": "Не выполнен вход в учетную запись Steam. Нужно войти в Steam и перезапустить Block N Load."
+        },
+        "es": {
+          "original": "You are not logged into your Steam Account. Please log into Steam and restart Block N Load.",
+          "translation": "No estás conectado a tu cuenta de Steam. Inicia sesión en Steam y vuelve a ejecutar Block N Load."
+        },
+        "de": {
+          "original": "You are not logged into your Steam Account. Please log into Steam and restart Block N Load.",
+          "translation": "Du bist nicht bei Steam angemeldet. Bitte melde dich bei Steam an und starte Block N Load erneut."
+        },
+        "pt": {
+          "original": "You are not logged into your Steam Account. Please log into Steam and restart Block N Load.",
+          "translation": "Você não fez login na sua conta do Steam. Faça o login no Steam e reinicie o Block N Load."
+        },
+        "fr": {
+          "original": "You are not logged into your Steam Account. Please log into Steam and restart Block N Load.",
+          "translation": "Vous n'êtes pas connecté(e) à votre compte Steam. Connectez-vous à Steam, puis relancez Block N Load."
+        }
+      }
+    },
+    "error_you_are_vac_banned": {
+      "text": "ERROR: You are VAC Banned (Valve Anti-Cheat).",
+      "data": {
+        "ru": {
+          "original": "ERROR: You are VAC Banned (Valve Anti-Cheat).",
+          "translation": "ОШИБКА: VAC (античитерская система Valve) блокирует пользователя."
+        },
+        "es": {
+          "original": "ERROR: You are VAC Banned (Valve Anti-Cheat).",
+          "translation": "ERROR: El sistema VAC (Valve Anti-Cheat) prohibió tu acceso al juego."
+        },
+        "de": {
+          "original": "ERROR: You are VAC Banned (Valve Anti-Cheat).",
+          "translation": "FEHLER: Du bist VAC-gebannt (Valve Anti-Cheat)."
+        },
+        "pt": {
+          "original": "ERROR: You are VAC Banned (Valve Anti-Cheat).",
+          "translation": "ERRO: Você foi banido pelo sistema VAC (Valve Anti-Cheat)."
+        },
+        "fr": {
+          "original": "ERROR: You are VAC Banned (Valve Anti-Cheat).",
+          "translation": "ERREUR : vous avez fait l'objet d'une exclusion par VAC, le système anti-triche de Valve."
+        }
+      }
+    },
+    "error_steam_client_authentication_failed": {
+      "text": "ERROR: Steam client authentication failed.",
+      "data": {
+        "ru": {
+          "original": "ERROR: Steam client authentication failed.",
+          "translation": "ОШИБКА: проверка подлинности в клиенте Steam не выполнена."
+        },
+        "es": {
+          "original": "ERROR: Steam client authentication failed.",
+          "translation": "ERROR: Falló la autenticación del cliente Steam."
+        },
+        "de": {
+          "original": "ERROR: Steam client authentication failed.",
+          "translation": "FEHLER: Authentifizierung des Steam-Clients ist fehlgeschlagen."
+        },
+        "pt": {
+          "original": "ERROR: Steam client authentication failed.",
+          "translation": "ERRO: Falha na autenticação do cliente Steam."
+        },
+        "fr": {
+          "original": "ERROR: Steam client authentication failed.",
+          "translation": "ERREUR : échec de l'authentification sur le client Steam."
+        }
+      }
+    },
+    "error_server_configs_wrong": {
+      "text": "ERROR: Server configs wrong.",
+      "data": {
+        "ru": {
+          "original": "ERROR: Server configs wrong.",
+          "translation": "ОШИБКА: неверная конфигурация сервера."
+        },
+        "es": {
+          "original": "ERROR: Server configs wrong.",
+          "translation": "ERROR: Hay un problema con la configuración del servidor."
+        },
+        "de": {
+          "original": "ERROR: Server configs wrong.",
+          "translation": "FEHLER: Falsche Server-Configs."
+        },
+        "pt": {
+          "original": "ERROR: Server configs wrong.",
+          "translation": "ERRO: Configurações de servidor incorretas."
+        },
+        "fr": {
+          "original": "ERROR: Server configs wrong.",
+          "translation": "ERREUR : mauvaises configurations de serveur."
+        }
+      }
+    },
+    "connecting_to_master_server": {
+      "text": "Connecting to master server...",
+      "data": {
+        "ru": {
+          "original": "Connecting to master server...",
+          "translation": "Подключение к главному серверу..."
+        },
+        "es": {
+          "original": "Connecting to master server...",
+          "translation": "Conectándose al servidor principal..."
+        },
+        "de": {
+          "original": "Connecting to master server...",
+          "translation": "Verbindung zum Masterserver ..."
+        },
+        "pt": {
+          "original": "Connecting to master server...",
+          "translation": "Conectando ao servidor principal..."
+        },
+        "fr": {
+          "original": "Connecting to master server...",
+          "translation": "Connexion au serveur principal..."
+        }
+      }
+    },
+    "error_can_t_connect_to_game_server": {
+      "text": "ERROR: Can't connect to Game Server.",
+      "data": {
+        "ru": {
+          "original": "ERROR: Can't connect to Game Server.",
+          "translation": "ОШИБКА: не удалось подключиться к игровому серверу."
+        },
+        "es": {
+          "original": "ERROR: Can't connect to Game Server.",
+          "translation": "ERROR: No se pudo conectar al servidor del juego."
+        },
+        "de": {
+          "original": "ERROR: Can't connect to Game Server.",
+          "translation": "FEHLER: Verbindung zum Spielserver ist fehlgeschlagen."
+        },
+        "pt": {
+          "original": "ERROR: Can't connect to Game Server.",
+          "translation": "ERRO: Não foi possível conectar ao Servidor do Jogo."
+        },
+        "fr": {
+          "original": "ERROR: Can't connect to Game Server.",
+          "translation": "ERREUR : connexion au serveur de jeu impossible."
+        }
+      }
+    },
+    "error_can_t_connect_to_region_server": {
+      "text": "ERROR: Can't connect to Region Server.",
+      "data": {
+        "ru": {
+          "original": "ERROR: Can't connect to Region Server.",
+          "translation": "ОШИБКА: не удалось подключиться к региональному серверу."
+        },
+        "es": {
+          "original": "ERROR: Can't connect to Region Server.",
+          "translation": "ERROR: No se pudo conectar al servidor regional."
+        },
+        "de": {
+          "original": "ERROR: Can't connect to Region Server.",
+          "translation": "FEHLER: Verbindung zum Regionalserver ist fehlgeschlagen."
+        },
+        "pt": {
+          "original": "ERROR: Can't connect to Region Server.",
+          "translation": "ERRO: Não foi possível conectar ao Servidor da Região."
+        },
+        "fr": {
+          "original": "ERROR: Can't connect to Region Server.",
+          "translation": "ERREUR : connexion au serveur de la zone géographique impossible."
+        }
+      }
+    },
+    "login_to_master_server": {
+      "text": "Logging into master server...",
+      "data": {
+        "ru": {
+          "original": "Logging into master server...",
+          "translation": "Вход на главный сервер..."
+        },
+        "es": {
+          "original": "Logging into master server...",
+          "translation": "Conectándose al servidor principal..."
+        },
+        "de": {
+          "original": "Logging into master server...",
+          "translation": "Anmeldung beim Masterserver ..."
+        },
+        "pt": {
+          "original": "Logging into master server...",
+          "translation": "Fazendo login no servidor principal..."
+        },
+        "fr": {
+          "original": "Logging into master server...",
+          "translation": "Connexion au serveur principal..."
+        }
+      }
+    },
+    "error_old_version_of_protocol_you_need_update_client": {
+      "text": "ERROR: Old version of protocol. Please update your game client. \nServer version: {0} Client version: {1}",
+      "data": {
+        "ru": {
+          "original": "ERROR: Old version of protocol. Please update your game client. \nServer version: {0} Client version: {1}",
+          "translation": "ОШИБКА: старая версия протокола. Нужно обновить клиент игры.\nВерсия сервера: {0}, версия клиента: {1}"
+        },
+        "es": {
+          "original": "ERROR: Old version of protocol. Please update your game client. \nServer version: {0} Client version: {1}",
+          "translation": "ERROR: La versión del protocolo es demasiado antigua y debes actualizar el cliente.\nVersión del servidor: {0}. Versión del cliente: {1}."
+        },
+        "de": {
+          "original": "ERROR: Old version of protocol. Please update your game client. \nServer version: {0} Client version: {1}",
+          "translation": "FEHLER: Alte Protokollversion. Bitte aktualisiere deinen Spielclient. \nServer-Version: {0}. Client-Version: {1}"
+        },
+        "pt": {
+          "original": "ERROR: Old version of protocol. Please update your game client. \nServer version: {0} Client version: {1}",
+          "translation": "ERRO: Versão antiga do protocolo. Atualize o seu cliente do jogo. \nVersão do servidor: {0} Versão do cliente: {1}"
+        },
+        "fr": {
+          "original": "ERROR: Old version of protocol. Please update your game client. \nServer version: {0} Client version: {1}",
+          "translation": "ERREUR : ancienne version du protocole. Veuillez mettre votre client de jeu à jour.\nVersion du serveur : {0}. Version du client : {1}."
+        }
+      }
+    },
+    "connecting_to_region_server": {
+      "text": "Connecting to region server...",
+      "data": {
+        "ru": {
+          "original": "Connecting to region server...",
+          "translation": "Подключение к региональному серверу..."
+        },
+        "es": {
+          "original": "Connecting to region server...",
+          "translation": "Conectándose al servidor regional..."
+        },
+        "de": {
+          "original": "Connecting to region server...",
+          "translation": "Verbindung zum Regionalserver ..."
+        },
+        "pt": {
+          "original": "Connecting to region server...",
+          "translation": "Conectando ao servidor da região..."
+        },
+        "fr": {
+          "original": "Connecting to region server...",
+          "translation": "Connexion au serveur de la zone géographique..."
+        }
+      }
+    },
+    "login_to_region_server": {
+      "text": "Logging into region server...",
+      "data": {
+        "ru": {
+          "original": "Logging into region server...",
+          "translation": "Вход на региональный сервер..."
+        },
+        "es": {
+          "original": "Logging into region server...",
+          "translation": "Conectándose al servidor regional..."
+        },
+        "de": {
+          "original": "Logging into region server...",
+          "translation": "Anmeldung beim Regionalserver ..."
+        },
+        "pt": {
+          "original": "Logging into region server...",
+          "translation": "Fazendo login no servidor da região..."
+        },
+        "fr": {
+          "original": "Logging into region server...",
+          "translation": "Connexion au serveur de la zone géographique..."
+        }
+      }
+    },
+    "error_login_to_region_server_isn_t_accepted": {
+      "text": "ERROR: Login to region server failed",
+      "data": {
+        "ru": {
+          "original": "ERROR: Login to region server failed",
+          "translation": "ОШИБКА: не удалось войти на региональный сервер."
+        },
+        "es": {
+          "original": "ERROR: Login to region server failed",
+          "translation": "ERROR: No se pudo conectar al servidor regional."
+        },
+        "de": {
+          "original": "ERROR: Login to region server failed",
+          "translation": "FEHLER: Anmeldung beim Regionalserver ist fehlgeschlagen."
+        },
+        "pt": {
+          "original": "ERROR: Login to region server failed",
+          "translation": "ERRO: Falha no login no servidor da região"
+        },
+        "fr": {
+          "original": "ERROR: Login to region server failed",
+          "translation": "ERREUR : échec de la connexion au serveur de la zone géographique."
+        }
+      }
+    },
+    "error_login_denied_authentication_failed": {
+      "text": "ERROR: Login denied - Authentication Failed",
+      "data": {
+        "ru": {
+          "original": "ERROR: Login denied - Authentication Failed",
+          "translation": "ОШИБКА: во входе отказано, так как проверка подлинности не выполнена."
+        },
+        "es": {
+          "original": "ERROR: Login denied - Authentication Failed",
+          "translation": "ERROR: Se rechazó el inicio de sesión por un fallo de autenticación."
+        },
+        "de": {
+          "original": "ERROR: Login denied - Authentication Failed",
+          "translation": "FEHLER: Login abgelehnt - Authentifizierung ist fehlgeschlagen."
+        },
+        "pt": {
+          "original": "ERROR: Login denied - Authentication Failed",
+          "translation": "ERRO: Login recusado. Falha na autenticação"
+        },
+        "fr": {
+          "original": "ERROR: Login denied - Authentication Failed",
+          "translation": "ERREUR : identifiants refusés. Échec de l'authentification."
+        }
+      }
+    },
+    "error_login_denied": {
+      "text": "ERROR: Login denied - {0}",
+      "data": {
+        "ru": {
+          "original": "ERROR: Login denied - {0}",
+          "translation": "ОШИБКА: во входе отказано — {0}."
+        },
+        "es": {
+          "original": "ERROR: Login denied - {0}",
+          "translation": "ERROR: Se rechazó el inicio de sesión. {0}"
+        },
+        "de": {
+          "original": "ERROR: Login denied - {0}",
+          "translation": "FEHLER: Login abgelehnt - {0}"
+        },
+        "pt": {
+          "original": "ERROR: Login denied - {0}",
+          "translation": "Erro: Login recusado. {0}"
+        },
+        "fr": {
+          "original": "ERROR: Login denied - {0}",
+          "translation": "ERREUR : identifiants refusés. {0}"
+        }
+      }
+    },
+    "connection_to_game_server_is_lost": {
+      "text": "ERROR: Connection to game server lost",
+      "data": {
+        "ru": {
+          "original": "ERROR: Connection to game server lost",
+          "translation": "ОШИБКА: разрыв соединения с игровым сервером."
+        },
+        "es": {
+          "original": "ERROR: Connection to game server lost",
+          "translation": "ERROR: Se perdió la conexión con el servidor del juego."
+        },
+        "de": {
+          "original": "ERROR: Connection to game server lost",
+          "translation": "FEHLER: Verbindung zum Spielserver ist abgebrochen."
+        },
+        "pt": {
+          "original": "ERROR: Connection to game server lost",
+          "translation": "ERRO: A conexão do servidor do jogo foi perdida"
+        },
+        "fr": {
+          "original": "ERROR: Connection to game server lost",
+          "translation": "ERREUR : connexion au serveur de jeu perdue."
+        }
+      }
+    },
+    "error_game_server_is_under_maintenance": {
+      "text": "ERROR: The Block N Load server is currently down for maintenance. Please visit www.blocknload.com for more information.",
+      "data": {
+        "ru": {
+          "original": "ERROR: The Block N Load server is currently down for maintenance. Please visit www.blocknload.com for more information.",
+          "translation": "ОШИБКА: сервер Block N Load отключен для проведения технических работ. Зайди на сайт www.blocknload.com для получения дополнительной информации."
+        },
+        "es": {
+          "original": "ERROR: The Block N Load server is currently down for maintenance. Please visit www.blocknload.com for more information.",
+          "translation": "ERROR: El servidor de Block N Load está deshabilitado por tareas de mantenimiento. Para más información visita www.blocknload.com."
+        },
+        "de": {
+          "original": "ERROR: The Block N Load server is currently down for maintenance. Please visit www.blocknload.com for more information.",
+          "translation": "FEHLER: Der Server von Block N Load wird momentan gewartet. Mehr Informationen gibt es auf www.blocknload.com."
+        },
+        "pt": {
+          "original": "ERROR: The Block N Load server is currently down for maintenance. Please visit www.blocknload.com for more information.",
+          "translation": "ERRO: O servidor do Block N Load foi desativado para manutenção. Visite o site www.blocknload.com para obter mais informações."
+        },
+        "fr": {
+          "original": "ERROR: The Block N Load server is currently down for maintenance. Please visit www.blocknload.com for more information.",
+          "translation": "ERREUR : le serveur de Block N Load est actuellement indisponible pour cause de maintenance. Pour en savoir plus, rendez-vous sur www.blocknload.com."
+        }
+      }
+    },
+    "waiting_login_queue": {
+      "text": "Waiting for available login slot... Expected login in {0} seconds",
+      "data": {
+        "ru": {
+          "original": "Waiting for available login slot... Expected login in {0} seconds",
+          "translation": "Ожидание доступного слота для входа... Предполагаемое время ожидания — {0} сек."
+        },
+        "es": {
+          "original": "Waiting for available login slot... Expected login in {0} seconds",
+          "translation": "Esperando disponibilidad... La sesión se iniciará en {0} segundos."
+        },
+        "de": {
+          "original": "Waiting for available login slot... Expected login in {0} seconds",
+          "translation": "Warten auf verfügbaren Loginplatz ... Erwarteter Login in {0} Sekunden."
+        },
+        "pt": {
+          "original": "Waiting for available login slot... Expected login in {0} seconds",
+          "translation": "Aguardando disponibilidade para login... Login previsto em {0} segundos"
+        },
+        "fr": {
+          "original": "Waiting for available login slot... Expected login in {0} seconds",
+          "translation": "En attente d'un emplacement de connexion disponible... Connexion prévue dans {0} secondes."
+        }
+      }
+    },
+    "error_login_denied_server_maintenance": {
+      "text": "Server maintenance in progress",
+      "data": {
+        "ru": {
+          "original": "Server maintenance in progress",
+          "translation": "На сервере ведутся технические работы"
+        },
+        "es": {
+          "original": "Server maintenance in progress",
+          "translation": "Mantenimiento del servidor en progreso"
+        },
+        "de": {
+          "original": "Server maintenance in progress",
+          "translation": "Der Server wird gewartet."
+        },
+        "pt": {
+          "original": "Server maintenance in progress",
+          "translation": "Manutenção do servidor em andamento"
+        },
+        "fr": {
+          "original": "Server maintenance in progress",
+          "translation": "Maintenance du serveur en cours."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-1": {
+      "text": "Sorry, you must enter a display name.",
+      "data": {
+        "de": {
+          "original": "Sorry, you must enter a display name.",
+          "translation": "Du musst einen Anzeigenamen angeben."
+        },
+        "fr": {
+          "original": "Sorry, you must enter a display name.",
+          "translation": "Vous devez entrer un pseudo."
+        },
+        "pt": {
+          "original": "Sorry, you must enter a display name.",
+          "translation": "Você deve inserir um nome de exibição."
+        },
+        "ru": {
+          "original": "Sorry, you must enter a display name.",
+          "translation": "Необходимо ввести отображаемое имя."
+        },
+        "es": {
+          "original": "Sorry, you must enter a display name.",
+          "translation": "Debes ingresar un nombre de usuario."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-2": {
+      "text": "Sorry, your display name can't start and/or end with whitespace.",
+      "data": {
+        "de": {
+          "original": "Sorry, your display name can't start and/or end with whitespace.",
+          "translation": "Dein Anzeigename darf nicht mit einem Leerzeichen anfangen/enden."
+        },
+        "fr": {
+          "original": "Sorry, your display name can't start and/or end with whitespace.",
+          "translation": "Votre pseudo ne peut pas commencer et/ou finir par des espaces."
+        },
+        "pt": {
+          "original": "Sorry, your display name can't start and/or end with whitespace.",
+          "translation": "Seu nome de exibição não pode começar ou terminar com um caractere de espaço."
+        },
+        "ru": {
+          "original": "Sorry, your display name can't start and/or end with whitespace.",
+          "translation": "Отображаемое имя не должно начинаться и/или заканчиваться пробелом."
+        },
+        "es": {
+          "original": "Sorry, your display name can't start and/or end with whitespace.",
+          "translation": "Tu nombre de usuario no puede comenzar ni terminar con espacios."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-3": {
+      "text": "Sorry, your display name is too long, You must use 24 characters or less.",
+      "data": {
+        "de": {
+          "original": "Sorry, your display name is too long, You must use 24 characters or less.",
+          "translation": "Dein Anzeigename ist zu lang. Du musst 24 oder weniger Zeichen benutzen."
+        },
+        "fr": {
+          "original": "Sorry, your display name is too long, You must use 24 characters or less.",
+          "translation": "Votre pseudo est trop long. Vous ne pouvez utiliser que 24 caractères au maximum."
+        },
+        "pt": {
+          "original": "Sorry, your display name is too long, You must use 24 characters or less.",
+          "translation": "Seu nome de exibição é longo demais. Você deve usar 24 caracteres ou menos."
+        },
+        "ru": {
+          "original": "Sorry, your display name is too long, You must use 24 characters or less.",
+          "translation": "Отображаемое имя слишком длинное. Нужно использовать не больше 24 знаков."
+        },
+        "es": {
+          "original": "Sorry, your display name is too long, You must use 24 characters or less.",
+          "translation": "Tu nombre de usuario es demasiado largo. Debe tener menos de 25 caracteres."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-4": {
+      "text": "Sorry, your display name can't contain consecutive whitespace characters ('_', '-', and/or ' ')",
+      "data": {
+        "de": {
+          "original": "Sorry, your display name can't contain consecutive whitespace characters ('_', '-', and/or ' ')",
+          "translation": "Dein Anzeigename kann keine aufeinanderfolgenden Leerzeichen enthalten ('_', '-', und/oder ' ')."
+        },
+        "fr": {
+          "original": "Sorry, your display name can't contain consecutive whitespace characters ('_', '-', and/or ' ')",
+          "translation": "Votre pseudo ne peut pas contenir des espaces ou caractères blancs consécutifs (« _ », « - », et/ou «   »)."
+        },
+        "pt": {
+          "original": "Sorry, your display name can't contain consecutive whitespace characters ('_', '-', and/or ' ')",
+          "translation": "Seu nome de exibição não pode conter caracteres de espaço consecutivos (\"_\", \"-\" e/ou \" \")."
+        },
+        "ru": {
+          "original": "Sorry, your display name can't contain consecutive whitespace characters ('_', '-', and/or ' ')",
+          "translation": "Отображаемое имя не должно содержать знаки пробела ('_', '-', и/или ' ')."
+        },
+        "es": {
+          "original": "Sorry, your display name can't contain consecutive whitespace characters ('_', '-', and/or ' ')",
+          "translation": "Tu nombre de usuario no puede tener caracteres que marcan espacios de manera consecutiva (como \"_\", \"-\" o \" \")."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-5": {
+      "text": "Sorry, you can not use 'mod' prefixes in your display name.",
+      "data": {
+        "de": {
+          "original": "Sorry, you can not use 'mod' prefixes in your display name.",
+          "translation": "Dein Anzeigename darf nicht mit 'Mod' beginnen."
+        },
+        "fr": {
+          "original": "Sorry, you can not use 'mod' prefixes in your display name.",
+          "translation": "Vous ne pouvez pas utiliser le préfixe « mod » dans votre pseudo."
+        },
+        "pt": {
+          "original": "Sorry, you can not use 'mod' prefixes in your display name.",
+          "translation": "Você não pode usar o prefixo \"mod\" no seu nome de exibição."
+        },
+        "ru": {
+          "original": "Sorry, you can not use 'mod' prefixes in your display name.",
+          "translation": "Отображаемое имя не может начинаться со слова «mod»."
+        },
+        "es": {
+          "original": "Sorry, you can not use 'mod' prefixes in your display name.",
+          "translation": "No puedes usar el prefijo \"mod\" en tu nombre de usuario."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-6": {
+      "text": "Sorry, that display name is not acceptable.",
+      "data": {
+        "de": {
+          "original": "Sorry, that display name is not acceptable.",
+          "translation": "Dieser Anzeigename ist nicht akzeptabel."
+        },
+        "fr": {
+          "original": "Sorry, that display name is not acceptable.",
+          "translation": "Ce pseudo n'est pas acceptable."
+        },
+        "pt": {
+          "original": "Sorry, that display name is not acceptable.",
+          "translation": "Esse nome de exibição não é aceitável."
+        },
+        "ru": {
+          "original": "Sorry, that display name is not acceptable.",
+          "translation": "Отображаемое имя не является допустимым."
+        },
+        "es": {
+          "original": "Sorry, that display name is not acceptable.",
+          "translation": "Ese nombre de usuario no es válido."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-7": {
+      "text": "Sorry, that display name is already in use",
+      "data": {
+        "de": {
+          "original": "Sorry, that display name is already in use",
+          "translation": "Dieser Anzeigename wird bereits von jemand anderem genutzt."
+        },
+        "fr": {
+          "original": "Sorry, that display name is already in use",
+          "translation": "Ce pseudo est déjà utilisé."
+        },
+        "pt": {
+          "original": "Sorry, that display name is already in use",
+          "translation": "Esse nome de exibição já está sendo usado."
+        },
+        "ru": {
+          "original": "Sorry, that display name is already in use",
+          "translation": "Данное имя уже используется."
+        },
+        "es": {
+          "original": "Sorry, that display name is already in use",
+          "translation": "Ese nombre de usuario ya está en uso."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-8": {
+      "text": "Sorry, that account does not exist.",
+      "data": {
+        "de": {
+          "original": "Sorry, that account does not exist.",
+          "translation": "Dieses Konto existiert nicht."
+        },
+        "fr": {
+          "original": "Sorry, that account does not exist.",
+          "translation": "Ce compte n'existe pas."
+        },
+        "pt": {
+          "original": "Sorry, that account does not exist.",
+          "translation": "Essa conta não existe."
+        },
+        "ru": {
+          "original": "Sorry, that account does not exist.",
+          "translation": "Данная учетная запись не существует."
+        },
+        "es": {
+          "original": "Sorry, that account does not exist.",
+          "translation": "Esa cuenta no existe."
+        }
+      }
+    },
+    "jagex_error_BNL-1002-1": {
+      "text": "Email address already in use",
+      "data": {
+        "de": {
+          "original": "Email address already in use",
+          "translation": "Diese E-Mail-Adresse wird bereits verwendet."
+        },
+        "fr": {
+          "original": "Email address already in use",
+          "translation": "Cette adresse électronique est déjà utilisée."
+        },
+        "pt": {
+          "original": "Email address already in use",
+          "translation": "Endereço de e-mail em uso"
+        },
+        "ru": {
+          "original": "Email address already in use",
+          "translation": "Данный адрес уже используется."
+        },
+        "es": {
+          "original": "Email address already in use",
+          "translation": "Esa dirección ya está en uso."
+        }
+      }
+    },
+    "jagex_error_unknown": {
+      "text": "Sorry, something went wrong.",
+      "data": {
+        "de": {
+          "original": "Sorry, something went wrong.",
+          "translation": "Sorry, da ist wohl etwas schiefgelaufen."
+        },
+        "fr": {
+          "original": "Sorry, something went wrong.",
+          "translation": "Un problème s'est produit."
+        },
+        "pt": {
+          "original": "Sorry, something went wrong.",
+          "translation": "Algo saiu errado."
+        },
+        "ru": {
+          "original": "Sorry, something went wrong.",
+          "translation": "Произошла ошибка."
+        },
+        "es": {
+          "original": "Sorry, something went wrong.",
+          "translation": "Ocurrió un error."
+        }
+      }
+    },
+    "jagex_login_caption": {
+      "text": "RESERVE YOUR BLOCK N LOAD NAME!",
+      "data": {
+        "de": {
+          "original": "RESERVE YOUR BLOCK N LOAD NAME!",
+          "translation": "RESERVIER DIR DEINEN NAMEN FÜR BLOCK N LOAD!"
+        },
+        "fr": {
+          "original": "RESERVE YOUR BLOCK N LOAD NAME!",
+          "translation": "RÉSERVEZ VOTRE NOM DANS BLOCK N LOAD !"
+        },
+        "pt": {
+          "original": "RESERVE YOUR BLOCK N LOAD NAME!",
+          "translation": "RESERVE SEU NOME NO BLOCK N LOAD!"
+        },
+        "ru": {
+          "original": "RESERVE YOUR BLOCK N LOAD NAME!",
+          "translation": "ЗАБРОНИРУЙ СЕБЕ ИМЯ В BLOCK N LOAD!"
+        },
+        "es": {
+          "original": "RESERVE YOUR BLOCK N LOAD NAME!",
+          "translation": "¡RESERVA TU NOMBRE!"
+        }
+      }
+    },
+    "jagex_login_skip": {
+      "text": "Skip",
+      "data": {
+        "de": {
+          "original": "Skip",
+          "translation": "Überspringen"
+        },
+        "fr": {
+          "original": "Skip",
+          "translation": "Passer"
+        },
+        "pt": {
+          "original": "Skip",
+          "translation": "Pular"
+        },
+        "ru": {
+          "original": "Skip",
+          "translation": "Пропустить"
+        },
+        "es": {
+          "original": "Skip",
+          "translation": "Omitir"
+        }
+      }
+    },
+    "jagex_login_register": {
+      "text": "Register",
+      "data": {
+        "de": {
+          "original": "Register",
+          "translation": "Registrieren"
+        },
+        "fr": {
+          "original": "Register",
+          "translation": "Enregistrer"
+        },
+        "pt": {
+          "original": "Register",
+          "translation": "Registrar"
+        },
+        "ru": {
+          "original": "Register",
+          "translation": "Регистрация"
+        },
+        "es": {
+          "original": "Register",
+          "translation": "Registrarme"
+        }
+      }
+    },
+    "jagex_login_opt_in": {
+      "text": "Keep me up to date with the latest news, offers, and community events.",
+      "data": {
+        "de": {
+          "original": "Keep me up to date with the latest news, offers, and community events.",
+          "translation": "Haltet mich bei den letzten Neuigkeiten, Angeboten und Community-Events auf dem Laufenden."
+        },
+        "fr": {
+          "original": "Keep me up to date with the latest news, offers, and community events.",
+          "translation": "Je veux être informé des dernières infos et offres et des derniers événements de la communauté."
+        },
+        "pt": {
+          "original": "Keep me up to date with the latest news, offers, and community events.",
+          "translation": "Mantenha-me a par das notícias, ofertas e eventos da comunidade mais recentes."
+        },
+        "ru": {
+          "original": "Keep me up to date with the latest news, offers, and community events.",
+          "translation": "Присылать мне новости и обновления!"
+        },
+        "es": {
+          "original": "Keep me up to date with the latest news, offers, and community events.",
+          "translation": "Quiero recibir noticias y promociones relacionadas con el juego"
+        }
+      }
+    },
+    "jagex_login_nickname": {
+      "text": "Display Name",
+      "data": {
+        "de": {
+          "original": "Display Name",
+          "translation": "Anzeigename"
+        },
+        "fr": {
+          "original": "Display Name",
+          "translation": "Pseudo"
+        },
+        "pt": {
+          "original": "Display Name",
+          "translation": "Nome de Exibição"
+        },
+        "ru": {
+          "original": "Display Name",
+          "translation": "Показывать имя"
+        },
+        "es": {
+          "original": "Display Name",
+          "translation": "Nombre de usuario"
+        }
+      }
+    },
+    "login_server_select_caption": {
+      "text": "SERVER SELECT",
+      "data": {
+        "de": {
+          "original": "SERVER SELECT",
+          "translation": "SERVERAUSWAHL"
+        },
+        "fr": {
+          "original": "SERVER SELECT",
+          "translation": "CHOIX DU SERVEUR"
+        },
+        "pt": {
+          "original": "SERVER SELECT",
+          "translation": "SELEÇÃO DE SERVIDOR"
+        },
+        "ru": {
+          "original": "SERVER SELECT",
+          "translation": "ВЫБОР СЕРВЕРА"
+        },
+        "es": {
+          "original": "SERVER SELECT",
+          "translation": "ELEGIR SERVIDOR"
+        }
+      }
+    },
+    "login_server_select_remember": {
+      "text": "Remember settings",
+      "data": {
+        "de": {
+          "original": "Remember settings",
+          "translation": "An Einstellungen erinnern"
+        },
+        "fr": {
+          "original": "Remember settings",
+          "translation": "Mémoriser les paramètres"
+        },
+        "pt": {
+          "original": "Remember settings",
+          "translation": "Lembrar configurações"
+        },
+        "ru": {
+          "original": "Remember settings",
+          "translation": "Запомнить настройки"
+        },
+        "es": {
+          "original": "Remember settings",
+          "translation": "Recordar mis preferencias"
+        }
+      }
+    },
+    "login_server_select_enter": {
+      "text": "Enter",
+      "data": {
+        "de": {
+          "original": "Enter",
+          "translation": "Beitreten"
+        },
+        "fr": {
+          "original": "Enter",
+          "translation": "Se connecter"
+        },
+        "pt": {
+          "original": "Enter",
+          "translation": "Entrar"
+        },
+        "ru": {
+          "original": "Enter",
+          "translation": "Войти"
+        },
+        "es": {
+          "original": "Enter",
+          "translation": "Entrar"
+        }
+      }
+    },
+    "login_failed_title": {
+      "text": "Failed",
+      "data": {
+        "fr": {
+          "original": "Failed",
+          "translation": "Erreur"
+        },
+        "pt": {
+          "original": "Failed",
+          "translation": "Erro"
+        },
+        "es": {
+          "original": "Failed",
+          "translation": "Error"
+        },
+        "de": {
+          "original": "Failed",
+          "translation": "Fehlgeschlagen"
+        },
+        "ru": {
+          "original": "Failed",
+          "translation": "Не удалось"
+        }
+      }
+    },
+    "login_failed_relogin": {
+      "text": "Relogin",
+      "data": {
+        "fr": {
+          "original": "Relogin",
+          "translation": "Se reconnecter"
+        },
+        "pt": {
+          "original": "Relogin",
+          "translation": "Entrar de novo"
+        },
+        "es": {
+          "original": "Relogin",
+          "translation": "Reiniciar"
+        },
+        "de": {
+          "original": "Relogin",
+          "translation": "Erneut einloggen"
+        },
+        "ru": {
+          "original": "Relogin",
+          "translation": "Зайти еще раз"
+        }
+      }
+    },
+    "login_failed_exit_from_game": {
+      "text": "Exit from game",
+      "data": {
+        "fr": {
+          "original": "Exit from game",
+          "translation": "Quitter le jeu"
+        },
+        "pt": {
+          "original": "Exit from game",
+          "translation": "Sair do jogo"
+        },
+        "es": {
+          "original": "Exit from game",
+          "translation": "Salir"
+        },
+        "de": {
+          "original": "Exit from game",
+          "translation": "Spiel verlassen"
+        },
+        "ru": {
+          "original": "Exit from game",
+          "translation": "Выход из игры"
+        }
+      }
+    },
+    "jagex_login_email_placeholder": {
+      "text": "someone@example.com",
+      "data": {
+        "fr": {
+          "original": "someone@example.com",
+          "translation": "exemple@exemple.com"
+        },
+        "pt": {
+          "original": "someone@example.com",
+          "translation": "fulano@exemplo.com"
+        },
+        "es": {
+          "original": "someone@example.com",
+          "translation": "Correo electrónico"
+        },
+        "de": {
+          "original": "someone@example.com",
+          "translation": "jemand@beispiel.de"
+        },
+        "ru": {
+          "original": "someone@example.com",
+          "translation": "someone@example.com"
+        }
+      }
+    },
+    "jagex_error_BNL-1002-2": {
+      "text": "Account is already linked to another Steam profile",
+      "data": {
+        "fr": {
+          "original": "Account is already linked to another Steam profile",
+          "translation": "Ce compte est déjà associé à un autre profil Steam."
+        },
+        "de": {
+          "original": "Account is already linked to another Steam profile",
+          "translation": "Dieses Konto ist bereits mit einem anderen Steamprofil verbunden."
+        },
+        "es": {
+          "original": "Account is already linked to another Steam profile",
+          "translation": "Esa cuenta ya está vinculada a otro perfil de Steam."
+        },
+        "pt": {
+          "original": "Account is already linked to another Steam profile",
+          "translation": "Esta conta já está associada a outro perfil do Steam"
+        },
+        "ru": {
+          "original": "Account is already linked to another Steam profile",
+          "translation": "Учетная запись уже привязана к другому профилю Steam."
+        }
+      }
+    },
+    "jagex_error_BNL-1004-10": {
+      "text": "Sorry, your display name contains invalid characters",
+      "data": {
+        "ru": {
+          "original": "Sorry, your display name contains invalid characters",
+          "translation": "Отображаемое имя содержит недопустимые символы"
+        },
+        "es": {
+          "original": "Sorry, your display name contains invalid characters",
+          "translation": "El nombre contiene caracteres no válidos."
+        },
+        "de": {
+          "original": "Sorry, your display name contains invalid characters",
+          "translation": "Dein Anzeigename enthält ungültige Zeichen."
+        },
+        "fr": {
+          "original": "Sorry, your display name contains invalid characters",
+          "translation": "Votre pseudo contient des caractères non valides."
+        },
+        "pt": {
+          "original": "Sorry, your display name contains invalid characters",
+          "translation": "Seu nome de exibição contém caracteres inválidos."
+        }
+      }
+    },
+    "login_server_select_ping": {
+      "text": "Ping",
+      "data": {
+        "ru": {
+          "original": "Ping",
+          "translation": "Пинг"
+        },
+        "es": {
+          "original": "Ping",
+          "translation": "Ping"
+        },
+        "de": {
+          "original": "Ping",
+          "translation": "Ping"
+        },
+        "pt": {
+          "original": "Ping",
+          "translation": "Ping"
+        },
+        "fr": {
+          "original": "Ping",
+          "translation": "Ping"
+        }
+      }
+    },
+    "jagex_login_description_full": {
+      "text": "Give us an email address and validate, and you'll get 330 free Platinum Bars for skins or Heroes!",
+      "data": {
+        "de": {
+          "original": "Give us an email address and validate, and you'll get 330 free Platinum Bars for skins or Heroes!",
+          "translation": "Gib eine E-Mail-Adresse an und bestätige diese, um 330 Platinbarren für neue Skins und Helden zu bekommen!"
+        },
+        "pt": {
+          "original": "Give us an email address and validate, and you'll get 330 free Platinum Bars for skins or Heroes!",
+          "translation": "Insira um endereço de e-mail e confirme-o para receber 330 barras de platina, que podem ser gastas em visuais ou heróis!"
+        },
+        "es": {
+          "original": "Give us an email address and validate, and you'll get 330 free Platinum Bars for skins or Heroes!",
+          "translation": "¡Ingresa tu dirección de correo electrónico y al validarla recibirás 330 barras de platino de regalo!"
+        },
+        "fr": {
+          "original": "Give us an email address and validate, and you'll get 330 free Platinum Bars for skins or Heroes!",
+          "translation": "Entrez votre adresse électronique et validez-la pour recevoir 330 lingots de platine à utiliser pour débloquer des apparences ou des héros !"
+        },
+        "ru": {
+          "original": "Give us an email address and validate, and you'll get 330 free Platinum Bars for skins or Heroes!",
+          "translation": "Напиши нам свой адрес электронной почты, а затем подтверди его. После этого ты получишь 330 платиновых слитков на покупку обликов или героев!"
+        }
+      }
+    },
+    "jagex_login_description_demo": {
+      "text": "Give us an email address and validate, and you'll unlock the exclusive 'Fixie Juan' skin for O.P. Juan Shinobi in the full game, so when you do buy Block N Load, you'll have an extra skin waiting for you!",
+      "data": {
+        "de": {
+          "original": "Give us an email address and validate, and you'll unlock the exclusive 'Fixie Juan' skin for O.P. Juan Shinobi in the full game, so when you do buy Block N Load, you'll have an extra skin waiting for you!",
+          "translation": "Wenn du eine E-Mail-Adresse angibst und diese bestätigst, schaltest du das exklusive 'Fixie Juan'-Aussehen für O.P. Juan Shinobi für die Vollversion frei. Wenn du Block N Load kaufst, wartet also ein extra Aussehen auf dich!"
+        },
+        "pt": {
+          "original": "Give us an email address and validate, and you'll unlock the exclusive 'Fixie Juan' skin for O.P. Juan Shinobi in the full game, so when you do buy Block N Load, you'll have an extra skin waiting for you!",
+          "translation": "Insira um endereço de e-mail e confirme-o para desbloquear o visual \"Ninja de Bicicleta\" exclusivo para O.P. Juan Shinobi no jogo completo. Desta forma, quando você comprar o Block N Load, terá um visual extra esperando por você!"
+        },
+        "es": {
+          "original": "Give us an email address and validate, and you'll unlock the exclusive 'Fixie Juan' skin for O.P. Juan Shinobi in the full game, so when you do buy Block N Load, you'll have an extra skin waiting for you!",
+          "translation": "¡Ingresa tu dirección de correo electrónico y al validarla recibirás una exclusiva vestimenta ciclista para Juan! ¡Este nuevo aspecto estará disponible en la versión completa del juego una vez que lo hayas comprado!"
+        },
+        "fr": {
+          "original": "Give us an email address and validate, and you'll unlock the exclusive 'Fixie Juan' skin for O.P. Juan Shinobi in the full game, so when you do buy Block N Load, you'll have an extra skin waiting for you!",
+          "translation": "Entrez votre adresse électronique et validez-la pour débloquer l'apparence exclusive « Fixie Juan » pour O.P. Juan Shinobi dans le jeu complet, afin de profiter d'une apparence supplémentaire directement lorsque vous achèterez Block N Load !"
+        },
+        "ru": {
+          "original": "Give us an email address and validate, and you'll unlock the exclusive 'Fixie Juan' skin for O.P. Juan Shinobi in the full game, so when you do buy Block N Load, you'll have an extra skin waiting for you!",
+          "translation": "Напиши нам свой адрес электронной почты, а затем подтверди его. После этого ты получишь эксклюзивную внешность Fixie Juan, которая как нельзя лучше подойдет герою O.P. Juan Shinobi. Просто купи полную версию игры Block N Load — этот бонус уже будет внутри."
+        }
+      }
+    },
+    "jagex_login_description_name": {
+      "text": "Enter your display name to reserve it in Block N Load.",
+      "data": {
+        "de": {
+          "original": "Enter your display name to reserve it in Block N Load.",
+          "translation": "Gib einen Anzeigenamen ein, um ihn für Block N Load zu reservieren."
+        },
+        "pt": {
+          "original": "Enter your display name to reserve it in Block N Load.",
+          "translation": "Insira o seu nome de exibição para reservá-lo no Block N Load."
+        },
+        "es": {
+          "original": "Enter your display name to reserve it in Block N Load.",
+          "translation": "Ingresa el nombre que quieres usar en Block N Load."
+        },
+        "fr": {
+          "original": "Enter your display name to reserve it in Block N Load.",
+          "translation": "Entrez votre pseudo pour le réserver dans Block N Load."
+        },
+        "ru": {
+          "original": "Enter your display name to reserve it in Block N Load.",
+          "translation": "Введи свое игровое имя, и узнаешь, не занято ли оно кем-то другим."
+        }
+      }
+    },
+    "jagex_login_optional": {
+      "text": "(optional)",
+      "data": {
+        "de": {
+          "original": "(optional)",
+          "translation": "(optional)"
+        },
+        "es": {
+          "original": "(optional)",
+          "translation": "(opcional)"
+        },
+        "pt": {
+          "original": "(optional)",
+          "translation": "(opcional)"
+        },
+        "fr": {
+          "original": "(optional)",
+          "translation": "(facultatif)"
+        },
+        "ru": {
+          "original": "(optional)",
+          "translation": "(по желанию)"
+        }
+      }
+    },
+    "jagex_login_required": {
+      "text": "(required)",
+      "data": {
+        "de": {
+          "original": "(required)",
+          "translation": "(benötigt)"
+        },
+        "es": {
+          "original": "(required)",
+          "translation": "(obligatorio)"
+        },
+        "pt": {
+          "original": "(required)",
+          "translation": "(obrigatório)"
+        },
+        "fr": {
+          "original": "(required)",
+          "translation": "(requis)"
+        },
+        "ru": {
+          "original": "(required)",
+          "translation": "(обязательно)"
+        }
+      }
+    },
+    "jagex_error_BNL-1004-11": {
+      "text": "Sorry, your display name cannot contain square brackets ( [ or ] ).",
+      "data": {
+        "de": {
+          "original": "Sorry, your display name cannot contain square brackets ( [ or ] ).",
+          "translation": "Dein Anzeigename darf keine eckigen Klammern enthalten ( [ oder ] )."
+        },
+        "es": {
+          "original": "Sorry, your display name cannot contain square brackets ( [ or ] ).",
+          "translation": "El nombre contiene caracteres no válidos."
+        },
+        "pt": {
+          "original": "Sorry, your display name cannot contain square brackets ( [ or ] ).",
+          "translation": "Seu nome de exibição não pode conter colchetes: [ ou ]."
+        },
+        "fr": {
+          "original": "Sorry, your display name cannot contain square brackets ( [ or ] ).",
+          "translation": "Votre pseudo ne peut contenir des crochets ( [ ou ] )."
+        },
+        "ru": {
+          "original": "Sorry, your display name cannot contain square brackets ( [ or ] ).",
+          "translation": "К сожалению, в имени нельзя использовать квадратные скобки («[» и «]»)."
+        }
+      }
+    },
+    "error_login_denied_content_authentication_failed": {
+      "text": "ERROR: Game content corrupted. You need verify integrity of the game cache through Steam or reinstall Block N Load.",
+      "data": {
+        "ru": {
+          "original": "ERROR: Game content corrupted. You need verify integrity of the game cache through Steam or reinstall Block N Load.",
+          "translation": "ОШИБКА: игровые данные повреждены. Восстановите целостность кэша через Steam или переустановите Block N Load."
+        },
+        "pt": {
+          "original": "ERROR: Game content corrupted. You need verify integrity of the game cache through Steam or reinstall Block N Load.",
+          "translation": "ERRO: conteúdo de jogo corrompido. É preciso verificar a integridade do cache do jogo através do Steam ou reinstalar o Block N Load"
+        },
+        "es": {
+          "original": "ERROR: Game content corrupted. You need verify integrity of the game cache through Steam or reinstall Block N Load.",
+          "translation": "ERROR: Ocurrió un problema con los archivos del juego. Verifica la integridad de caché del juego mediante Steam o reinstálalo."
+        },
+        "de": {
+          "original": "ERROR: Game content corrupted. You need verify integrity of the game cache through Steam or reinstall Block N Load.",
+          "translation": "FEHLER: Spielinhalt ist beschädigt. Du musst den Spiel-Cache überprüfen über Steam oder das Spiel neu installieren."
+        },
+        "fr": {
+          "original": "ERROR: Game content corrupted. You need verify integrity of the game cache through Steam or reinstall Block N Load.",
+          "translation": "ERREUR : Contenu corrompu. Vérifiez l'intégrité du cache du jeu sur Steam ou réinstallez le jeu."
+        }
+      }
+    },
+    "jagex_login_characters_left": {
+      "text": "Characters Left: ",
+      "data": {
+        "de": {
+          "original": "Characters Left: ",
+          "translation": "Übrige Zeichen:"
+        },
+        "pt": {
+          "original": "Characters Left: ",
+          "translation": "Caracteres restantes:"
+        },
+        "es": {
+          "original": "Characters Left: ",
+          "translation": "Caracteres restantes:"
+        },
+        "ru": {
+          "original": "Characters Left: ",
+          "translation": "Символов осталось:"
+        },
+        "fr": {
+          "original": "Characters Left: ",
+          "translation": "Caractères restants :"
+        }
+      }
+    },
+    "intro_epilepsy_warning_caption": {
+      "text": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+      "data": {
+        "en": {
+          "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+          "translation": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>"
+        },
+        "es": {
+          "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+          "translation": "<color=#ffffffff>ADVERTENCIA IMPORTANTE SOBRE LA EPILEPSIA FOTOSENSIBLE Y EL USO DE VIDEOJUEGOS</color>"
+        },
+        "de": {
+          "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+          "translation": "<color=#ffffffff>WICHTIGE GESUNDHEITSWARNUNG ZU VIDEOSPIELEN: PHOTOSENSITIVE ANFÄLLE</color>"
+        },
+        "pt": {
+          "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+          "translation": "<color=#ffffffff>IMPORTANTE ALERTA DE SAÚDE RELATIVA AO USO DE VIDEOGAMES: CRISES EPILÉPTICAS FOTOSSENSÍVEIS</color>"
+        },
+        "fr": {
+          "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+          "translation": "<color=#ffffffff>AVERTISSEMENT IMPORTANT RELATIF AUX RISQUES DE CRISES D'ÉPILEPSIE PHOTOSENSIBLE</color>"
+        },
+        "ru": {
+          "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+          "translation": "<color=#ffffffff>ПРЕДУПРЕЖДЕНИЕ О ВОЗМОЖНОЙ ОПАСНОСТИ ИГР ДЛЯ ЗДОРОВЬЯ: ФОТОГЕННАЯ ЭПИЛЕПСИЯ</color>"
+        }
+      }
+    },
+    "intro_epilepsy_warning_text": {
+      "text": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>",
+      "data": {
+        "en": {
+          "original": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>",
+          "translation": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>"
+        },
+        "es": {
+          "original": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>",
+          "translation": "Un pequeño número de personas pueden llegar a sufrir ataques epilépticos o desmayos a causa de los destellos o los diferentes patrones de luz que ven cuando miran televisión o juegan videojuegos, aunque nunca antes hayan sufrido una situación similar ni tengan antecedentes de epilepsia en su historia clínica. Entre los síntomas más comunes de este tipo de ataques se destacan los siguientes: convulsiones, vértigo, visión alterada, contorsiones de ojos o de músculos, movimientos involuntarios, temblores, desorientación mental, pérdida de conocimiento y desmayos. <color=#ffffffff>SI PRESENTAS ALGUNO DE ESOS SÍNTOMAS, DEJA DE JUGAR DE INMEDIATO Y CONSULTA UN MÉDICO.</color>"
+        },
+        "de": {
+          "original": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>",
+          "translation": "Bei einem sehr kleinen Prozentsatz von Menschen können Anfälle auftreten, wenn sie bestimmten visuellen Reizen ausgesetzt sind, z. B. aufblitzenden Lichtern oder Mustern, die in Videospielen vorkommen. Auch Menschen ohne Vorgeschichte von Anfällen oder Epilepsie können ein nicht diagnostiziertes Leiden haben, das beim Anschauen von Videospielen zu diesen 'photosensitiven epileptischen Anfällen' führt. Zu den Symptomen dieser Anfälle gehören Schwindelgefühl, veränderte Wahrnehmung, Augen- oder Muskelzucken, Zittern an Armen oder Beinen, Desorientierung, Verwirrung und kurzzeitiger Bewusstseinsverlust. Bei einem Anfall kann es auch zu Ohnmacht oder Krämpfen kommen, die zu Stürzen oder Verletzungen führen können. <color=#ffffffff>STELLST DU EINES DIESER SYMPTOME BEI DIR FEST, BEENDE SOFORT DAS SPIEL UND SUCHE EINEN ARZT AUF.</color>"
+        },
+        "pt": {
+          "original": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>",
+          "translation": "Um número muito pequeno de indivíduos pode ter crises epilépticas ao ser exposto a certas imagens visuais, incluindo luzes intermitentes ou padrões que podem ser exibidos em videogames. Mesmo aqueles que não tenham histórico de convulsões ou epilepsia podem ter algum distúrbio que cause \"crises epilépticas fotossensíveis\" enquanto jogam videogames. Essas crises podem ter variados sintomas, incluindo tonturas, visão alterada, contração dos olhos ou face, movimentos abruptos de braços ou pernas, desorientação, confusão ou perda momentânea de consciência. As crises epilépticas também podem causar perda de consciência ou convulsões, que podem levar a ferimentos por queda ou impacto contra objetos próximos. <color=#ffffffff>PARE DE JOGAR IMEDIATAMENTE E CONSULTE UM MÉDICO SE TIVER QUALQUER UM DESSES SINTOMAS.</color>"
+        },
+        "fr": {
+          "original": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>",
+          "translation": "Une minorité de personnes peuvent être sujettes à des crises d'épilepsie lorsqu'elles sont exposées à certaines images visuelles, notamment des lumières ou motifs clignotants présents dans les jeux vidéos. Les personnes n'ayant aucun antécédent de crises convulsives ou d'épilepsie peuvent également présenter un état non diagnostiqué pouvant entraîner des crises d'« épilepsie photosensible » lorsqu'elles jouent à un jeu vidéo. Ces crises se traduisent pas divers symptômes, notamment des étourdissements, des troubles de la vision, des contractions oculaires ou faciales, des tremblements dans les bras ou les jambes, une sensation de désorientation, de confusion, ou une perte de conscience. Les crises d'épilepsie peuvent également causer une perte de connaissance ou des convulsions pouvant entraîner des blessures en cas de chute ou de choc sur des objets à proximité. <color=#ffffffff>CESSEZ IMMÉDIATEMENT DE JOUER ET CONSULTEZ VOTRE MÉDECIN SI VOUS SOUFFREZ DE L'UN DE CES SYMPTÔMES.</color>"
+        },
+        "ru": {
+          "original": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>",
+          "translation": "В редких случаях некоторые люди подвержены приступам эпилепсии в результате воздействия вспышек света или мерцающих изображений, которые могут фигурировать в играх. Даже у лиц, ранее не страдавших от этого заболевания, возможно наличие недиагностированной эпилепсии, из-за которой во время игры может произойти фотогенный эпилептический припадок. Такие припадки могут сопровождаться различными симптомами: головокружение, нарушение зрительного восприятия, подергивание лицевых или глазных мышц, дрожание рук или ног, потеря ориентации, помрачение сознания или временное нарушение восприятия. В ходе припадков также возможна потеря сознания или возникновение судорог, которые могут привести к травмам в результате падения или столкновения с окружающими объектами. <color=#ffffffff>В СЛУЧАЕ ВОЗНИКНОВЕНИЯ ЛЮБОГО ИЗ ЭТИХ СИМПТОМОВ НЕМЕДЛЕННО ПРЕКРАТИТЕ ИГРУ И ПРОКОНСУЛЬТИРУЙТЕСЬ С ВРАЧОМ.</color>"
+        }
+      }
+    },
+    "error_steam_failed_to_initialize": {
+      "text": "Steam failed to initialize.\nExit Block N Load and then restart Steam.",
+      "data": {
+        "ru": {
+          "original": "Steam failed to initialize.\nExit Block N Load and then restart Steam.",
+          "translation": "Steam не найден.\nВыйдите из Block N Load и перезапустите Steam."
+        },
+        "fr": {
+          "original": "Steam failed to initialize.\nExit Block N Load and then restart Steam.",
+          "translation": "Erreur d'initialisation de Steam.\nFermez Block N Load puis redémarrez Steam."
+        },
+        "pt": {
+          "original": "Steam failed to initialize.\nExit Block N Load and then restart Steam.",
+          "translation": "Falha ao iniciar o Steam.\nFeche o Block N Load e reinicie o Steam."
+        },
+        "es": {
+          "original": "Steam failed to initialize.\nExit Block N Load and then restart Steam.",
+          "translation": "Error al iniciar Steam.\nCierra Block N Load y vuelve a iniciar Steam."
+        },
+        "de": {
+          "original": "Steam failed to initialize.\nExit Block N Load and then restart Steam.",
+          "translation": "Steam konnte nicht gestartet werden.\nSchließe Block N Load und starte Steam neu."
+        }
+      }
+    },
+    "error_eac_non_runtime": {
+      "text": "EasyAntiCheat is not running. \nPlease try restarting Block N Load and EasyAntiCheat.",
+      "data": {
+        "ru": {
+          "original": "EasyAntiCheat is not running. \nPlease try restarting Block N Load and EasyAntiCheat.",
+          "translation": "EasyAntiCheat не работает. \nПожалуйста, перезапустите \nBlock N Load и EasyAntiCheat."
+        },
+        "fr": {
+          "original": "EasyAntiCheat is not running. \nPlease try restarting Block N Load and EasyAntiCheat.",
+          "translation": "EasyAntiCheat ne fonctionne pas. \nRedémarrez Block N Load puis EasyAntiCheat."
+        },
+        "pt": {
+          "original": "EasyAntiCheat is not running. \nPlease try restarting Block N Load and EasyAntiCheat.",
+          "translation": "EasyAntiCheat não está ativado. \nTente reiniciar o Block N Load e o sistema EasyAntiCheat."
+        },
+        "es": {
+          "original": "EasyAntiCheat is not running. \nPlease try restarting Block N Load and EasyAntiCheat.",
+          "translation": "EasyAntiCheat no se está ejecutando.\nReinicia Block N Load junto con EasyAntiCheat."
+        },
+        "de": {
+          "original": "EasyAntiCheat is not running. \nPlease try restarting Block N Load and EasyAntiCheat.",
+          "translation": "EasyAntiCheat ist nicht an. \nBitte starte Block N Load und EasyAntiCheat neu."
+        },
+        "en": {
+          "original": "EasyAntiCheat is not running. \nPlease try restarting Block N Load and EasyAntiCheat.",
+          "translation": "EasyAntiCheat is not running. \nPlease try restarting \nBlock N Load and EasyAntiCheat."
+        }
+      }
+    },
+    "error_eac_not_authenticationed": {
+      "text": "EasyAntiCheat has not been able to authenticate. \nPlease try restarting Block N Load.",
+      "data": {
+        "en": {
+          "original": "EasyAntiCheat has not been able to authenticate.",
+          "translation": "EasyAntiCheat has not been able to authenticate."
+        },
+        "es": {
+          "original": "EasyAntiCheat has not been able to authenticate. \nPlease try restarting Block N Load.",
+          "translation": "Error al autenticar EasyAntiCheat.\nReinicia Block N Load."
+        },
+        "ru": {
+          "original": "EasyAntiCheat has not been able to authenticate. \nPlease try restarting Block N Load.",
+          "translation": "EasyAntiCheat не смог авторизоваться. \nПожалуйста, перезапустите Block N Load."
+        },
+        "de": {
+          "original": "EasyAntiCheat has not been able to authenticate. \nPlease try restarting Block N Load.",
+          "translation": "EasyAntiCheat konnte die Authentifizierung nicht durchführen. \nBitte versuch einmal, das Spiel neuzustarten."
+        },
+        "fr": {
+          "original": "EasyAntiCheat has not been able to authenticate. \nPlease try restarting Block N Load.",
+          "translation": "Échec de l'authentification par EasyAntiCheat. \nRedémarrez Block N Load."
+        },
+        "pt": {
+          "original": "EasyAntiCheat has not been able to authenticate. \nPlease try restarting Block N Load.",
+          "translation": "Não foi possível autenticar o EasyAntiCheat. \nTente reiniciar o Block N Load."
+        }
+      }
+    },
+    "error_eac_banned": {
+      "text": "You have been banned by EasyAntiCheat and will not be able to play matches.",
+      "data": {
+        "en": {
+          "original": "You have been banned by EasyAntiCheat and will not be able to play matches.",
+          "translation": "You have been banned by EasyAntiCheat and will not be able to play matches."
+        },
+        "es": {
+          "original": "You have been banned by EasyAntiCheat and will not be able to play matches.",
+          "translation": "EasyAntiCheat bloqueó tu cuenta y no podrás seguir jugando."
+        },
+        "ru": {
+          "original": "You have been banned by EasyAntiCheat and will not be able to play matches.",
+          "translation": "Вы заблокированы EasyAntiCheat и не сможете участвовать в матчах."
+        },
+        "de": {
+          "original": "You have been banned by EasyAntiCheat and will not be able to play matches.",
+          "translation": "Du wurdest von EasyAntiCheat gebannt und kannst keine Matche mehr spielen."
+        },
+        "fr": {
+          "original": "You have been banned by EasyAntiCheat and will not be able to play matches.",
+          "translation": "Vous avez été exclu par EasyAntiCheat et ne pouvez pas rejoindre de parties."
+        },
+        "pt": {
+          "original": "You have been banned by EasyAntiCheat and will not be able to play matches.",
+          "translation": "Você foi banido pelo sistema EasyAntiCheat e não poderá jogar nenhuma partida."
+        }
+      }
+    },
+    "error_eac_violation": {
+      "text": "EasyAntiCheat has detected a violation. \nPlease see the Block N Load support site for help.",
+      "data": {
+        "es": {
+          "original": "EasyAntiCheat has detected a violation. \nPlease see the Block N Load support site for help.",
+          "translation": "EasyAntiCheat detectó una anomalía.\nVisita el sitio web de Block N Load para más información."
+        },
+        "ru": {
+          "original": "EasyAntiCheat has detected a violation. \nPlease see the Block N Load support site for help.",
+          "translation": "EasyAntiCheat обнаружил нарушение. \nОбратитесь за помощью на сайт поддержки Block N Load."
+        },
+        "de": {
+          "original": "EasyAntiCheat has detected a violation. \nPlease see the Block N Load support site for help.",
+          "translation": "EasyAntiCheat hat einen Verstoß entdeckt. \nBitte besuch die Supportseite von Block N Load für mehr Infos."
+        },
+        "fr": {
+          "original": "EasyAntiCheat has detected a violation. \nPlease see the Block N Load support site for help.",
+          "translation": "EasyAntiCheat a détecté une infraction. \n Consultez le site de support de Block N Load pour en savoir plus."
+        },
+        "pt": {
+          "original": "EasyAntiCheat has detected a violation. \nPlease see the Block N Load support site for help.",
+          "translation": "EasyAntiCheat detectou uma violação. \nConfira a página de suporte do Block N Load para assistência."
+        },
+        "en": {
+          "original": "EasyAntiCheat has detected a violation.",
+          "translation": "EasyAntiCheat has detected a violation problem!"
+        }
+      }
+    },
+    "login_screen_consent_notice": {
+      "text": "NOTICE",
+      "data": {
+        "en": {
+          "original": "NOTICE",
+          "translation": "NOTICE"
+        },
+        "ru": {
+          "original": "NOTICE",
+          "translation": "УВЕДОМЛЕНИЕ"
+        }
+      }
+    },
+    "login_screen_consent_description1": {
+      "text": "   Hey! To make your experience better, we at Toadman Interactive would like to gather some of your data. \n   That can be information about your progression, bugs you experience, your characters etc. \n    To learn more about types of data we collect and how we process it, please read our Privacy Policy",
+      "data": {
+        "en": {
+          "original": "   Hey! To make your experience better, we at Toadman Interactive would like to gather some of your data. \n   That can be information about your progression, bugs you experience, your characters etc. \n    To learn more about types of data we collect and how we process it, please read our Privacy Policy",
+          "translation": "   Hey! To make your experience better, we at Toadman Interactive would like to gather some of your data. \n   That can be information about your progression, bugs you experience, your characters etc. \n    To learn more about types of data we collect and how we process it, please read our Privacy Policy"
+        }
+      }
+    },
+    "login_screen_consent_privacy_accept": {
+      "text": "ACCEPT",
+      "data": {
+        "en": {
+          "original": "ACCEPT",
+          "translation": "ACCEPT"
+        },
+        "ru": {
+          "original": "ACCEPT",
+          "translation": "ПРИНЯТЬ"
+        }
+      }
+    },
+    "login_screen_consent_description2": {
+      "text": "To help support our games and make them enjoyable for all the players, we ask for your optional consent to the collection of data about you. \n    You can recall your consent at any time by sending us an email to info@toadmaninteractive.com",
+      "data": {
+        "en": {
+          "original": "To help support our games and make them enjoyable for all the players, we ask for your optional consent to the collection of data about you. \n    You can recall your consent at any time by sending us an email to info@toadmaninteractive.com",
+          "translation": "To help support our games and make them enjoyable for all the players, we ask for your optional consent to the collection of data about you. \n    You can recall your consent at any time by sending us an email to info@toadmaninteractive.com"
+        }
+      }
+    }
+  }
+}

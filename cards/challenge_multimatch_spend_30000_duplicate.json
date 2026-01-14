@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_spend_30000_duplicate",
+  "scope": "public",
+  "name": {
+    "text": "Big Spender - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Gastador - Várias Partidas"
+      },
+      "de": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Big Spender - Multimatch"
+      },
+      "fr": {
+        "original": "Big Spender - Multimatch",
+        "translation": "La folie des grandeurs (multi)"
+      },
+      "es": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Derroche de recursos"
+      },
+      "ru": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Сладкая жизнь (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Spend 12,000 Bricks on any types of Block over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Gastar 12.000 tijolos em qualquer tipo de bloco num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Verwende in egal wie vielen Matchen 12.000 Bausteine auf beliebige Blöcke."
+      },
+      "fr": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Dépenser 12 000 briques tous blocs confondus (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Gasta 12.000 cubos en cualquier tipo de bloques en una o más partidas"
+      },
+      "ru": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Потрать 12000 кирпичей на блоки любого типа за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "spend",
+  "counters": [
+    {
+      "type": "score",
+      "score": "blocks_built_resource"
+    },
+    {
+      "type": "score",
+      "score": "devices_built_resource"
+    },
+    {
+      "type": "score",
+      "score": "hero_blocks_built_resource"
+    }
+  ],
+  "total_value_required": 12000,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_foam": 200
+  }
+}

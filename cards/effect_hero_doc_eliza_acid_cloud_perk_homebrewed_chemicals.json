@@ -1,0 +1,18 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_doc_eliza_acid_cloud_perk_homebrewed_chemicals",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 4,
+    "interval_effects": [],
+    "interval": 0.33,
+    "constant_effects": [
+      "effect_hero_doc_eliza_acid_cloud_damage_perk_homebrewed_chemicals"
+    ]
+  }
+}

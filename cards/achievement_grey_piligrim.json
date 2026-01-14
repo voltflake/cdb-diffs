@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_grey_piligrim",
+  "scope": "public",
+  "steam_tag": "achievement_grey_piligrim",
+  "requires_stats_int": {},
+  "requires_stats_float": {
+    "float_travel_distance": 10000
+  }
+}

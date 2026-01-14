@@ -1,0 +1,6276 @@
+{
+  "category": "map",
+  "_id": "map_tt_boxer",
+  "scope": "public",
+  "name": {
+    "text": "Luftschloss",
+    "data": {
+      "de": {
+        "original": "Luftschloss",
+        "translation": "Luftschloss"
+      },
+      "pt": {
+        "original": "Luftschloss",
+        "translation": "Luftschloss"
+      },
+      "es": {
+        "original": "Luftschloss",
+        "translation": "Luftschloss"
+      },
+      "ru": {
+        "original": "Luftschloss",
+        "translation": "Luftschloss"
+      },
+      "fr": {
+        "original": "Luftschloss",
+        "translation": "Luftschloss"
+      }
+    }
+  },
+  "description": {
+    "text": "<color=\"#cf9736\">Course:</color> Luftschloss\n<color=\"#cf9736\">Hero:</color> Sweet Science\n\nSweet Science’s secret training base is full of traps. No surprise there - a dangerous man is bound to have a dangerous home.",
+    "data": {
+      "es": {
+        "original": "<color=\"#cf9736\">Course:</color> Luftschloss\n<color=\"#cf9736\">Hero:</color> Sweet Science\n\nSweet Science’s secret training base is full of traps. No surprise there - a dangerous man is bound to have a dangerous home.",
+        "translation": "<color=\"#cf9736\">Desafío:</color> Luftschloss\n<color=\"#cf9736\">Personaje:</color> Sweet Science\n\nRecorre el castillo secreto de Sweet Science, un lugar lleno de trampas, como era de esperar de un hombre tan peligroso."
+      },
+      "de": {
+        "original": "<color=\"#cf9736\">Course:</color> Luftschloss\n<color=\"#cf9736\">Hero:</color> Sweet Science\n\nSweet Science’s secret training base is full of traps. No surprise there - a dangerous man is bound to have a dangerous home.",
+        "translation": "<color=“#cf9736“>Parcours:</color> Luftschloss\n<color=“#cf9736“>Held:</color> Sweet Science\n\nDie geheime Trainingsbasis von Sweet Science ist voller Fallen. Es wird wohl niemanden groß überraschen, dass ein gefährlicher Mann auch ein gefährliches Zuhause hat."
+      },
+      "fr": {
+        "original": "<color=\"#cf9736\">Course:</color> Luftschloss\n<color=\"#cf9736\">Hero:</color> Sweet Science\n\nSweet Science’s secret training base is full of traps. No surprise there - a dangerous man is bound to have a dangerous home.",
+        "translation": "<color=\"#cf9736\">Parcours :</color> Luftschloss\n<color=\"#cf9736\">Héros :</color> Sweet Science\n\nLa base d'entraînement secrète de Sweet Science est truffée de pièges. Mais ça n'étonnera personne : tout castagneur qui se respecte se doit d'avoir un chez-lui tout aussi dangereux !"
+      },
+      "ru": {
+        "original": "<color=\"#cf9736\">Course:</color> Luftschloss\n<color=\"#cf9736\">Hero:</color> Sweet Science\n\nSweet Science’s secret training base is full of traps. No surprise there - a dangerous man is bound to have a dangerous home.",
+        "translation": "<color=\"#cf9736\">Карта:</color> Luftschloss\n<color=\"#cf9736\">Герой:</color> Sweet Science\n\nСекретная тренировочная база Sweet Science полна ловушек. Удивляться тут нечему: у опасного человека должен быть опасный дом."
+      },
+      "pt": {
+        "original": "<color=\"#cf9736\">Course:</color> Luftschloss\n<color=\"#cf9736\">Hero:</color> Sweet Science\n\nSweet Science’s secret training base is full of traps. No surprise there - a dangerous man is bound to have a dangerous home.",
+        "translation": "<color=\"#cf9736\">Percurso:</color> Luftschloss\n<color=\"#cf9736\">Herói:</color> Sweet Science\n\nA base secreta de treinamento de Sweet Science é cheia de armadilhas. Isso não é surpresa nenhuma - um homem perigoso há de ter uma casa perigosa."
+      }
+    }
+  },
+  "image": "",
+  "large_image": "",
+  "data": {
+    "version": 215,
+    "schema": 4,
+    "match": "time_trial",
+    "color_palette": [
+      {
+        "r": 182,
+        "g": 182,
+        "b": 182,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 255,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 128,
+        "g": 128,
+        "b": 128,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 128,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 255,
+        "b": 64,
+        "a": 255
+      },
+      {
+        "r": 128,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 192,
+        "g": 192,
+        "b": 192,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 172,
+        "b": 89,
+        "a": 255
+      },
+      {
+        "r": 174,
+        "g": 87,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 133,
+        "b": 74,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 6.5,
+          "y": 22,
+          "z": 19.5
+        },
+        "direction": "right",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 11.5,
+          "y": 33.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 33.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 33.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 33.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 33.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 33.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 33.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 31.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 31.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 31.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 36.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 2.5,
+          "y": 37.5,
+          "z": 76.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 36.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 33.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 16.5,
+          "y": 33.5,
+          "z": 71.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 1.5,
+          "y": 37.5,
+          "z": 70.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 26.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 26.5,
+          "z": 16.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 25.5,
+          "z": 16.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 25.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 42.5,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 39.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 39.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 5.5,
+          "y": 31.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 5.5,
+          "y": 31.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 31.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 39.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 2.5,
+          "y": 35.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 2.5,
+          "y": 34.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 45.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 37.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 37.5,
+          "z": 40.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 26.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 26.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 28.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 28.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 37.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 37.5,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 48.5,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 48.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 48.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 48.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 48.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 33.5,
+          "y": 41.5,
+          "z": 86.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 41.5,
+          "z": 86.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 40.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 39.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 37.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 37.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 37.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 37.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 32.5,
+          "y": 37.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 38.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 33.5,
+          "y": 39.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 39.5,
+          "z": 84.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 38.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 52.5,
+          "z": 37.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 46.5,
+          "y": 39.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 54.5,
+          "y": 38.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 54.5,
+          "y": 38.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 38.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 38.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 34.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 34.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 61.5,
+          "y": 39.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 61.5,
+          "y": 39.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 37.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 37.5,
+          "z": 56.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 34.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 29.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 75.5,
+          "y": 31.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 46.5,
+          "y": 40.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 46.5,
+          "y": 39.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 34,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 39.5,
+          "z": 37.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 40.5,
+          "z": 38.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 53.5,
+          "y": 37.5,
+          "z": 40.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 92.5,
+          "y": 66.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 108.5,
+          "y": 66.5,
+          "z": 66.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 108.5,
+          "y": 66.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 95.5,
+          "y": 64.5,
+          "z": 66.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 98.5,
+          "y": 69.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 102.5,
+          "y": 69.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 99.5,
+          "y": 67.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 101.5,
+          "y": 67.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 100.5,
+          "y": 66.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 100.5,
+          "y": 65,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 38.5,
+          "z": 56.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 42.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 42.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 41.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 35.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 35.5,
+          "z": 56.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 67.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 67.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 61.5,
+          "y": 68.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 68.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 66.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 54.5,
+          "y": 66.5,
+          "z": 70.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 66.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 66.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 98.5,
+          "y": 65.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 98.5,
+          "y": 65.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 102.5,
+          "y": 65.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 102.5,
+          "y": 65.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 45.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 46.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 45.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 44.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 36.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 36.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 37.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 37.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 38.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 38.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 31.5,
+          "z": 15.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 32.5,
+          "z": 15.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 33.5,
+          "z": 15.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 31.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 32.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 33.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 22.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 23.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 24.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 49.5,
+          "y": 38.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 70.5,
+          "y": 9.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 72.5,
+          "y": 10.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 75.5,
+          "y": 12.5,
+          "z": 15.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 14.5,
+          "z": 9.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 1800
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 23.5,
+          "z": 2.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 22.5,
+          "y": 52.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 52.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 27.5,
+          "y": 43.5,
+          "z": 3.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 1800
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 37.5,
+          "z": 3.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 43.5,
+          "y": 35.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 53.5,
+          "y": 30.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 19.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 7,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 76.5,
+          "y": 28.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 16.5,
+          "z": 1.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 48.5,
+          "y": 14.5,
+          "z": 3.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 14.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 70.5,
+          "y": 14.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 63.5,
+          "y": 52.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 42.5,
+          "z": 10.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 33.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 28.5,
+          "z": 1.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 98,
+          "z": 56.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 27.5,
+          "y": 73.5,
+          "z": 49.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 54.5,
+          "y": 52.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 54.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 68.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 58.5,
+          "y": 69.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 68.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_eliza_acid_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 5.5,
+          "y": 63,
+          "z": 73.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_time_trial",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 41.5,
+          "z": 92.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 67.5,
+          "z": 29.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 67.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 66.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 66.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 64.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 68.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 68.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 68.5,
+          "z": 29.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 68.5,
+          "z": 29.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 57.5,
+          "y": 44.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 57.5,
+          "y": 45.5,
+          "z": 16.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 59.5,
+          "y": 45.5,
+          "z": 18.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 45.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 54.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 43.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 66.5,
+          "z": 14.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 66.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 67.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 68.5,
+          "z": 14.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 68.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 66.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 51.5,
+          "z": 18.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 46.5,
+          "y": 53.5,
+          "z": 18.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 42.5,
+          "y": 55.5,
+          "z": 18.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 57.5,
+          "z": 18.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 59.5,
+          "z": 18.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 52.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 51.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 52.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 52.5,
+          "z": 38.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 52.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 52.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 52.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 46.5,
+          "y": 40.5,
+          "z": 84.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 26.5,
+          "y": 40.5,
+          "z": 84.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 57.5,
+          "y": 50.5,
+          "z": 90.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 51.5,
+          "z": 71.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 42.5,
+          "y": 51.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 51.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 51.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 52.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 51.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 43.5,
+          "y": 51.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 53.5,
+          "z": 70.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 32.5,
+          "y": 62.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 32.5,
+          "y": 62.5,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 34.5,
+          "z": 66.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 57.5,
+          "y": 34.5,
+          "z": 66.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 34.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 54.5,
+          "y": 69.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply_engineer",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 100.5,
+          "y": 66.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station_eliza",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 41.5,
+          "z": 91.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply_engineer",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 41.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 51.5,
+          "y": 36.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 36.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 37.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 51.5,
+          "y": 37.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 3.5,
+          "y": 82.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 82.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 82.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 54.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 3.5,
+          "y": 28.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 3.5,
+          "y": 26.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 5.5,
+          "y": 26.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 5.5,
+          "y": 28.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 13.5,
+          "y": 80.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 80.5,
+          "z": 38.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 30.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 31.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 38.5,
+          "z": 81.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 12.5,
+          "y": 25.5,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 21.5,
+          "y": 41.5,
+          "z": 82.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 40.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 10.5,
+          "y": 42.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 3.5,
+          "y": 31.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 2.5,
+          "y": 32.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 52.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 19.5,
+          "y": 52.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 52.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 27.5,
+          "y": 52.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 10.5,
+          "y": 36.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 13.5,
+          "y": 35.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 12.5,
+          "y": 35.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 39.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 21.5,
+          "y": 39.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 43.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 43.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 47.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 47.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 33.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 52.5,
+          "z": 37.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 41.5,
+          "y": 50.5,
+          "z": 30.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 43.5,
+          "y": 52.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_roly_toxic_waste",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 52.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 52.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 54.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 48.5,
+          "y": 50.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 22.5,
+          "y": 82.5,
+          "z": 91.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 66.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 7.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 59.5,
+          "z": 82.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 51.5,
+          "y": 64.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 58.5,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 61.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 51.5,
+          "y": 62.5,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 65.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 76.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 71.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 76.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 78.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 3.5,
+          "y": 61.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 61.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 61.5,
+          "z": 71.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 60.5,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 12.5,
+          "y": 60.5,
+          "z": 73.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 57.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 57.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 24.5,
+          "y": 55.5,
+          "z": 73.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 24.5,
+          "y": 54.5,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 54.5,
+          "z": 73.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 51.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 51.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 24.5,
+          "y": 56.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 16.5,
+          "y": 60.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 10.5,
+          "y": 61.5,
+          "z": 82.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 66.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 66.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 69.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 69.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 57.5,
+          "z": 85.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 55.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 61.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 61.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 61.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 61.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 61.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 61.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 33.5,
+          "y": 80.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 78.5,
+          "z": 38.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 90.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 97.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 21.5,
+          "y": 80.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 22.5,
+          "y": 79.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 80.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 74.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 27.5,
+          "y": 74.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 74.5,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 76.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 76.5,
+          "z": 81.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 76.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 27.5,
+          "y": 78.5,
+          "z": 71.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 78.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 79.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 76.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap_djinn",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 21.5,
+          "y": 58.5,
+          "z": 12.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 59.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 73.5,
+          "z": 9.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 72.5,
+          "z": 8.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 76.5,
+          "z": 14.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 75.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 75.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 62.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 23.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 22.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 24.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 24.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 24.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 64.5,
+          "y": 26.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 28.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 30.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 28.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 27.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 28.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 29.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 88.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 90.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 88.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 90.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 90.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 98.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 98.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 22.5,
+          "y": 98.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 22.5,
+          "y": 98.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 47.5,
+          "y": 84.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 56.5,
+          "y": 84.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 79.5,
+          "z": 15.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 81.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 49.5,
+          "y": 74.5,
+          "z": 11.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 43.5,
+          "y": 75.5,
+          "z": 7.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 80.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 82.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 49.5,
+          "y": 82.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 85.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 86.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 88.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 90.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 90.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 90.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 86.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 75.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 66.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 42.5,
+          "y": 80.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 68.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 68.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 49.5,
+          "y": 51.5,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 49.5,
+          "y": 51.5,
+          "z": 49.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 83.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 83.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 82.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 82.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 900,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 27.5,
+          "y": 108.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 108.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 108.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 27.5,
+          "y": 108.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 108.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 108.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 108.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 13.5,
+          "y": 108.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 108.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 108.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 13.5,
+          "y": 108.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 108.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 37.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 40.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 10.5,
+          "y": 77.5,
+          "z": 81.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 7.5,
+          "y": 83.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 1.5,
+          "y": 82.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 2.5,
+          "y": 79.5,
+          "z": 56.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 78.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 79.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 78.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 80.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 80.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 72.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 72.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 73.5,
+          "z": 76.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 74.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 74.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 74.5,
+          "y": 36.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_engineer_turret",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 92.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 92.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 92.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 92.5,
+          "z": 49.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 8.5,
+          "y": 101.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 8.5,
+          "y": 101.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 8.5,
+          "y": 101.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 8.5,
+          "y": 101.5,
+          "z": 49.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 10.5,
+          "y": 91.5,
+          "z": 71.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 10.5,
+          "y": 93.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 24.5,
+          "y": 93.5,
+          "z": 73.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 93.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 92.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 93.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 90.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 5.5,
+          "y": 82.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 8.5,
+          "y": 85.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 12.5,
+          "y": 79.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_djinn_lamp",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 22.5,
+          "y": 63.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 105.5,
+          "y": 64.5,
+          "z": 66.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 39.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 44.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 46.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 27.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 76.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 3.5,
+          "y": 77.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 76.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 77.5,
+          "z": 76.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 38.5,
+          "y": 78.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 88.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 89.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 2700,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 99.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 4.5,
+          "y": 99.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 34.5,
+          "y": 66.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 64.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 45.5,
+          "y": 70.5,
+          "z": 81.5
+        },
+        "rotation": {
+          "x": 900,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 57.5,
+          "y": 34.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_hunter_tiki",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 29.5,
+          "z": 77.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_boxer_gravity_well_container",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 23.5,
+          "y": 27.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "unit_key": "unit_device_generic_landmine_cogwheel",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 34.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 34.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_fire_trap",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "",
+      "render": "Sunset",
+      "plane": "LavaPlane",
+      "plane_position": 6.5,
+      "kill_position": 6.5,
+      "barrier_1_team_1": 180.5,
+      "barrier_1_team_2": 180.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 120,
+      "y": 120,
+      "z": 104
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "category": "material",
+  "_id": "material_ice",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_snow",
+  "impact_sound": {
+    "container_name": "blocks_ice",
+    "event_name": "impact"
+  },
+  "create_prefab": "",
+  "create_sound": {
+    "container_name": "blocks_ice",
+    "event_name": "place"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_snow",
+  "destroy_sound": {
+    "container_name": "blocks_ice",
+    "event_name": "destroy"
+  },
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_snow",
+  "block_falling_impact_sound": "",
+  "footstep_surface_name": "Sand"
+}

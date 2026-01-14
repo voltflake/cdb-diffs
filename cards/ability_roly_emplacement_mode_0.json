@@ -1,0 +1,19 @@
+{
+  "category": "ability",
+  "_id": "ability_roly_emplacement_mode_0",
+  "scope": "public",
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "charges": {
+    "max_charges": 1,
+    "charge_cooldown": 45
+  },
+  "behavior": {
+    "type": "trigger",
+    "trigger_effects": [
+      "effect_hero_roly_emplacement_mode_0"
+    ],
+    "max_duration": 10
+  }
+}

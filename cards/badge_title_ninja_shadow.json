@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_ninja_shadow",
+  "scope": "public",
+  "icon": "progress_ninja_title1",
+  "name": {
+    "text": "Shadow",
+    "data": {
+      "ru": {
+        "original": "Shadow",
+        "translation": "Тень"
+      },
+      "es": {
+        "original": "Shadow",
+        "translation": "Sombra asesina"
+      },
+      "de": {
+        "original": "Shadow",
+        "translation": "Der Schatten"
+      },
+      "pt": {
+        "original": "Shadow",
+        "translation": "Sombra"
+      },
+      "fr": {
+        "original": "Shadow",
+        "translation": "Ombre furtive"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

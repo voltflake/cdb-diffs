@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_scores_journeyman",
+  "scope": "public",
+  "steam_tag": "achievement_scores_journeyman",
+  "requires_stats_int": {
+    "int_player_scores": 5000
+  },
+  "requires_stats_float": {}
+}

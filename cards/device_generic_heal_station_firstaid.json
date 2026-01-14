@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_heal_station_firstaid",
+  "scope": "public",
+  "icon": "first_aid_healing",
+  "group_key": "device_group_generic_heal_station",
+  "name": {
+    "text": "First Aid Heal Station",
+    "data": {
+      "ru": {
+        "original": "First Aid Heal Station",
+        "translation": "Лечебный блок первой помощи"
+      },
+      "es": {
+        "original": "First Aid Heal Station",
+        "translation": "Bloque curativo de primeros auxilios"
+      },
+      "de": {
+        "original": "First Aid Heal Station",
+        "translation": "Erste-Hilfe-Heilstation"
+      },
+      "pt": {
+        "original": "First Aid Heal Station",
+        "translation": "Estação de Cura de Primeiros Socorros"
+      },
+      "fr": {
+        "original": "First Aid Heal Station",
+        "translation": "Station de premiers secours"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Устройство. Излечивает находящегося рядом союзника. Стоит размещать в опасных местах. Медициной доказано, что этот блок работает великолепно."
+      },
+      "es": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Cura a los aliados cercanos. Ideal para áreas de gran conflicto."
+      },
+      "de": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Geräteblock. Heilt verbündete Helden in der Umgebung. Platzier sie in heiß umkämpften Gebieten. Wirksamkeit medizinisch nachgewiesen."
+      },
+      "pt": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Bloco de dispositivo. Cura qualquer herói aliado que esteja próximo a ela. Posicione-a em áreas de combate intenso. De eficácia clinicamente comprovada."
+      },
+      "fr": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Dispositif. Soigne tous les alliés aux alentours. À placer près de zones de combat intense. Effet miraculeux médicalement prouvé."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 3,
+  "device_levels": [
+    "unit_device_generic_heal_station_firstaid_lvl01",
+    "unit_device_generic_heal_station_firstaid_lvl02",
+    "unit_device_generic_heal_station_firstaid_lvl03",
+    "unit_device_generic_heal_station_firstaid_lvl04",
+    "unit_device_generic_heal_station_firstaid_lvl05",
+    "unit_device_generic_heal_station_firstaid_lvl06",
+    "unit_device_generic_heal_station_firstaid_lvl07",
+    "unit_device_generic_heal_station_firstaid_lvl08",
+    "unit_device_generic_heal_station_firstaid_lvl09",
+    "unit_device_generic_heal_station_firstaid_lvl10"
+  ]
+}

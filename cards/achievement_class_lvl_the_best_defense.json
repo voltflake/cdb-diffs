@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_class_lvl_the_best_defense",
+  "scope": "public",
+  "steam_tag": "achievement_class_lvl_the_best_defense",
+  "requires_stats_int": {
+    "int_class_lvl_hero_class_brawn": 10
+  },
+  "requires_stats_float": {}
+}

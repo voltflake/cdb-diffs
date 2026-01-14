@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_abe_s3",
+  "scope": "public",
+  "prefab": "Prefabs/Units/AbeS3",
+  "fps_prefab": "Prefabs/Player/AbePlayerS3",
+  "icon_portrait": "portrait_abeS3",
+  "icon_portrait_profile": "shop_abe_s3",
+  "bundle": "character_abe",
+  "fps_bundle": "fps_abe_s3",
+  "name": {
+    "text": "Yury the Sasquatch",
+    "data": {
+      "es": {
+        "original": "Yury the Sasquatch",
+        "translation": "Sasquatch"
+      },
+      "de": {
+        "original": "Yury the Sasquatch",
+        "translation": "Bigfoot Yury"
+      },
+      "fr": {
+        "original": "Yury the Sasquatch",
+        "translation": "Yury, alias Bigfoot"
+      },
+      "pt": {
+        "original": "Yury the Sasquatch",
+        "translation": "Yury o Pé-grande"
+      },
+      "ru": {
+        "original": "Yury the Sasquatch",
+        "translation": "Снежный человек Yury"
+      }
+    }
+  },
+  "hero_key": "unit_hero_abe",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

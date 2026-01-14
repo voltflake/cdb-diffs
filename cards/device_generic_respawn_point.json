@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_generic_respawn_point",
+  "scope": "public",
+  "icon": "block_respawn",
+  "group_key": "device_group_generic_respawn_point",
+  "name": {
+    "text": "Respawn Pad",
+    "data": {
+      "ru": {
+        "original": "Respawn Pad",
+        "translation": "Платформа возрождения"
+      },
+      "es": {
+        "original": "Respawn Pad",
+        "translation": "Bloque de reaparición"
+      },
+      "de": {
+        "original": "Respawn Pad",
+        "translation": "Respawnfeld"
+      },
+      "pt": {
+        "original": "Respawn Pad",
+        "translation": "Ponto de Ressurgimento"
+      },
+      "fr": {
+        "original": "Respawn Pad",
+        "translation": "Bloc de réapparition"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Allows allies to respawn at block, useful for offence and defense. Radars expose this block. The more you build, the more they cost.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Radars expose this block. The more you build, the more they cost.",
+        "translation": "Устройство. Дает возможность союзникам возрождаться в этом месте. Полезная штука для нападения и обороны. Видна на радарах. Стоимость зависит от количества уже построенных радаров."
+      },
+      "es": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Radars expose this block. The more you build, the more they cost.",
+        "translation": "Le permite a los aliados reaparecer en esta ubicación. Útil como estrategia ofensiva o defensiva. Los radares los detectan. Cuantos más coloques, más caros son."
+      },
+      "de": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Radars expose this block. The more you build, the more they cost.",
+        "translation": "Geräteblock. Verbündete können dort respawnen. Nützlich für die Offensive und Defensive. Wird durch Radare aufgedeckt. Je mehr du baust, desto teurer werden sie."
+      },
+      "pt": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Radars expose this block. The more you build, the more they cost.",
+        "translation": "Bloco de dispositivo. Permite que aliados ressurjam no bloco. Útil tanto para ataque quanto defesa. Radares detectam esse bloco. Quanto mais você constrói, maior é seu custo."
+      },
+      "fr": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Radars expose this block. The more you build, the more they cost.",
+        "translation": "Dispositif. Fait réapparaître les alliés. Utile en attaque comme en défense. Peut être détecté par les radars. Plus vous en placez, plus ils sont coûteux en ressources."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": true,
+  "device_levels": [
+    "unit_device_generic_respawn_point_lvl01",
+    "unit_device_generic_respawn_point_lvl02",
+    "unit_device_generic_respawn_point_lvl03",
+    "unit_device_generic_respawn_point_lvl04",
+    "unit_device_generic_respawn_point_lvl05",
+    "unit_device_generic_respawn_point_lvl06",
+    "unit_device_generic_respawn_point_lvl07",
+    "unit_device_generic_respawn_point_lvl08",
+    "unit_device_generic_respawn_point_lvl09",
+    "unit_device_generic_respawn_point_lvl10"
+  ]
+}

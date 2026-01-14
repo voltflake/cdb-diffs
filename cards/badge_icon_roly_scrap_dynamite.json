@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_roly_scrap_dynamite",
+  "scope": "public",
+  "icon": "progress_roly_item_prog50",
+  "name": {
+    "text": "Scrap Dynamite",
+    "data": {
+      "ru": {
+        "original": "Scrap Dynamite",
+        "translation": "Утильный динамит"
+      },
+      "es": {
+        "original": "Scrap Dynamite",
+        "translation": "Electrodinamita"
+      },
+      "de": {
+        "original": "Scrap Dynamite",
+        "translation": "Altstoff-Dynamit"
+      },
+      "pt": {
+        "original": "Scrap Dynamite",
+        "translation": "Dinamite de Sucata"
+      },
+      "fr": {
+        "original": "Scrap Dynamite",
+        "translation": "Dynamite de récup'"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

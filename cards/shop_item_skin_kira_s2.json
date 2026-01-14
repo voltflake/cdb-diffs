@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_kira_s2",
+  "scope": "public",
+  "name": {
+    "text": "Ultra Kawaii Kira",
+    "data": {
+      "de": {
+        "original": "Ultra Kawaii Kira",
+        "translation": "Ultra Kawaii Kira"
+      },
+      "pt": {
+        "original": "Ultra Kawaii Kira",
+        "translation": "Kira Ultra Kawaii"
+      },
+      "es": {
+        "original": "Ultra Kawaii Kira",
+        "translation": "Kira ultra kawaii"
+      },
+      "fr": {
+        "original": "Ultra Kawaii Kira",
+        "translation": "Kira Super Kawaii"
+      },
+      "ru": {
+        "original": "Ultra Kawaii Kira",
+        "translation": "Красотка Kira"
+      }
+    }
+  },
+  "description": {
+    "text": "As every Decora girl knows, you can never have too many hair accessories. Or exploding kitties.",
+    "data": {
+      "de": {
+        "original": "As every Decora girl knows, you can never have too many hair accessories. Or exploding kitties.",
+        "translation": "Wie jedes Decoragirl weiß, kann man nie genug Accessoires dabei haben, vor allem, wenn es explodierende Katzen sind!"
+      },
+      "pt": {
+        "original": "As every Decora girl knows, you can never have too many hair accessories. Or exploding kitties.",
+        "translation": "Como toda menina no estilo Decora, ela não se cansa dos acessórios de cabelo. Nem de gatinhos explosivos."
+      },
+      "es": {
+        "original": "As every Decora girl knows, you can never have too many hair accessories. Or exploding kitties.",
+        "translation": "Las muchachas como ella nunca se cansan de colocarse accesorios para el cabello, ni de decorar todo con gatitos, ni de dar pelea en el campo de batalla."
+      },
+      "fr": {
+        "original": "As every Decora girl knows, you can never have too many hair accessories. Or exploding kitties.",
+        "translation": "Quand on est une Decora qui se respecte, on n'a jamais trop de barrettes. Ni de chatons explosifs."
+      },
+      "ru": {
+        "original": "As every Decora girl knows, you can never have too many hair accessories. Or exploding kitties.",
+        "translation": "Как и всякая модница, она знает, что украшений для волос много не бывает, впрочем, как и взрывающихся кошек."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Awesome Skin",
+    "data": {
+      "de": {
+        "original": "Awesome Skin",
+        "translation": "Hammer Skin"
+      },
+      "pt": {
+        "original": "Awesome Skin",
+        "translation": "Visual Incrível"
+      },
+      "es": {
+        "original": "Awesome Skin",
+        "translation": "Aspecto asombroso"
+      },
+      "fr": {
+        "original": "Awesome Skin",
+        "translation": "Apparence sensass"
+      },
+      "ru": {
+        "original": "Awesome Skin",
+        "translation": "Отпадная внешность"
+      }
+    }
+  },
+  "image": "shop_kira_s2",
+  "featured_image": "shop_kira_s2_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_kira_s2"
+  ],
+  "dependency": "unit_hero_kira",
+  "price_real": 400
+}

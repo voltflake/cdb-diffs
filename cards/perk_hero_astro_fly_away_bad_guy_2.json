@@ -1,0 +1,92 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_astro_fly_away_bad_guy_2",
+  "scope": "public",
+  "icon": "shop_perk_hero_astro_away_bad_guy",
+  "name": {
+    "text": "Fly Away Bad Guy",
+    "data": {
+      "es": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Vete a otra galaxia"
+      },
+      "ru": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Скатертью дорожка"
+      },
+      "de": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Guten Flug!"
+      },
+      "fr": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Soucoupe mortelle"
+      },
+      "pt": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Vira o Disco"
+      }
+    }
+  },
+  "description": {
+    "text": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 20% less ammo",
+    "data": {
+      "es": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "+30% daño de Lanzaplatillos / -10% municiones de Lanzaplatillos"
+      },
+      "ru": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "При стрельбе из тарелкомета врага будет отбрасывать на 30% дальше. / Боекомплект будет на 10% меньше."
+      },
+      "de": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "+30 % Trefferwucht von fliegenden Untertassen / -10 % Untertassen- Munition"
+      },
+      "fr": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "Lance-soucoupes – Effet de recul : +30 % / Lance-soucoupes – Munitions : -10 %"
+      },
+      "pt": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "O efeito de arremesso do lança-discos é 30% mais poderoso / O lança-discos possui 10% a menos de munição"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "fly_away_bad_guy",
+  "level": 2,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_astro",
+  "perk_mods": [
+    {
+      "type": "gear",
+      "replace_from": "gear_astro_saucer_launcher",
+      "replace_to": "gear_astro_saucer_launcher_fly_away_bad_guy_2"
+    }
+  ]
+}

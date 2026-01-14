@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_destroy_devices",
+  "scope": "public",
+  "name": {
+    "text": "Luddite",
+    "data": {
+      "pt": {
+        "original": "Luddite",
+        "translation": "Ludita"
+      },
+      "de": {
+        "original": "Luddite",
+        "translation": "Technikfeind"
+      },
+      "fr": {
+        "original": "Luddite",
+        "translation": "Technophobe"
+      },
+      "es": {
+        "original": "Luddite",
+        "translation": "Viva el ludismo"
+      },
+      "ru": {
+        "original": "Luddite",
+        "translation": "Ретроград"
+      }
+    }
+  },
+  "description": {
+    "text": "Destroy 3 enemy Device Blocks in a single match",
+    "data": {
+      "pt": {
+        "original": "Destroy 3 enemy Device Blocks in a single match",
+        "translation": "Destruir 3 blocos de dispositivos inimigos em uma única partida"
+      },
+      "de": {
+        "original": "Destroy 3 enemy Device Blocks in a single match",
+        "translation": "Zerstör 3 gegnerische Geräteblöcke in einem Match."
+      },
+      "fr": {
+        "original": "Destroy 3 enemy Device Blocks in a single match",
+        "translation": "Détruire 3 dispositifs ennemis en une partie."
+      },
+      "es": {
+        "original": "Destroy 3 enemy Device Blocks in a single match",
+        "translation": "Destruye 3 dispositivos enemigos en una partida"
+      },
+      "ru": {
+        "original": "Destroy 3 enemy Device Blocks in a single match",
+        "translation": "Уничтожь 3 вражеских устройства в одном сражении"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "destroy",
+  "counters": [
+    {
+      "type": "score",
+      "score": "devices_destroyed"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_nuke_bomb": 100
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "category": "movement_logic",
+  "_id": "movement_logic",
+  "scope": "public",
+  "jump_forward_acceleration": 15,
+  "jump_strafe_acceleration": 10,
+  "jump_air_resistance": 5,
+  "ground_forward_acceleration": 116,
+  "ground_strafe_acceleration": 116,
+  "ground_friction": 36
+}

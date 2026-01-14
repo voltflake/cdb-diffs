@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_spend_5000_devices",
+  "scope": "public",
+  "name": {
+    "text": "Toolmaker",
+    "data": {
+      "pt": {
+        "original": "Toolmaker",
+        "translation": "Ferramenteiro"
+      },
+      "de": {
+        "original": "Toolmaker",
+        "translation": "Gerätespezialist"
+      },
+      "fr": {
+        "original": "Toolmaker",
+        "translation": "Outilleur"
+      },
+      "es": {
+        "original": "Toolmaker",
+        "translation": "Fabricante de herramientas"
+      },
+      "ru": {
+        "original": "Toolmaker",
+        "translation": "Инженер"
+      }
+    }
+  },
+  "description": {
+    "text": "Spend 1,750 Bricks on Device Blocks in a single match",
+    "data": {
+      "pt": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Gastar 1.750 tijolos em blocos de dispositivos em uma única partida"
+      },
+      "de": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Verwende in einem Match 1.750 Bausteine auf Geräteblöcke."
+      },
+      "fr": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Dépenser 1 750 briques en dispositifs en une partie."
+      },
+      "es": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Gasta 1750 cubos en dispositivos en una partida"
+      },
+      "ru": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Потрать 1750 кирпичей в одном сражении на изготовление устройств"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "spend",
+  "counters": [
+    {
+      "type": "score",
+      "score": "devices_built_resource"
+    }
+  ],
+  "total_value_required": 1750,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_force_gate": 100
+  }
+}

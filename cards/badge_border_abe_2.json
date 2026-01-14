@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_border_abe_2",
+  "scope": "public",
+  "icon": "progress_abe_border2",
+  "name": {
+    "text": "Snow Joke",
+    "data": {
+      "ru": {
+        "original": "Snow Joke",
+        "translation": "Снежная забава"
+      },
+      "es": {
+        "original": "Snow Joke",
+        "translation": "Bolas de nieve"
+      },
+      "de": {
+        "original": "Snow Joke",
+        "translation": "Schneewitz"
+      },
+      "pt": {
+        "original": "Snow Joke",
+        "translation": "Piada de Neve"
+      },
+      "fr": {
+        "original": "Snow Joke",
+        "translation": "Boules de neige"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "border"
+}

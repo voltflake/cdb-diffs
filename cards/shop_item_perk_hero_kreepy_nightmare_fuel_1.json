@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_kreepy_nightmare_fuel_1",
+  "scope": "public",
+  "name": {
+    "text": "Nightmare Fuel I",
+    "data": {
+      "fr": {
+        "original": "Nightmare Fuel I",
+        "translation": "Hallucination I"
+      },
+      "es": {
+        "original": "Nightmare Fuel I",
+        "translation": "Pesadillas I"
+      },
+      "ru": {
+        "original": "Nightmare Fuel I",
+        "translation": "Поддай жару I"
+      },
+      "de": {
+        "original": "Nightmare Fuel I",
+        "translation": "Albtraumstoff I"
+      },
+      "pt": {
+        "original": "Nightmare Fuel I",
+        "translation": "Combustível dos Pesadelos I"
+      }
+    }
+  },
+  "description": {
+    "text": "Movement speed increased by 5% / Health decreased by 5%",
+    "data": {
+      "fr": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "Vitesse de déplacement : +7,5 % / Points de vie : -10 %"
+      },
+      "es": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "+7,5% velocidad de desplazamiento / -10% salud"
+      },
+      "ru": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "+7,5% к скорости передвижения. / При этом теряется 10% здоровья."
+      },
+      "de": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "+7,5 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "pt": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "Velocidade de movimento aumentada em 7,5% / Pontos de vida reduzidos em 10%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_kreepy_nightmare_fuel",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_kreepy_nightmare_fuel_1"
+  ],
+  "price_virtual": 1500
+}

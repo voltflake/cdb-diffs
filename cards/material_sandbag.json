@@ -1,0 +1,22 @@
+{
+  "category": "material",
+  "_id": "material_sandbag",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_sandbag",
+  "impact_sound": {
+    "container_name": "blocks_sandbag",
+    "event_name": "hit"
+  },
+  "create_sound": {
+    "container_name": "blocks_sandbag",
+    "event_name": "place"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_sand",
+  "destroy_sound": {
+    "container_name": "blocks_sandbag",
+    "event_name": "destroy"
+  },
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_sand",
+  "block_falling_impact_sound": "Play_sandbag_hit",
+  "footstep_surface_name": "Sand"
+}

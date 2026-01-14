@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_boxer_adaptation_light_weight_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.15,
+      "sprint_speed": 0.15
+    }
+  }
+}

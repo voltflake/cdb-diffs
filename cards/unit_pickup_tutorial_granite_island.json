@@ -1,0 +1,72 @@
+{
+  "category": "unit",
+  "_id": "unit_pickup_tutorial_granite_island",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Pickups/pickup_tutorial",
+  "killscore_icon": "",
+  "name": {
+    "text": "Tutorial granite island",
+    "data": {
+      "fr": {
+        "original": "Tutorial granite island",
+        "translation": "Didacticiel - Île de granite"
+      },
+      "es": {
+        "original": "Tutorial granite island",
+        "translation": "Tutorial isla granito"
+      },
+      "ru": {
+        "original": "Tutorial granite island",
+        "translation": "Учебный гранитный остров"
+      },
+      "de": {
+        "original": "Tutorial granite island",
+        "translation": "Einführung - Granitinsel"
+      },
+      "pt": {
+        "original": "Tutorial granite island",
+        "translation": "Ilha de granito do tutorial"
+      }
+    }
+  },
+  "pivot_type": "point_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "labels": [
+    "tutorial_checkpoint"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_none",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "pickup",
+    "pickup_on_use": false,
+    "fall_speed": 10,
+    "take_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "add_ammo",
+          "amount": 4
+        }
+      ],
+      "constant": [
+        "effect_status_regen_health_5s"
+      ],
+      "impact": "impact_pickup_tutorial"
+    }
+  }
+}

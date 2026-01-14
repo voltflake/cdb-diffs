@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_win_any_3_duplicate",
+  "scope": "public",
+  "name": {
+    "text": "Victorious - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Victorious - Multimatch",
+        "translation": "Vitorioso - Várias Partidas"
+      },
+      "de": {
+        "original": "Victorious - Multimatch",
+        "translation": "Siegreich - Multimatch"
+      },
+      "fr": {
+        "original": "Victorious - Multimatch",
+        "translation": "Victoire ! (multi)"
+      },
+      "es": {
+        "original": "Victorious - Multimatch",
+        "translation": "Hasta la victoria, siempre"
+      },
+      "ru": {
+        "original": "Victorious - Multimatch",
+        "translation": "Победитель (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Win 2 matches with any Heroes",
+    "data": {
+      "pt": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Vencer 2 partidas com qualquer herói"
+      },
+      "de": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Gewinn 2 Matche mit einem beliebigen Helden."
+      },
+      "fr": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Remporter 2 parties avec n'importe quel héros."
+      },
+      "es": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Gana 2 partidas con cualquier personaje"
+      },
+      "ru": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Выиграй 2 сражения любым героем"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "win",
+  "counters": [
+    {
+      "type": "score",
+      "score": "win_brains"
+    },
+    {
+      "type": "score",
+      "score": "win_skills"
+    },
+    {
+      "type": "score",
+      "score": "win_brawn"
+    }
+  ],
+  "total_value_required": 2,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_fast_movement": 200
+  }
+}

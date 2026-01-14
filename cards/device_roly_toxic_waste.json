@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_roly_toxic_waste",
+  "scope": "public",
+  "icon": "block_toxicwaste",
+  "group_key": "device_group_roly_toxic_waste",
+  "name": {
+    "text": "Toxic Waste",
+    "data": {
+      "ru": {
+        "original": "Toxic Waste",
+        "translation": "Токсические отходы"
+      },
+      "es": {
+        "original": "Toxic Waste",
+        "translation": "Residuos tóxicos"
+      },
+      "de": {
+        "original": "Toxic Waste",
+        "translation": "Giftmüll"
+      },
+      "pt": {
+        "original": "Toxic Waste",
+        "translation": "Lixo Tóxico"
+      },
+      "fr": {
+        "original": "Toxic Waste",
+        "translation": "Déchets toxiques"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Dangerously unstable, Toxic Waste blocks explode when destroyed, dealing damage in an area around them and leaving behind pools of bubbling Toxic Goo.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Dangerously unstable, Toxic Waste blocks explode when destroyed, dealing damage in an area around them and leaving behind pools of bubbling Toxic Goo.",
+        "translation": "Особый блок. Ядовитые отходы чрезвычайно нестабильны. Если разбить такой блок, произойдет взрыв, который нанесет урон всем находящимся поблизости и окутает окрестности едким, ядовитым дымом."
+      },
+      "es": {
+        "original": "Hero Block. Dangerously unstable, Toxic Waste blocks explode when destroyed, dealing damage in an area around them and leaving behind pools of bubbling Toxic Goo.",
+        "translation": "Este barril explota al ser destruido, causa daño en la zona cercana y deja un charco de líquido tóxico pegajoso."
+      },
+      "de": {
+        "original": "Hero Block. Dangerously unstable, Toxic Waste blocks explode when destroyed, dealing damage in an area around them and leaving behind pools of bubbling Toxic Goo.",
+        "translation": "Heldenblock. Giftmüll-Blöcke sind gefährlich instabil und explodieren, wenn sie zerstört werden. Sie lösen im Bereich um sie herum Schaden aus und hinterlassen schön giftigen Glibber."
+      },
+      "pt": {
+        "original": "Hero Block. Dangerously unstable, Toxic Waste blocks explode when destroyed, dealing damage in an area around them and leaving behind pools of bubbling Toxic Goo.",
+        "translation": "Bloco de herói. Altamente instável, os blocos de Lixo Tóxico explodem quando são destruídos, causando danos em uma área ao seu redor e deixando poças de Gosma Tóxica borbulhante no local."
+      },
+      "fr": {
+        "original": "Hero Block. Dangerously unstable, Toxic Waste blocks explode when destroyed, dealing damage in an area around them and leaving behind pools of bubbling Toxic Goo.",
+        "translation": "Bloc spécial. Dangereusement instables, ces Déchets toxiques explosent lorsqu'ils sont détruits, infligeant des dégâts de zone et laissant derrière eux des flaques de boue toxique."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "unit_device_roly_toxic_waste_lvl01",
+    "unit_device_roly_toxic_waste_lvl02",
+    "unit_device_roly_toxic_waste_lvl03",
+    "unit_device_roly_toxic_waste_lvl04",
+    "unit_device_roly_toxic_waste_lvl05",
+    "unit_device_roly_toxic_waste_lvl06",
+    "unit_device_roly_toxic_waste_lvl07",
+    "unit_device_roly_toxic_waste_lvl08",
+    "unit_device_roly_toxic_waste_lvl09",
+    "unit_device_roly_toxic_waste_lvl10"
+  ]
+}

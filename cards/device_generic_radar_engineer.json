@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_radar_engineer",
+  "scope": "public",
+  "icon": "block_radar_engineer",
+  "group_key": "device_group_generic_radar",
+  "name": {
+    "text": "Bolt Radar",
+    "data": {
+      "ru": {
+        "original": "Bolt Radar",
+        "translation": "Винтовой радар"
+      },
+      "es": {
+        "original": "Bolt Radar",
+        "translation": "Radar plástico"
+      },
+      "de": {
+        "original": "Bolt Radar",
+        "translation": "Bolzenradar"
+      },
+      "pt": {
+        "original": "Bolt Radar",
+        "translation": "Radar Rebitado"
+      },
+      "fr": {
+        "original": "Bolt Radar",
+        "translation": "Radar à boulons"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Устройство. Cogwheel делает такие с использованием еще нескольких болтов, но работают они так же, как и обычные радары."
+      },
+      "es": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "De iguales características que los radares, pese a su aspecto diferente."
+      },
+      "de": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Geräteblock. Cogwheel baut sie sich mit ein paar extra Bolzen zusammen, aber sie funktionieren genauso gut wie die normalen Radare."
+      },
+      "pt": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Bloco de dispositivo. Cogwheel monta estes radares com alguns rebites extras, mas eles funcionam tão bem quanto os normais."
+      },
+      "fr": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Dispositif. Cogwheel l'a fabriqué avec quelques boulons, mais il fonctionne aussi bien que n'importe quel autre radar."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 8,
+  "device_levels": [
+    "unit_device_generic_radar_engineer_lvl01",
+    "unit_device_generic_radar_engineer_lvl02",
+    "unit_device_generic_radar_engineer_lvl03",
+    "unit_device_generic_radar_engineer_lvl04",
+    "unit_device_generic_radar_engineer_lvl05",
+    "unit_device_generic_radar_engineer_lvl06",
+    "unit_device_generic_radar_engineer_lvl07",
+    "unit_device_generic_radar_engineer_lvl08",
+    "unit_device_generic_radar_engineer_lvl09",
+    "unit_device_generic_radar_engineer_lvl10"
+  ]
+}

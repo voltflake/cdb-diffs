@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_henshin",
+  "scope": "public",
+  "steam_tag": "achievement_henshin",
+  "requires_stats_int": {
+    "int_use_abilities": 1
+  },
+  "requires_stats_float": {}
+}

@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_cogwheel_specialization_ceramic_armor_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "build_cost_reduction": -0.2
+    }
+  }
+}

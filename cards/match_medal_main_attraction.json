@@ -1,0 +1,60 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_main_attraction",
+  "scope": "public",
+  "icon": "medal_battlefieldengineer",
+  "name": {
+    "text": "Main Attraction",
+    "data": {
+      "ru": {
+        "original": "Main Attraction",
+        "translation": "Гвоздь программы"
+      },
+      "es": {
+        "original": "Main Attraction",
+        "translation": "Atracción principal"
+      },
+      "de": {
+        "original": "Main Attraction",
+        "translation": "Hauptattraktion"
+      },
+      "pt": {
+        "original": "Main Attraction",
+        "translation": "Atração Principal"
+      },
+      "fr": {
+        "original": "Main Attraction",
+        "translation": "Un vrai phénomène"
+      }
+    }
+  },
+  "description": {
+    "text": "Everyone is in awe of your Special blocks!",
+    "data": {
+      "ru": {
+        "original": "Everyone is in awe of your Special blocks!",
+        "translation": "Все в восторге от твоих специальных блоков!"
+      },
+      "es": {
+        "original": "Everyone is in awe of your Special blocks!",
+        "translation": "¡Todos envidian tus bloques especiales!"
+      },
+      "de": {
+        "original": "Everyone is in awe of your Special blocks!",
+        "translation": "Alle sind von deinen Spezialblöcken beeindruckt!"
+      },
+      "pt": {
+        "original": "Everyone is in awe of your Special blocks!",
+        "translation": "Seus blocos especiais arrebentaram!"
+      },
+      "fr": {
+        "original": "Everyone is in awe of your Special blocks!",
+        "translation": "Tout le monde admire vos blocs spéciaux !"
+      }
+    }
+  },
+  "server_counters": {
+    "devices_destroyed_resource": 1,
+    "hero_blocks_destroyed_resource": 1
+  }
+}

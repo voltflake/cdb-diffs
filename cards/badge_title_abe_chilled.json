@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_abe_chilled",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Chilled",
+    "data": {
+      "ru": {
+        "original": "Chilled",
+        "translation": "Невозмутимый"
+      },
+      "es": {
+        "original": "Chilled",
+        "translation": "Bajo cero"
+      },
+      "de": {
+        "original": "Chilled",
+        "translation": "Gechillt"
+      },
+      "pt": {
+        "original": "Chilled",
+        "translation": "Resfriado"
+      },
+      "fr": {
+        "original": "Chilled",
+        "translation": "Aglagla"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

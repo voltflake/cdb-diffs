@@ -1,0 +1,19 @@
+{
+  "category": "impact",
+  "_id": "impact_abe_snow_thrower_secondary",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/AbeSnowthrowerHit",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/AbeSnowthrowerHit",
+  "hit_for_player_sound": {
+    "container_name": "abe_snow_thrower",
+    "event_name": "impact_secondary/player"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "abe_snow_thrower",
+    "event_name": "impact_secondary/unit"
+  },
+  "impact_type": "bullet",
+  "affect_material": false,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

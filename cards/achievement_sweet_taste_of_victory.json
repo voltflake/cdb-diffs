@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_sweet_taste_of_victory",
+  "scope": "public",
+  "steam_tag": "achievement_sweet_taste_of_victory",
+  "requires_stats_int": {
+    "int_win_matches": 1
+  },
+  "requires_stats_float": {}
+}

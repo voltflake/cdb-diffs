@@ -1,0 +1,282 @@
+{
+  "category": "map",
+  "_id": "map_sr2_brick_block",
+  "scope": "public",
+  "name": {
+    "text": "(DRAFT) Brick Block",
+    "data": {
+      "ru": {
+        "original": "(DRAFT) Brick Block",
+        "translation": "(DRAFT) Brick Block"
+      },
+      "es": {
+        "original": "(DRAFT) Brick Block",
+        "translation": "(DRAFT) Brick Block"
+      },
+      "de": {
+        "original": "(DRAFT) Brick Block",
+        "translation": "(DRAFT) Brick Block"
+      },
+      "fr": {
+        "original": "(DRAFT) Brick Block",
+        "translation": "(DRAFT) Brick Block"
+      },
+      "pt": {
+        "original": "(DRAFT) Brick Block",
+        "translation": "(DRAFT) Brick Block"
+      }
+    }
+  },
+  "description": {
+    "text": "(DRAFT) ",
+    "data": {
+      "ru": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "es": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "de": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT) "
+      },
+      "fr": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "pt": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      }
+    }
+  },
+  "image": "Gui/Maps/Block-Keep",
+  "large_image": "Gui/Maps/Block-Keep",
+  "data": {
+    "version": 63,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 151,
+        "g": 151,
+        "b": 151,
+        "a": 255
+      },
+      {
+        "r": 167,
+        "g": 251,
+        "b": 247,
+        "a": 255
+      },
+      {
+        "r": 224,
+        "g": 167,
+        "b": 248,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team2",
+        "position": {
+          "x": 163.5,
+          "y": 14,
+          "z": 57.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 26.5,
+          "y": 14,
+          "z": 57.5
+        },
+        "direction": "right",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 25,
+          "y": 28,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 161,
+          "y": 28,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 95,
+          "y": 28,
+          "z": 89
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 95,
+          "y": 28,
+          "z": 27
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 95,
+          "y": 20,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 67.5,
+          "y": 26.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 67.5,
+          "y": 26.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 80.5,
+          "y": 30.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 109.5,
+          "y": 30.5,
+          "z": 46.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 122.5,
+          "y": 26.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 122.5,
+          "y": 26.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "render": "DaytimeWarm",
+      "plane": "LavaPlane",
+      "plane_position": 0.6,
+      "kill_position": 0.4,
+      "barrier_1_team_1": 85.5,
+      "barrier_1_team_2": 104.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 165.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 190,
+      "y": 54,
+      "z": 116
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

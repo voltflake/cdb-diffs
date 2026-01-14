@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_dig_that_ammo_neg_1",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_pool": -0.1
+    }
+  }
+}

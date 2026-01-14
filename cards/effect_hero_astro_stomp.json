@@ -1,0 +1,47 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_astro_stomp",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_fall",
+    "force_only": true,
+    "min_height": 1.2,
+    "effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "splash_damage",
+          "damage": {
+            "player_damage": 20,
+            "world_damage": 20,
+            "objective_damage": 0,
+            "mining": false,
+            "melee": false,
+            "ignore_invincibility": false,
+            "ignore_defences": false
+          },
+          "radius": 2.5,
+          "unit_inst_effects": [],
+          "unit_const_effects": [],
+          "targeting": {
+            "affected_team": "opponent",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          }
+        }
+      ],
+      "constant": [],
+      "targeting": {
+        "affected_team": "opponent",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "impact": "impact_explosion_stomp"
+    }
+  }
+}

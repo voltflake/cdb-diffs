@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_astro_orbital_beacon",
+  "scope": "public",
+  "icon": "block_astro_orbital_beacon",
+  "group_key": "device_group_astro_orbital_beacon",
+  "name": {
+    "text": "Orbital Strike Beacon",
+    "data": {
+      "ru": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Непревзойденный стратег"
+      },
+      "es": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Fanal orbital"
+      },
+      "de": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Orbit-Leuchtstrahl"
+      },
+      "pt": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Sinalizador Orbital"
+      },
+      "fr": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Dispositif de frappe orbital"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Особый блок. Убей 5 врагов в одном сражении. Можно использовать только устройства."
+      },
+      "es": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Emite un haz de luz que destruye todo lo que lo rodea."
+      },
+      "de": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Heldenblock. Ein Laserbohrer aus dem All! Er bohrt riesige Löcher durch alles, was im Weg steht."
+      },
+      "pt": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Bloco de herói. Furadeira a laser do espaço! Abre um buraco gigante em qualquer coisa em seu caminho."
+      },
+      "fr": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Bloc spécial. Une perceuse laser de l'espace ! Capable de forer à travers tout ce qui se trouve sur son passage."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "unit_device_astro_orbital_beacon_lvl01",
+    "unit_device_astro_orbital_beacon_lvl02",
+    "unit_device_astro_orbital_beacon_lvl03",
+    "unit_device_astro_orbital_beacon_lvl04",
+    "unit_device_astro_orbital_beacon_lvl05",
+    "unit_device_astro_orbital_beacon_lvl06",
+    "unit_device_astro_orbital_beacon_lvl07",
+    "unit_device_astro_orbital_beacon_lvl08",
+    "unit_device_astro_orbital_beacon_lvl09",
+    "unit_device_astro_orbital_beacon_lvl10"
+  ]
+}

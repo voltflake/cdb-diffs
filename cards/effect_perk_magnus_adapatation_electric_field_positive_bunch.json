@@ -1,0 +1,21 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_magnus_adapatation_electric_field_positive_bunch",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 5,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "shield": 0.3
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_kamikaze",
+  "scope": "public",
+  "icon": "medal_kamikaze",
+  "name": {
+    "text": "Kamikaze",
+    "data": {
+      "ru": {
+        "original": "Kamikaze",
+        "translation": "Камикадзе"
+      },
+      "es": {
+        "original": "Kamikaze",
+        "translation": "Kamikaze"
+      },
+      "de": {
+        "original": "Kamikaze",
+        "translation": "Kamikaze"
+      },
+      "pt": {
+        "original": "Kamikaze",
+        "translation": "Kamikaze"
+      },
+      "fr": {
+        "original": "Kamikaze",
+        "translation": "Kamikaze"
+      }
+    }
+  },
+  "description": {
+    "text": "You are certainly not lead deficient!",
+    "data": {
+      "ru": {
+        "original": "You are certainly not lead deficient!",
+        "translation": "Твой организм не испытывает недостаток свинца!"
+      },
+      "es": {
+        "original": "You are certainly not lead deficient!",
+        "translation": "¡Te llenaron de plomo una y otra vez!"
+      },
+      "de": {
+        "original": "You are certainly not lead deficient!",
+        "translation": "Du hast bestimmt keinen Bleimangel!"
+      },
+      "pt": {
+        "original": "You are certainly not lead deficient!",
+        "translation": "Chumbo é o que não falta para você!"
+      },
+      "fr": {
+        "original": "You are certainly not lead deficient!",
+        "translation": "Vous avez un sang froid à toute épreuve !"
+      }
+    }
+  },
+  "server_counters": {
+    "killed_critical_by_hero": 20,
+    "killed_by_hero": 20,
+    "killed_by_block": 20,
+    "killed_by_other": 20,
+    "damaged_critical_by_hero": 1,
+    "damaged_by_hero": 1,
+    "damaged_by_block": 1,
+    "damaged_by_other": 1
+  }
+}

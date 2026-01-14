@@ -1,0 +1,334 @@
+{
+  "category": "block",
+  "_id": "block_tube",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 24,
+  "visual": {
+    "type": "prefab",
+    "material": "material_metal",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_tube",
+        "name": {
+          "text": "Pipe",
+          "data": {
+            "pt": {
+              "original": "Pipe",
+              "translation": "Tubo"
+            },
+            "es": {
+              "original": "Pipe",
+              "translation": "Tubería"
+            },
+            "de": {
+              "original": "Pipe",
+              "translation": "Rohr"
+            },
+            "fr": {
+              "original": "Pipe",
+              "translation": "Tuyau"
+            },
+            "ru": {
+              "original": "Pipe",
+              "translation": "Труба"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube1",
+        "mirror": "square",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      },
+      {
+        "icon": "block_tube_1",
+        "name": {
+          "text": "Pipe (Connector)",
+          "data": {
+            "pt": {
+              "original": "Pipe (Connector)",
+              "translation": "Tubo (Conector)"
+            },
+            "es": {
+              "original": "Pipe (Connector)",
+              "translation": "Tubería (conector)"
+            },
+            "de": {
+              "original": "Pipe (Connector)",
+              "translation": "Rohr (Verbindung)"
+            },
+            "fr": {
+              "original": "Pipe (Connector)",
+              "translation": "Tuyau (connecteur)"
+            },
+            "ru": {
+              "original": "Pipe (Connector)",
+              "translation": "Труба (коннектор)"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube3",
+        "mirror": "square",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      },
+      {
+        "icon": "block_tube_2",
+        "name": {
+          "text": "Pipe (Riveted Plate)",
+          "data": {
+            "pt": {
+              "original": "Pipe (Riveted Plate)",
+              "translation": "Tubo (Placa Rebitada)"
+            },
+            "es": {
+              "original": "Pipe (Riveted Plate)",
+              "translation": "Tubería (remaches)"
+            },
+            "de": {
+              "original": "Pipe (Riveted Plate)",
+              "translation": "Rohr (Nietenplatte)"
+            },
+            "fr": {
+              "original": "Pipe (Riveted Plate)",
+              "translation": "Tuyau (plaque rivetée)"
+            },
+            "ru": {
+              "original": "Pipe (Riveted Plate)",
+              "translation": "Труба (клепаная пластина)"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube4",
+        "mirror": "line_z",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      },
+      {
+        "icon": "block_tube_3",
+        "name": {
+          "text": "Pipe (Valve Wheel)",
+          "data": {
+            "pt": {
+              "original": "Pipe (Valve Wheel)",
+              "translation": "Tubo (Válvula)"
+            },
+            "es": {
+              "original": "Pipe (Valve Wheel)",
+              "translation": "Tubería (válvula)"
+            },
+            "de": {
+              "original": "Pipe (Valve Wheel)",
+              "translation": "Rohr (Ventilrad)"
+            },
+            "fr": {
+              "original": "Pipe (Valve Wheel)",
+              "translation": "Tuyau (avec valve)"
+            },
+            "ru": {
+              "original": "Pipe (Valve Wheel)",
+              "translation": "Труба (клапан колеса)"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube5",
+        "mirror": "line_z",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      },
+      {
+        "icon": "block_tube_4",
+        "name": {
+          "text": "Pipe (T-Bend Connector)",
+          "data": {
+            "pt": {
+              "original": "Pipe (T-Bend Connector)",
+              "translation": "Tubo (Conector em T)"
+            },
+            "es": {
+              "original": "Pipe (T-Bend Connector)",
+              "translation": "Tubería (conector en forma de T)"
+            },
+            "de": {
+              "original": "Pipe (T-Bend Connector)",
+              "translation": "Rohr (T-Verbindung)"
+            },
+            "fr": {
+              "original": "Pipe (T-Bend Connector)",
+              "translation": "Tuyau (connecteur en forme de T)"
+            },
+            "ru": {
+              "original": "Pipe (T-Bend Connector)",
+              "translation": "Труба (Т-образный коннектор)"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube6",
+        "mirror": "line_z",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": true,
+        "is_back": false
+      },
+      {
+        "icon": "block_tube_5",
+        "name": {
+          "text": "Pipe (T-Bend)",
+          "data": {
+            "pt": {
+              "original": "Pipe (T-Bend)",
+              "translation": "Tubo (T)"
+            },
+            "es": {
+              "original": "Pipe (T-Bend)",
+              "translation": "Tubería (unión en forma de T)"
+            },
+            "de": {
+              "original": "Pipe (T-Bend)",
+              "translation": "Rohr (T-Biegung)"
+            },
+            "fr": {
+              "original": "Pipe (T-Bend)",
+              "translation": "Tuyau (en forme de T)"
+            },
+            "ru": {
+              "original": "Pipe (T-Bend)",
+              "translation": "Труба (Т-образная)"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube7",
+        "mirror": "line_z",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": true,
+        "is_back": false
+      },
+      {
+        "icon": "block_tube_6",
+        "name": {
+          "text": "Pipe (L-Bend Connector)",
+          "data": {
+            "pt": {
+              "original": "Pipe (L-Bend Connector)",
+              "translation": "Tubo (Conector em L)"
+            },
+            "es": {
+              "original": "Pipe (L-Bend Connector)",
+              "translation": "Tubería (conector en forma de L)"
+            },
+            "de": {
+              "original": "Pipe (L-Bend Connector)",
+              "translation": "Rohr (L-Verbindung)"
+            },
+            "fr": {
+              "original": "Pipe (L-Bend Connector)",
+              "translation": "Tuyau (connecteur en forme de L)"
+            },
+            "ru": {
+              "original": "Pipe (L-Bend Connector)",
+              "translation": "Труба (Г-образный коннектор)"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube8",
+        "mirror": "line_z",
+        "is_top": false,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": true,
+        "is_back": false
+      },
+      {
+        "icon": "block_tube_7",
+        "name": {
+          "text": "Pipe (L-Bend)",
+          "data": {
+            "pt": {
+              "original": "Pipe (L-Bend)",
+              "translation": "Pipe (L)"
+            },
+            "es": {
+              "original": "Pipe (L-Bend)",
+              "translation": "Tubería (unión en forma de L)"
+            },
+            "de": {
+              "original": "Pipe (L-Bend)",
+              "translation": "Rohr (L-Biegung)"
+            },
+            "fr": {
+              "original": "Pipe (L-Bend)",
+              "translation": "Tuyau (en forme de L)"
+            },
+            "ru": {
+              "original": "Pipe (L-Bend)",
+              "translation": "Труба (Г-образная)"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Tube9",
+        "mirror": "line_z",
+        "is_top": false,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": true,
+        "is_back": false
+      }
+    ],
+    "face_align": true,
+    "rotation": true
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 2,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 25,
+    "toughness": 9,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none",
+  "reward": {
+    "player_reward": 13,
+    "mining": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_cogwheel_heavy_metal_perk_last_bot_standing",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "supply_ammo": 0.8,
+      "supply_health": 25
+    }
+  }
+}

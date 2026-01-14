@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_sarge_s3",
+  "scope": "public",
+  "name": {
+    "text": "Al Castone",
+    "data": {
+      "de": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "pt": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "es": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "fr": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "ru": {
+        "original": "Al Castone",
+        "translation": "Аль Кастоне"
+      }
+    }
+  },
+  "description": {
+    "text": "Before joining the service Al was handing-out his own form of justice, cleaning up the block with a different type of sweeper. Castone re-defines prohibition.\n\nThis skin also includes changes to voice lines plus the appearance and sound effects of the primary weapon.",
+    "data": {
+      "de": {
+        "original": "Before joining the service Al was handing-out his own form of justice, cleaning up the block with a different type of sweeper. Castone re-defines prohibition.\n\nThis skin also includes changes to voice lines plus the appearance and sound effects of the primary weapon.",
+        "translation": "Bevor er dem Militärdienst beigetreten ist, hat Al seine eigene Form der Gerechtigkeit ausgeteilt und den Block vom Abschaum freigeräumt. Bei Castone kriegt die Prohibition eine ganz andere Bedeutung.\n\nDieser Skin enthält außerdem Änderungen am Aussehen und den Soundeffekten der Hauptwaffe sowie neuen Charakterchat."
+      },
+      "pt": {
+        "original": "Before joining the service Al was handing-out his own form of justice, cleaning up the block with a different type of sweeper. Castone re-defines prohibition.\n\nThis skin also includes changes to voice lines plus the appearance and sound effects of the primary weapon.",
+        "translation": "Antes de entrar para o exército, Al dispensava sua forma pessoal de justiça. Castone redefine a proibição.\n\nEste visual também inclui alterações na dublagem, além da aparência e dos efeitos sonoros da arma primária."
+      },
+      "es": {
+        "original": "Before joining the service Al was handing-out his own form of justice, cleaning up the block with a different type of sweeper. Castone re-defines prohibition.\n\nThis skin also includes changes to voice lines plus the appearance and sound effects of the primary weapon.",
+        "translation": "Antes de unirse al ejército, Stone tenía otra identidad que puso en vilo a toda la ciudad durante la época de la ley seca. Un pasado mafioso e igualmente combativo.\n\nEsta versión también incluye nuevos diálogos y un nuevo aspecto y efectos de sonido para el arma principal."
+      },
+      "fr": {
+        "original": "Before joining the service Al was handing-out his own form of justice, cleaning up the block with a different type of sweeper. Castone re-defines prohibition.\n\nThis skin also includes changes to voice lines plus the appearance and sound effects of the primary weapon.",
+        "translation": "Avant de rejoindre l'armée, Al rendait la justice à sa façon en nettoyant le quartier armé d'un tout autre type de balai. Al Castone, ou le retour de la Prohibition.\n\nCette apparence inclut également de nouvelles lignes de dialogue ainsi que des modifications d'apparence et de nouveaux effets sonores pour son arme principale."
+      },
+      "ru": {
+        "original": "Before joining the service Al was handing-out his own form of justice, cleaning up the block with a different type of sweeper. Castone re-defines prohibition.\n\nThis skin also includes changes to voice lines plus the appearance and sound effects of the primary weapon.",
+        "translation": "До армии Аль Кастоне сам вершил правосудие, наводя порядок в родном квартале своими методами. Он перевернет ваше представление о запретах.\n\nЭтот облик также включает новые фразы, а также новые внешность и звуковые эффекты для основного оружия."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Epic Skin",
+    "data": {
+      "de": {
+        "original": "Epic Skin",
+        "translation": "Epische Skins"
+      },
+      "pt": {
+        "original": "Epic Skin",
+        "translation": "Visual Épico"
+      },
+      "es": {
+        "original": "Epic Skin",
+        "translation": "Aspecto fenomenal"
+      },
+      "fr": {
+        "original": "Epic Skin",
+        "translation": "Apparence épique"
+      },
+      "ru": {
+        "original": "Epic Skin",
+        "translation": "Эпическая внешность"
+      }
+    }
+  },
+  "image": "shop_sarge_s3",
+  "featured_image": "shop_sarge_s3_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_sarge_stone_s3"
+  ],
+  "dependency": "unit_hero_sarge_stone",
+  "price_real": 500
+}

@@ -1,0 +1,35 @@
+{
+  "category": "notification",
+  "_id": "note_command_attack_blockbuster",
+  "scope": "public",
+  "small_notify_text": {
+    "text": "<PLAYER>: Attack the BlockBuster",
+    "data": {
+      "ru": {
+        "original": "<PLAYER>: Attack the BlockBuster",
+        "translation": "<PLAYER>: Атакуйте Суперблок"
+      },
+      "es": {
+        "original": "<PLAYER>: Attack the BlockBuster",
+        "translation": "<PLAYER> atacará las provisiones"
+      },
+      "de": {
+        "original": "<PLAYER>: Attack the BlockBuster",
+        "translation": "<PLAYER>: Greift den Blockbuster an!"
+      },
+      "pt": {
+        "original": "<PLAYER>: Attack the BlockBuster",
+        "translation": "<PLAYER>: Ataque o superbloco"
+      },
+      "fr": {
+        "original": "<PLAYER>: Attack the BlockBuster",
+        "translation": "<PLAYER> : attaquez le Bloc-Xtra"
+      }
+    }
+  },
+  "world_notify_icon": "wsi_offensive",
+  "player_notify_sound": "command_going_offensive",
+  "minimap_notify_prefab": "Offensive",
+  "show_on_kill_scroll": false,
+  "range": 15
+}

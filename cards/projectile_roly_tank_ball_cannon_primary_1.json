@@ -1,0 +1,31 @@
+{
+  "category": "projectile",
+  "_id": "projectile_roly_tank_ball_cannon_primary_1",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/RolyPolyTankBallCannonProjectile",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.02,
+    "timeout": 0.6,
+    "hit_on_timeout": false,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "CannonProjectileSpotPointer",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 30
+  },
+  "unit_attachment": {
+    "name": "CannonProjectileSpotPointer",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "chase_distance": 5
+  }
+}

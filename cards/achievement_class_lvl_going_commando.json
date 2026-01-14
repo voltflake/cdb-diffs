@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_class_lvl_going_commando",
+  "scope": "public",
+  "steam_tag": "achievement_class_lvl_going_commando",
+  "requires_stats_int": {
+    "int_class_lvl_hero_class_skills": 10
+  },
+  "requires_stats_float": {}
+}

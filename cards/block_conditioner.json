@@ -1,0 +1,118 @@
+{
+  "category": "block",
+  "_id": "block_conditioner",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 23,
+  "visual": {
+    "type": "prefab",
+    "material": "material_metal",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_conditioner",
+        "name": {
+          "text": "Air Conditioner",
+          "data": {
+            "pt": {
+              "original": "Air Conditioner",
+              "translation": "Ar Condicionado"
+            },
+            "es": {
+              "original": "Air Conditioner",
+              "translation": "Toma de aire"
+            },
+            "de": {
+              "original": "Air Conditioner",
+              "translation": "Klimaanlage"
+            },
+            "fr": {
+              "original": "Air Conditioner",
+              "translation": "Régulateur d'air"
+            },
+            "ru": {
+              "original": "Air Conditioner",
+              "translation": "Кондиционер"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Conditioner",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": true,
+        "is_right": true,
+        "is_left": true,
+        "is_forward": true,
+        "is_back": true
+      },
+      {
+        "icon": "block_conditioner_1",
+        "name": {
+          "text": "Air Vent",
+          "data": {
+            "pt": {
+              "original": "Air Vent",
+              "translation": "Abertura de Ventilação"
+            },
+            "es": {
+              "original": "Air Vent",
+              "translation": "Ducto de ventilación"
+            },
+            "de": {
+              "original": "Air Vent",
+              "translation": "Belüftung"
+            },
+            "fr": {
+              "original": "Air Vent",
+              "translation": "Bouche d'aération"
+            },
+            "ru": {
+              "original": "Air Vent",
+              "translation": "Вентилятор"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/GroundAirvent",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      }
+    ],
+    "face_align": true,
+    "rotation": true
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 2,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 25,
+    "toughness": 9,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none",
+  "reward": {
+    "player_reward": 13,
+    "mining": true
+  }
+}

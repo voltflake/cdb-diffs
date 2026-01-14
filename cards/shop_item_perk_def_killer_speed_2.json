@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_def_killer_speed_2",
+  "scope": "public",
+  "name": {
+    "text": "Killer Speed II",
+    "data": {
+      "de": {
+        "original": "Killer Speed II",
+        "translation": "Killertempo II"
+      },
+      "pt": {
+        "original": "Killer Speed II",
+        "translation": "Velocidade Assassina II"
+      },
+      "es": {
+        "original": "Killer Speed II",
+        "translation": "Velocidad mortal II"
+      },
+      "fr": {
+        "original": "Killer Speed II",
+        "translation": "Supersonique II"
+      },
+      "ru": {
+        "original": "Killer Speed II",
+        "translation": "Убийственная скорость II"
+      }
+    }
+  },
+  "description": {
+    "text": "Gain 30% movement speed for 5 sec on killing a Hero / Fall damage is increased by 25%",
+    "data": {
+      "es": {
+        "original": "Gain 30% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "+30% velocidad durante 5 segundos al matar a un enemigo / +15% daño por caída"
+      },
+      "ru": {
+        "original": "Gain 30% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "+30% к скорости за убийство героя. Эффект длится 5 секунд. / Травмы при падении будут на 15% опаснее."
+      },
+      "de": {
+        "original": "Gain 30% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "+30 % Bewegungstempo für 5 Sek. nach Töten eines Gegners / +15 % Fallschaden"
+      },
+      "fr": {
+        "original": "Gain 30% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "Vitesse de déplacement (par victime) : +30 % pendant 5 sec. / Dégâts en cas de chute : +15 %"
+      },
+      "pt": {
+        "original": "Gain 30% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "Aumento de 30% na velocidade de movimento por 5 segundos ao matar um herói / Dano de queda reduzido em 15%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Defensive",
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    }
+  },
+  "image": "shop_perk_def_killer_speed",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_def_killer_speed_2"
+  ],
+  "dependency": "perk_def_killer_speed_1",
+  "price_virtual": 2500
+}

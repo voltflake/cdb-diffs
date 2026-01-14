@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_booster_gold_3_day",
+  "scope": "public",
+  "name": {
+    "text": "3 Day Gold Boost",
+    "data": {
+      "de": {
+        "original": "3 Day Gold Boost",
+        "translation": "3 Tage Goldbarren-Boost"
+      },
+      "pt": {
+        "original": "3 Day Gold Boost",
+        "translation": "Bônus de Ouro de 3 Dias"
+      },
+      "es": {
+        "original": "3 Day Gold Boost",
+        "translation": "Duplicador de oro - 3 días"
+      },
+      "fr": {
+        "original": "3 Day Gold Boost",
+        "translation": "Booster d'or (3 jours)"
+      },
+      "ru": {
+        "original": "3 Day Gold Boost",
+        "translation": "Увеличение золота на 3 дн."
+      }
+    }
+  },
+  "description": {
+    "text": "Get the most out of your matches. Even better get twice as much Gold for 3 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+    "data": {
+      "de": {
+        "original": "Get the best of your matches. Even better get twice as gold for 3 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Hol mit doppelt so vielen Goldbarren für 3 Tage lang das Meiste aus deinen Matchen heraus!\n\nBooster-Effekte verstärken sich nicht gegenseitig. Mehrere Booster verlängern die Zeit des Effekts."
+      },
+      "pt": {
+        "original": "Get the best of your matches. Even better get twice as gold for 3 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Aproveite ao máximo suas partidas, ainda mais com o dobro de ouro por 3 dias! \n\nEfeitos de bônus não acumulam. A compra de vários bônus aumenta o tempo que ficam ativos."
+      },
+      "es": {
+        "original": "Get the best of your matches. Even better get twice as gold for 3 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Duplica todo el oro ganado durante 3 días a partir de la fecha de compra.\nLos efectos de los duplicadores no son acumulables. Al comprar varios duplicadores se extenderá su período de actividad."
+      },
+      "fr": {
+        "original": "Get the best of your matches. Even better get twice as gold for 3 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Profitez au max de vos parties et raflez deux fois plus de lingots d'or pendant 3 jours ! \n\nLes effets des boosters ne sont pas cumulables. L'achat de plusieurs boosters prolongera leur durée d'activité."
+      },
+      "ru": {
+        "original": "Get the best of your matches. Even better get twice as gold for 3 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Получай от игры максимум. А заодно в два раза больше золота в течение 3 дней! \n\nЭффекты нескольких увеличений не складываются. При покупке нескольких увеличений продлевается время их действия. "
+      }
+    }
+  },
+  "short_description": {
+    "text": "",
+    "data": {
+      "de": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Kraftpaket</color> | Versorgung | Robustheit | Aufbau"
+      },
+      "pt": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Força</color> | Utilitários | Resistência | Construção"
+      },
+      "es": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Fuerza</color> | Utilidad | Alcance | Construcción"
+      },
+      "fr": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Muscles</color> | Support | Résistance | Construction"
+      },
+      "ru": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Голова</color> | Универсальность | Жизнестойкость | Строительство"
+      }
+    }
+  },
+  "image": "shop_booster_3_gold",
+  "featured_image": "shop_booster_3_gold",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "booster_gold_doubler"
+  ],
+  "duration_hours": 72,
+  "price_real": 588
+}

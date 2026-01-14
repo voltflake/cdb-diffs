@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_ninja_adaptation_fengshui_design_positive",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "build_cost_reduction": 0.15
+    }
+  }
+}

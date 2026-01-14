@@ -1,0 +1,91 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_skin_kreepy_s3",
+  "scope": "public",
+  "name": {
+    "text": "Kreepy the Jester",
+    "data": {
+      "de": {
+        "original": "Kreepy the Jester",
+        "translation": "Kreepy der Narr"
+      },
+      "pt": {
+        "original": "Kreepy the Jester",
+        "translation": "Kreepy o Coringa"
+      },
+      "es": {
+        "original": "Kreepy the Jester",
+        "translation": "Kreepy bufón"
+      },
+      "fr": {
+        "original": "Kreepy the Jester",
+        "translation": "Kreepy le bouffon"
+      },
+      "ru": {
+        "original": "Kreepy the Jester",
+        "translation": "Шут Kreepy"
+      }
+    }
+  },
+  "description": {
+    "text": "Kreepy pays tribute to an ancient ancestor with a costume that seems to have been around for a very, very long time. \n\nDon’t expect the bells on his cap to give him away though, they’ve long been silenced.  Just be ready to run if you spot him creeping towards you.",
+    "data": {
+      "de": {
+        "original": "Kreepy pays tribute to an ancient ancestor with a costume that seems to have been around for a very, very long time. \n\nDon’t expect the bells on his cap to give him away though, they’ve long been silenced.  Just be ready to run if you spot him creeping towards you.",
+        "translation": "Kreepy zollt einem seiner Vorfahren mit diesem Kostüm, das es wohl schon sehr, sehr lange Zeit gibt, Tribut.\n\nAber glaub jetzt nicht, dass die Glocken an seiner Mütze ihn verraten werden, die sind schon seit Ewigkeiten verstummt!"
+      },
+      "pt": {
+        "original": "Kreepy pays tribute to an ancient ancestor with a costume that seems to have been around for a very, very long time. \n\nDon’t expect the bells on his cap to give him away though, they’ve long been silenced.  Just be ready to run if you spot him creeping towards you.",
+        "translation": "Kreepy homenageia um antepassado com uma fantasia muito, mas muito antiga.\n\nMas não fique achando que os guizos do chapéu vão evidenciar a sua presença - eles foram silenciados há muito tempo. Prepare-se para correr se o vir espreitando em sua direção."
+      },
+      "es": {
+        "original": "Kreepy pays tribute to an ancient ancestor with a costume that seems to have been around for a very, very long time. \n\nDon’t expect the bells on his cap to give him away though, they’ve long been silenced.  Just be ready to run if you spot him creeping towards you.",
+        "translation": "Kreepy le rinde homenaje a sus antepasados con un traje salido de la corte real. Sólo espera que los cascabeles que luce en su sombrero no delaten sus movimientos."
+      },
+      "fr": {
+        "original": "Kreepy pays tribute to an ancient ancestor with a costume that seems to have been around for a very, very long time. \n\nDon’t expect the bells on his cap to give him away though, they’ve long been silenced.  Just be ready to run if you spot him creeping towards you.",
+        "translation": "Kreepy rend hommage à ses lointains ancêtres dans ce costume qui semble lui aussi des plus antiques. \n\nSi vous pensiez que les clochettes de son chapeau allaient le trahir, c'est raté : elles n'émettent plus le moindre bruit depuis bien longtemps. Soyez donc prêt à courir si vous le voyez s'avancer lentement vers vous."
+      },
+      "ru": {
+        "original": "Kreepy pays tribute to an ancient ancestor with a costume that seems to have been around for a very, very long time. \n\nDon’t expect the bells on his cap to give him away though, they’ve long been silenced.  Just be ready to run if you spot him creeping towards you.",
+        "translation": "Kreepy отдает дань какому-то своему древнему предку, щеголяя в костюме, которому, судя по виду, уже очень-очень много лет. \n\nТолько не ждите, что колокольчики на колпаке выдадут его местонахождение, ― они уже давно молчат. Просто будьте готовы бежать, если заметите, как он подкрадывается к вам."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Awesome Skin",
+    "data": {
+      "de": {
+        "original": "Awesome Skin",
+        "translation": "Hammer Skin"
+      },
+      "pt": {
+        "original": "Awesome Skin",
+        "translation": "Visual Incrível"
+      },
+      "es": {
+        "original": "Awesome Skin",
+        "translation": "Aspecto asombroso"
+      },
+      "fr": {
+        "original": "Awesome Skin",
+        "translation": "Apparence sensass"
+      },
+      "ru": {
+        "original": "Awesome Skin",
+        "translation": "Отпадная внешность"
+      }
+    }
+  },
+  "image": "shop_kreepy_s3",
+  "featured_image": "shop_kreepy_s3_featured",
+  "available_in_shop": true,
+  "release_date": "2014-12-20T12:00:00",
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "skin_kreepy_s3"
+  ],
+  "dependency": "unit_hero_kreepy",
+  "price_real": 400
+}

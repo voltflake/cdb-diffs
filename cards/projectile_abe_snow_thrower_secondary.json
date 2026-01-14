@@ -1,0 +1,32 @@
+{
+  "category": "projectile",
+  "_id": "projectile_abe_snow_thrower_secondary",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/AbeSnowThrowerSecondaryProjectile",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "gravity": 10,
+    "timeout": 1,
+    "hit_on_timeout": true,
+    "collide_with": "both"
+  },
+  "player_attachment": {
+    "name": "AttachmentNode_RightHand",
+    "offset": {
+      "x": -0.4,
+      "y": 0.743,
+      "z": 0.05
+    },
+    "chase_distance": 10
+  },
+  "unit_attachment": {
+    "name": "AttachmentNode_RigthHand",
+    "offset": {
+      "x": 0.346,
+      "y": 0.795,
+      "z": 0
+    },
+    "chase_distance": 4
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "category": "challenge",
+  "_id": "challenge_match_build_5_radars",
+  "scope": "public",
+  "name": {
+    "text": "Telecom Network",
+    "data": {
+      "pt": {
+        "original": "Telecom Network",
+        "translation": "Rede de Telecomunicações"
+      },
+      "de": {
+        "original": "Telecom Network",
+        "translation": "Gut vernetzt"
+      },
+      "fr": {
+        "original": "Telecom Network",
+        "translation": "Réseaux de télécom"
+      },
+      "es": {
+        "original": "Telecom Network",
+        "translation": "Red de telecomunicaciones"
+      },
+      "ru": {
+        "original": "Telecom Network",
+        "translation": "Да будет связь"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 3 Radar Blocks in a single match",
+    "data": {
+      "pt": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Construir 3 blocos de radar em uma única partida"
+      },
+      "de": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Platzier 3 Radare in einem Match."
+      },
+      "fr": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Placer 3 radars en une partie."
+      },
+      "es": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Coloca 3 radares en una partida"
+      },
+      "ru": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Установи 3 радара в одном сражении"
+      }
+    }
+  },
+  "challenge_type": "single_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_generic_radar"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_radar_cogwheel"
+    },
+    {
+      "type": "device_built",
+      "device": "device_generic_radar_engineer"
+    }
+  ],
+  "total_value_required": 3,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_radar": 100
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_abe_yuri_n_ice_1",
+  "scope": "public",
+  "name": {
+    "text": "Yuri 'n Ice I",
+    "data": {
+      "fr": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Ice Ice Baby I"
+      },
+      "es": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Hielo y elogios I"
+      },
+      "ru": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Ледяная стена I"
+      },
+      "de": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Yury 'n Ice I"
+      },
+      "pt": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Quebrando o Gelo I"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+    "data": {
+      "fr": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Avalanche – Portée : +1 / Avalanche – Temps de rechargement : +5 sec."
+      },
+      "es": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "+1 espacio radio de la destreza Avalancha / +5 segundos tiempo de recarga de la destreza Avalancha"
+      },
+      "ru": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Yury Лавина на 1 / Повышает время перезарядки активной способности Лавина на 5 сек."
+      },
+      "de": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "+1 Flächenerweiterung der aktiven Fähigkeit 'Lawine' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Lawine'"
+      },
+      "pt": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Avalanche de Yuri em 1 / Aumenta o tempo de espera da Habilidade Ativa Avalanche em 5 segundos"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_abe_yuri_n_ice",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_abe_yuri_n_ice_1"
+  ],
+  "price_virtual": 1500
+}

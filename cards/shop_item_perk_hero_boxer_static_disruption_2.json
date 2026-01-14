@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_boxer_static_disruption_2",
+  "scope": "public",
+  "name": {
+    "text": "Static Disruption II",
+    "data": {
+      "fr": {
+        "original": "Static Disruption II",
+        "translation": "Perturbation statique II"
+      },
+      "es": {
+        "original": "Static Disruption II",
+        "translation": "Disrupción electroestática II"
+      },
+      "ru": {
+        "original": "Static Disruption II",
+        "translation": "Статический подрыв II"
+      },
+      "de": {
+        "original": "Static Disruption II",
+        "translation": "Statikstörung II"
+      },
+      "pt": {
+        "original": "Static Disruption II",
+        "translation": "Rompimento Estático II"
+      }
+    }
+  },
+  "description": {
+    "text": "Increases the amount of time devices are disabled by the Power Surge Active Ability by 4 seconds / Increases Active Ability cooldown by 10 seconds",
+    "data": {
+      "fr": {
+        "original": "Increases the amount of time devices are disabled by the Power Surge Active Ability by 4 seconds / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Surtension – Durée de désactivation des dispositifs : +4 sec. / Surtension – Temps de rechargement : +5 sec."
+      },
+      "es": {
+        "original": "Increases the amount of time devices are disabled by the Power Surge Active Ability by 4 seconds / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+4 segundos duración por la que la destreza Refuerzo de potencia desactiva los dispositivos / +5 segundos tiempo de recarga de la destreza activa"
+      },
+      "ru": {
+        "original": "Increases the amount of time devices are disabled by the Power Surge Active Ability by 4 seconds / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Увеличивает время отключения устройств при помощи активной способности Взрыв энергии на 4 сек. / Увеличивает время перезарядки активной способности на 5 сек."
+      },
+      "de": {
+        "original": "Increases the amount of time devices are disabled by the Power Surge Active Ability by 4 seconds / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+4 Sekunden Deaktivierung von gegnerischen Geräten durch die aktive Fähigkeit 'Stromstoß' / +5 Sekunden Aufladezeit der aktiven Fähigkeit"
+      },
+      "pt": {
+        "original": "Increases the amount of time devices are disabled by the Power Surge Active Ability by 4 seconds / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta o tempo do efeito de inatividade de dispositivos da habilidade ativa Sobrecarga de Energia em 4 segundos / Aumenta o tempo de espera da Habilidade Ativa em 5 segundos"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_boxer_static_disruption",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_boxer_static_disruption_2"
+  ],
+  "dependency": "perk_hero_boxer_static_disruption_1",
+  "price_virtual": 5000
+}

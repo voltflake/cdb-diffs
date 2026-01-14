@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_league_tier_welcome_to_the_party",
+  "scope": "public",
+  "steam_tag": "achievement_league_tier_welcome_to_the_party",
+  "requires_stats_int": {
+    "int_player_league_tier": 3
+  },
+  "requires_stats_float": {}
+}

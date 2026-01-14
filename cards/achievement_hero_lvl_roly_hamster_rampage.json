@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_hero_lvl_roly_hamster_rampage",
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_roly_hamster_rampage",
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_roly": 50
+  },
+  "requires_stats_float": {}
+}

@@ -1,0 +1,147 @@
+{
+  "category": "unit",
+  "_id": "unit_device_engineer_turret_snowman_lvl08",
+  "scope": "public",
+  "build_time": 7,
+  "base_cost": 190,
+  "cost_inc_per_unit": 225,
+  "level": 1,
+  "prefab": "Prefabs/Devices/TurretSnowman",
+  "killscore_icon": "icon_killscore_turret_snowman",
+  "name": {
+    "text": "Turret Snowman",
+    "data": {
+      "ru": {
+        "original": "Turret Snowman",
+        "translation": "Снеговик-турель"
+      },
+      "es": {
+        "original": "Turret Snowman",
+        "translation": "Muñeco de nieve torreta"
+      },
+      "de": {
+        "original": "Turret Snowman",
+        "translation": "Gefechtsturm-Schneemann"
+      },
+      "pt": {
+        "original": "Turret Snowman",
+        "translation": "Torre de Tiro de Boneco de Neve"
+      },
+      "fr": {
+        "original": "Turret Snowman",
+        "translation": "Tourelle Bonhomme de neige"
+      }
+    }
+  },
+  "icon_map_editor": "block_turret_santa",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": true,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 175,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 100,
+      "mining": true
+    }
+  },
+  "labels": [
+    "repairable",
+    "engineer_turret"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "detach",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "hero",
+  "init_effects": [
+    "effect_device_immunity_bleed"
+  ],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "turret",
+    "requires_target": true,
+    "azimuth_angle": 360,
+    "zenith_angle": 90,
+    "attack_range": 20,
+    "spinup_time": 0.75,
+    "pre_attack_time": 0,
+    "attack_time": 0.15,
+    "cone_of_fire": {
+      "angle": 6,
+      "max_bloom": 10,
+      "crouch_mod": 0,
+      "move_mod": 0,
+      "jump_mod": 0,
+      "reset_delay": 0,
+      "reset_speed": 10
+    },
+    "predict_target_movement": false,
+    "prediction_modifier": 1.5,
+    "hit_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "damage",
+          "damage": {
+            "player_damage": 4,
+            "world_damage": 4.5,
+            "objective_damage": 0,
+            "mining": false,
+            "melee": false,
+            "ignore_invincibility": false,
+            "ignore_defences": false
+          },
+          "crit_modifier": 1,
+          "falloff": {
+            "reduction_coeff": 0.7,
+            "max_damage_range": 10,
+            "min_damage_range": 15,
+            "max_range": 20
+          },
+          "impact": "impact_engineer_turret"
+        },
+        {
+          "type": "caster_bunch",
+          "break_on_effect_fail": false,
+          "instant": [
+            {
+              "type": "damage",
+              "damage": {
+                "player_damage": 0.25,
+                "world_damage": 0.25,
+                "objective_damage": 0,
+                "mining": false,
+                "melee": false,
+                "ignore_invincibility": false,
+                "ignore_defences": false
+              },
+              "crit_modifier": 1
+            }
+          ],
+          "constant": []
+        }
+      ],
+      "constant": []
+    }
+  }
+}

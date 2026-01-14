@@ -1,0 +1,32 @@
+{
+  "category": "notification",
+  "_id": "note_command_response_negative",
+  "scope": "public",
+  "small_notify_text": {
+    "text": "<PLAYER>: Negative",
+    "data": {
+      "ru": {
+        "original": "<PLAYER>: Negative",
+        "translation": "<PLAYER>: Никак нет"
+      },
+      "es": {
+        "original": "<PLAYER>: Negative",
+        "translation": "<PLAYER> dice: ¡Negativo!"
+      },
+      "de": {
+        "original": "<PLAYER>: Negative",
+        "translation": "<PLAYER>: Negativ!"
+      },
+      "pt": {
+        "original": "<PLAYER>: Negative",
+        "translation": "<PLAYER> : Negativo"
+      },
+      "fr": {
+        "original": "<PLAYER>: Negative",
+        "translation": "<PLAYER> : négatif"
+      }
+    }
+  },
+  "show_on_kill_scroll": false,
+  "range": 15
+}

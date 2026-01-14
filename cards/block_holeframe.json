@@ -1,0 +1,82 @@
+{
+  "category": "block",
+  "_id": "block_holeframe",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 26,
+  "visual": {
+    "type": "prefab",
+    "material": "material_metal",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_holeframe",
+        "name": {
+          "text": "Frame Hole",
+          "data": {
+            "pt": {
+              "original": "Frame Hole",
+              "translation": "Buraco em Estrutura"
+            },
+            "es": {
+              "original": "Frame Hole",
+              "translation": "Orificio de cuadro"
+            },
+            "de": {
+              "original": "Frame Hole",
+              "translation": "Rahmenloch"
+            },
+            "fr": {
+              "original": "Frame Hole",
+              "translation": "Base de mât"
+            },
+            "ru": {
+              "original": "Frame Hole",
+              "translation": "Отверстие"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Holeframe",
+        "mirror": "line_z",
+        "is_top": true,
+        "is_bottom": true,
+        "is_right": true,
+        "is_left": true,
+        "is_forward": true,
+        "is_back": true
+      }
+    ],
+    "face_align": true,
+    "rotation": true
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": true,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 25,
+    "toughness": 4,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none",
+  "reward": {
+    "player_reward": 13,
+    "mining": true
+  }
+}

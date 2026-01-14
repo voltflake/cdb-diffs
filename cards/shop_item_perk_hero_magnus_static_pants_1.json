@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_magnus_static_pants_1",
+  "scope": "public",
+  "name": {
+    "text": "Static Pants I",
+    "data": {
+      "fr": {
+        "original": "Static Pants I",
+        "translation": "L'électricité dans la peau I"
+      },
+      "es": {
+        "original": "Static Pants I",
+        "translation": "Pantalones electroestáticos I"
+      },
+      "ru": {
+        "original": "Static Pants I",
+        "translation": "Электроштаны I"
+      },
+      "de": {
+        "original": "Static Pants I",
+        "translation": "Statikhosen I"
+      },
+      "pt": {
+        "original": "Static Pants I",
+        "translation": "Calças Estáticas I"
+      }
+    }
+  },
+  "description": {
+    "text": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 25%",
+    "data": {
+      "fr": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Munitions récupérées (mode course) : +10 % / Temps de changement d'arme : +10 %"
+      },
+      "es": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "+10% regeneración de municiones al correr / -10% velocidad de cambio de arma"
+      },
+      "ru": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Во время бега запас боеприпасов будет восполняться на 10% быстрее. / Смена оружия будет занимать на 10% дольше времени."
+      },
+      "de": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "+10 % Munitionserneuerung beim Rennen / +10 % Waffenwechselzeit"
+      },
+      "pt": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Regeneração de munição ao dar arrancadas aumentada em 10% / Tempo de troca de armas aumentado em 10%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_magnus_static_pants",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_magnus_static_pants_1"
+  ],
+  "price_virtual": 1500
+}

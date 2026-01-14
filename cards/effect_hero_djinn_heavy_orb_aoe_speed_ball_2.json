@@ -1,0 +1,36 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_djinn_heavy_orb_aoe_speed_ball_2",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "interval",
+    "interval": 0.2,
+    "interval_effects": [
+      {
+        "type": "splash_damage",
+        "damage": {
+          "player_damage": 5.1,
+          "world_damage": 5.1,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "radius": 3,
+        "unit_inst_effects": [],
+        "unit_const_effects": [],
+        "targeting": {
+          "affected_team": "opponent",
+          "caster_owned_only": false,
+          "ignore_caster": true
+        },
+        "impact": "impact_djinn_orbs_heavy_orb"
+      }
+    ]
+  }
+}

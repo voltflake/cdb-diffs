@@ -1,0 +1,171 @@
+{
+  "category": "gear",
+  "_id": "gear_hunter_rifle_perk_eagle_eyes",
+  "scope": "public",
+  "prefab": "sniper_rifle",
+  "icon": "weaponicon_hunter_W1",
+  "killscore_icon": "icon_killscore_elephantgun",
+  "name": {
+    "text": "Nellie",
+    "data": {
+      "ru": {
+        "original": "Nellie",
+        "translation": "Нелли"
+      },
+      "es": {
+        "original": "Nellie",
+        "translation": "Escopeta"
+      },
+      "de": {
+        "original": "Nellie",
+        "translation": "Nellie"
+      },
+      "pt": {
+        "original": "Nellie",
+        "translation": "Nellie"
+      },
+      "fr": {
+        "original": "Nellie",
+        "translation": "Lucille"
+      }
+    }
+  },
+  "description": {
+    "text": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+    "data": {
+      "ru": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Мощное оружие большой дальности. Стреляет быстро летящими пулями. Прицеливайся, чтобы попадать точно в голову."
+      },
+      "es": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Rifle de grueso calibre y largo alcance. Haz clic derecho para apuntar con precisión."
+      },
+      "de": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Hochleistungsfähiges Gewehr für große Distanzen mit schnellen Projektilen. Besonders gut geeignet für Headshots!"
+      },
+      "pt": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Rifle de longo alcance de alta potência. Dispara um projétil de alta velocidade. Mire para dar magníficos tiros na cabeça."
+      },
+      "fr": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Un puissant fusil de longue portée. Il permet de tirer un projectile rapide. Visez pour essayer d'atteindre votre cible en pleine tête."
+      }
+    }
+  },
+  "animation_tag": "Sniper",
+  "primary_fire_icon": "sirsmith_icon_W1_elephantgun",
+  "render_fov": 30,
+  "pickup_time": 0.9,
+  "drop_time": 0.1,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 28,
+        "base_regen": 0.5
+      },
+      "mag_size": 4
+    }
+  ],
+  "reload": {
+    "type": "full_clip",
+    "reload_time": 3
+  },
+  "cone_of_fire": {
+    "angle": 7.5,
+    "max_bloom": 10,
+    "crouch_mod": -4,
+    "move_mod": 5,
+    "jump_mod": 15,
+    "reset_delay": 0.25,
+    "reset_speed": 10
+  },
+  "reticles": [
+    {
+      "type": "crosshair",
+      "application": "opponent_only",
+      "preview_damage_range": 80,
+      "preview_max_range": 100,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": false,
+      "range": 150,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_hunter_rifle_bullet",
+        "min_speed": 500
+      },
+      "bloom": 10,
+      "recoil": {
+        "angle": 15,
+        "angle_variance": 25,
+        "clearance": 3,
+        "magnitude": 10,
+        "magnitude_variance": 2,
+        "first_modifier": 1,
+        "recovery": 20,
+        "horizontal_tolerance": 15,
+        "vertical_tolerance": 20,
+        "persistent_recovery": true
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 30,
+          "world_damage": 30,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1.5,
+        "falloff": {
+          "reduction_coeff": 0.7,
+          "max_damage_range": 80,
+          "min_damage_range": 100,
+          "max_range": 100
+        },
+        "impact": "impact_bullet_common"
+      },
+      "timing": {
+        "pre_attack_time": 0.0001,
+        "attack_time": 1.15
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_after_last_shot": true,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "aiming",
+      "cone_of_fire": {
+        "angle": 0.5,
+        "max_bloom": 10,
+        "crouch_mod": -0.5,
+        "move_mod": 5,
+        "jump_mod": 15,
+        "reset_delay": 0,
+        "reset_speed": 15
+      },
+      "camera_fov": 20,
+      "move_speed_mod": 0.5,
+      "scope": false,
+      "auto_switch": true
+    }
+  ]
+}

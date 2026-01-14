@@ -1,0 +1,65 @@
+{
+  "category": "unit",
+  "_id": "unit_projectile_test",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Projectiles/Rocket",
+  "killscore_icon": "icon_killscore_skull",
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "lifetime": 10,
+  "labels": [],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [
+    "effect_hero_doc_eliza_acid_cloud"
+  ],
+  "enabled_effects": [],
+  "material": "material_none",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "projectile",
+    "movement_timeout": 5,
+    "acceleration": 1,
+    "max_speed": 50,
+    "trigger_radius": 0.001,
+    "collide_with": "both",
+    "die_on_world_collision": true,
+    "die_on_player_collision": false,
+    "world_collision_effect": {
+      "type": "splash_damage",
+      "damage": {
+        "player_damage": 100,
+        "world_damage": 100,
+        "objective_damage": 0,
+        "mining": false,
+        "melee": false,
+        "ignore_invincibility": false,
+        "ignore_defences": false
+      },
+      "radius": 3,
+      "impact": "impact_explosion_center"
+    },
+    "death_effect": {
+      "type": "splash_damage",
+      "damage": {
+        "player_damage": 1,
+        "world_damage": 1,
+        "objective_damage": 0,
+        "mining": false,
+        "melee": false,
+        "ignore_invincibility": false,
+        "ignore_defences": false
+      },
+      "radius": 2,
+      "impact": "impact_explosion_bomb_large"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_boxer_power_surge_1",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSAbilityDisabled",
+  "prefab_player": "Prefabs/Effects/Constant/Unit/SSAbilityDisabled",
+  "positive": false,
+  "scores": 15,
+  "duration": 7,
+  "labels": [
+    "hard_control"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "disabled": 7
+    },
+    "targeting": {
+      "affected_units": [
+        "common",
+        "landmine",
+        "bomb",
+        "turret",
+        "mortar",
+        "tesla_coil",
+        "portal"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

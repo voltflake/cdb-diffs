@@ -1,0 +1,23 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_engineer_hard_hat_perk_safe_work_environment",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_building",
+    "constant_effects": [
+      "effect_status_shielded"
+    ],
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "category": "achievement",
+  "_id": "achievement_survivor",
+  "scope": "public",
+  "steam_tag": "achievement_survivor",
+  "requires_stats_int": {
+    "int_kill_players_when_less30_health": 100
+  },
+  "requires_stats_float": {}
+}

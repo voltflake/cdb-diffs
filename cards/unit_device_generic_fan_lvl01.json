@@ -1,0 +1,106 @@
+{
+  "category": "unit",
+  "_id": "unit_device_generic_fan_lvl01",
+  "scope": "public",
+  "build_time": 0.2,
+  "base_cost": 1,
+  "level": 1,
+  "prefab": "Prefabs/Devices/Fan",
+  "killscore_icon": "",
+  "name": {
+    "text": "Fan",
+    "data": {
+      "ru": {
+        "original": "Fan",
+        "translation": "Фанат"
+      },
+      "es": {
+        "original": "Fan",
+        "translation": "Ventilador"
+      },
+      "de": {
+        "original": "Fan",
+        "translation": "Ventilator"
+      },
+      "pt": {
+        "original": "Fan",
+        "translation": "Ventilador"
+      },
+      "fr": {
+        "original": "Fan",
+        "translation": "Ventilateur"
+      }
+    }
+  },
+  "icon_map_editor": "fan_block",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 50,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 100,
+      "mining": true
+    }
+  },
+  "labels": [
+    "repairable"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "detach",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "device",
+  "init_effects": [
+    "effect_device_immunity_bleed"
+  ],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "turret",
+    "requires_target": true,
+    "azimuth_angle": 15,
+    "zenith_angle": 30,
+    "attack_range": 5,
+    "spinup_time": 0.01,
+    "pre_attack_time": 0,
+    "attack_time": 0.01,
+    "cone_of_fire": {
+      "angle": 6,
+      "max_bloom": 10,
+      "crouch_mod": 0,
+      "move_mod": 0,
+      "jump_mod": 0,
+      "reset_delay": 0.01,
+      "reset_speed": 0.01
+    },
+    "predict_target_movement": false,
+    "prediction_modifier": 1.25,
+    "hit_effect": {
+      "type": "knockback",
+      "force": 6,
+      "midair_force": 1,
+      "effect_range": 5,
+      "linear_falloff": true,
+      "affect_caster": false
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "reward",
+  "_id": "reward_complete_first_match",
+  "scope": "public",
+  "condition_icon": "",
+  "condition_text": {
+    "text": "",
+    "data": {}
+  },
+  "message": {
+    "text": "Congratulations on completing your first match! Have {1} Gold Bars on us!",
+    "data": {
+      "es": {
+        "original": "Congratulations on completing your first match! Have {1} Gold Bars on us!",
+        "translation": "¡Felicitaciones por tu primera partida!\nSe añadieron {1} barras de oro a tu cuenta."
+      },
+      "de": {
+        "original": "Congratulations on completing your first match! Have {1} Gold Bars on us!",
+        "translation": "Glückwunsch zu deinem ersten Match! Hier hast du {1} Goldbarren als Belohnung!"
+      },
+      "fr": {
+        "original": "Congratulations on completing your first match! Have {1} Gold Bars on us!",
+        "translation": "Félicitations, vous avez terminé votre première partie ! En récompense, vous recevez {1} lingots d'or !"
+      },
+      "ru": {
+        "original": "Congratulations on completing your first match! Have {1} Gold Bars on us!",
+        "translation": "Первый бой самый сложный, но у тебя получилось. Поздравляем! Вот тебе {1} ед. золота."
+      },
+      "pt": {
+        "original": "Congratulations on completing your first match! Have {1} Gold Bars on us!",
+        "translation": "Parabéns por completar sua primeira partida! Leve {1} barras de ouro por nossa conta!"
+      }
+    }
+  },
+  "items": [],
+  "money": {
+    "virtual": 1500
+  }
+}

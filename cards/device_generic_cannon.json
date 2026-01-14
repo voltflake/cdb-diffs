@@ -1,0 +1,50 @@
+{
+  "category": "device",
+  "_id": "device_generic_cannon",
+  "scope": "public",
+  "icon": "block_cannon",
+  "group_key": "device_group_generic_cannon",
+  "name": {
+    "text": "Cannon",
+    "data": {
+      "en": {
+        "original": "Cannon",
+        "translation": "Cannon"
+      },
+      "ru": {
+        "original": "Cannon",
+        "translation": "Пушка"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. The Cannon block continously fires cannonballs in a straight line.",
+    "data": {
+      "en": {
+        "original": "Device Block. The Cannon block continously fires cannonballs in a straight line.",
+        "translation": "Device Block. The Cannon block continously fires cannonballs in a straight line."
+      },
+      "ru": {
+        "original": "Device Block. The Cannon block continously fires cannonballs in a straight line.",
+        "translation": "Устройство. Пушка непрерывно стреляет пушечными ядрами по прямой линии."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "device_levels": [
+    "unit_device_generic_cannon_lvl01",
+    "unit_device_generic_cannon_lvl02",
+    "unit_device_generic_cannon_lvl03",
+    "unit_device_generic_cannon_lvl04",
+    "unit_device_generic_cannon_lvl05",
+    "unit_device_generic_cannon_lvl06",
+    "unit_device_generic_cannon_lvl07",
+    "unit_device_generic_cannon_lvl08",
+    "unit_device_generic_cannon_lvl09",
+    "unit_device_generic_cannon_lvl10"
+  ]
+}

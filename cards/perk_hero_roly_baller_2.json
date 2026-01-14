@@ -1,0 +1,92 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_roly_baller_2",
+  "scope": "public",
+  "icon": "shop_perk_hero_roly_baller",
+  "name": {
+    "text": "Baller",
+    "data": {
+      "es": {
+        "original": "Baller",
+        "translation": "Bolas que se corren"
+      },
+      "ru": {
+        "original": "Baller",
+        "translation": "Артиллерист"
+      },
+      "de": {
+        "original": "Baller",
+        "translation": "Ballern"
+      },
+      "fr": {
+        "original": "Baller",
+        "translation": "Gadgeto-roquette"
+      },
+      "pt": {
+        "original": "Baller",
+        "translation": "Boleiro"
+      }
+    }
+  },
+  "description": {
+    "text": "Tankball Booster ammo increased by 50% / Booster Vent consumes 3 ammo",
+    "data": {
+      "es": {
+        "original": "Tankball Booster ammo increased by 40% / Booster Vent consumes 2 ammo",
+        "translation": "+40% municiones de propulsores / 2 lastre de propulsores"
+      },
+      "ru": {
+        "original": "Tankball Booster ammo increased by 40% / Booster Vent consumes 2 ammo",
+        "translation": "+40% пушечных усилителя. / На слив топлива тратится два снаряда."
+      },
+      "de": {
+        "original": "Tankball Booster ammo increased by 40% / Booster Vent consumes 2 ammo",
+        "translation": "+40 % TankBall-Boostermunition / Boostergiftwolke verbraucht 2 Munition"
+      },
+      "fr": {
+        "original": "Tankball Booster ammo increased by 40% / Booster Vent consumes 2 ammo",
+        "translation": "Roquettoboost – Munitions : +40 % / Roquettoboost – Munitions consommées par l'action secondaire : 2"
+      },
+      "pt": {
+        "original": "Tankball Booster ammo increased by 40% / Booster Vent consumes 2 ammo",
+        "translation": "Munição do propulsor da TanqueBola aumentada em 40% / Escapamento do propulsor consome 2 munições"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "baller",
+  "level": 2,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_roly",
+  "perk_mods": [
+    {
+      "type": "gear",
+      "replace_from": "gear_roly_tank_ball_rocket",
+      "replace_to": "gear_roly_tank_ball_rocket_baller_2"
+    }
+  ]
+}

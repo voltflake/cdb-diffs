@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_title_magnus_overcharged",
+  "scope": "public",
+  "icon": "",
+  "name": {
+    "text": "Overcharged",
+    "data": {
+      "ru": {
+        "original": "Overcharged",
+        "translation": "Живчик"
+      },
+      "es": {
+        "original": "Overcharged",
+        "translation": "Sobretensión"
+      },
+      "de": {
+        "original": "Overcharged",
+        "translation": "Voll geladen"
+      },
+      "pt": {
+        "original": "Overcharged",
+        "translation": "Sobrecarregado"
+      },
+      "fr": {
+        "original": "Overcharged",
+        "translation": "Survolté"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "title"
+}

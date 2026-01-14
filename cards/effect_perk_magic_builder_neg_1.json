@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_magic_builder_neg_1",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "kill_resource_bonus": -0.1
+    }
+  }
+}

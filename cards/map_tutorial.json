@@ -1,0 +1,956 @@
+{
+  "category": "map",
+  "_id": "map_tutorial",
+  "scope": "public",
+  "name": {
+    "text": "Practice Grounds",
+    "data": {
+      "de": {
+        "original": "Practice Grounds",
+        "translation": "Übungsgelände"
+      },
+      "es": {
+        "original": "Practice Grounds",
+        "translation": "Tutorial"
+      },
+      "pt": {
+        "original": "Practice Grounds",
+        "translation": "Área de Treinamento"
+      },
+      "fr": {
+        "original": "Practice Grounds",
+        "translation": "Terrain d'entraînement"
+      },
+      "ru": {
+        "original": "Practice Grounds",
+        "translation": "Учебная площадка"
+      }
+    }
+  },
+  "description": {
+    "text": "Practice Map",
+    "data": {
+      "de": {
+        "original": "Practice Map",
+        "translation": "Übungskarte"
+      },
+      "es": {
+        "original": "Practice Map",
+        "translation": "Tutorial"
+      },
+      "pt": {
+        "original": "Practice Map",
+        "translation": "Mapa de Treinamento"
+      },
+      "fr": {
+        "original": "Practice Map",
+        "translation": "Carte du terrain d'entraînement"
+      },
+      "ru": {
+        "original": "Practice Map",
+        "translation": "Карта для обучения"
+      }
+    }
+  },
+  "image": "Gui/Maps/map_cube_cove",
+  "large_image": "Gui/Maps/map_cube_cove",
+  "data": {
+    "version": 250,
+    "schema": 4,
+    "match": "tutorial",
+    "color_palette": [
+      {
+        "r": 102,
+        "g": 181,
+        "b": 238,
+        "a": 255
+      },
+      {
+        "r": 155,
+        "g": 155,
+        "b": 155,
+        "a": 255
+      },
+      {
+        "r": 242,
+        "g": 45,
+        "b": 45,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team2",
+        "position": {
+          "x": 307.5,
+          "y": 9,
+          "z": 39.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 14.5,
+          "y": 4,
+          "z": 23.5
+        },
+        "direction": "right",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 287,
+          "y": 10,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_practice",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 264,
+          "y": 10,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base_practice",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 8,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 175,
+          "y": 10,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base_practice",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 218.5,
+          "y": 8.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_target",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 225.5,
+          "y": 8.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_target",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 225.5,
+          "y": 8.5,
+          "z": 20.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_target",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 218.5,
+          "y": 8.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_target",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 293.5,
+          "y": 10,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 293.5,
+          "y": 10,
+          "z": 20.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 4,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 4,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 4,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 57.5,
+          "y": 4,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 86.5,
+          "y": 4,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 116.5,
+          "y": 7,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 130.5,
+          "y": 10,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 263.5,
+          "y": 10,
+          "z": 25.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 205.5,
+          "y": 10,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 286.5,
+          "y": 10,
+          "z": 25.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 225.5,
+          "y": 10,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 218.5,
+          "y": 10,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 225.5,
+          "y": 10,
+          "z": 20.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 218.5,
+          "y": 10,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 25.5,
+          "y": 4,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 148.5,
+          "y": 10,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 173.5,
+          "y": 10,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 197.5,
+          "y": 10,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_pickup_tutorial_green_island",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 251.5,
+          "y": 12.5,
+          "z": 31.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 251.5,
+          "y": 12.5,
+          "z": 16.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 248.5,
+          "y": 9.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 248.5,
+          "y": 9.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 247.5,
+          "y": 9.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 247.5,
+          "y": 9.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 241.5,
+          "y": 11.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 241.5,
+          "y": 11.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "unit_key": "unit_device_tutorial_aim",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [
+      {
+        "type": "box",
+        "position": {
+          "x": 10,
+          "y": 8,
+          "z": 24
+        },
+        "size": {
+          "x": 14,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "tutorial_1",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 30,
+          "y": 8,
+          "z": 24
+        },
+        "size": {
+          "x": 25,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "tutorial_7",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 115,
+          "y": 10,
+          "z": 24
+        },
+        "size": {
+          "x": 14,
+          "y": 12,
+          "z": 16
+        },
+        "tag": "tutorial_11",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 126,
+          "y": 13,
+          "z": 24
+        },
+        "size": {
+          "x": 8,
+          "y": 6,
+          "z": 6
+        },
+        "tag": "tutorial_6",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 94,
+          "y": 8,
+          "z": 24
+        },
+        "size": {
+          "x": 26,
+          "y": 8,
+          "z": 6
+        },
+        "tag": "tutorial_9",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 155,
+          "y": 12,
+          "z": 24
+        },
+        "size": {
+          "x": 20,
+          "y": 16,
+          "z": 15
+        },
+        "tag": "tutorial_15",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 137,
+          "y": 14,
+          "z": 24
+        },
+        "size": {
+          "x": 14,
+          "y": 8,
+          "z": 18
+        },
+        "tag": "tutorial_dig",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 259,
+          "y": 17,
+          "z": -42
+        },
+        "size": {
+          "x": 8,
+          "y": 12,
+          "z": 18
+        },
+        "tag": "tutorial_12",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 244,
+          "y": 13,
+          "z": 24
+        },
+        "size": {
+          "x": 24,
+          "y": 8,
+          "z": 20
+        },
+        "tag": "tutorial_14",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 285,
+          "y": 14,
+          "z": 24
+        },
+        "size": {
+          "x": 19,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "tutorial_19",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 266,
+          "y": 14,
+          "z": 24
+        },
+        "size": {
+          "x": 20,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "tutorial_17",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 62,
+          "y": 6,
+          "z": 24
+        },
+        "size": {
+          "x": 39,
+          "y": 10,
+          "z": 16
+        },
+        "tag": "tutorial_longjump",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 198,
+          "y": 12,
+          "z": 24
+        },
+        "size": {
+          "x": 26,
+          "y": 8,
+          "z": 6
+        },
+        "tag": "tutorial_traps",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 175,
+          "y": 12,
+          "z": 24
+        },
+        "size": {
+          "x": 20,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "tutorial_16",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 222,
+          "y": 12,
+          "z": 24
+        },
+        "size": {
+          "x": 18,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "tutorial_radars",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 304,
+          "y": 12,
+          "z": 24
+        },
+        "size": {
+          "x": 14,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "tutorial_end",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 192,
+          "y": 0,
+          "z": -2
+        },
+        "size": {
+          "x": 384,
+          "y": 32,
+          "z": 32
+        },
+        "tag": "tutorial_recall",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 192,
+          "y": 0,
+          "z": 50
+        },
+        "size": {
+          "x": 384,
+          "y": 32,
+          "z": 32
+        },
+        "tag": "tutorial_recall_2",
+        "labels": [
+          "tutorial_zone"
+        ]
+      },
+      {
+        "type": "box",
+        "position": {
+          "x": 20,
+          "y": 8,
+          "z": 24
+        },
+        "size": {
+          "x": 5,
+          "y": 8,
+          "z": 12
+        },
+        "tag": "trigger_tutorial_build_phase_start",
+        "labels": [
+          "tutorial_zone"
+        ]
+      }
+    ],
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "render": "DaytimeCold",
+      "plane": "WaterPlane",
+      "plane_position": 0.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 192.5,
+      "barrier_1_team_2": 256.5,
+      "barrier_2_team_1": 160.5,
+      "barrier_2_team_2": 224.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 384,
+      "y": 48,
+      "z": 48
+    },
+    "blocks_data": "",
+    "colors_data": ""
+  }
+}

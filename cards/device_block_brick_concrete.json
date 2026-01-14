@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_brick_concrete",
+  "scope": "public",
+  "icon": "block_brick_concrete",
+  "group_key": "device_group_block_brick",
+  "name": {
+    "text": "White Brick",
+    "data": {
+      "ru": {
+        "original": "White Brick",
+        "translation": "Белый кирпич"
+      },
+      "es": {
+        "original": "White Brick",
+        "translation": "Ladrillo blanco"
+      },
+      "de": {
+        "original": "White Brick",
+        "translation": "Weiße Bausteine"
+      },
+      "pt": {
+        "original": "White Brick",
+        "translation": "Tijolo Branco"
+      },
+      "fr": {
+        "original": "White Brick",
+        "translation": "Briques blanches"
+      }
+    }
+  },
+  "description": {
+    "text": "Building Block. A new material that's just as strong as the standard Bricks to build houses, or defences, with.",
+    "data": {
+      "ru": {
+        "original": "Building Block. A new material that's just as strong as the standard Bricks to build houses, or defences, with.",
+        "translation": "Блок. Новый материал, такой же крепкий, как обычные кирпичи. Используется для строительства домов или оборонительных сооружений."
+      },
+      "es": {
+        "original": "Building Block. A new material that's just as strong as the standard Bricks to build houses, or defences, with.",
+        "translation": "Tan duradero y resistente como los ladrillos normales."
+      },
+      "de": {
+        "original": "Building Block. A new material that's just as strong as the standard Bricks to build houses, or defences, with.",
+        "translation": "Baublock. Ein neuartiges Material, mit dem man ebenso widerstandsfähige Häuser oder Verteidigungsanlagen baut, wie mit den normalen Bausteinen."
+      },
+      "pt": {
+        "original": "Building Block. A new material that's just as strong as the standard Bricks to build houses, or defences, with.",
+        "translation": "Bloco de construção. Um novo material que é tão forte quanto tijolos padrão para construir casas ou defesas."
+      },
+      "fr": {
+        "original": "Building Block. A new material that's just as strong as the standard Bricks to build houses, or defences, with.",
+        "translation": "Bloc de construction. Un nouveau matériau aussi résistant que les briques ordinaires, parfait pour bâtir des habitations ou des défenses."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_brick_concrete_lvl01",
+    "block_brick_concrete_lvl02",
+    "block_brick_concrete_lvl03",
+    "block_brick_concrete_lvl04",
+    "block_brick_concrete_lvl05",
+    "block_brick_concrete_lvl06",
+    "block_brick_concrete_lvl07",
+    "block_brick_concrete_lvl08",
+    "block_brick_concrete_lvl09",
+    "block_brick_concrete_lvl10"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "category": "impact",
+  "_id": "impact_explosion_mortar_secondary",
+  "scope": "public",
+  "hit_for_player_sound": {
+    "container_name": "mortar",
+    "event_name": "player/impact"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "mortar",
+    "event_name": "unit/impact"
+  },
+  "impact_type": "explosion",
+  "affect_material": true,
+  "positive": false,
+  "ignore_wrong_damage_sound": false,
+  "explosion_data": {
+    "inner_radius": 5,
+    "outer_radius": 10,
+    "vibrations": [
+      {
+        "time": 0,
+        "pulses": {
+          "custom": {
+            "max_start_value": 1,
+            "max_end_value": 1,
+            "min_start_value": 0,
+            "min_end_value": 0,
+            "duration": 100
+          }
+        }
+      }
+    ]
+  }
+}

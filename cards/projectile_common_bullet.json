@@ -1,0 +1,13 @@
+{
+  "category": "projectile",
+  "_id": "projectile_common_bullet",
+  "scope": "public",
+  "prefab": "Prefabs/Projectiles/BulletTrail",
+  "behaviour": {
+    "type": "rocket",
+    "trigger_radius": 0.1,
+    "timeout": 1,
+    "hit_on_timeout": false,
+    "collide_with": "both"
+  }
+}

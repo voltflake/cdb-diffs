@@ -1,0 +1,76 @@
+{
+  "category": "challenge",
+  "_id": "challenge_daily_killassist_100",
+  "scope": "public",
+  "name": {
+    "text": "Suppressing Fire - Daily",
+    "data": {
+      "pt": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Fogo Supressor - Diário"
+      },
+      "de": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Unterstützungsfeuer - Täglich"
+      },
+      "fr": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Tir de couverture (quotidien)"
+      },
+      "es": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Fuego contra fuego"
+      },
+      "ru": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Из всех орудий (24 часа)"
+      }
+    }
+  },
+  "description": {
+    "text": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+    "data": {
+      "pt": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Obter o máximo de abates e assistências que conseguir antes do tempo acabar (Objetivo: 60)"
+      },
+      "de": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Verdien dir vor Ablauf der Zeit so viele Kills und Assists, wie du schaffst (Ziel: 60)."
+      },
+      "fr": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Faire le plus de victimes directement et indirectement avant la fin du chrono (objectif : 60 victimes)."
+      },
+      "es": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Mata a 60 enemigos o brinda 60 asistencias antes de que se acabe el tiempo"
+      },
+      "ru": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Убей и помоги убить максимум врагов (минимум 60) за отведенное время"
+      }
+    }
+  },
+  "challenge_type": "daily",
+  "friend_challenge_allowed": true,
+  "random_weight": 100,
+  "label": "killassist",
+  "counters": [
+    {
+      "type": "score",
+      "score": "kills"
+    },
+    {
+      "type": "score",
+      "score": "assists"
+    }
+  ],
+  "total_value_required": 60,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_crate": 400
+  }
+}

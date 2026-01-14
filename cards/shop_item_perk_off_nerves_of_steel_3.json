@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_off_nerves_of_steel_3",
+  "scope": "public",
+  "name": {
+    "text": "Nerves of Steel III",
+    "data": {
+      "de": {
+        "original": "Nerves of Steel III",
+        "translation": "Nerven aus Stahl III"
+      },
+      "pt": {
+        "original": "Nerves of Steel III",
+        "translation": "Nervos de Aço III"
+      },
+      "es": {
+        "original": "Nerves of Steel III",
+        "translation": "Nervios de acero III"
+      },
+      "fr": {
+        "original": "Nerves of Steel III",
+        "translation": "Nerfs d'acier III"
+      },
+      "ru": {
+        "original": "Nerves of Steel III",
+        "translation": "Стальные нервы III"
+      }
+    }
+  },
+  "description": {
+    "text": "Weapon accuracy increased by 30% / Ammunition regeneration decreased by 40%",
+    "data": {
+      "de": {
+        "original": "Weapon accuracy increased by 20% / Weapon swap time increased by 14%",
+        "translation": "+20 % Waffengenauigkeit / +14 % Waffenwechselzeit"
+      },
+      "pt": {
+        "original": "Weapon accuracy increased by 20% / Weapon swap time increased by 14%",
+        "translation": "Precisão de armas aumentada em 20% / Tempo de troca de armas aumentado em 14%"
+      },
+      "es": {
+        "original": "Weapon accuracy increased by 20% / Weapon swap time increased by 14%",
+        "translation": "+20% precisión de armas / -14% velocidad de cambio de arma"
+      },
+      "fr": {
+        "original": "Weapon accuracy increased by 20% / Weapon swap time increased by 14%",
+        "translation": "Précision (toutes armes confondues) : +20 % / Temps de changement d'arme : +14 %"
+      },
+      "ru": {
+        "original": "Weapon accuracy increased by 20% / Weapon swap time increased by 14%",
+        "translation": "+20% к точности оружия. / Смена оружия замедляется на 14%."
+      }
+    }
+  },
+  "short_description": {
+    "text": "Offensive",
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    }
+  },
+  "image": "shop_perk_nerves_of_steel",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_off_nerves_of_steel_3"
+  ],
+  "dependency": "perk_off_nerves_of_steel_2",
+  "price_virtual": 5000
+}

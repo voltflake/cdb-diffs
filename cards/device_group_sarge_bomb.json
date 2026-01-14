@@ -1,0 +1,42 @@
+{
+  "category": "device_group",
+  "_id": "device_group_sarge_bomb",
+  "scope": "public",
+  "is_upgradable": true,
+  "block_category": "hero",
+  "devices": [
+    "device_sarge_bomb"
+  ],
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "rubble_key": "rubble_sarge_bomb",
+  "upgradable_stats": {
+    "blast_radius": "{data.trigger_effect.instant[0].radius}",
+    "build_time": "{build_time}",
+    "base_cost": "{base_cost}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "timeout": "{data.timeout}",
+    "splash_damage": "{data.trigger_effect.instant[0].damage.player_damage}",
+    "max_health": "{health.health.max_health}"
+  }
+}

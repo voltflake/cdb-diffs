@@ -1,0 +1,70 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_magnus_ammo_regen",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/MagnusPassive",
+  "prefab_player": "Prefabs/Effects/Constant/Unit/MagnusPassive",
+  "gui_info": {
+    "name": {
+      "text": "Static Boost",
+      "data": {
+        "es": {
+          "original": "Static Boost",
+          "translation": "Impulso electroestático"
+        },
+        "de": {
+          "original": "Static Boost",
+          "translation": "Statikboost"
+        },
+        "fr": {
+          "original": "Static Boost",
+          "translation": "Bottes statiques"
+        },
+        "ru": {
+          "original": "Static Boost",
+          "translation": "Наэлектризованные ботинки"
+        },
+        "pt": {
+          "original": "Static Boost",
+          "translation": "Impulso Estático"
+        }
+      }
+    },
+    "description": {
+      "text": "Static Boost",
+      "data": {
+        "es": {
+          "original": "Static Boost",
+          "translation": "Impulso electroestático"
+        },
+        "de": {
+          "original": "Static Boost",
+          "translation": "Statikboost"
+        },
+        "fr": {
+          "original": "Static Boost",
+          "translation": "Bottes statiques"
+        },
+        "ru": {
+          "original": "Static Boost",
+          "translation": "Наэлектризованные ботинки"
+        },
+        "pt": {
+          "original": "Static Boost",
+          "translation": "Impulso Estático"
+        }
+      }
+    },
+    "icon": "gameplayeffects_static_boots",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "ammo_regen": 10
+    }
+  }
+}

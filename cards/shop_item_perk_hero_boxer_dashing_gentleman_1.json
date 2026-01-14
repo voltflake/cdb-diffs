@@ -1,0 +1,89 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_boxer_dashing_gentleman_1",
+  "scope": "public",
+  "name": {
+    "text": "Dashing Gentleman I",
+    "data": {
+      "fr": {
+        "original": "Dashing Gentleman I",
+        "translation": "Gentleman cogneur I"
+      },
+      "es": {
+        "original": "Dashing Gentleman I",
+        "translation": "Caballero veloz I"
+      },
+      "ru": {
+        "original": "Dashing Gentleman I",
+        "translation": "Энергичный джентльмен I"
+      },
+      "de": {
+        "original": "Dashing Gentleman I",
+        "translation": "Alarm für Kobra BNL I"
+      },
+      "pt": {
+        "original": "Dashing Gentleman I",
+        "translation": "Cavalheiro Arrojado I"
+      }
+    }
+  },
+  "description": {
+    "text": "Blitz Stance reload time reduced by 15% / Blitz Stance ammo pool reduced by 1",
+    "data": {
+      "fr": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "Combat éclair – Munitions : +2 / Combat éclair – Temps de rechargement : +10 %"
+      },
+      "es": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "+2 municiones de Puños de mármol / +10% tiempo de recarga de Puños de mármol"
+      },
+      "ru": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "+2 заряда для выполнения рывка из стойки «Молния». / При этом скорость восстановления способности снижается на 10%."
+      },
+      "de": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "+2 Munition für Kobrahaltung / +10 % Nachladezeit für Kobrahaltung"
+      },
+      "pt": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "Munição de Postura Relâmpago aumentada em 2 / Tempo de recarregamento de Postura Relâmpago aumentado em 10%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_boxer_dashing_gentleman",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_boxer_dashing_gentleman_1"
+  ],
+  "price_virtual": 1500
+}

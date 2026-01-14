@@ -1,0 +1,76 @@
+{
+  "category": "unit",
+  "_id": "unit_projectile_djinn_heavy_orb_speed_ball_1",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Projectiles/DjinnOrbsSecondaryProjectile",
+  "killscore_icon": "icon_killscore_earthorb",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 50,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    }
+  },
+  "lifetime": 20,
+  "labels": [],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "custom"
+  },
+  "device_type": "none",
+  "init_effects": [
+    "effect_hero_djinn_heavy_orb_aoe"
+  ],
+  "enabled_effects": [],
+  "material": "material_none",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "projectile",
+    "acceleration": 2,
+    "max_speed": 2.6,
+    "trigger_radius": 0.1,
+    "collide_with": "opponent",
+    "die_on_world_collision": true,
+    "die_on_player_collision": true,
+    "death_effect": {
+      "type": "splash_damage",
+      "damage": {
+        "player_damage": 36,
+        "world_damage": 36,
+        "objective_damage": 0,
+        "mining": false,
+        "melee": false,
+        "ignore_invincibility": false,
+        "ignore_defences": false
+      },
+      "radius": 2,
+      "unit_inst_effects": [],
+      "unit_const_effects": [],
+      "impact": "impact_explosion_djinn_orbs_secondary"
+    },
+    "unit_attachment": {
+      "name": "Umay_Spine1",
+      "offset": {
+        "x": -0.251,
+        "y": 0.103,
+        "z": 0.569
+      },
+      "chase_distance": 5
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_ninja_specialization_swift_crane_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_cap": -0.1
+    }
+  }
+}

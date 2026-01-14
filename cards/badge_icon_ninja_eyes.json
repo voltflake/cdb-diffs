@@ -1,0 +1,33 @@
+{
+  "category": "badge",
+  "_id": "badge_icon_ninja_eyes",
+  "scope": "public",
+  "icon": "progress_ninja_item1",
+  "name": {
+    "text": "Eyes in the Dark",
+    "data": {
+      "ru": {
+        "original": "Eyes in the Dark",
+        "translation": "Сюрикен"
+      },
+      "es": {
+        "original": "Eyes in the Dark",
+        "translation": "Shuriken"
+      },
+      "de": {
+        "original": "Eyes in the Dark",
+        "translation": "Shuriken"
+      },
+      "pt": {
+        "original": "Eyes in the Dark",
+        "translation": "Olhos no Escuro"
+      },
+      "fr": {
+        "original": "Eyes in the Dark",
+        "translation": "Vision nocturne"
+      }
+    }
+  },
+  "visible_in_emblems": true,
+  "badge_type": "icon"
+}

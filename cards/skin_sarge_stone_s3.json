@@ -1,0 +1,49 @@
+{
+  "category": "skin",
+  "_id": "skin_sarge_stone_s3",
+  "scope": "public",
+  "prefab": "Prefabs/Units/SergeantS3",
+  "fps_prefab": "Prefabs/Player/SergeantPlayerS3",
+  "icon_portrait": "portrait_sergeantS3",
+  "icon_portrait_profile": "shop_sarge_s3",
+  "bundle": "character_sergeant",
+  "fps_bundle": "fps_sergeant_s3",
+  "name": {
+    "text": "Al Castone",
+    "data": {
+      "fr": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "es": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "de": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "pt": {
+        "original": "Al Castone",
+        "translation": "Al Castone"
+      },
+      "ru": {
+        "original": "Al Castone",
+        "translation": "Аль Кастоне"
+      }
+    }
+  },
+  "hero_key": "unit_hero_sarge_stone",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  }
+}

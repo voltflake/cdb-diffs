@@ -1,0 +1,18 @@
+{
+  "category": "material",
+  "_id": "material_wood",
+  "scope": "public",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_wood",
+  "impact_sound": {
+    "container_name": "blocks_wood",
+    "event_name": "impact"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_wood",
+  "destroy_sound": {
+    "container_name": "blocks_wood",
+    "event_name": "destroy"
+  },
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_wood",
+  "block_falling_impact_sound": "Play_wood_impact",
+  "footstep_surface_name": "Wood"
+}

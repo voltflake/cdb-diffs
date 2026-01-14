@@ -1,0 +1,70 @@
+{
+  "category": "unit",
+  "_id": "unit_device_test_lava_mine",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Devices/GroundMine",
+  "killscore_icon": "icon_killscore_mine",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 1,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    }
+  },
+  "labels": [],
+  "fall_hit_modifier": 0,
+  "block_binding": "destroy",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "landmine",
+    "trigger_radius": 2,
+    "beep_radius": 4,
+    "hit_on_timeout": false,
+    "trigger_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "blocks_spawn",
+          "pattern": {
+            "type": "sphere",
+            "block_key": "block_lava",
+            "radius": 4,
+            "fill_rate": 1
+          }
+        },
+        {
+          "type": "knockback",
+          "force": 2,
+          "midair_force": 2,
+          "effect_range": 3,
+          "linear_falloff": true,
+          "affect_caster": true
+        }
+      ],
+      "constant": [],
+      "impact": "impact_explosion_center"
+    }
+  }
+}

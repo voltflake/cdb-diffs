@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_nerves_of_steel_pos_2",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "cof_bonus": 0.15
+    }
+  }
+}

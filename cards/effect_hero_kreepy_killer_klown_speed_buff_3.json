@@ -1,0 +1,27 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_kreepy_killer_klown_speed_buff_3",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "sound_for_unit": {
+    "container_name": "character_sfx_kreepy",
+    "start_event_name": "ability_loop_start",
+    "end_event_name": "ability_loop_end"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_boosted",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 8,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.25,
+      "sprint_speed": 0.25
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_abe_chill_dude_3",
+  "scope": "public",
+  "name": {
+    "text": "Chill, Dude III",
+    "data": {
+      "fr": {
+        "original": "Chill, Dude III",
+        "translation": "Relax, Max III"
+      },
+      "es": {
+        "original": "Chill, Dude III",
+        "translation": "Sangre fría III"
+      },
+      "ru": {
+        "original": "Chill, Dude III",
+        "translation": "Чувак, расслабься III"
+      },
+      "de": {
+        "original": "Chill, Dude III",
+        "translation": "Chill mal, Alter! III"
+      },
+      "pt": {
+        "original": "Chill, Dude III",
+        "translation": "Fica Frio III"
+      }
+    }
+  },
+  "description": {
+    "text": "Healing from Chilling Out increased by 100% / Ammo regeneration from Chilling Out reduced by 30%",
+    "data": {
+      "fr": {
+        "original": "Healing from Chilling Out increased by 100% / Ammo regeneration from Chilling Out reduced by 25%",
+        "translation": "Yéti-tude – Bonus de soins : +100 % / Yéti-tude – Munitions récupérées : -25 %"
+      },
+      "es": {
+        "original": "Healing from Chilling Out increased by 100% / Ammo regeneration from Chilling Out reduced by 25%",
+        "translation": "+100% curaciones de Frío invernal / -25% regeneración de municiones de Frío invernal"
+      },
+      "ru": {
+        "original": "Healing from Chilling Out increased by 100% / Ammo regeneration from Chilling Out reduced by 25%",
+        "translation": "При использовании «Заморозки» эффективность лечения будет на 100% выше. / Но «Заморозка» восполняет на 25% меньше боеприпасов"
+      },
+      "de": {
+        "original": "Healing from Chilling Out increased by 100% / Ammo regeneration from Chilling Out reduced by 25%",
+        "translation": "+100 % Heilung durch Chilling Out / -25 % Munitionserneuerung durch Chilling Out"
+      },
+      "pt": {
+        "original": "Healing from Chilling Out increased by 100% / Ammo regeneration from Chilling Out reduced by 25%",
+        "translation": "Cura de Fica Frio aumentada em 100% / Regeneração de munição de Fica Frio reduzida em 25%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_yury_chill_dude",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_abe_chill_dude_3"
+  ],
+  "dependency": "perk_hero_abe_chill_dude_2",
+  "price_virtual": 11000
+}

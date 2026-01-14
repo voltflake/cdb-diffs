@@ -1,0 +1,113 @@
+{
+  "category": "block",
+  "_id": "block_fire_from_fire_trap_lvl01",
+  "scope": "public",
+  "level": 1,
+  "killscore_icon": "icon_killscore_flame",
+  "block_id": 32,
+  "visual": {
+    "type": "prefab",
+    "material": "material_dirt",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_fire",
+        "name": {
+          "text": "Fire",
+          "data": {
+            "pt": {
+              "original": "Fire",
+              "translation": "Fogo"
+            },
+            "es": {
+              "original": "Fire",
+              "translation": "Fuego"
+            },
+            "de": {
+              "original": "Fire",
+              "translation": "Feuer"
+            },
+            "fr": {
+              "original": "Fire",
+              "translation": "Feu"
+            },
+            "ru": {
+              "original": "Fire",
+              "translation": "Пламя"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/Fireblock",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": false,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      }
+    ],
+    "face_align": false,
+    "rotation": false
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 10,
+  "solid": false,
+  "grounded": true,
+  "replaceable": true,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": true,
+  "can_swim": false,
+  "has_team": true,
+  "health": {
+    "max_health": 6,
+    "toughness": 0,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "none",
+  "special": {
+    "type": "inside_effect",
+    "trigger_team": "opponent",
+    "enter_effect": {
+      "effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [],
+        "constant": [
+          "effect_status_burning"
+        ]
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "interval_effect": {
+      "effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 6,
+          "world_damage": 1,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1,
+        "impact": "impact_lava"
+      },
+      "target_self": true,
+      "target_unit": true
+    },
+    "interval": 0.33
+  }
+}

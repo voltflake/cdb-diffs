@@ -1,0 +1,160 @@
+{
+  "category": "gear",
+  "_id": "gear_abe_snowball",
+  "scope": "public",
+  "prefab": "snowball",
+  "icon": "weaponicon_abe_W1",
+  "killscore_icon": "icon_killscore_snowball",
+  "name": {
+    "text": "Snowball",
+    "data": {
+      "ru": {
+        "original": "Snowball",
+        "translation": "Снежный ком"
+      },
+      "es": {
+        "original": "Snowball",
+        "translation": "Bola de nieve"
+      },
+      "de": {
+        "original": "Snowball",
+        "translation": "Schneeball"
+      },
+      "pt": {
+        "original": "Snowball",
+        "translation": "Bola de Neve"
+      },
+      "fr": {
+        "original": "Snowball",
+        "translation": "Boule de neige"
+      }
+    }
+  },
+  "description": {
+    "text": "The ancestral weapon of the Yeti is powerful, but requires Snow or Ice Blocks for ammo. Charge up <BINDING_CAST2> for a deadly long-range 'frostball special'.",
+    "data": {
+      "ru": {
+        "original": "The ancestral weapon of the Yeti is powerful, but requires Snow or Ice Blocks for ammo. Charge up <BINDING_CAST2> for a deadly long-range 'frostball special'.",
+        "translation": "Фамильное оружие Йети ― мощное, но если рядом нет снежных или ледяных блоков, оно становится бесполезной игрушкой. Зажми и держи <BINDING_CAST2>, чтобы запустить во врага ледяной шар ― смертельное дальнобойное оружие."
+      },
+      "es": {
+        "original": "The ancestral weapon of the Yeti is powerful, but requires Snow or Ice Blocks for ammo. Charge up <BINDING_CAST2> for a deadly long-range 'frostball special'.",
+        "translation": "Este arma es poderosa pero requiere bloques de hielo o nieve como munición. <BINDING_CAST2> para lanzar una bola de largo alcance."
+      },
+      "de": {
+        "original": "The ancestral weapon of the Yeti is powerful, but requires Snow or Ice Blocks for ammo. Charge up <BINDING_CAST2> for a deadly long-range 'frostball special'.",
+        "translation": "Die uralte Waffe der Yetis ist mächtig, benötigt jedoch Schnee oder Eis als Munition. Nutz die <BINDING_CAST2> für ein tödliches Frostball-Spezial aus der Distanz."
+      },
+      "pt": {
+        "original": "The ancestral weapon of the Yeti is powerful, but requires Snow or Ice Blocks for ammo. Charge up <BINDING_CAST2> for a deadly long-range 'frostball special'.",
+        "translation": "A arma ancestral dos Yeti é poderosa, mas requer Neve ou Blocos de Gelo como munição. Segure a tecla <BINDING_CAST2> para carregá-la e disparar um \"especial congelante\" altamente mortal de longo alcance."
+      },
+      "fr": {
+        "original": "The ancestral weapon of the Yeti is powerful, but requires Snow or Ice Blocks for ammo. Charge up <BINDING_CAST2> for a deadly long-range 'frostball special'.",
+        "translation": "Cette arme primitive est puissante, mais nécessite des blocs de glace ou de neige pour être rechargée. Utilisez son action secondaire (<BINDING_CAST2>) pour déclencher une tempête de glace mortelle de longue portée."
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "abe_icon_W1_snowball",
+  "render_fov": 30,
+  "pickup_time": 0.3,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 6,
+        "base_regen": 0.2
+      }
+    }
+  ],
+  "reticles": [
+    {
+      "type": "broken_circle",
+      "application": "opponent_only",
+      "preview_damage_range": 50,
+      "preview_max_range": 100,
+      "show_in_ads": true
+    }
+  ],
+  "tools": [
+    {
+      "type": "shot",
+      "auto_fire": true,
+      "range": 50,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_abe_snowball_primary",
+        "min_speed": 50
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 15,
+          "world_damage": 15,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1.725,
+        "impact": "impact_abe_snowball_primary"
+      },
+      "timing": {
+        "pre_attack_time": 0.1,
+        "attack_time": 0.2
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "throw",
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_abe_snowball_secondary",
+        "min_speed": 25,
+        "max_speed": 75,
+        "hold_interval": 0.5
+      },
+      "hit_effect": {
+        "type": "damage",
+        "damage": {
+          "player_damage": 40,
+          "world_damage": 40,
+          "objective_damage": 0,
+          "mining": false,
+          "melee": false,
+          "ignore_invincibility": false,
+          "ignore_defences": false
+        },
+        "crit_modifier": 1.725,
+        "impact": "impact_abe_snowball_secondary"
+      },
+      "timing": {
+        "pre_attack_time": 0.4,
+        "attack_time": 0.6
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_engineer_turret_snowman",
+  "scope": "public",
+  "icon": "block_turret_santa",
+  "group_key": "device_group_engineer_turret",
+  "name": {
+    "text": "Snowman",
+    "data": {
+      "ru": {
+        "original": "Snowman",
+        "translation": "Снеговик"
+      },
+      "es": {
+        "original": "Snowman",
+        "translation": "Muñeco de nieve"
+      },
+      "de": {
+        "original": "Snowman",
+        "translation": "Schneemann"
+      },
+      "pt": {
+        "original": "Snowman",
+        "translation": "Boneco de Neve"
+      },
+      "fr": {
+        "original": "Snowman",
+        "translation": "Bonhomme de neige"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Tony's icy friend. Automatically shoots in a 360 degree arc at any enemies that get too close.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Tony's icy friend. Automatically shoots in a 360 degree arc at any enemies that get too close.",
+        "translation": "Особый блок. Ледяной друг Тоny. Автоматически стреляет на 360 градусов во всех врагов, оказавшихся слишком близко."
+      },
+      "es": {
+        "original": "Hero Block. Tony's icy friend. Automatically shoots in a 360 degree arc at any enemies that get too close.",
+        "translation": "Dispara automáticamente en un radio de 360° a quienes se le acercan."
+      },
+      "de": {
+        "original": "Hero Block. Tony's icy friend. Automatically shoots in a 360 degree arc at any enemies that get too close.",
+        "translation": "Heldenblock. Tonys eisiger Freund nimmt in einem 360°-Radius alle Gegner, die ihm zu nahe kommen, unter Beschuss."
+      },
+      "pt": {
+        "original": "Hero Block. Tony's icy friend. Automatically shoots in a 360 degree arc at any enemies that get too close.",
+        "translation": "Bloco de herói. O amigo glacial de Tony. Este dispositivo dispara automaticamente, num raio de 360 graus, em qualquer inimigo que chegue perto demais."
+      },
+      "fr": {
+        "original": "Hero Block. Tony's icy friend. Automatically shoots in a 360 degree arc at any enemies that get too close.",
+        "translation": "Bloc spécial. Le pote glacial de Tony qui lance automatiquement des projectiles dans un rayon de 360 degrés sur les ennemis s'approchant trop près."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": false,
+  "ghost_radius": 20,
+  "device_levels": [
+    "unit_device_engineer_turret_snowman_lvl01",
+    "unit_device_engineer_turret_snowman_lvl02",
+    "unit_device_engineer_turret_snowman_lvl03",
+    "unit_device_engineer_turret_snowman_lvl04",
+    "unit_device_engineer_turret_snowman_lvl05",
+    "unit_device_engineer_turret_snowman_lvl06",
+    "unit_device_engineer_turret_snowman_lvl07",
+    "unit_device_engineer_turret_snowman_lvl08",
+    "unit_device_engineer_turret_snowman_lvl09",
+    "unit_device_engineer_turret_snowman_lvl10"
+  ]
+}

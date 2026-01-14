@@ -1,0 +1,11 @@
+{
+  "category": "impact",
+  "_id": "impact_eliza_acid_spray",
+  "scope": "public",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/ElizaAcidSprayHit",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/ElizaAcidSprayHit",
+  "impact_type": "melee",
+  "affect_material": true,
+  "positive": false,
+  "ignore_wrong_damage_sound": false
+}

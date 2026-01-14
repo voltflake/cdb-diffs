@@ -1,0 +1,76 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_build_30_glue",
+  "scope": "public",
+  "name": {
+    "text": "[Draft] Sticky Feet",
+    "data": {
+      "pt": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Pés Grudentos"
+      },
+      "de": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Ganz schön klebrig"
+      },
+      "fr": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Faites chauffer la colle !"
+      },
+      "es": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[DRAFT] Asuntos pegajosos"
+      },
+      "ru": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Ноги липнут к полу"
+      }
+    }
+  },
+  "description": {
+    "text": "[Draft] Build 30 Glue Blocks",
+    "data": {
+      "pt": {
+        "original": "[Draft] Build 30 Glue Blocks",
+        "translation": "[Draft] Construir 30 blocos de cola"
+      },
+      "de": {
+        "original": "[Draft] Build 30 Glue Blocks",
+        "translation": "[Draft] Platzier 30 Klebstoffblöcke."
+      },
+      "fr": {
+        "original": "[Draft] Build 30 Glue Blocks",
+        "translation": "[Draft] Placer 30 blocs adhésifs."
+      },
+      "es": {
+        "original": "[Draft] Build 30 Glue Blocks",
+        "translation": "[DRAFT] Coloca 30 bloques de pegamento"
+      },
+      "ru": {
+        "original": "[Draft] Build 30 Glue Blocks",
+        "translation": "[Draft] Прикрепи 30 липучек"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "device_built",
+      "device": "device_block_glue"
+    },
+    {
+      "type": "device_built",
+      "device": "device_block_glue_alien"
+    }
+  ],
+  "total_value_required": 30,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_glue": 200
+  }
+}

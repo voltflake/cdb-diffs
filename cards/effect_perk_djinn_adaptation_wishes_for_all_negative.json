@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_djinn_adaptation_wishes_for_all_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "weapon_pool": -0.2
+    }
+  }
+}

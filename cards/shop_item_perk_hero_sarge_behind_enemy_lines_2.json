@@ -1,0 +1,90 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_perk_hero_sarge_behind_enemy_lines_2",
+  "scope": "public",
+  "name": {
+    "text": "Behind Enemy Lines II",
+    "data": {
+      "fr": {
+        "original": "Behind Enemy Lines II",
+        "translation": "En territoire ennemi II"
+      },
+      "es": {
+        "original": "Behind Enemy Lines II",
+        "translation": "Detrás de líneas enemigas II"
+      },
+      "ru": {
+        "original": "Behind Enemy Lines II",
+        "translation": "В тылу врага II"
+      },
+      "de": {
+        "original": "Behind Enemy Lines II",
+        "translation": "Turbotempo II"
+      },
+      "pt": {
+        "original": "Behind Enemy Lines II",
+        "translation": "Atrás das Linhas Inimigas II"
+      }
+    }
+  },
+  "description": {
+    "text": "Movement speed increased by 14% / Health reduced by 10%",
+    "data": {
+      "fr": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "Vitesse de déplacement : +15 % / Points de vie : -10 %"
+      },
+      "es": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "+15% velocidad de desplazamiento / -10% salud"
+      },
+      "ru": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "+15% к скорости передвижения. / При этом теряется 10% здоровья."
+      },
+      "de": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "+15 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "pt": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "Velocidade de movimento aumentada em 15% / Pontos de vida reduzidos em 10%"
+      }
+    }
+  },
+  "short_description": {
+    "text": "Hero",
+    "data": {
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      },
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      }
+    }
+  },
+  "image": "shop_perk_hero_sarge_behind_enemy_lines",
+  "featured_image": "",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "perk_hero_sarge_behind_enemy_lines_2"
+  ],
+  "dependency": "perk_hero_sarge_behind_enemy_lines_1",
+  "price_virtual": 5000
+}

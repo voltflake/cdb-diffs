@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_spend_15000_devices",
+  "scope": "public",
+  "name": {
+    "text": "Toolmaker - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Ferramenteiro - Várias Partidas"
+      },
+      "de": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Gerätespezialist - Multimatch"
+      },
+      "fr": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Outilleur (multi)"
+      },
+      "es": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Fabricante de herramientas"
+      },
+      "ru": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Инженер (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Gastar 5.250 tijolos em blocos de dispositivos num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Verwende in egal wie vielen Matchen 5.250 Bausteine auf Geräteblöcke."
+      },
+      "fr": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Dépenser 5 250 briques en dispositifs (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Gasta 5250 cubos en dispositivos en una o más partidas"
+      },
+      "ru": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Потрать 5250 кирпичей на устройства за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "spend",
+  "counters": [
+    {
+      "type": "score",
+      "score": "devices_built_resource"
+    }
+  ],
+  "total_value_required": 5250,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_force_gate": 200
+  }
+}

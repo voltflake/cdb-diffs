@@ -1,0 +1,60 @@
+{
+  "category": "match_medal",
+  "_id": "match_medal_thin_red_paste",
+  "scope": "public",
+  "icon": "medal_kamikaze",
+  "name": {
+    "text": "Thin Red Paste",
+    "data": {
+      "ru": {
+        "original": "Thin Red Paste",
+        "translation": "Кровавое месиво"
+      },
+      "es": {
+        "original": "Thin Red Paste",
+        "translation": "No paro de sangrar"
+      },
+      "de": {
+        "original": "Thin Red Paste",
+        "translation": "Kopfbandage"
+      },
+      "pt": {
+        "original": "Thin Red Paste",
+        "translation": "Gosma Vermelha"
+      },
+      "fr": {
+        "original": "Thin Red Paste",
+        "translation": "Entre les deux yeux"
+      }
+    }
+  },
+  "description": {
+    "text": "Boom, headshot!",
+    "data": {
+      "ru": {
+        "original": "Boom, headshot!",
+        "translation": "Бац — и в голову!"
+      },
+      "es": {
+        "original": "Boom, headshot!",
+        "translation": "¡Sufriste golpes críticos desde varios flancos!"
+      },
+      "de": {
+        "original": "Boom, headshot!",
+        "translation": "Boom, Kopfschuss!"
+      },
+      "pt": {
+        "original": "Boom, headshot!",
+        "translation": "Bum! Tiro na cabeça!"
+      },
+      "fr": {
+        "original": "Boom, headshot!",
+        "translation": "Bam, en pleine tête !"
+      }
+    }
+  },
+  "server_counters": {
+    "damaged_critical_by_hero": 1,
+    "killed_critical_by_hero": 20
+  }
+}

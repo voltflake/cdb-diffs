@@ -1,0 +1,32 @@
+{
+  "category": "notification",
+  "_id": "note_command_response_affirmative",
+  "scope": "public",
+  "small_notify_text": {
+    "text": "<PLAYER>: Affirmative",
+    "data": {
+      "ru": {
+        "original": "<PLAYER>: Affirmative",
+        "translation": "<PLAYER>: Так точно"
+      },
+      "es": {
+        "original": "<PLAYER>: Affirmative",
+        "translation": "<PLAYER> dice: ¡Afirmativo!"
+      },
+      "de": {
+        "original": "<PLAYER>: Affirmative",
+        "translation": "<PLAYER>: Okay!"
+      },
+      "pt": {
+        "original": "<PLAYER>: Affirmative",
+        "translation": "<PLAYER> : Afirmativo"
+      },
+      "fr": {
+        "original": "<PLAYER>: Affirmative",
+        "translation": "<PLAYER> : affirmatif"
+      }
+    }
+  },
+  "show_on_kill_scroll": false,
+  "range": 15
+}

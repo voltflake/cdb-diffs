@@ -1,0 +1,27 @@
+{
+  "category": "ability",
+  "_id": "ability_trondson_heigh_ho_1",
+  "scope": "public",
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "charges": {
+    "max_charges": 1,
+    "charge_cooldown": 53
+  },
+  "behavior": {
+    "type": "cast",
+    "application": {
+      "type": "self",
+      "include_self_unit": true
+    },
+    "hit_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": [
+        "effect_hero_trondson_heigh_ho_aura_1"
+      ]
+    }
+  }
+}

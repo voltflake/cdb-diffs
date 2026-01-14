@@ -1,0 +1,89 @@
+{
+  "category": "block",
+  "_id": "block_bounce_hunter_lvl05",
+  "scope": "public",
+  "build_time": 0.2,
+  "base_cost": 23,
+  "level": 1,
+  "killscore_icon": "",
+  "block_id": 319,
+  "visual": {
+    "type": "prefab",
+    "material": "material_metal",
+    "collider": "none",
+    "prefabs": [
+      {
+        "icon": "block_bounce_hunter",
+        "name": {
+          "text": "Baroque Bounce Pad",
+          "data": {
+            "pt": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Pula-pula Barroco"
+            },
+            "es": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Resorte antiguo"
+            },
+            "de": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Barock-Sprungblock"
+            },
+            "fr": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Bloc à ressort baroque"
+            },
+            "ru": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Старинный батут"
+            }
+          }
+        },
+        "prefab": "Prefabs/Blocks/BounceBlockHunter",
+        "mirror": "square",
+        "is_top": false,
+        "is_bottom": true,
+        "is_right": false,
+        "is_left": false,
+        "is_forward": false,
+        "is_back": false
+      }
+    ],
+    "face_align": true,
+    "rotation": false
+  },
+  "transparent": true,
+  "light_transparent": true,
+  "skylight_transparent": true,
+  "light_fade": 1,
+  "self_light": 0,
+  "solid": false,
+  "grounded": false,
+  "replaceable": false,
+  "destructible": true,
+  "can_stay_in_air": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "can_swim": false,
+  "has_team": false,
+  "health": {
+    "max_health": 50,
+    "toughness": 1,
+    "shield": 0,
+    "health_type": "world",
+    "mining_only": false,
+    "melee_only": false
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "device_type": "device",
+  "reward": {
+    "player_reward": 13,
+    "enemy_reward": 13,
+    "mining": true
+  },
+  "special": {
+    "type": "bounce",
+    "bounce_force": 10.5
+  }
+}

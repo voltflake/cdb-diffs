@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_generic_large_bomb_hunter",
+  "scope": "public",
+  "icon": "block_jackbomb_hunter",
+  "group_key": "device_group_generic_large_bomb",
+  "name": {
+    "text": "Barrel O' TNT",
+    "data": {
+      "ru": {
+        "original": "Barrel O' TNT",
+        "translation": "Бочка с взрывчаткой"
+      },
+      "es": {
+        "original": "Barrel O' TNT",
+        "translation": "Barril de TNT"
+      },
+      "de": {
+        "original": "Barrel O' TNT",
+        "translation": "TNT-Fass"
+      },
+      "pt": {
+        "original": "Barrel O' TNT",
+        "translation": "Dinamite"
+      },
+      "fr": {
+        "original": "Barrel O' TNT",
+        "translation": "Baril d'explosifs"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Goes boom.  Destroy it with your tool before detonation to prevent the explosion. Retro version of the Large bomb. ",
+    "data": {
+      "ru": {
+        "original": "Device Block. Goes boom.  Destroy it with your tool before detonation to prevent the explosion. Retro version of the Large bomb. ",
+        "translation": "Устройство. Бабахает будь здоров! Можно уничтожить инструментом еще до взрыва. Ретро-версия большой бомбы."
+      },
+      "es": {
+        "original": "Device Block. Goes boom.  Destroy it with your tool before detonation to prevent the explosion. Retro version of the Large bomb. ",
+        "translation": "Explota tras una cuenta regresiva. Si cambias de parecer, puedes destruirlo con tu herramienta antes de la detonación."
+      },
+      "de": {
+        "original": "Device Block. Goes boom.  Destroy it with your tool before detonation to prevent the explosion. Retro version of the Large bomb. ",
+        "translation": "Geräteblock. Boom! Zerstör es mit deinem Werkzeug, um die Explosion zu verhindern. Die Retroversion der großen Bombe."
+      },
+      "pt": {
+        "original": "Device Block. Goes boom.  Destroy it with your tool before detonation to prevent the explosion. Retro version of the Large bomb. ",
+        "translation": "Bloco de dispositivo. Faz \"bum\". Destrua-a com sua ferramenta antes de ser detonada para interromper a explosão. Versão retrô da Bomba Grande."
+      },
+      "fr": {
+        "original": "Device Block. Goes boom.  Destroy it with your tool before detonation to prevent the explosion. Retro version of the Large bomb. ",
+        "translation": "Dispositif. Disparaît dans un grand boum. Détruisez-la avec votre outil avant détonation pour empêcher qu'il n'explose. C'est la version rétro de la bombe ordinaire."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "ghost_radius": 4,
+  "device_levels": [
+    "unit_device_generic_large_bomb_hunter_lvl01",
+    "unit_device_generic_large_bomb_hunter_lvl02",
+    "unit_device_generic_large_bomb_hunter_lvl03",
+    "unit_device_generic_large_bomb_hunter_lvl04",
+    "unit_device_generic_large_bomb_hunter_lvl05",
+    "unit_device_generic_large_bomb_hunter_lvl06",
+    "unit_device_generic_large_bomb_hunter_lvl07",
+    "unit_device_generic_large_bomb_hunter_lvl08",
+    "unit_device_generic_large_bomb_hunter_lvl09",
+    "unit_device_generic_large_bomb_hunter_lvl10"
+  ]
+}

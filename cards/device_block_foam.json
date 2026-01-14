@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_foam",
+  "scope": "public",
+  "icon": "block_foam",
+  "group_key": "device_group_block_foam",
+  "name": {
+    "text": "Foam",
+    "data": {
+      "ru": {
+        "original": "Foam",
+        "translation": "Пена"
+      },
+      "es": {
+        "original": "Foam",
+        "translation": "Espuma"
+      },
+      "de": {
+        "original": "Foam",
+        "translation": "Schaum"
+      },
+      "pt": {
+        "original": "Foam",
+        "translation": "Espuma"
+      },
+      "fr": {
+        "original": "Foam",
+        "translation": "Mousse"
+      }
+    }
+  },
+  "description": {
+    "text": "Building Block. Tough, durable block that is especially resistant to splash damage.",
+    "data": {
+      "ru": {
+        "original": "Building Block. Tough, durable block that is especially resistant to splash damage.",
+        "translation": "Строительный блок. Жесткий и прочный, особенно устойчив к массовому урону."
+      },
+      "es": {
+        "original": "Building Block. Tough, durable block that is especially resistant to splash damage.",
+        "translation": "Bloque robusto, especialmente resistente a las explosiones."
+      },
+      "de": {
+        "original": "Building Block. Tough, durable block that is especially resistant to splash damage.",
+        "translation": "Baublock. Strapazierfähige und beständige Blöcke, die vor allem gegen Flächenschaden resistent sind."
+      },
+      "pt": {
+        "original": "Building Block. Tough, durable block that is especially resistant to splash damage.",
+        "translation": "Bloco de construção. Um bloco maciço e duradouro que é especialmente resistente a danos de estilhaço."
+      },
+      "fr": {
+        "original": "Building Block. Tough, durable block that is especially resistant to splash damage.",
+        "translation": "Bloc de construction. Un bloc solide, qui résiste particulièrement bien aux dégâts de zone."
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_foam_lvl01",
+    "block_foam_lvl02",
+    "block_foam_lvl03",
+    "block_foam_lvl04",
+    "block_foam_lvl05",
+    "block_foam_lvl06",
+    "block_foam_lvl07",
+    "block_foam_lvl08",
+    "block_foam_lvl09",
+    "block_foam_lvl10"
+  ]
+}

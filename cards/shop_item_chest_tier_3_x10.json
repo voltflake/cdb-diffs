@@ -1,0 +1,77 @@
+{
+  "category": "shop_item",
+  "_id": "shop_item_chest_tier_3_x10",
+  "scope": "public",
+  "name": {
+    "text": "Diamond Bounty Blocks x10",
+    "data": {
+      "de": {
+        "original": "Diamond Bounty Blocks x10",
+        "translation": "Diamant-Beute-Block x10"
+      },
+      "fr": {
+        "original": "Diamond Bounty Blocks x10",
+        "translation": "Bloc de butin de diamant x10"
+      },
+      "es": {
+        "original": "Diamond Bounty Blocks x10",
+        "translation": "10 regabloques de diamante"
+      },
+      "pt": {
+        "original": "Diamond Bounty Blocks x10",
+        "translation": "Bloco Premiado Diamante x10"
+      },
+      "ru": {
+        "original": "Diamond Bounty Blocks x10",
+        "translation": "Бриллиант. блок наживы x10"
+      }
+    }
+  },
+  "description": {
+    "text": "Get 10 Diamond Bounty Blocks at once! \n \nThis Diamond Bounty Block gives at least 800 Dust to spend on your Block upgrades, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+    "data": {
+      "de": {
+        "original": "Get 10 Diamond Bounty Blocks at once! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Hol dir mit einem Schlag 10 Diamant-Beute-Blöcke! \n\nEin Diamant-Beute-Block bringt dir mindestens 400 Kies zum Verbessern deiner Blöcke ein und dazu noch eine größere Chance auf neue Blöcke, Helden und Skins!"
+      },
+      "fr": {
+        "original": "Get 10 Diamond Bounty Blocks at once! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Raflez 10 blocs d'un coup ! \n \nUn bloc de de diamant confère au moins 400 grains de poussière pour débloquer des améliorations de blocs ! Vous aurez aussi plus de chances de rafler de nouveaux blocs, héros et apparences !"
+      },
+      "pt": {
+        "original": "Get 10 Diamond Bounty Blocks at once! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Obtenha 10 blocos premiados diamante de uma vez! \n \nEste bloco premiado de diamante dá pelo menos 400 de poeira para melhorar blocos, além de mais chances de obter novos blocos, heróis e visuais!"
+      },
+      "es": {
+        "original": "Get 10 Diamond Bounty Blocks at once! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "¡Adquiere 10 regabloques de diamante!\n\nEste regabloque de diamante brinda al menos 400 partes de polvo que podrás gastar en mejoras de bloques, además de más chances de conseguir nuevos bloques, personajes y aspectos."
+      },
+      "ru": {
+        "original": "Get 10 Diamond Bounty Blocks at once! \n \nThis Diamond Bounty Block awards at least 400 Dust to use on upgrading your blocks, along with a higher chance of getting new Blocks, Heroes, and Skins!",
+        "translation": "Получи сразу 10 бриллиантовых блоков наживы! \n \nЭтот бриллиантовый блок наживы даст тебе в награду не менее 400 ед. пыли для улучшения блоков, при этом есть шанс получить новые блоки, героев или варианты внешности!"
+      }
+    }
+  },
+  "short_description": {
+    "text": "",
+    "data": {}
+  },
+  "image": "shop_chest_diamond",
+  "featured_image": "shop_chest_diamond",
+  "available_in_shop": true,
+  "is_new": false,
+  "free_to_try": false,
+  "items": [
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare",
+    "loot_crate_rare"
+  ],
+  "price_real": 2850
+}

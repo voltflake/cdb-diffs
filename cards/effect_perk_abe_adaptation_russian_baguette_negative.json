@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_abe_adaptation_russian_baguette_negative",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "kill_resource_bonus": -0.5
+    }
+  }
+}

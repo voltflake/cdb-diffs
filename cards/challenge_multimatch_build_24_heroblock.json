@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_build_24_heroblock",
+  "scope": "public",
+  "name": {
+    "text": "Working Class Heroes - Multimatch",
+    "data": {
+      "pt": {
+        "original": "Working Class Heroes - Multimatch",
+        "translation": "Heróis da Classe Trabalhadora - Várias Partidas"
+      },
+      "de": {
+        "original": "Working Class Heroes - Multimatch",
+        "translation": "Held bei der Arbeit - Multimatch"
+      },
+      "fr": {
+        "original": "Working Class Heroes - Multimatch",
+        "translation": "Stakhanovisme (multi)"
+      },
+      "es": {
+        "original": "Working Class Heroes - Multimatch",
+        "translation": "Trabajadores incansables"
+      },
+      "ru": {
+        "original": "Working Class Heroes - Multimatch",
+        "translation": "Рабочий класс (несколько боев)"
+      }
+    }
+  },
+  "description": {
+    "text": "Build 9 Hero Blocks over any number of matches",
+    "data": {
+      "pt": {
+        "original": "Build 9 Hero Blocks over any number of matches",
+        "translation": "Construir 9 blocos de herói num número qualquer de partidas"
+      },
+      "de": {
+        "original": "Build 9 Hero Blocks over any number of matches",
+        "translation": "Platzier 9 Heldenblöcke in egal wie vielen Matchen."
+      },
+      "fr": {
+        "original": "Build 9 Hero Blocks over any number of matches",
+        "translation": "Placer 9 blocs spéciaux (pas de limite de parties)."
+      },
+      "es": {
+        "original": "Build 9 Hero Blocks over any number of matches",
+        "translation": "Coloca 9 bloques propios de cada personaje en una o más partidas"
+      },
+      "ru": {
+        "original": "Build 9 Hero Blocks over any number of matches",
+        "translation": "Установи 9 особых блоков за любое число матчей"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 100,
+  "label": "build",
+  "counters": [
+    {
+      "type": "score",
+      "score": "hero_blocks_built"
+    }
+  ],
+  "total_value_required": 9,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_kreepy_box": 150
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "category": "challenge",
+  "_id": "challenge_multimatch_kill_40",
+  "scope": "public",
+  "name": {
+    "text": "[Draft] Kill Multimatch",
+    "data": {
+      "pt": {
+        "original": "[Draft] Kill Multimatch",
+        "translation": "[Draft] Matar em Várias Partidas"
+      },
+      "de": {
+        "original": "[Draft] Kill Multimatch",
+        "translation": "[Draft] Multimatch-Kills"
+      },
+      "fr": {
+        "original": "[Draft] Kill Multimatch",
+        "translation": "[Draft] Nombre de victimes (toutes parties confondues)"
+      },
+      "es": {
+        "original": "[Draft] Kill Multimatch",
+        "translation": "[DRAFT] Aniquilación en partida múltiple"
+      },
+      "ru": {
+        "original": "[Draft] Kill Multimatch",
+        "translation": "[Draft] Неугомонный"
+      }
+    }
+  },
+  "description": {
+    "text": "[Draft] Kill 40 enemy Heroes",
+    "data": {
+      "pt": {
+        "original": "[Draft] Kill 40 enemy Heroes",
+        "translation": "[Draft] Matar 40 jogadores inimigos"
+      },
+      "de": {
+        "original": "[Draft] Kill 40 enemy Heroes",
+        "translation": "[Draft] Töte 40 Gegner."
+      },
+      "fr": {
+        "original": "[Draft] Kill 40 enemy Heroes",
+        "translation": "[Draft] Faire 40 victimes."
+      },
+      "es": {
+        "original": "[Draft] Kill 40 enemy Heroes",
+        "translation": "[DRAFT] Mata a 40 enemigos"
+      },
+      "ru": {
+        "original": "[Draft] Kill 40 enemy Heroes",
+        "translation": "[Draft] Убей 40 вражеских героев"
+      }
+    }
+  },
+  "challenge_type": "multi_match",
+  "friend_challenge_allowed": false,
+  "random_weight": 75,
+  "label": "kill",
+  "counters": [
+    {
+      "type": "score",
+      "score": "kills"
+    }
+  ],
+  "total_value_required": 40,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_crate": 200
+  }
+}

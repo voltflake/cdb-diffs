@@ -1,0 +1,85 @@
+{
+  "category": "unit",
+  "_id": "unit_device_generic_respawn_point_lvl04",
+  "scope": "public",
+  "build_time": 7.5,
+  "base_cost": 1000,
+  "cost_inc_per_unit": 480,
+  "level": 1,
+  "prefab": "Prefabs/Devices/RespawnPoint",
+  "killscore_icon": "killscroll_turret_icon",
+  "name": {
+    "text": "Respawn Point",
+    "data": {
+      "ru": {
+        "original": "Respawn Point",
+        "translation": "Точка возрождения"
+      },
+      "es": {
+        "original": "Respawn Point",
+        "translation": "Punto de reaparición"
+      },
+      "de": {
+        "original": "Respawn Point",
+        "translation": "Respawnfeld"
+      },
+      "pt": {
+        "original": "Respawn Point",
+        "translation": "Ponto de Ressurgimento"
+      },
+      "fr": {
+        "original": "Respawn Point",
+        "translation": "Point de réapparition"
+      }
+    }
+  },
+  "minimap_type": "spawn_device",
+  "icon_map_editor": "block_respawn",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 125,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": false,
+      "melee_only": false
+    },
+    "kill_reward": {
+      "player_reward": 500,
+      "enemy_reward": 500,
+      "mining": true
+    }
+  },
+  "spawn_point": {
+    "side_shift": 0
+  },
+  "labels": [
+    "repairable",
+    "respawn_point"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "detach",
+  "allow_underwater": false,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "device",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}

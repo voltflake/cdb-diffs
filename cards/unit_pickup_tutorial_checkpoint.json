@@ -1,0 +1,63 @@
+{
+  "category": "unit",
+  "_id": "unit_pickup_tutorial_checkpoint",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Pickups/pickup_tutorial",
+  "killscore_icon": "",
+  "name": {
+    "text": "Tutorial checkpoint",
+    "data": {
+      "fr": {
+        "original": "Tutorial checkpoint",
+        "translation": "Didacticiel - Point de sauvegarde "
+      },
+      "es": {
+        "original": "Tutorial checkpoint",
+        "translation": "Tutorial - punto seguro"
+      },
+      "ru": {
+        "original": "Tutorial checkpoint",
+        "translation": "Учебная точка сохранения"
+      },
+      "de": {
+        "original": "Tutorial checkpoint",
+        "translation": "Einführungskontrollpunkt"
+      },
+      "pt": {
+        "original": "Tutorial checkpoint",
+        "translation": "Ponto de controle do tutorial"
+      }
+    }
+  },
+  "pivot_type": "point_bottom",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "labels": [
+    "tutorial_checkpoint"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": false,
+  "movement": {
+    "type": "static"
+  },
+  "device_type": "none",
+  "init_effects": [],
+  "enabled_effects": [],
+  "material": "material_none",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "pickup",
+    "pickup_on_use": false,
+    "fall_speed": 10,
+    "take_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [],
+      "constant": [],
+      "impact": "impact_pickup_tutorial"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "category": "ability",
+  "_id": "ability_eliza_miracle_cure_2",
+  "scope": "public",
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "charges": {
+    "max_charges": 1,
+    "charge_cooldown": 70
+  },
+  "behavior": {
+    "type": "cast",
+    "application": {
+      "type": "self",
+      "include_self_unit": false
+    },
+    "hit_effect": {
+      "type": "bunch",
+      "break_on_effect_fail": false,
+      "instant": [
+        {
+          "type": "all_units_bunch",
+          "range": 7.5,
+          "break_on_effect_fail": false,
+          "instant": [
+            {
+              "type": "purge",
+              "positive": false,
+              "negative": true,
+              "targeting": {
+                "affected_team": "friendly",
+                "caster_owned_only": false,
+                "ignore_caster": false
+              }
+            },
+            {
+              "type": "heal",
+              "player_heal": 25,
+              "world_heal": 0,
+              "objective_heal": 0,
+              "forcefield_amount": 0,
+              "targeting": {
+                "affected_team": "friendly",
+                "caster_owned_only": false,
+                "ignore_caster": true
+              }
+            }
+          ],
+          "constant": [
+            "effect_status_regen_health_doc_eliza_others",
+            "effect_status_regen_health_doc_eliza_self"
+          ],
+          "impact": "impact_eliza_miracle_cure_target"
+        },
+        {
+          "type": "unit_spawn",
+          "unit_key": "unit_dummy_eliza_acid_cloud_ability"
+        }
+      ],
+      "constant": [],
+      "impact": "impact_eliza_miracle_cure_source"
+    }
+  }
+}

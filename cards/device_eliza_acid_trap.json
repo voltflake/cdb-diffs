@@ -1,0 +1,75 @@
+{
+  "category": "device",
+  "_id": "device_eliza_acid_trap",
+  "scope": "public",
+  "icon": "block_acidtrap",
+  "group_key": "device_group_eliza_acid_trap",
+  "name": {
+    "text": "Miasma Mine",
+    "data": {
+      "ru": {
+        "original": "Miasma Mine",
+        "translation": "Газовая мина"
+      },
+      "es": {
+        "original": "Miasma Mine",
+        "translation": "Mina de miasma"
+      },
+      "de": {
+        "original": "Miasma Mine",
+        "translation": "Miasma-Mine"
+      },
+      "pt": {
+        "original": "Miasma Mine",
+        "translation": "Mina de Miasma"
+      },
+      "fr": {
+        "original": "Miasma Mine",
+        "translation": "Mine toxique"
+      }
+    }
+  },
+  "description": {
+    "text": "Hero Block. Triggers when an enemy gets close or it takes damage, emitting a cloud of poison gas into the area. Great in tight spaces.",
+    "data": {
+      "ru": {
+        "original": "Hero Block. Triggers when an enemy gets close or it takes damage, emitting a cloud of poison gas into the area. Great in tight spaces.",
+        "translation": "Особый блок. Срабатывает при приближении врага или повреждении, выпуская облако ядовитого газа. Идеально подходит для замкнутых пространств."
+      },
+      "es": {
+        "original": "Hero Block. Triggers when an enemy gets close or it takes damage, emitting a cloud of poison gas into the area. Great in tight spaces.",
+        "translation": "Emite una nube de gas venenoso cuando se acerca un enemigo o al ser dañada. Ideal para espacios reducidos."
+      },
+      "de": {
+        "original": "Hero Block. Triggers when an enemy gets close or it takes damage, emitting a cloud of poison gas into the area. Great in tight spaces.",
+        "translation": "Heldenblock. Versprüht eine Giftwolke, wenn sie beschädigt wird oder Gegner ihr zu nahe kommen. Perfekt für enge Gebiete!"
+      },
+      "pt": {
+        "original": "Hero Block. Triggers when an enemy gets close or it takes damage, emitting a cloud of poison gas into the area. Great in tight spaces.",
+        "translation": "Bloco de herói. Ativada quando um inimigo se aproxima ou sofre dano, emitindo uma nuvem de gás venenoso. Excelente para lugares confinados."
+      },
+      "fr": {
+        "original": "Hero Block. Triggers when an enemy gets close or it takes damage, emitting a cloud of poison gas into the area. Great in tight spaces.",
+        "translation": "Bloc spécial. S'active à l'approche d'un ennemi ou si elle subit des dégâts, émettant un gaz toxique. Idéale dans les lieux restreints."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "ghost_radius": 2,
+  "device_levels": [
+    "unit_device_eliza_acid_trap_lvl01",
+    "unit_device_eliza_acid_trap_lvl02",
+    "unit_device_eliza_acid_trap_lvl03",
+    "unit_device_eliza_acid_trap_lvl04",
+    "unit_device_eliza_acid_trap_lvl05",
+    "unit_device_eliza_acid_trap_lvl06",
+    "unit_device_eliza_acid_trap_lvl07",
+    "unit_device_eliza_acid_trap_lvl08",
+    "unit_device_eliza_acid_trap_lvl09",
+    "unit_device_eliza_acid_trap_lvl10"
+  ]
+}
