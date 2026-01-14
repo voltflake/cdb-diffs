@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "kreepy_icon_W2_bananas",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.8,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -172,7 +172,7 @@
               {
                 "type": "damage",
                 "damage": {
-                  "player_damage": 20,
+                  "player_damage": 25,
                   "world_damage": 0,
                   "objective_damage": 0,
                   "mining": false,

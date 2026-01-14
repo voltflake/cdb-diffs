@@ -57,7 +57,7 @@
   },
   "animation_tag": "GattlingGun",
   "primary_fire_icon": "cogwheel_icon_W1_gatlinggun",
-  "render_fov": 30,
+  "render_fov": 35,
   "pickup_time": 0.5,
   "drop_time": 0,
   "equip_effects": [],
@@ -83,20 +83,20 @@
       "type": "broken_circle",
       "application": "opponent_only",
       "preview_damage_range": 20,
-      "preview_max_range": 40,
+      "preview_max_range": 50,
       "show_in_ads": true
     }
   ],
   "tools": [
     {
       "type": "spinup",
-      "range": 40,
+      "range": 50,
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_cogwheel_gatling_bullet",
         "min_speed": 150
       },
-      "bloom": 1,
+      "bloom": 0.9,
       "recoil": {
         "angle": 0,
         "angle_variance": 1,
@@ -125,8 +125,8 @@
         "falloff": {
           "reduction_coeff": 0.7,
           "max_damage_range": 20,
-          "min_damage_range": 40,
-          "max_range": 40
+          "min_damage_range": 50,
+          "max_range": 50
         },
         "impact": "impact_bullet_common"
       },

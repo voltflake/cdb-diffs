@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "kreepy_icon_W2_bananas",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.8,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -198,6 +198,23 @@
                   "ignore_caster": false
                 },
                 "impact": "impact_kreepy_banana_peel"
+              },
+              {
+                "type": "bunch",
+                "break_on_effect_fail": false,
+                "instant": [],
+                "constant": [
+                  "effect_hero_kreepy_banana_peel_slow",
+                  "effect_hero_kreepy_banana_peel_daze"
+                ],
+                "targeting": {
+                  "affected_units": [
+                    "player"
+                  ],
+                  "affected_team": "opponent",
+                  "caster_owned_only": false,
+                  "ignore_caster": false
+                }
               }
             ],
             "constant": [],

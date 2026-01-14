@@ -9,7 +9,7 @@
   "ground_only": true,
   "can_rotate": false,
   "block_movement": false,
-  "lifetime": 5,
+  "lifetime": 3,
   "labels": [
     "destroy_on_match_end"
   ],
@@ -26,7 +26,7 @@
   ],
   "enabled_effects": [],
   "material": "material_none",
-  "treat_hits_as_owner_hits": false,
+  "treat_hits_as_owner_hits": true,
   "data": {
     "type": "common"
   }

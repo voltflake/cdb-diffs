@@ -3,7 +3,7 @@
   "_id": "unit_device_generic_bomb_lvl03",
   "scope": "public",
   "build_time": 1.8,
-  "base_cost": 500,
+  "base_cost": 400,
   "level": 1,
   "prefab": "Prefabs/Devices/Dynamite",
   "killscore_icon": "icon_killscore_dynamite",
@@ -59,7 +59,7 @@
           "damage": {
             "player_damage": 200,
             "world_damage": 200,
-            "objective_damage": 0,
+            "objective_damage": 100,
             "mining": false,
             "melee": false,
             "ignore_invincibility": false,

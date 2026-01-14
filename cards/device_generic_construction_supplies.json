@@ -1,0 +1,66 @@
+{
+  "category": "device",
+  "_id": "device_generic_construction_supplies",
+  "scope": "public",
+  "icon": "block_contrsupplies",
+  "group_key": "device_group_generic_construction_supplies",
+  "name": {
+    "text": "Construction Supplies",
+    "data": {
+      "ru": {
+        "original": "Construction Supplies",
+        "translation": "Строительные материалы"
+      },
+      "es": {
+        "original": "Construction Supplies",
+        "translation": "Materiales de construcción"
+      },
+      "de": {
+        "original": "Construction Supplies",
+        "translation": "Bauvorräte"
+      },
+      "pt": {
+        "original": "Construction Supplies",
+        "translation": "Materiais de Construção"
+      },
+      "fr": {
+        "original": "Construction Supplies",
+        "translation": "Matériel de construction"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Increases build speed of nearby players",
+    "data": {
+      "ru": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "es": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "de": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "pt": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "fr": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      }
+    }
+  },
+  "full_block": true,
+  "attach_floor": true,
+  "attach_ceiling": false,
+  "attach_walls": false,
+  "inverse_direction": true,
+  "ghost_radius": 6,
+  "device_levels": [
+    "unit_device_generic_construction_supplies"
+  ]
+}

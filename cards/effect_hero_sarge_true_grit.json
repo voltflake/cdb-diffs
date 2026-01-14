@@ -8,7 +8,7 @@
   "labels": [],
   "effect": {
     "type": "on_low_health",
-    "health_threshold": 0.35,
+    "health_threshold": 0.5,
     "constant_effects": [
       "effect_hero_sarge_regen_health"
     ]

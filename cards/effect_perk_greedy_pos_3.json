@@ -9,8 +9,10 @@
   "effect": {
     "type": "buff",
     "buffs": {
-      "kill_resource_bonus": 0.2,
-      "mining_bonus": 0.2
+      "kill_resource_bonus": 0.3,
+      "mining_bonus": 0.3,
+      "objective_resource_bonus": 0.3,
+      "supply_resource_bonus": 0.3
     }
   }
 }

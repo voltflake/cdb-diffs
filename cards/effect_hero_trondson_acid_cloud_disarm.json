@@ -1,0 +1,32 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_trondson_acid_cloud_disarm",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericSlow",
+  "prefab_player": "Prefabs/Effects/Constant/Unit/GenericSlow",
+  "gui_info": {
+    "icon": "gameplayeffects_disabled",
+    "icon_pos_type": "negative",
+    "icon_form_type": "round"
+  },
+  "positive": false,
+  "scores": 15,
+  "labels": [
+    "dot_organic"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "disarm": 1,
+      "sway": 5
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

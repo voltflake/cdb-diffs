@@ -4,7 +4,7 @@
   "scope": "public",
   "icon": "shop_perk_dig_that_health",
   "name": {
-    "text": "Dig That Health",
+    "text": "Dig That Health And Ammo",
     "data": {
       "es": {
         "original": "Dig That Health",
@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "When digging blocks, earn 10% of the brick reward as health / Bricks gained from digging decreased by 10%",
+    "text": "When digging blocks, earn 20% of the brick reward as health and 15% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 20%",
     "data": {
       "es": {
         "original": "When digging blocks, earn 5% of the brick reward as health / Bricks gained from digging decreased by 10%",
@@ -80,7 +80,7 @@
   },
   "label": "dig_that_health",
   "level": 1,
-  "slot_type": "defensive",
+  "slot_type": "offensive",
   "perk_mods": [
     {
       "type": "effect",

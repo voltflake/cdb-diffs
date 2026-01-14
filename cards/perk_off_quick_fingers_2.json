@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Reload time for all weapons decreased by 20% / Ammo pool for all weapons decreased by 15%",
+    "text": "Reload time for all weapons decreased by 25% / Ammo pool for all weapons decreased by 15%",
     "data": {
       "es": {
         "original": "Reload time for all weapons decreased by 15% / Ammo pool for all weapons decreased by 10%",
@@ -80,7 +80,7 @@
   },
   "label": "quick_fingers",
   "level": 2,
-  "slot_type": "offensive",
+  "slot_type": "defensive",
   "perk_mods": [
     {
       "type": "effect",

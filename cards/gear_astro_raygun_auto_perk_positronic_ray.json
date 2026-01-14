@@ -57,7 +57,7 @@
   },
   "animation_tag": "raygun",
   "primary_fire_icon": "astro_icon_W1_raygun",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.4,
   "drop_time": 0.1,
   "equip_effects": [],
@@ -119,15 +119,15 @@
       "hit_effect": {
         "type": "damage",
         "damage": {
-          "player_damage": 7,
-          "world_damage": 7,
+          "player_damage": 6,
+          "world_damage": 6,
           "objective_damage": 0,
           "mining": false,
           "melee": false,
           "ignore_invincibility": false,
           "ignore_defences": false
         },
-        "crit_modifier": 1.5,
+        "crit_modifier": 1.25,
         "falloff": {
           "reduction_coeff": 0.7,
           "max_damage_range": 25,

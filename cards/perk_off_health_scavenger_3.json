@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "30% extra healing from all sources / Default health reduced by 15%",
+    "text": "35% extra healing from all sources / Default health reduced by 15%",
     "data": {
       "es": {
         "original": "20% extra healing from all sources / Default health reduced by 5%",
@@ -80,7 +80,7 @@
   },
   "label": "health_scavenger",
   "level": 3,
-  "slot_type": "offensive",
+  "slot_type": "defensive",
   "perk_mods": [
     {
       "type": "effect",

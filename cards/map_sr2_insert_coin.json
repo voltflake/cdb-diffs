@@ -52,10 +52,10 @@
       }
     }
   },
-  "image": "Gui/Maps/arena-insert-coin",
+  "image": "https://i.gyazo.com/8a8514eea31caf190247be628b10426f.png",
   "large_image": "Gui/Maps/arena-insert-coin",
   "data": {
-    "version": 85,
+    "version": 0,
     "schema": 4,
     "match": "shield_rush_2",
     "color_palette": [
@@ -100,19 +100,15 @@
         "g": 167,
         "b": 248,
         "a": 255
+      },
+      {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
       }
     ],
     "spawn_points": [
-      {
-        "team": "team2",
-        "position": {
-          "x": 145.5,
-          "y": 34,
-          "z": 46.5
-        },
-        "direction": "left",
-        "label": "base"
-      },
       {
         "team": "team1",
         "position": {
@@ -121,6 +117,16 @@
           "z": 46.5
         },
         "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 145.5,
+          "y": 34,
+          "z": 46.5
+        },
+        "direction": "left",
         "label": "base"
       }
     ],
@@ -141,20 +147,6 @@
       },
       {
         "position": {
-          "x": 152,
-          "y": 58,
-          "z": 44
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_base_shield_rush",
-        "team": "team2"
-      },
-      {
-        "position": {
           "x": 53,
           "y": 38,
           "z": 45
@@ -166,20 +158,6 @@
         },
         "unit_key": "unit_shield_line_1_to_base",
         "team": "team1"
-      },
-      {
-        "position": {
-          "x": 113,
-          "y": 38,
-          "z": 45
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_shield_line_1_to_base",
-        "team": "team2"
       },
       {
         "position": {
@@ -212,6 +190,34 @@
       {
         "position": {
           "x": 84,
+          "y": 65,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 65,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 84,
           "y": 52,
           "z": 46
         },
@@ -222,6 +228,34 @@
         },
         "unit_key": "unit_special_drop_point_blockbuster",
         "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 152,
+          "y": 58,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 113,
+          "y": 38,
+          "z": 45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
       }
     ],
     "cameras": [],
@@ -230,8 +264,8 @@
       "audio_ambience": "map_ambience_valentines",
       "render": "DaytimeWarm",
       "plane": "LavaPlane",
-      "plane_position": 3,
-      "kill_position": 3,
+      "plane_position": 9.5,
+      "kill_position": 9.5,
       "barrier_1_team_1": 77.5,
       "barrier_1_team_2": 90.5,
       "barrier_2_team_1": 0,
@@ -243,8 +277,6 @@
       "x": 168,
       "y": 82,
       "z": 92
-    },
-    "blocks_data": "",
-    "colors_data": ""
+    }
   }
 }

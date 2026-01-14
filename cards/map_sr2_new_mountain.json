@@ -1,0 +1,318 @@
+{
+  "category": "map",
+  "_id": "map_sr2_new_mountain",
+  "scope": "public",
+  "name": {
+    "text": "New Mountain",
+    "data": {
+      "ru": {
+        "original": "New Mountain",
+        "translation": "New Mountain"
+      },
+      "es": {
+        "original": "New Mountain",
+        "translation": "New Mountain"
+      },
+      "de": {
+        "original": "New Mountain",
+        "translation": "New Mountain"
+      },
+      "pt": {
+        "original": "New Mountain",
+        "translation": "New Mountain"
+      },
+      "fr": {
+        "original": "New Mountain",
+        "translation": "New Mountain"
+      }
+    }
+  },
+  "description": {
+    "text": "Expedition grade. Two Cubes and a Base across varied terrain.",
+    "data": {
+      "ru": {
+        "original": "Expedition grade. Two Cubes and a Base across varied terrain.",
+        "translation": "Настоящая экспедиция. Два куба и база на территории с разнообразным рельефом."
+      },
+      "es": {
+        "original": "Expedition grade. Two Cubes and a Base across varied terrain.",
+        "translation": "Un terreno variado para exploradores entusiastas.\nDos generadores y un núcleo."
+      },
+      "de": {
+        "original": "Expedition grade. Two Cubes and a Base across varied terrain.",
+        "translation": "Geht auf Entdeckungsreise! Zwei Generatoren und eine Basis in unterschiedlichen Terrains."
+      },
+      "pt": {
+        "original": "Expedition grade. Two Cubes and a Base across varied terrain.",
+        "translation": "Uma verdadeira expedição. Dois Cubos e uma Base em terrenos variados."
+      },
+      "fr": {
+        "original": "Expedition grade. Two Cubes and a Base across varied terrain.",
+        "translation": "Une arène qui relève de l'expédition. Deux cubes et une base avec des terrains variés."
+      }
+    }
+  },
+  "image": "https://i.gyazo.com/05d1699aef0b633b2ce7ec5ffe5977ae.png",
+  "large_image": "https://i.gyazo.com/64cbf15cc9bf111bdc36a5ba102c7c63.jpg",
+  "data": {
+    "version": 0,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 150,
+        "g": 150,
+        "b": 150,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 255,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team2",
+        "position": {
+          "x": 197.5,
+          "y": 10,
+          "z": 56.5
+        },
+        "direction": "left",
+        "label": "base"
+      },
+      {
+        "team": "team1",
+        "position": {
+          "x": 58.5,
+          "y": 10,
+          "z": 56.5
+        },
+        "direction": "right",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 128,
+          "y": 11,
+          "z": 15
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 5,
+          "z": 51
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 4,
+          "z": 82
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 27,
+          "z": 51
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 15,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 15,
+          "z": 7.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 235,
+          "y": 14,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 175,
+          "y": 14,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 160,
+          "y": 11,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 94,
+          "y": 11,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 79,
+          "y": 14,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 17,
+          "y": 14,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      }
+    ],
+    "cameras": [],
+    "triggers": [
+      {
+        "type": "box",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 256,
+          "y": 54,
+          "z": 88
+        },
+        "tag": "map_ambience_mountain_express_v2",
+        "labels": [
+          "audio"
+        ]
+      }
+    ],
+    "properties": {
+      "audio_ambience": "map_ambience_mountain_express_v2",
+      "render": "DaytimeWarm",
+      "plane": "WaterPlane",
+      "plane_position": 1.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 106.5,
+      "barrier_1_team_2": 150.5,
+      "barrier_2_team_1": 63.5,
+      "barrier_2_team_2": 192.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 256,
+      "y": 48,
+      "z": 88
+    }
+  }
+}

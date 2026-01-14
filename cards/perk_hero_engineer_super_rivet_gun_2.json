@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "Rivet Gun fires 2 extra rivets per shot / Building costs increased by 15%",
+    "text": "Rivet Gun clip size increased to 8 / Reload time increased by 30%",
     "data": {
       "es": {
         "original": "Rivet Gun fires 2 extra rivets per shot / Building costs increased by 15%",
@@ -87,12 +87,6 @@
       "type": "gear",
       "replace_from": "gear_engineer_rivet_gun",
       "replace_to": "gear_engineer_rivet_gun_super_rivet_gun_2"
-    },
-    {
-      "type": "effect",
-      "constant": [
-        "effect_perk_super_rivet_gun_neg_2"
-      ]
     }
   ]
 }

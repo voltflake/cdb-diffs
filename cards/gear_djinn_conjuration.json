@@ -60,7 +60,9 @@
   "render_fov": 30,
   "pickup_time": 0.5,
   "drop_time": 0,
-  "equip_effects": [],
+  "equip_effects": [
+    "effect_status_digtools_speed_5pct"
+  ],
   "reticles": [
     {
       "type": "dot",

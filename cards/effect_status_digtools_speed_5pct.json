@@ -1,0 +1,17 @@
+{
+  "category": "effect",
+  "_id": "effect_status_digtools_speed_5pct",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.05,
+      "sprint_speed": 0.05,
+      "swim_speed": 0.05
+    }
+  }
+}

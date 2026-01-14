@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "vandergraaf_icon_W1_staticgloves",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.5,
   "drop_time": 0,
   "equip_effects": [],
@@ -109,8 +109,8 @@
           {
             "type": "damage",
             "damage": {
-              "player_damage": 24,
-              "world_damage": 24,
+              "player_damage": 20,
+              "world_damage": 20,
               "objective_damage": 0,
               "mining": false,
               "melee": false,
@@ -159,8 +159,8 @@
           {
             "type": "damage",
             "damage": {
-              "player_damage": 24,
-              "world_damage": 24,
+              "player_damage": 20,
+              "world_damage": 20,
               "objective_damage": 0,
               "mining": false,
               "melee": false,

@@ -1,0 +1,20 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_killer_bricks_team_bonus_50",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_kill",
+    "effect": {
+      "type": "resource_all",
+      "affected_team": "friendly",
+      "ignore_caster_player": true,
+      "include_dead_players": true,
+      "resource": 50,
+      "supply": false
+    }
+  }
+}

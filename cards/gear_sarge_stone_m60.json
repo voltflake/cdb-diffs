@@ -57,7 +57,7 @@
   },
   "animation_tag": "G36",
   "primary_fire_icon": "sargestone_icon_W1_M60",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -119,8 +119,8 @@
       "hit_effect": {
         "type": "damage",
         "damage": {
-          "player_damage": 5,
-          "world_damage": 5,
+          "player_damage": 6,
+          "world_damage": 6,
           "objective_damage": 0,
           "mining": false,
           "melee": false,
@@ -133,9 +133,6 @@
           "max_damage_range": 40,
           "min_damage_range": 80,
           "max_range": 80
-        },
-        "interrupt": {
-          "recall": true
         },
         "impact": "impact_bullet_common"
       },

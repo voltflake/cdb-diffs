@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "vandergraaf_icon_W2_balllighting",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.5,
   "drop_time": 0,
   "equip_effects": [],
@@ -177,8 +177,8 @@
       "hit_effect": {
         "type": "splash_damage",
         "damage": {
-          "player_damage": 12,
-          "world_damage": 12,
+          "player_damage": 13,
+          "world_damage": 13,
           "objective_damage": 0,
           "mining": false,
           "melee": false,

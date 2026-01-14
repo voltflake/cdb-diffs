@@ -3,67 +3,67 @@
   "_id": "map_sr2_shiprekt",
   "scope": "public",
   "name": {
-    "text": "(DRAFT) Shiprekt",
+    "text": "Shiprekt",
     "data": {
       "en": {
-        "original": "",
-        "translation": ""
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "de": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "pt": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "fr": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "es": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "ru": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       }
     }
   },
   "description": {
-    "text": "(DRAFT) The dankest ships around.",
+    "text": "The dankest ships around. One Cube and a Base.",
     "data": {
       "en": {
-        "original": "",
-        "translation": ""
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "The dankest ships around. One Cube and a Base."
       },
       "de": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Da sieht man ja vor lauter Schiffen den Ozean nicht mehr."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Da sieht man ja vor lauter Schiffen den Ozean nicht mehr."
       },
       "pt": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Os navios mais maneiros das redondezas."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Os navios mais maneiros das redondezas."
       },
       "fr": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Une armada de navires échoués."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Une armada de navires �chou�s."
       },
       "es": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Un lugar lleno de barcos sombríos."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Un lugar lleno de barcos sombr�os."
       },
       "ru": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) The dankest ships around."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "The dankest ships around. One Cube and a Base."
       }
     }
   },
-  "image": "Gui/Maps/map_stronghold",
-  "large_image": "Gui/Maps/map_stronghold",
+  "image": "https://i.gyazo.com/7a60bbb3e4db4223705a96997595de14.png",
+  "large_image": "https://i.gyazo.com/53a09a966de23aa0819f47b137c5dca2.jpg",
   "data": {
-    "version": 183,
+    "version": 0,
     "schema": 4,
     "match": "shield_rush_2",
     "color_palette": [
@@ -118,43 +118,15 @@
       {
         "team": "team2",
         "position": {
-          "x": 169.5,
+          "x": 170.5,
           "y": 29,
-          "z": 64.5
+          "z": 63.5
         },
         "direction": "left",
         "label": "base"
       }
     ],
     "units": [
-      {
-        "position": {
-          "x": 169,
-          "y": 15,
-          "z": 62
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_base_shield_rush",
-        "team": "team2"
-      },
-      {
-        "position": {
-          "x": 98,
-          "y": 8,
-          "z": 91
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point",
-        "team": "neutral"
-      },
       {
         "position": {
           "x": 67,
@@ -168,34 +140,6 @@
         },
         "unit_key": "unit_shield_line_1_to_base",
         "team": "team1"
-      },
-      {
-        "position": {
-          "x": 127,
-          "y": 13,
-          "z": 63
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_shield_line_1_to_base",
-        "team": "team2"
-      },
-      {
-        "position": {
-          "x": 98,
-          "y": 8,
-          "z": 37
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point",
-        "team": "neutral"
       },
       {
         "position": {
@@ -241,34 +185,6 @@
       },
       {
         "position": {
-          "x": 113.5,
-          "y": 10.5,
-          "z": 63.5
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_device_generic_ammo_resupply",
-        "team": "team2"
-      },
-      {
-        "position": {
-          "x": 113.5,
-          "y": 10.5,
-          "z": 64.5
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_device_generic_heal_station",
-        "team": "team2"
-      },
-      {
-        "position": {
           "x": 23,
           "y": 15,
           "z": 62
@@ -311,9 +227,9 @@
       },
       {
         "position": {
-          "x": 108.5,
-          "y": 10.5,
-          "z": 74.5
+          "x": 60.5,
+          "y": 12.5,
+          "z": 83.5
         },
         "rotation": {
           "x": 0,
@@ -321,6 +237,132 @@
           "z": 0
         },
         "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 12.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_radar",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 13,
+          "z": 72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 13,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 91
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 13,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_heal_station",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "unit_key": "unit_device_generic_ammo_resupply",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 169,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
         "team": "team2"
       },
       {
@@ -331,7 +373,7 @@
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
         "unit_key": "unit_device_generic_radar",
@@ -339,31 +381,17 @@
       },
       {
         "position": {
-          "x": 60.5,
-          "y": 12.5,
-          "z": 83.5
+          "x": 108.5,
+          "y": 10.5,
+          "z": 74.5
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
         "unit_key": "unit_device_generic_radar",
-        "team": "team1"
-      },
-      {
-        "position": {
-          "x": 60.5,
-          "y": 12.5,
-          "z": 44.5
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_device_generic_radar",
-        "team": "team1"
+        "team": "team2"
       },
       {
         "position": {
@@ -373,7 +401,7 @@
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
         "unit_key": "unit_device_generic_radar",
@@ -387,7 +415,7 @@
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
         "unit_key": "unit_device_generic_radar",
@@ -400,8 +428,8 @@
       "audio_ambience": "map_ambience_island_assault",
       "render": "DaytimeCold",
       "plane": "WaterPlane",
-      "plane_position": 3.2,
-      "kill_position": 0,
+      "plane_position": 3.5,
+      "kill_position": 0.5,
       "barrier_1_team_1": 93.5,
       "barrier_1_team_2": 102.5,
       "barrier_2_team_1": 0,
@@ -413,8 +441,6 @@
       "x": 196,
       "y": 64,
       "z": 128
-    },
-    "blocks_data": "",
-    "colors_data": ""
+    }
   }
 }

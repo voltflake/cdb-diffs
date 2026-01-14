@@ -1,0 +1,23 @@
+{
+  "category": "effect",
+  "_id": "effect_passive_brick_gain",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_bounty",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "scores": 2,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "resource_production": 5
+    }
+  }
+}

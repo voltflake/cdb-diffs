@@ -84,6 +84,27 @@
         "break_on_effect_fail": false,
         "instant": [
           {
+            "type": "damage",
+            "damage": {
+              "player_damage": 20,
+              "world_damage": 0,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1,
+            "targeting": {
+              "affected_units": [
+                "player"
+              ],
+              "affected_team": "opponent",
+              "caster_owned_only": false,
+              "ignore_caster": false
+            }
+          },
+          {
             "type": "slip",
             "distance_from": 5,
             "distance_to": 8,
@@ -93,7 +114,10 @@
             "impact": "impact_kreepy_banana_peel"
           }
         ],
-        "constant": []
+        "constant": [
+          "effect_hero_kreepy_banana_peel_slow",
+          "effect_hero_kreepy_banana_peel_daze"
+        ]
       },
       "target_self": false,
       "target_unit": true

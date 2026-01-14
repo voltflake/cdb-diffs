@@ -32,7 +32,8 @@
   },
   "minimap_type": "shield_generator",
   "indicator": {
-    "icon": "wsi_shieldgen"
+    "icon": "wsi_shieldgen",
+    "display_range": 10
   },
   "icon_map_editor": "unit_flat_cube",
   "size": {

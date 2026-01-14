@@ -57,9 +57,9 @@
         {
           "type": "splash_damage",
           "damage": {
-            "player_damage": 325,
-            "world_damage": 325,
-            "objective_damage": 0,
+            "player_damage": 200,
+            "world_damage": 200,
+            "objective_damage": 100,
             "mining": false,
             "melee": false,
             "ignore_invincibility": false,

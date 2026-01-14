@@ -2,7 +2,7 @@
   "category": "block",
   "_id": "block_caltrops",
   "scope": "public",
-  "base_cost": 50,
+  "base_cost": 35,
   "level": 1,
   "killscore_icon": "icon_killscore_rockspikes",
   "block_id": 31,
@@ -85,17 +85,34 @@
     "trigger_team": "opponent",
     "interval_effect": {
       "effect": {
-        "type": "damage",
-        "damage": {
-          "player_damage": 7,
-          "world_damage": 0,
-          "objective_damage": 0,
-          "mining": false,
-          "melee": true,
-          "ignore_invincibility": false,
-          "ignore_defences": false
-        },
-        "crit_modifier": 1,
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 7,
+              "world_damage": 0,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": true,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1,
+            "targeting": {
+              "affected_units": [
+                "player"
+              ],
+              "affected_team": "opponent",
+              "caster_owned_only": false,
+              "ignore_caster": false
+            }
+          }
+        ],
+        "constant": [
+          "effect_status_bleed_caltrops"
+        ],
         "targeting": {
           "affected_units": [
             "player"

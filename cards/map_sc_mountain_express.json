@@ -52,10 +52,10 @@
       }
     }
   },
-  "image": "Gui/Maps/arena-mountain-express",
+  "image": "https://i.gyazo.com/d288340ba7a688370984603547104d4b.png",
   "large_image": "Gui/Maps/arena-mountain-express",
   "data": {
-    "version": 71,
+    "version": 0,
     "schema": 4,
     "match": "shield_capture",
     "color_palette": [
@@ -82,9 +82,9 @@
       {
         "team": "team1",
         "position": {
-          "x": 58.5,
+          "x": 59.5,
           "y": 10,
-          "z": 56.5
+          "z": 55.5
         },
         "direction": "right",
         "label": "base"
@@ -101,62 +101,6 @@
       }
     ],
     "units": [
-      {
-        "position": {
-          "x": 128,
-          "y": 15,
-          "z": 8
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point",
-        "team": "neutral"
-      },
-      {
-        "position": {
-          "x": 128,
-          "y": 15,
-          "z": 21
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point",
-        "team": "neutral"
-      },
-      {
-        "position": {
-          "x": 128,
-          "y": 34,
-          "z": 39
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point",
-        "team": "neutral"
-      },
-      {
-        "position": {
-          "x": 128,
-          "y": 11,
-          "z": 15
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point_blockbuster",
-        "team": "neutral"
-      },
       {
         "position": {
           "x": 233,
@@ -183,20 +127,6 @@
           "z": 0
         },
         "unit_key": "unit_shield_line_2_to_base_sc",
-        "team": "team1"
-      },
-      {
-        "position": {
-          "x": 92,
-          "y": 11,
-          "z": 11
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_shield_line_1_to_2_sc",
         "team": "team1"
       },
       {
@@ -240,6 +170,118 @@
         },
         "unit_key": "unit_base_shield_capture",
         "team": "team1"
+      },
+      {
+        "position": {
+          "x": 92,
+          "y": 11,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2_sc",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 34,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 34,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 11,
+          "z": 14.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 15,
+          "z": 7.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 15,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 34,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 34,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
       }
     ],
     "cameras": [],
@@ -266,7 +308,7 @@
       "audio_ambience": "map_ambience_mountain_express_v2",
       "render": "DaytimeWarm",
       "plane": "LavaPlane",
-      "plane_position": 0.2,
+      "plane_position": 0.5,
       "kill_position": 1,
       "barrier_1_team_1": 104.5,
       "barrier_1_team_2": 151.5,
@@ -279,8 +321,6 @@
       "x": 256,
       "y": 48,
       "z": 88
-    },
-    "blocks_data": "",
-    "colors_data": ""
+    }
   }
 }

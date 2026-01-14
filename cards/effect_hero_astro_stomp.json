@@ -17,7 +17,7 @@
         {
           "type": "splash_damage",
           "damage": {
-            "player_damage": 20,
+            "player_damage": 5,
             "world_damage": 20,
             "objective_damage": 0,
             "mining": false,
@@ -25,7 +25,7 @@
             "ignore_invincibility": false,
             "ignore_defences": false
           },
-          "radius": 2.5,
+          "radius": 2,
           "unit_inst_effects": [],
           "unit_const_effects": [],
           "targeting": {

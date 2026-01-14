@@ -1,0 +1,15 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_abe_facewash_health_neg_065",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_cap": -0.065
+    }
+  }
+}

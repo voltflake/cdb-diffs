@@ -92,8 +92,8 @@
   },
   "special": {
     "type": "slippery",
-    "acceleration_mod": 0.1,
-    "friction_mod": 0.3,
+    "acceleration_mod": 0.2,
+    "friction_mod": 0.15,
     "affect_team": "opponent"
   }
 }

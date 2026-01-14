@@ -4,7 +4,7 @@
   "scope": "public",
   "level": 1,
   "prefab": "Prefabs/Projectiles/AstroSaucerProjectile",
-  "killscore_icon": "icon_killscore_earthorb",
+  "killscore_icon": "icon_killscore_saucerlauncher",
   "pivot_type": "center",
   "ground_only": true,
   "can_rotate": false,
@@ -50,8 +50,8 @@
         {
           "type": "splash_damage",
           "damage": {
-            "player_damage": 26,
-            "world_damage": 26,
+            "player_damage": 20,
+            "world_damage": 20,
             "objective_damage": 0,
             "mining": false,
             "melee": false,
@@ -65,14 +65,22 @@
         },
         {
           "type": "knockback",
-          "force": 9.8,
-          "midair_force": 9.8,
+          "force": 8.4,
+          "midair_force": 8.4,
           "effect_range": 2.5,
           "linear_falloff": false,
           "affect_caster": true
         }
       ],
-      "constant": []
+      "constant": [],
+      "targeting": {
+        "affected_units": [
+          "player"
+        ],
+        "affected_team": "opponent",
+        "caster_owned_only": false,
+        "ignore_caster": true
+      }
     },
     "player_attachment": {
       "name": "AttachmentNode_SaucerLauncher",

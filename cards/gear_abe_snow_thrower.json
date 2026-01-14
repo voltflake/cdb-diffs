@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "abe_icon_W2_snowthrower",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -125,7 +125,7 @@
               "ignore_invincibility": false,
               "ignore_defences": false
             },
-            "crit_modifier": 1,
+            "crit_modifier": 1.25,
             "targeting": {
               "affected_units": [
                 "player"
@@ -186,7 +186,7 @@
           {
             "type": "damage",
             "damage": {
-              "player_damage": 15,
+              "player_damage": 18,
               "world_damage": 0,
               "objective_damage": 0,
               "mining": false,

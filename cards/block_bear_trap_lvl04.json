@@ -3,7 +3,7 @@
   "_id": "block_bear_trap_lvl04",
   "scope": "public",
   "build_time": 0.3,
-  "base_cost": 38,
+  "base_cost": 50,
   "level": 1,
   "killscore_icon": "icon_killscore_beartrap",
   "block_id": 863,
@@ -93,7 +93,7 @@
           {
             "type": "damage",
             "damage": {
-              "player_damage": 30,
+              "player_damage": 35,
               "world_damage": 500,
               "objective_damage": 0,
               "mining": false,

@@ -1,0 +1,205 @@
+{
+  "category": "gear",
+  "_id": "gear_kreepy_trick_bananas_quarterback",
+  "scope": "public",
+  "prefab": "kreepy_trick_bananas",
+  "icon": "weaponicon_kreepy_W2",
+  "killscore_icon": "icon_killscore_kreepybananas",
+  "name": {
+    "text": "Trick Bananas",
+    "data": {
+      "ru": {
+        "original": "Trick Bananas",
+        "translation": "Безумные бананы"
+      },
+      "es": {
+        "original": "Trick Bananas",
+        "translation": "Bananas"
+      },
+      "de": {
+        "original": "Trick Bananas",
+        "translation": "Scherzbananen"
+      },
+      "pt": {
+        "original": "Trick Bananas",
+        "translation": "Bananas Traiçoeiras"
+      },
+      "fr": {
+        "original": "Trick Bananas",
+        "translation": "Bananes farceuses"
+      }
+    }
+  },
+  "description": {
+    "text": "Throw an exploding banana with <BINDING_CAST1>, or use <BINDING_CAST2> to throw a banana peel that will cause opponents to slip and slide!",
+    "data": {
+      "ru": {
+        "original": "Throw an exploding banana with <BINDING_CAST1>, or use <BINDING_CAST2> to throw a banana peel that will cause opponents to slip and slide!",
+        "translation": "Если хочешь взорвать врага, жми <BINDING_CAST1>, чтобы бросить в него бомбобанан. Если хочешь, чтобы враг подскользнулся, жми <BINDING_CAST2>, чтобы швырнуть ему под ноги шкурку от банана."
+      },
+      "es": {
+        "original": "Throw an exploding banana with <BINDING_CAST1>, or use <BINDING_CAST2> to throw a banana peel that will cause opponents to slip and slide!",
+        "translation": "<BINDING_CAST1> para lanzar una banana explosiva. <BINDING_CAST2> para lanzar una cáscara de banana que hará resbalar a los enemigos."
+      },
+      "de": {
+        "original": "Throw an exploding banana with <BINDING_CAST1>, or use <BINDING_CAST2> to throw a banana peel that will cause opponents to slip and slide!",
+        "translation": "Nutz die <BINDING_CAST1>, um eine explosive Banane zu werfen, oder die <BINDING_CAST2>, um eine Bananenschale abzuwerfen, auf der deine Gegner ausrutschen!"
+      },
+      "pt": {
+        "original": "Throw an exploding banana with <BINDING_CAST1>, or use <BINDING_CAST2> to throw a banana peel that will cause opponents to slip and slide!",
+        "translation": "Jogue uma banana explosiva com <BINDING_CAST1> ou use <BINDING_CAST2> para jogar uma casca de banana para fazer os oponentes escorregarem e deslizarem!"
+      },
+      "fr": {
+        "original": "Throw an exploding banana with <BINDING_CAST1>, or use <BINDING_CAST2> to throw a banana peel that will cause opponents to slip and slide!",
+        "translation": "Utilisez l'action principale (<BINDING_CAST1>) pour lancer une banane explosive, ou l'action secondaire (<BINDING_CAST2>) pour jeter une peau de banane qui fera perdre l'équilibre à vos ennemis !"
+      }
+    }
+  },
+  "animation_tag": "",
+  "primary_fire_icon": "kreepy_icon_W2_bananas",
+  "render_fov": 45,
+  "pickup_time": 0.8,
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "ammo": [
+    {
+      "pool": {
+        "pool_size": 5,
+        "base_regen": 0.3
+      }
+    }
+  ],
+  "cone_of_fire": {
+    "angle": 1,
+    "max_bloom": 12,
+    "crouch_mod": -0.5,
+    "move_mod": 6,
+    "jump_mod": 12,
+    "reset_delay": 0.2,
+    "reset_speed": 2
+  },
+  "reticles": [
+    {
+      "type": "hashed",
+      "application": "opponent_only",
+      "preview_damage_range": 0,
+      "preview_max_range": 0,
+      "show_in_ads": false
+    }
+  ],
+  "tools": [
+    {
+      "type": "throw",
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_kreepy_trick_bananas_primary",
+        "min_speed": 15,
+        "max_speed": 25,
+        "hold_interval": 0.5
+      },
+      "hit_effect": {
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "splash_damage",
+            "damage": {
+              "player_damage": 28.5,
+              "world_damage": 28.5,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "radius": 4.5,
+            "unit_inst_effects": [],
+            "unit_const_effects": [],
+            "impact": "impact_explosion_kreepy_trick_bananas_hit"
+          },
+          {
+            "type": "knockback",
+            "force": 7,
+            "midair_force": 8,
+            "effect_range": 4,
+            "linear_falloff": false,
+            "affect_caster": true
+          }
+        ],
+        "constant": [],
+        "impact": "impact_explosion_kreepy_trick_bananas_hit"
+      },
+      "timing": {
+        "pre_attack_time": 0.8,
+        "attack_time": 0.2
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    },
+    {
+      "type": "shot",
+      "auto_fire": false,
+      "range": 1000,
+      "hit_on_out_of_range": false,
+      "bullet": {
+        "type": "projectile",
+        "projectile_key": "projectile_kreepy_trick_bananas_secondary_quarterback",
+        "min_speed": 25
+      },
+      "hit_effect": {
+        "type": "all_units_bunch",
+        "range": 0.5,
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "heal",
+            "player_heal": 10,
+            "world_heal": 0,
+            "objective_heal": 0,
+            "forcefield_amount": 0,
+            "targeting": {
+              "affected_team": "both",
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "impact": "impact_eliza_miracle_cure_target"
+          }
+        ],
+        "constant": [
+          "effect_status_regen_health_4s_both",
+          "effect_status_speed_2s"
+        ],
+        "targeting": {
+          "affected_units": [
+            "player"
+          ],
+          "affected_team": "both",
+          "caster_owned_only": false,
+          "ignore_caster": true
+        }
+      },
+      "timing": {
+        "pre_attack_time": 0.5,
+        "attack_time": 0.5
+      },
+      "ammo": {
+        "rate": 1,
+        "ammo_index": 0,
+        "auto_reload_on_empty_gun_switch": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_after_last_shot": false,
+        "low_ammo_bullets_count": 0,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true
+    }
+  ]
+}

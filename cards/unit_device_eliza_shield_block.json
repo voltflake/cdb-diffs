@@ -2,10 +2,41 @@
   "category": "unit",
   "_id": "unit_device_eliza_shield_block",
   "scope": "public",
+  "build_time": 2.5,
+  "base_cost": 350,
   "level": 1,
   "prefab": "Prefabs/Devices/ShieldBlockEliza",
   "killscore_icon": "",
+  "name": {
+    "text": "Super Supply Station",
+    "data": {
+      "ru": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "es": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "de": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "pt": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "fr": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      }
+    }
+  },
   "minimap_type": "health_supply",
+  "indicator": {
+    "icon": "block_eliza_shield",
+    "display_range": 20
+  },
   "size": {
     "x": 1,
     "y": 1,
@@ -17,7 +48,7 @@
   "block_movement": false,
   "health": {
     "health": {
-      "max_health": 200,
+      "max_health": 250,
       "toughness": 0,
       "shield": 0,
       "health_type": "world",
@@ -25,8 +56,24 @@
       "melee_only": false
     },
     "kill_reward": {
-      "player_reward": 100,
+      "player_reward": 175,
       "mining": true
+    }
+  },
+  "loot": {
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": true,
+    "spawn_on_undefined_kill": true,
+    "loot_item": {
+      "type": "common",
+      "item": {
+        "loot_unit_key": "unit_pickup_medikit_heal_station_lvl01",
+        "killer_relative_loot_team": "both"
+      },
+      "opponent_item": {
+        "loot_unit_key": "unit_pickup_medikit_heal_station_enemy_lvl09",
+        "killer_relative_loot_team": "both"
+      }
     }
   },
   "labels": [
@@ -34,16 +81,18 @@
     "health_supply"
   ],
   "fall_hit_modifier": 0,
-  "block_binding": "destroy",
+  "block_binding": "detach",
   "allow_underwater": false,
   "movement": {
-    "type": "static"
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
   },
-  "device_type": "none",
-  "init_effects": [
-    "effect_device_heal_station_aura"
+  "device_type": "device",
+  "init_effects": [],
+  "enabled_effects": [
+    "effect_device_eliza_shield_block_supply_aura"
   ],
-  "enabled_effects": [],
   "material": "material_metal",
   "treat_hits_as_owner_hits": false,
   "data": {

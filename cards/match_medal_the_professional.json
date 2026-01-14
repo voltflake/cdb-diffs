@@ -54,9 +54,9 @@
     }
   },
   "server_counters": {
-    "damage_player_critical_by_hero": 1,
-    "kill_player_critical_by_hero": 20,
-    "damage_player_by_hero": 1,
-    "kill_player_by_hero": 20
+    "damage_player_critical_by_hero": 0.5,
+    "kill_player_critical_by_hero": 10,
+    "damage_player_by_hero": 0.5,
+    "kill_player_by_hero": 10
   }
 }

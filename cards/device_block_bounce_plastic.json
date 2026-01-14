@@ -1,0 +1,74 @@
+{
+  "category": "device",
+  "_id": "device_block_bounce_plastic",
+  "scope": "public",
+  "icon": "block_bounce_plastic",
+  "group_key": "device_group_block_bounce",
+  "name": {
+    "text": "Plastic Bounce Pad",
+    "data": {
+      "ru": {
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
+      },
+      "es": {
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
+      },
+      "de": {
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
+      },
+      "pt": {
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
+      },
+      "fr": {
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
+      }
+    }
+  },
+  "description": {
+    "text": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+    "data": {
+      "ru": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Устройство. Подбрасывает любого ступившего на него героя высоко в воздух. Now safe for kids."
+      },
+      "es": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Lanza por el aire a quienes lo pisan. Ideal para combinarlo con el bloque acelerador."
+      },
+      "de": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Geräteblock. Katapultiert darauf tretende Helden mit Stil und Elan hoch in die Luft."
+      },
+      "pt": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Bloco de dispositivo. Lança qualquer herói que pise na plataforma a grandes alturas. Now safe for kids."
+      },
+      "fr": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Dispositif. Envoie les héros qui y posent le pied dans les airs. Now safe for kids."
+      }
+    }
+  },
+  "full_block": false,
+  "attach_floor": true,
+  "attach_ceiling": true,
+  "attach_walls": true,
+  "inverse_direction": false,
+  "device_levels": [
+    "block_bounce_plastic_lvl01",
+    "block_bounce_plastic_lvl02",
+    "block_bounce_plastic_lvl03",
+    "block_bounce_plastic_lvl04",
+    "block_bounce_plastic_lvl05",
+    "block_bounce_plastic_lvl06",
+    "block_bounce_plastic_lvl07",
+    "block_bounce_plastic_lvl08",
+    "block_bounce_plastic_lvl09",
+    "block_bounce_plastic_lvl10"
+  ]
+}

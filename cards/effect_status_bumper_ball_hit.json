@@ -1,0 +1,22 @@
+{
+  "category": "effect",
+  "_id": "effect_status_bumper_ball_hit",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_boosted",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "duration": 1,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "run_speed": 0.3,
+      "sprint_speed": 0.3
+    }
+  }
+}

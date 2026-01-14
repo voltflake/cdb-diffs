@@ -57,7 +57,7 @@
   },
   "animation_tag": "Sniper",
   "primary_fire_icon": "sirsmith_icon_W1_elephantgun",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.9,
   "drop_time": 0.1,
   "equip_effects": [],
@@ -67,7 +67,7 @@
         "pool_size": 28,
         "base_regen": 0.5
       },
-      "mag_size": 1
+      "mag_size": 4
     }
   ],
   "reload": {
@@ -117,24 +117,33 @@
         "persistent_recovery": true
       },
       "hit_effect": {
-        "type": "damage",
-        "damage": {
-          "player_damage": 64,
-          "world_damage": 64,
-          "objective_damage": 0,
-          "mining": false,
-          "melee": false,
-          "ignore_invincibility": false,
-          "ignore_defences": false
-        },
-        "crit_modifier": 1.5,
-        "falloff": {
-          "reduction_coeff": 0.7,
-          "max_damage_range": 80,
-          "min_damage_range": 100,
-          "max_range": 100
-        },
-        "impact": "impact_bullet_common"
+        "type": "bunch",
+        "break_on_effect_fail": false,
+        "instant": [
+          {
+            "type": "damage",
+            "damage": {
+              "player_damage": 40,
+              "world_damage": 40,
+              "objective_damage": 0,
+              "mining": false,
+              "melee": false,
+              "ignore_invincibility": false,
+              "ignore_defences": false
+            },
+            "crit_modifier": 1.5,
+            "falloff": {
+              "reduction_coeff": 0.7,
+              "max_damage_range": 80,
+              "min_damage_range": 100,
+              "max_range": 100
+            },
+            "impact": "impact_bullet_common"
+          }
+        ],
+        "constant": [
+          "effect_hero_hunter_high_caliber_spot_5"
+        ]
       },
       "timing": {
         "pre_attack_time": 0.0001,

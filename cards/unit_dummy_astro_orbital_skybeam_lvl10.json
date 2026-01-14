@@ -9,7 +9,7 @@
   "ground_only": true,
   "can_rotate": false,
   "block_movement": false,
-  "lifetime": 5.5,
+  "lifetime": 5,
   "labels": [
     "destroy_on_match_end"
   ],
@@ -37,8 +37,8 @@
           "type": "splash_damage",
           "damage": {
             "player_damage": 45,
-            "world_damage": 40,
-            "objective_damage": 0,
+            "world_damage": 30,
+            "objective_damage": 15,
             "mining": false,
             "melee": false,
             "ignore_invincibility": false,
@@ -53,8 +53,8 @@
           "type": "splash_damage",
           "damage": {
             "player_damage": 0,
-            "world_damage": 15,
-            "objective_damage": 0,
+            "world_damage": 10,
+            "objective_damage": 5,
             "mining": false,
             "melee": false,
             "ignore_invincibility": false,
@@ -68,8 +68,8 @@
           "type": "splash_damage",
           "damage": {
             "player_damage": 0,
-            "world_damage": 7,
-            "objective_damage": 0,
+            "world_damage": 5,
+            "objective_damage": 2.5,
             "mining": false,
             "melee": false,
             "ignore_invincibility": false,

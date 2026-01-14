@@ -7,9 +7,12 @@
   "positive": true,
   "labels": [],
   "effect": {
-    "type": "buff",
-    "buffs": {
-      "kill_resource_bonus": 0.4
-    }
+    "type": "self",
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_perk_killer_bricks_kill_bonus_3",
+      "effect_perk_killer_bricks_team_bonus_50"
+    ]
   }
 }

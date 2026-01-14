@@ -1,0 +1,99 @@
+{
+  "category": "perk",
+  "_id": "perk_hero_cogwheel_stoic",
+  "scope": "public",
+  "icon": "shop_perk_hero_roly_rolling_wild",
+  "name": {
+    "text": "Stoic",
+    "data": {
+      "es": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "ru": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "de": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "fr": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "pt": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      }
+    }
+  },
+  "description": {
+    "text": "Immune to knockback / Movement speed decreased by 15%",
+    "data": {
+      "es": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "ru": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "de": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "fr": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "pt": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      }
+    }
+  },
+  "description_2": {
+    "text": "[Draft]",
+    "data": {
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    }
+  },
+  "label": "stoic",
+  "level": 1,
+  "slot_type": "hero",
+  "hero_dependency": "unit_hero_cogwheel",
+  "perk_mods": [
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_stoic"
+      ]
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_heavy_metal_neg_3"
+      ]
+    }
+  ]
+}

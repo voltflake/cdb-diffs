@@ -4,7 +4,7 @@
   "scope": "public",
   "level": 1,
   "prefab": "Prefabs/Projectiles/DjinnOrbsSecondaryProjectile",
-  "killscore_icon": "icon_killscore_earthorb",
+  "killscore_icon": "icon_killscore_orbs",
   "size": {
     "x": 1,
     "y": 1,
@@ -58,7 +58,7 @@
         "ignore_invincibility": false,
         "ignore_defences": false
       },
-      "radius": 2,
+      "radius": 2.5,
       "unit_inst_effects": [],
       "unit_const_effects": [],
       "impact": "impact_explosion_djinn_orbs_secondary"

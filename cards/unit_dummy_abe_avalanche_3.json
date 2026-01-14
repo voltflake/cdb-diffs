@@ -23,23 +23,13 @@
   },
   "device_type": "none",
   "init_effects": [
-    "effect_device_immunity_jinx"
+    "effect_device_immunity_jinx",
+    "effect_hero_abe_avalanche_aura_3"
   ],
   "enabled_effects": [],
   "material": "material_none",
   "treat_hits_as_owner_hits": false,
   "data": {
-    "type": "shower",
-    "init_delay": 1,
-    "hit_delay": 0.05,
-    "hit_delay_random": 0.005,
-    "radius": 8,
-    "hit_effect": {
-      "type": "blocks_spawn",
-      "pattern": {
-        "type": "one",
-        "block_key": "block_snow"
-      }
-    }
+    "type": "common"
   }
 }

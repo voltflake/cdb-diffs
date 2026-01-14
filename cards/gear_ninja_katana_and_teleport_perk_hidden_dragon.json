@@ -57,7 +57,7 @@
   },
   "animation_tag": "Katana",
   "primary_fire_icon": "shadow_icon_W1_katana",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -72,7 +72,7 @@
   ],
   "reload": {
     "type": "full_clip",
-    "reload_time": 2
+    "reload_time": 2.6
   },
   "reticles": [
     {

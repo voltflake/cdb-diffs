@@ -160,7 +160,7 @@
         "constant": []
       },
       "ammo": {
-        "rate": 4,
+        "rate": 1,
         "ammo_index": 0,
         "auto_reload_on_empty_gun_switch": true,
         "auto_reload_on_empty_gun_fire": true,
@@ -179,13 +179,8 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "type": "blocks_spawn",
-        "pattern": {
-          "type": "sphere",
-          "block_key": "block_toxic_waste",
-          "radius": 1.8,
-          "fill_rate": 0.4
-        }
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_roly_rocket_toxic_cloud"
       },
       "timing": {
         "attack_time": 0.3

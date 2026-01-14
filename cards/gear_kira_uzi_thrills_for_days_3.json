@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "kira_icon_W1_uzi",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -72,7 +72,7 @@
   ],
   "reload": {
     "type": "full_clip",
-    "reload_time": 2.5
+    "reload_time": 2
   },
   "cone_of_fire": {
     "angle": 1,
@@ -137,9 +137,6 @@
           "min_damage_range": 40,
           "max_range": 60
         },
-        "interrupt": {
-          "recall": true
-        },
         "impact": "impact_kira_uzi"
       },
       "timing": {
@@ -198,9 +195,6 @@
           "max_damage_range": 20,
           "min_damage_range": 40,
           "max_range": 60
-        },
-        "interrupt": {
-          "recall": true
         },
         "impact": "impact_kira_uzi"
       },

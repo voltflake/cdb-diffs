@@ -1,0 +1,265 @@
+{
+  "category": "map",
+  "_id": "map_sr2_doom",
+  "scope": "public",
+  "name": {
+    "text": "DOOM!",
+    "data": {
+      "es": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "de": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "pt": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "ru": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "fr": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      }
+    }
+  },
+  "description": {
+    "text": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+    "data": {
+      "es": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "ru": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "de": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "fr": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "pt": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      }
+    }
+  },
+  "image": "https://i.gyazo.com/c9c086c90d4e4e3530b61f463cff9ff5.png",
+  "large_image": "https://i.gyazo.com/0e84251f3a9e0911636f208038950605.jpg",
+  "data": {
+    "version": 0,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 15.5,
+          "y": 24,
+          "z": 34.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 262.5,
+          "y": 24,
+          "z": 35.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 139,
+          "y": 13,
+          "z": 29
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 13,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 23,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 23,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 14,
+          "y": 36,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 61,
+          "y": 23,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 112,
+          "y": 25,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 260,
+          "y": 36,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 215,
+          "y": 23,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 164,
+          "y": 25,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [
+      {
+        "type": "box",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "tag": "new_box",
+        "labels": [
+          "audio"
+        ]
+      }
+    ],
+    "properties": {
+      "audio_ambience": "map_ambience_day_map",
+      "render": "Sunset",
+      "plane": "LavaPlane",
+      "plane_position": 3.5,
+      "kill_position": 3.5,
+      "barrier_1_team_1": 124.5,
+      "barrier_1_team_2": 153.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 278,
+      "y": 60,
+      "z": 70
+    }
+  }
+}

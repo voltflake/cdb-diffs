@@ -40,12 +40,32 @@
     "base_respawn_time": 10,
     "increment_sequence": [
       {
-        "match_seconds": 900,
-        "respawn_time_inc_seconds": 10
+        "match_seconds": 0,
+        "respawn_time_inc_seconds": 5
       },
       {
-        "match_seconds": 900,
-        "respawn_time_inc_seconds": 10
+        "match_seconds": 300,
+        "respawn_time_inc_seconds": 5
+      },
+      {
+        "match_seconds": 300,
+        "respawn_time_inc_seconds": 5
+      },
+      {
+        "match_seconds": 300,
+        "respawn_time_inc_seconds": 5
+      },
+      {
+        "match_seconds": 600,
+        "respawn_time_inc_seconds": 5
+      },
+      {
+        "match_seconds": 600,
+        "respawn_time_inc_seconds": 5
+      },
+      {
+        "match_seconds": 600,
+        "respawn_time_inc_seconds": 5
       }
     ],
     "increment_repeat_sequence": [],
@@ -114,7 +134,7 @@
     "random_pos_offset": 0,
     "spawn_height": 100
   },
-  "init_resource": 4000,
+  "init_resource": 2000,
   "falling_blocks_logic": {
     "apply_reward_to_whole_team": true,
     "resource_coeff": 0.2,
@@ -180,7 +200,7 @@
   "data": {
     "type": "shield_capture",
     "use_map_build_time": true,
-    "build_1_time": 120,
+    "build_1_time": 300,
     "end_match_delay": 7
   }
 }

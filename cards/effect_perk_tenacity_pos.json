@@ -1,0 +1,16 @@
+{
+  "category": "effect",
+  "_id": "effect_perk_tenacity_pos",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [],
+  "effect": {
+    "type": "on_match_context",
+    "effects_on_leading": [],
+    "effects_on_losing": [
+      "effect_passive_brick_gain"
+    ]
+  }
+}

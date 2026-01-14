@@ -66,7 +66,7 @@
   "treat_hits_as_owner_hits": false,
   "data": {
     "type": "landmine",
-    "trigger_radius": 2,
+    "trigger_radius": 3,
     "beep_radius": 4,
     "hit_on_timeout": false,
     "trigger_effect": {

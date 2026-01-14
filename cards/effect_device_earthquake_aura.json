@@ -14,7 +14,7 @@
         "type": "damage_blocks",
         "damage": {
           "player_damage": 0,
-          "world_damage": 7,
+          "world_damage": 6,
           "objective_damage": 0,
           "mining": false,
           "melee": false,
@@ -26,7 +26,8 @@
     ],
     "interval": 1,
     "constant_effects": [
-      "effect_status_dizzy"
+      "effect_status_dizzy",
+      "effect_earthquake_player_damage"
     ]
   }
 }

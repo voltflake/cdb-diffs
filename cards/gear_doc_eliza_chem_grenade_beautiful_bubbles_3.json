@@ -57,14 +57,14 @@
   },
   "animation_tag": "AcidGrenade",
   "primary_fire_icon": "eliza_icon_w2_grenade",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
   "ammo": [
     {
       "pool": {
-        "pool_size": 5,
+        "pool_size": 8,
         "base_regen": 0.25
       }
     }

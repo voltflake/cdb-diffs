@@ -14,12 +14,13 @@
   "labels": [],
   "effect": {
     "type": "aura",
-    "outer_radius": 5,
+    "outer_radius": 10,
     "interval_effects": [],
     "interval": 0,
     "constant_effects": [
       "effect_hero_engineer_bfs_build",
-      "effect_hero_engineer_turret_buff"
+      "effect_hero_engineer_turret_buff",
+      "effect_hero_engineer_bfs_device_regen"
     ],
     "targeting": {
       "affected_team": "friendly",

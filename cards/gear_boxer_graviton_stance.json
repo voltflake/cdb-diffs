@@ -57,7 +57,7 @@
   },
   "animation_tag": "Shovel",
   "primary_fire_icon": "sweetscience_icon_W2_graviton",
-  "render_fov": 47,
+  "render_fov": 35,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -72,7 +72,7 @@
   ],
   "reload": {
     "type": "full_clip",
-    "reload_time": 1.8
+    "reload_time": 2.088
   },
   "reticles": [
     {
@@ -137,7 +137,7 @@
     },
     {
       "type": "melee",
-      "arc_angle": 66,
+      "arc_angle": 100,
       "heeling_angle": 0,
       "range": 10,
       "attack_type": "once",

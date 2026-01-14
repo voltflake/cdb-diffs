@@ -98,7 +98,7 @@
         "projectile_key": "projectile_roly_tank_ball_cannon_primary_1",
         "min_speed": 100
       },
-      "bloom": 0.5,
+      "bloom": 0.25,
       "hit_effect": {
         "type": "damage",
         "damage": {
@@ -163,7 +163,7 @@
           "ignore_invincibility": false,
           "ignore_defences": false
         },
-        "radius": 2,
+        "radius": 2.5,
         "unit_inst_effects": [],
         "unit_const_effects": [],
         "impact": "impact_explosion_roly_tank_ball_cannon_secondary"

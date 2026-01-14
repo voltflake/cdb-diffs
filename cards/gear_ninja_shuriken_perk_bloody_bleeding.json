@@ -57,7 +57,7 @@
   },
   "animation_tag": "NinjaStar",
   "primary_fire_icon": "shadow_icon_W2_shuriken",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -130,7 +130,7 @@
       },
       "timing": {
         "pre_attack_time": 0.1,
-        "attack_time": 0.5
+        "attack_time": 0.45
       },
       "ammo": {
         "rate": 1,

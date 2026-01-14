@@ -1,0 +1,25 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_engineer_bfs_device_regen",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": true,
+  "labels": [
+    "heal"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "health_regen": 0.5
+    },
+    "targeting": {
+      "affected_labels": [
+        "repairable"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

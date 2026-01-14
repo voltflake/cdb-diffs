@@ -101,7 +101,7 @@
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_trondson_sonic_staff_projectile",
-        "min_speed": 85
+        "min_speed": 170
       },
       "bloom": 0.3,
       "recoil": {
@@ -133,9 +133,6 @@
           "max_damage_range": 15,
           "min_damage_range": 30,
           "max_range": 30
-        },
-        "interrupt": {
-          "recall": true
         },
         "impact": "impact_bullet_common"
       },

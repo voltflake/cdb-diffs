@@ -57,7 +57,7 @@
   },
   "animation_tag": "GlobeLauncher",
   "primary_fire_icon": "eliza_icon_W1_globelauncher",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -102,7 +102,7 @@
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_doc_eliza_bubble_gun_grenade",
-        "min_speed": 50
+        "min_speed": 60
       },
       "bloom": 0.2,
       "recoil": {
@@ -149,7 +149,15 @@
             "crit_modifier": 1
           }
         ],
-        "constant": []
+        "constant": [],
+        "targeting": {
+          "affected_units": [
+            "player"
+          ],
+          "affected_team": "opponent",
+          "caster_owned_only": false,
+          "ignore_caster": true
+        }
       },
       "timing": {
         "attack_time": 0.6
@@ -173,7 +181,7 @@
       "bullet": {
         "type": "projectile",
         "projectile_key": "projectile_doc_eliza_bubble_gun_grenade",
-        "min_speed": 15
+        "min_speed": 18
       },
       "bloom": 0.2,
       "recoil": {
@@ -220,7 +228,15 @@
             "crit_modifier": 1
           }
         ],
-        "constant": []
+        "constant": [],
+        "targeting": {
+          "affected_units": [
+            "player"
+          ],
+          "affected_team": "opponent",
+          "caster_owned_only": false,
+          "ignore_caster": true
+        }
       },
       "timing": {
         "attack_time": 0.5

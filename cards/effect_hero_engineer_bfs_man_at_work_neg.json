@@ -1,0 +1,31 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_engineer_bfs_man_at_work_neg",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/EngineerIconRushBuild",
+  "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_buildspeed",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "scores": 1,
+  "labels": [
+    "buff_combat"
+  ],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "build_speed": 0.7
+    },
+    "targeting": {
+      "affected_units": [
+        "player"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    }
+  }
+}

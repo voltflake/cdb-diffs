@@ -4,8 +4,13 @@
   "scope": "public",
   "prefab_unit": "",
   "prefab_player": "",
+  "gui_info": {
+    "icon": "gameplayeffects_buildspeed",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
   "positive": true,
-  "duration": 10,
+  "duration": 12,
   "labels": [],
   "effect": {
     "type": "buff",

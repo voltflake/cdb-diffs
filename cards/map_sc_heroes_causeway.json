@@ -36,7 +36,7 @@
       },
       "es": {
         "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
-        "translation": "Cruza el viaducto o sube a las torres.\nUn generador y un núcleo."
+        "translation": "Cruza el viaducto o sube a las torres. \nUn generador y un núcleo."
       },
       "de": {
         "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
@@ -52,10 +52,10 @@
       }
     }
   },
-  "image": "Gui/Maps/Heroes-Causeway",
+  "image": "https://i.gyazo.com/21bde5f18f7d5c1367bfb2dfd76b5863.png",
   "large_image": "Gui/Maps/Heroes-Causeway",
   "data": {
-    "version": 19,
+    "version": 23,
     "schema": 4,
     "match": "shield_capture",
     "color_palette": [
@@ -219,8 +219,6 @@
       "x": 166,
       "y": 38,
       "z": 116
-    },
-    "blocks_data": "",
-    "colors_data": ""
+    }
   }
 }

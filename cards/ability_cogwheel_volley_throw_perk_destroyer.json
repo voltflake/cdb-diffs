@@ -52,7 +52,7 @@
             "damage": {
               "player_damage": 0,
               "world_damage": 50,
-              "objective_damage": 0,
+              "objective_damage": 25,
               "mining": false,
               "melee": false,
               "ignore_invincibility": false,
@@ -69,7 +69,7 @@
                 "damage": {
                   "player_damage": 80,
                   "world_damage": 80,
-                  "objective_damage": 0,
+                  "objective_damage": 40,
                   "mining": false,
                   "melee": false,
                   "ignore_invincibility": false,

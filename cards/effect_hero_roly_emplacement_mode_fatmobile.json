@@ -1,0 +1,37 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_roly_emplacement_mode_fatmobile",
+  "scope": "public",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/RolyPolyActiveShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/RolyPolyActiveShield",
+  "sound_for_player": {
+    "container_name": "character_sfx_roly_poly",
+    "start_event_name": "ability_loop_start",
+    "end_event_name": "ability_loop_end"
+  },
+  "sound_for_unit": {
+    "container_name": "character_sfx_roly_poly",
+    "start_event_name": "ability_loop_start",
+    "end_event_name": "ability_loop_end"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_pos_type": "positive",
+    "icon_form_type": "round"
+  },
+  "positive": true,
+  "scores": 20,
+  "duration": 8,
+  "labels": [],
+  "effect": {
+    "type": "buff",
+    "buffs": {
+      "shield": 0.4,
+      "run_speed": -0.5,
+      "sprint_speed": -0.5,
+      "jump_height": 0,
+      "knockback_ignore": 1,
+      "swim_speed": -0.5
+    }
+  }
+}

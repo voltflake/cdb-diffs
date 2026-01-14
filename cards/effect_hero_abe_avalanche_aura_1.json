@@ -1,0 +1,18 @@
+{
+  "category": "effect",
+  "_id": "effect_hero_abe_avalanche_aura_1",
+  "scope": "public",
+  "prefab_unit": "",
+  "prefab_player": "",
+  "positive": false,
+  "labels": [],
+  "effect": {
+    "type": "aura",
+    "outer_radius": 6,
+    "interval_effects": [],
+    "interval": 0,
+    "constant_effects": [
+      "effect_hero_abe_avalanche_slow"
+    ]
+  }
+}

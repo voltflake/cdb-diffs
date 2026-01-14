@@ -2,10 +2,10 @@
   "category": "effect",
   "_id": "effect_antimatter_shield_reactive",
   "scope": "public",
-  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
-  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSAntimatterShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/SSAntimatterShield",
   "gui_info": {
-    "icon": "gameplayeffects_shielded",
+    "icon": "gameplayeffects_electrification",
     "icon_pos_type": "positive",
     "icon_form_type": "round"
   },

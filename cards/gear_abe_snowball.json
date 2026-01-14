@@ -57,14 +57,14 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "abe_icon_W1_snowball",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.3,
   "drop_time": 0.2,
   "equip_effects": [],
   "ammo": [
     {
       "pool": {
-        "pool_size": 6,
+        "pool_size": 10,
         "base_regen": 0.2
       }
     }

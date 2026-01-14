@@ -3,7 +3,7 @@
   "_id": "shop_item_perk_def_dig_that_health_3",
   "scope": "public",
   "name": {
-    "text": "Dig That Health III",
+    "text": "Dig That Health And Ammo III",
     "data": {
       "de": {
         "original": "Dig That Health III",
@@ -28,7 +28,7 @@
     }
   },
   "description": {
-    "text": "When digging blocks, earn 20% of the brick reward as health / Bricks gained from digging decreased by 20%",
+    "text": "When digging blocks, earn 20% of the brick reward as health and 15% (including a weapon-specific modifier) of the brick reward as ammo / Ammo pool for all weapons reduced by 20%",
     "data": {
       "de": {
         "original": "Gain 10% health on digging per block / Lose 10% base Hero health pool",
@@ -53,7 +53,7 @@
     }
   },
   "short_description": {
-    "text": "Defensive",
+    "text": "Offensive",
     "data": {
       "de": {
         "original": "Defensive",

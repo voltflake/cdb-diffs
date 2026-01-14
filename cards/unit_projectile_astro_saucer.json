@@ -4,7 +4,7 @@
   "scope": "public",
   "level": 1,
   "prefab": "Prefabs/Projectiles/AstroSaucerProjectile",
-  "killscore_icon": "icon_killscore_earthorb",
+  "killscore_icon": "icon_killscore_saucerlauncher",
   "pivot_type": "center",
   "ground_only": true,
   "can_rotate": false,
@@ -50,8 +50,8 @@
         {
           "type": "splash_damage",
           "damage": {
-            "player_damage": 26,
-            "world_damage": 26,
+            "player_damage": 20,
+            "world_damage": 20,
             "objective_damage": 0,
             "mining": false,
             "melee": false,

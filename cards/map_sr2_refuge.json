@@ -3,59 +3,59 @@
   "_id": "map_sr2_refuge",
   "scope": "public",
   "name": {
-    "text": "[DRAFT] Refuge",
+    "text": "Refuge",
     "data": {
       "ru": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "es": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "de": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "pt": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "fr": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       }
     }
   },
   "description": {
-    "text": "[DRAFT]",
+    "text": "A true masterpiece. One Base.",
     "data": {
       "ru": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "es": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "de": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "pt": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "fr": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       }
     }
   },
-  "image": "Gui/Maps/arena-block-docks",
-  "large_image": "Gui/Maps/arena-block-docks",
+  "image": "https://i.gyazo.com/3fe9a52f06370aa21a66ff653924bb3f.png",
+  "large_image": "https://i.gyazo.com/85f7c1b9b08afb399b54f0259beee53f.jpg",
   "data": {
-    "version": 85,
+    "version": 0,
     "schema": 4,
     "match": "shield_rush_2",
     "color_palette": [
@@ -134,34 +134,6 @@
         },
         "unit_key": "unit_base_shield_rush",
         "team": "team2"
-      },
-      {
-        "position": {
-          "x": 83,
-          "y": 23,
-          "z": 12
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point",
-        "team": "neutral"
-      },
-      {
-        "position": {
-          "x": 83,
-          "y": 23,
-          "z": 104
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "unit_key": "unit_special_drop_point",
-        "team": "neutral"
       },
       {
         "position": {
@@ -288,6 +260,90 @@
         },
         "unit_key": "unit_device_generic_radar",
         "team": "team2"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 105
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 95
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 21
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 24,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 24,
+          "z": 83
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
       }
     ],
     "cameras": [],
@@ -309,8 +365,6 @@
       "x": 166,
       "y": 48,
       "z": 116
-    },
-    "blocks_data": "",
-    "colors_data": ""
+    }
   }
 }

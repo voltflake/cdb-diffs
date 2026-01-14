@@ -57,7 +57,7 @@
   },
   "animation_tag": "",
   "primary_fire_icon": "kira_icon_W2_kittylauncher",
-  "render_fov": 30,
+  "render_fov": 45,
   "pickup_time": 0.8,
   "drop_time": 0.2,
   "equip_effects": [],
@@ -122,25 +122,17 @@
           {
             "type": "splash_damage",
             "damage": {
-              "player_damage": 30,
-              "world_damage": 30,
+              "player_damage": 26,
+              "world_damage": 26,
               "objective_damage": 0,
               "mining": false,
               "melee": false,
               "ignore_invincibility": false,
               "ignore_defences": false
             },
-            "radius": 2,
+            "radius": 2.5,
             "unit_inst_effects": [],
             "unit_const_effects": []
-          },
-          {
-            "type": "knockback",
-            "force": 4,
-            "midair_force": 3,
-            "effect_range": 2.5,
-            "linear_falloff": true,
-            "affect_caster": true
           },
           {
             "type": "damage",
@@ -203,8 +195,8 @@
           {
             "type": "splash_damage",
             "damage": {
-              "player_damage": 30,
-              "world_damage": 30,
+              "player_damage": 26,
+              "world_damage": 26,
               "objective_damage": 0,
               "mining": false,
               "melee": false,
@@ -214,14 +206,6 @@
             "radius": 3,
             "unit_inst_effects": [],
             "unit_const_effects": []
-          },
-          {
-            "type": "knockback",
-            "force": 6,
-            "midair_force": 6,
-            "effect_range": 3,
-            "linear_falloff": true,
-            "affect_caster": true
           },
           {
             "type": "damage",

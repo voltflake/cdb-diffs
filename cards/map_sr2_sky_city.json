@@ -1,0 +1,292 @@
+{
+  "category": "map",
+  "_id": "map_sr2_sky_city",
+  "scope": "public",
+  "name": {
+    "text": "Sky City",
+    "data": {
+      "es": {
+        "original": "Sky City",
+        "translation": "Sky City"
+      },
+      "ru": {
+        "original": "Sky City",
+        "translation": "Sky City"
+      },
+      "de": {
+        "original": "Sky City",
+        "translation": "Sky City"
+      },
+      "fr": {
+        "original": "Sky City",
+        "translation": "Sky City"
+      },
+      "pt": {
+        "original": "Sky City",
+        "translation": "Sky City"
+      }
+    }
+  },
+  "description": {
+    "text": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base.",
+    "data": {
+      "es": {
+        "original": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base.",
+        "translation": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base."
+      },
+      "pt": {
+        "original": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base.",
+        "translation": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base."
+      },
+      "de": {
+        "original": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base.",
+        "translation": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base."
+      },
+      "ru": {
+        "original": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base.",
+        "translation": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base."
+      },
+      "fr": {
+        "original": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base.",
+        "translation": "A construction project built to feel like it's in the sky, this map features tiered level structures and floating grass islands to really feel like you're in the clouds. Two Cubes and a Base."
+      }
+    }
+  },
+  "image": "https://i.gyazo.com/9b2ab2b47285fead46e0b00755ce189c.png",
+  "large_image": "https://i.gyazo.com/6f371051dfd1942078fbea92b1207519.jpg",
+  "data": {
+    "version": 0,
+    "schema": 4,
+    "match": "shield_rush_2",
+    "color_palette": [
+      {
+        "r": 0,
+        "g": 58,
+        "b": 247,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      {
+        "r": 150,
+        "g": 151,
+        "b": 150,
+        "a": 255
+      },
+      {
+        "r": 0,
+        "g": 140,
+        "b": 237,
+        "a": 255
+      },
+      {
+        "r": 255,
+        "g": 66,
+        "b": 66,
+        "a": 255
+      }
+    ],
+    "spawn_points": [
+      {
+        "team": "team1",
+        "position": {
+          "x": 51.5,
+          "y": 8,
+          "z": 35.5
+        },
+        "direction": "right",
+        "label": "base"
+      },
+      {
+        "team": "team2",
+        "position": {
+          "x": 186.5,
+          "y": 8,
+          "z": 35.5
+        },
+        "direction": "left",
+        "label": "base"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 119,
+          "y": 16,
+          "z": 20
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 16,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 15,
+          "z": 88
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 16,
+          "z": 96
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 13,
+          "y": 11,
+          "z": 43
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 15,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_special_drop_point_blockbuster",
+        "team": "neutral"
+      },
+      {
+        "position": {
+          "x": 51,
+          "y": 13,
+          "z": 80
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 91,
+          "y": 14,
+          "z": 45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team1"
+      },
+      {
+        "position": {
+          "x": 221,
+          "y": 11,
+          "z": 43
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_base_shield_rush",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 185,
+          "y": 13,
+          "z": 80
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_2_to_base",
+        "team": "team2"
+      },
+      {
+        "position": {
+          "x": 145,
+          "y": 14,
+          "z": 45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "unit_key": "unit_shield_line_1_to_2",
+        "team": "team2"
+      }
+    ],
+    "cameras": [],
+    "triggers": [],
+    "properties": {
+      "audio_ambience": "map_ambience_factory",
+      "render": "DaytimeWarm",
+      "plane": "WaterPlane",
+      "plane_position": 2.5,
+      "kill_position": 0.5,
+      "barrier_1_team_1": 100.5,
+      "barrier_1_team_2": 137.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "min_fall_height": 5,
+      "max_fall_height": 25
+    },
+    "size": {
+      "x": 238,
+      "y": 60,
+      "z": 102
+    }
+  }
+}

@@ -29,7 +29,7 @@
     }
   },
   "description": {
-    "text": "SnowThrower does 45% more damage / SnowThrower ammo reduced by 30%",
+    "text": "Gain a 15% shield near snow and ice / Base health reduced by 6.5%",
     "data": {
       "es": {
         "original": "SnowThrower does 45% more damage / SnowThrower ammo reduced by 25%",
@@ -84,9 +84,16 @@
   "hero_dependency": "unit_hero_abe",
   "perk_mods": [
     {
-      "type": "gear",
-      "replace_from": "gear_abe_snow_thrower",
-      "replace_to": "gear_abe_snow_thrower_facewash_3"
+      "type": "effect",
+      "constant": [
+        "effect_perk_abe_facewash_shield_15"
+      ]
+    },
+    {
+      "type": "effect",
+      "constant": [
+        "effect_perk_abe_facewash_health_neg_065"
+      ]
     }
   ]
 }

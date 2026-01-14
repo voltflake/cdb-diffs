@@ -1,0 +1,75 @@
+{
+  "category": "unit",
+  "_id": "unit_device_earthquake",
+  "scope": "public",
+  "level": 1,
+  "prefab": "Prefabs/Devices/Earthquake",
+  "killscore_icon": "icon_killscore_earthshaper",
+  "name": {
+    "text": "Earthquake",
+    "data": {
+      "fr": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "es": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "de": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "pt": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "ru": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      }
+    }
+  },
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "pivot_type": "center",
+  "ground_only": true,
+  "can_rotate": false,
+  "block_movement": false,
+  "health": {
+    "health": {
+      "max_health": 100,
+      "toughness": 0,
+      "shield": 0,
+      "health_type": "world",
+      "mining_only": true,
+      "melee_only": false
+    }
+  },
+  "lifetime": 5,
+  "labels": [
+    "destroy_on_match_end"
+  ],
+  "fall_hit_modifier": 0,
+  "block_binding": "none",
+  "allow_underwater": true,
+  "movement": {
+    "type": "falling",
+    "start_speed": 0,
+    "gravity": 10
+  },
+  "device_type": "world",
+  "init_effects": [
+    "effect_device_immunity_jinx",
+    "effect_device_earthquake_aura"
+  ],
+  "enabled_effects": [],
+  "material": "material_metal",
+  "treat_hits_as_owner_hits": false,
+  "data": {
+    "type": "common"
+  }
+}
