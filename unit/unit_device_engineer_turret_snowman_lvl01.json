@@ -1,7 +1,7 @@
 {
   "_id": "unit_device_engineer_turret_snowman_lvl01",
   "allow_underwater": false,
-  "base_cost": 300,
+  "base_cost": 200,
   "block_binding": "detach",
   "block_movement": false,
   "build_time": 8,
@@ -33,8 +33,8 @@
             "melee": false,
             "mining": false,
             "objective_damage": 0,
-            "player_damage": 3,
-            "world_damage": 3
+            "player_damage": 4,
+            "world_damage": 4.5
           },
           "falloff": {
             "max_damage_range": 10,

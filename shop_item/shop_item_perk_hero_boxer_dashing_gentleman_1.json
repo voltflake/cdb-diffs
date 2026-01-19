@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_boxer_dashing_gentleman_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "+2 Munition für Kobrahaltung / +10 % Nachladezeit für Kobrahaltung"
+      },
+      "es": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "+2 municiones de Puños de mármol / +10% tiempo de recarga de Puños de mármol"
+      },
+      "fr": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "Combat éclair – Munitions : +2 / Combat éclair – Temps de rechargement : +10 %"
+      },
+      "pt": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "Munição de Postura Relâmpago aumentada em 2 / Tempo de recarregamento de Postura Relâmpago aumentado em 10%"
+      },
+      "ru": {
+        "original": "Blitz Stance ammo increased by 2 / Blitz Stance reload time increased by 10%",
+        "translation": "+2 заряда для выполнения рывка из стойки «Молния». / При этом скорость восстановления способности снижается на 10%."
+      }
+    },
+    "text": "Blitz Stance reload time reduced by 15% / Blitz Stance ammo pool reduced by 1"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_boxer_dashing_gentleman",
+  "is_new": false,
+  "items": [
+    "perk_hero_boxer_dashing_gentleman_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Dashing Gentleman I",
+        "translation": "Alarm für Kobra BNL I"
+      },
+      "es": {
+        "original": "Dashing Gentleman I",
+        "translation": "Caballero veloz I"
+      },
+      "fr": {
+        "original": "Dashing Gentleman I",
+        "translation": "Gentleman cogneur I"
+      },
+      "pt": {
+        "original": "Dashing Gentleman I",
+        "translation": "Cavalheiro Arrojado I"
+      },
+      "ru": {
+        "original": "Dashing Gentleman I",
+        "translation": "Энергичный джентльмен I"
+      }
+    },
+    "text": "Dashing Gentleman I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_astro_fly_away_bad_guy_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_astro_fly_away_bad_guy_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "+30 % Trefferwucht von fliegenden Untertassen / -10 % Untertassen- Munition"
+      },
+      "es": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "+30% daño de Lanzaplatillos / -10% municiones de Lanzaplatillos"
+      },
+      "fr": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "Lance-soucoupes – Effet de recul : +30 % / Lance-soucoupes – Munitions : -10 %"
+      },
+      "pt": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "O efeito de arremesso do lança-discos é 30% mais poderoso / O lança-discos possui 10% a menos de munição"
+      },
+      "ru": {
+        "original": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 10% less ammo",
+        "translation": "При стрельбе из тарелкомета врага будет отбрасывать на 30% дальше. / Боекомплект будет на 10% меньше."
+      }
+    },
+    "text": "Saucer Launcher knockback is 30% more powerful / Saucer Launcher has 20% less ammo"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_astro_away_bad_guy",
+  "is_new": false,
+  "items": [
+    "perk_hero_astro_fly_away_bad_guy_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fly Away Bad Guy II",
+        "translation": "Guten Flug! II"
+      },
+      "es": {
+        "original": "Fly Away Bad Guy II",
+        "translation": "Vete a otra galaxia II"
+      },
+      "fr": {
+        "original": "Fly Away Bad Guy II",
+        "translation": "Soucoupe mortelle II"
+      },
+      "pt": {
+        "original": "Fly Away Bad Guy II",
+        "translation": "Vira o Disco II"
+      },
+      "ru": {
+        "original": "Fly Away Bad Guy II",
+        "translation": "Приятного полета II"
+      }
+    },
+    "text": "Fly Away Bad Guy II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

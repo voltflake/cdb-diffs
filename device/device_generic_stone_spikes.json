@@ -1,0 +1,65 @@
+{
+  "_id": "device_generic_stone_spikes",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "es": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "fr": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "pt": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      },
+      "ru": {
+        "original": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy.",
+        "translation": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+      }
+    },
+    "text": "Device Block. Deal damage and break when anyone stands on them. Place them away from your team and near the enemy."
+  },
+  "device_levels": [
+    "block_stone_spikes"
+  ],
+  "full_block": false,
+  "group_key": "device_group_generic_stone_spikes",
+  "icon": "block_rockspikes",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Rock Spikes",
+        "translation": "Felszacken"
+      },
+      "es": {
+        "original": "Rock Spikes",
+        "translation": "Rocas puntiagudas"
+      },
+      "fr": {
+        "original": "Rock Spikes",
+        "translation": "Pointes acérées"
+      },
+      "pt": {
+        "original": "Rock Spikes",
+        "translation": "Estacas de Pedra"
+      },
+      "ru": {
+        "original": "Rock Spikes",
+        "translation": "Каменные шипы"
+      }
+    },
+    "text": "Rock Spikes"
+  },
+  "scope": "public"
+}

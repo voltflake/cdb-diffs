@@ -1,0 +1,20 @@
+{
+  "_id": "effect_perk_abe_adaptation_russian_baguette_positive",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "affected_team": "friendly",
+      "ignore_caster_player": true,
+      "include_dead_players": true,
+      "resource": 100,
+      "supply": false,
+      "type": "resource_all"
+    },
+    "type": "on_kill"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

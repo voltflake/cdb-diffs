@@ -2,7 +2,6 @@
   "_id": "map_sr2_warehouse",
   "category": "map",
   "data": {
-    "blocks_data": "",
     "cameras": [],
     "color_palette": [
       {
@@ -72,7 +71,6 @@
         "r": 0
       }
     ],
-    "colors_data": "",
     "match": "shield_rush_2",
     "properties": {
       "audio_ambience": "map_ambience_factory",
@@ -119,20 +117,6 @@
     "units": [
       {
         "position": {
-          "x": 69,
-          "y": 24,
-          "z": 57
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team1",
-        "unit_key": "unit_shield_line_2_to_base"
-      },
-      {
-        "position": {
           "x": 131,
           "y": 17,
           "z": 57
@@ -144,34 +128,6 @@
         },
         "team": "team1",
         "unit_key": "unit_shield_line_1_to_2"
-      },
-      {
-        "position": {
-          "x": 175,
-          "y": 17,
-          "z": 57
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
-        "unit_key": "unit_shield_line_1_to_2"
-      },
-      {
-        "position": {
-          "x": 237,
-          "y": 24,
-          "z": 57
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
-        "unit_key": "unit_shield_line_2_to_base"
       },
       {
         "position": {
@@ -189,8 +145,64 @@
       },
       {
         "position": {
+          "x": 69,
+          "y": 24,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_3"
+      },
+      {
+        "position": {
+          "x": 41,
+          "y": 4,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_3_to_base"
+      },
+      {
+        "position": {
+          "x": 265,
+          "y": 4,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_3_to_base"
+      },
+      {
+        "position": {
+          "x": 175,
+          "y": 17,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
           "x": 298,
-          "y": 9,
+          "y": 10,
           "z": 56
         },
         "rotation": {
@@ -200,61 +212,145 @@
         },
         "team": "team2",
         "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 237,
+          "y": 24,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_3"
+      },
+      {
+        "position": {
+          "x": 154,
+          "y": 32,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 154,
+          "y": 42,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 154,
+          "y": 42,
+          "z": 90
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 154,
+          "y": 11,
+          "z": 93.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 154,
+          "y": 11,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
       }
     ],
-    "version": 109
+    "version": 0
   },
   "description": {
     "data": {
       "de": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "Don't get lost! Three Cubes and a Base.",
+        "translation": "Don't get lost! Three Cubes and a Base."
       },
       "es": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "Don't get lost! Three Cubes and a Base.",
+        "translation": "Don't get lost! Three Cubes and a Base."
       },
       "fr": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "Don't get lost! Three Cubes and a Base.",
+        "translation": "Don't get lost! Three Cubes and a Base."
       },
       "pt": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "Don't get lost! Three Cubes and a Base.",
+        "translation": "Don't get lost! Three Cubes and a Base."
       },
       "ru": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "Don't get lost! Three Cubes and a Base.",
+        "translation": "Don't get lost! Three Cubes and a Base."
       }
     },
-    "text": "[DRAFT]"
+    "text": "Don't get lost! Three Cubes and a Base."
   },
-  "image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-build-101.jpg",
-  "large_image": "",
+  "image": "https://i.gyazo.com/3a7faf0c31b3f80cc8a44239b2990de8.png",
+  "large_image": "https://i.gyazo.com/822c4b27fee73205f0f53abd1bee50ad.jpg",
   "name": {
     "data": {
       "de": {
-        "original": "[DRAFT] Warehouse",
-        "translation": "[DRAFT] Warehouse"
+        "original": "Warehouse",
+        "translation": "Warehouse"
       },
       "es": {
-        "original": "[DRAFT] Warehouse",
-        "translation": "[DRAFT] Warehouse"
+        "original": "Warehouse",
+        "translation": "Warehouse"
       },
       "fr": {
-        "original": "[DRAFT] Warehouse",
-        "translation": "[DRAFT] Warehouse"
+        "original": "Warehouse",
+        "translation": "Warehouse"
       },
       "pt": {
-        "original": "[DRAFT] Warehouse",
-        "translation": "[DRAFT] Warehouse"
+        "original": "Warehouse",
+        "translation": "Warehouse"
       },
       "ru": {
-        "original": "[DRAFT] Warehouse",
-        "translation": "[DRAFT] Warehouse"
+        "original": "Warehouse",
+        "translation": "Warehouse"
       }
     },
-    "text": "[DRAFT] Warehouse"
+    "text": "Warehouse"
   },
   "scope": "public"
 }

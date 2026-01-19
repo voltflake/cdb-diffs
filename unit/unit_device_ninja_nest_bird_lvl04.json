@@ -1,0 +1,61 @@
+{
+  "_id": "unit_device_ninja_nest_bird_lvl04",
+  "allow_underwater": false,
+  "base_cost": 200,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 1.75,
+  "can_rotate": false,
+  "category": "unit",
+  "count_limit": {
+    "drop_last": false,
+    "limit": 1,
+    "scope": "owner"
+  },
+  "data": {
+    "type": "common"
+  },
+  "device_type": "hero",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 125,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "enemy_reward": 80,
+      "mining": true,
+      "player_reward": 100
+    }
+  },
+  "init_effects": [
+    "effect_device_buff_splash_damage_reduction_0"
+  ],
+  "killscore_icon": "",
+  "labels": [
+    "repairable",
+    "ninja_nest"
+  ],
+  "level": 1,
+  "material": "material_ninja_nest",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/NinjaNest",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

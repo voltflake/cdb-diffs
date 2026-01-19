@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_hunter_hunter_sense_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the area affected by the Spot Prey Active Ability by 1 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+1 Flächenerweiterung der aktiven Fähigkeit 'Zielerfassung' / +5 Sekunden Aufladezeit der aktiven Fähigkeit"
+      },
+      "es": {
+        "original": "Increases the area affected by the Spot Prey Active Ability by 1 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+1 espacio zona afectada por la destreza Localizador de presas / +5 segundos tiempo de recarga de la destreza activa"
+      },
+      "fr": {
+        "original": "Increases the area affected by the Spot Prey Active Ability by 1 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Ciblage de proie – Zone d'effet : +1 / Ciblage de proie – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the area affected by the Spot Prey Active Ability by 1 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Localizador de Presas em 1 / Aumenta o tempo de espera da Habilidade Ativa em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the area affected by the Spot Prey Active Ability by 1 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Увеличивает площадь действия активной способности Зоркий глаз на 1 / Повышает время перезарядки активной способности на 5 сек."
+      }
+    },
+    "text": "Increases the area affected by the Spot Prey Active Ability by 1 / Increases Active Ability cooldown by 5 seconds"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_hunter_hunter_sense",
+  "is_new": false,
+  "items": [
+    "perk_hero_hunter_hunter_sense_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Hunter Sense I",
+        "translation": "Jagdgespür I"
+      },
+      "es": {
+        "original": "Hunter Sense I",
+        "translation": "Olfato de cazador I"
+      },
+      "fr": {
+        "original": "Hunter Sense I",
+        "translation": "Un chasseur sachant chasser I"
+      },
+      "pt": {
+        "original": "Hunter Sense I",
+        "translation": "Sentido de Caçador I"
+      },
+      "ru": {
+        "original": "Hunter Sense I",
+        "translation": "Охотничье чутье I"
+      }
+    },
+    "text": "Hunter Sense I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -32,9 +32,7 @@
     "text": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build."
   },
   "drop_time": 0.1,
-  "equip_effects": [
-    "effect_digtool_speed"
-  ],
+  "equip_effects": [],
   "icon": "weaponicon_astro_tool",
   "killscore_icon": "icon_killscore_sonicdrill",
   "name": {
@@ -65,7 +63,7 @@
   "pickup_time": 0.4,
   "prefab": "tool",
   "primary_fire_icon": "astro_icon_tool",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -84,7 +82,7 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "crit_modifier": 1.5,
+        "crit_modifier": 1,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,

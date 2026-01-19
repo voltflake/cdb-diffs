@@ -1,0 +1,74 @@
+{
+  "_id": "device_generic_respawn_point_cogwheel",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost.",
+        "translation": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost."
+      },
+      "es": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost.",
+        "translation": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost."
+      },
+      "fr": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost.",
+        "translation": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost."
+      },
+      "pt": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost.",
+        "translation": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost."
+      },
+      "ru": {
+        "original": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost.",
+        "translation": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost."
+      }
+    },
+    "text": "Device Block. Allows allies to respawn at block, useful for offence and defense. Now in black and gold. The more you build, the more they cost."
+  },
+  "device_levels": [
+    "unit_device_generic_respawn_point_cogwheel_lvl01",
+    "unit_device_generic_respawn_point_cogwheel_lvl02",
+    "unit_device_generic_respawn_point_cogwheel_lvl03",
+    "unit_device_generic_respawn_point_cogwheel_lvl04",
+    "unit_device_generic_respawn_point_cogwheel_lvl05",
+    "unit_device_generic_respawn_point_cogwheel_lvl06",
+    "unit_device_generic_respawn_point_cogwheel_lvl07",
+    "unit_device_generic_respawn_point_cogwheel_lvl08",
+    "unit_device_generic_respawn_point_cogwheel_lvl09",
+    "unit_device_generic_respawn_point_cogwheel_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_generic_respawn_point",
+  "icon": "block_respawn_cogwheel_s7",
+  "inverse_direction": true,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Soldered Respawn Pad",
+        "translation": "Soldered Respawn Pad"
+      },
+      "es": {
+        "original": "Soldered Respawn Pad",
+        "translation": "Soldered Respawn Pad"
+      },
+      "fr": {
+        "original": "Soldered Respawn Pad",
+        "translation": "Soldered Respawn Pad"
+      },
+      "pt": {
+        "original": "Soldered Respawn Pad",
+        "translation": "Soldered Respawn Pad"
+      },
+      "ru": {
+        "original": "Soldered Respawn Pad",
+        "translation": "Soldered Respawn Pad"
+      }
+    },
+    "text": "Soldered Respawn Pad"
+  },
+  "scope": "public"
+}

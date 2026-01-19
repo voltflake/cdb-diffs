@@ -5,7 +5,7 @@
     "build_1_time": 300,
     "end_match_delay": 7,
     "type": "shield_rush_2",
-    "use_map_build_time": false,
+    "use_map_build_time": true,
     "use_map_starting_resources": false
   },
   "falling_blocks_logic": {
@@ -22,7 +22,7 @@
     "self_splash_damage_reduction": 0,
     "splash_damage_reduction": 1
   },
-  "init_resource": 3000,
+  "init_resource": 2000,
   "kill_plain_logic": {
     "damage": 500,
     "damage_interval": 1

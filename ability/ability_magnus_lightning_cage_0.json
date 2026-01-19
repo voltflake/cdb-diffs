@@ -1,0 +1,23 @@
+{
+  "_id": "ability_magnus_lightning_cage_0",
+  "behavior": {
+    "application": {
+      "include_self_unit": false,
+      "type": "self"
+    },
+    "hit_effect": {
+      "type": "unit_spawn",
+      "unit_key": "unit_dummy_magnus_lightning_cage_10s"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 60,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "icon_killscore_grenade",
+  "prefab": "",
+  "scope": "public"
+}

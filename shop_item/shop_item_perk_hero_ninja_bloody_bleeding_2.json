@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_ninja_bloody_bleeding_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_ninja_bloody_bleeding_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1.5 / Ninja Star ammo decreased by 15%",
+        "translation": "+1,5 Blutschaden durch Katanas und Ninja-Sterne / -15 % Ninja-Stern-Munition"
+      },
+      "es": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1.5 / Ninja Star ammo decreased by 15%",
+        "translation": "+1,5 daño de Katana y Estrella ninja / -15% municiones de Estrella ninja"
+      },
+      "fr": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1.5 / Ninja Star ammo decreased by 15%",
+        "translation": "Katana, Shurikens – Dégâts de saignement : +1,5 / Shurikens – Munitions : -15 %"
+      },
+      "pt": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1.5 / Ninja Star ammo decreased by 15%",
+        "translation": "Dano de sangramento da Katana e de Estrelas Ninja aumentado em 1,5 / Munição para Estrelas Ninja reduzida em 15%"
+      },
+      "ru": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1.5 / Ninja Star ammo decreased by 15%",
+        "translation": "Если атаковать врага катаной или сюрикеном, кровотечение будет причинять ему на 1,5 ед. больше урона. / Запасы сюрикенов уменьшатся на 15%."
+      }
+    },
+    "text": "Bleed damage from Katana and Ninja Stars increased by 2 per sec / Direct damage of Katana and Ninja Stars reduced by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_ninja_bloody_bleeding",
+  "is_new": false,
+  "items": [
+    "perk_hero_ninja_bloody_bleeding_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bloody Bleeding II",
+        "translation": "Bis aufs Blut II"
+      },
+      "es": {
+        "original": "Bloody Bleeding II",
+        "translation": "Herida sangrante II"
+      },
+      "fr": {
+        "original": "Bloody Bleeding II",
+        "translation": "Hémorragie II"
+      },
+      "pt": {
+        "original": "Bloody Bleeding II",
+        "translation": "Sangue Sangrento II"
+      },
+      "ru": {
+        "original": "Bloody Bleeding II",
+        "translation": "Кровопускание II"
+      }
+    },
+    "text": "Bloody Bleeding II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

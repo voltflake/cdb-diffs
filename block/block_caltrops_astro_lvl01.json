@@ -1,6 +1,6 @@
 {
   "_id": "block_caltrops_astro_lvl01",
-  "base_cost": 35,
+  "base_cost": 50,
   "block_id": 875,
   "can_stay_in_air": false,
   "can_swim": false,
@@ -34,9 +34,6 @@
   "skylight_transparent": true,
   "solid": false,
   "special": {
-    "inside_effects": [
-      "effect_status_bleed_caltrop"
-    ],
     "interval": 0.33,
     "interval_effect": {
       "effect": {

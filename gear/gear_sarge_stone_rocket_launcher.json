@@ -15,7 +15,7 @@
     "angle": 1,
     "crouch_mod": -0.5,
     "jump_mod": 15,
-    "max_bloom": 0,
+    "max_bloom": 15,
     "move_mod": 6,
     "reset_delay": 0.2,
     "reset_speed": 5
@@ -81,7 +81,7 @@
     "reload_time": 2,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",

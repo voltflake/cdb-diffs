@@ -1,0 +1,30 @@
+{
+  "_id": "effect_hero_engineer_betterfasterstronger_aura_perk_wider",
+  "category": "effect",
+  "duration": 20,
+  "effect": {
+    "constant_effects": [
+      "effect_hero_engineer_bfs_build",
+      "effect_hero_engineer_turret_buff"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "outer_radius": 11,
+    "targeting": {
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "aura"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_buildspeed",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

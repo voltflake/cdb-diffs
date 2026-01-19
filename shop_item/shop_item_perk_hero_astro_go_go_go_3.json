@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_astro_go_go_go_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_astro_go_go_go_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 20% / Health decreased by 15%",
+        "translation": "+20 % Bewegungstempo / -15 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 20% / Health decreased by 15%",
+        "translation": "+20% velocidad de desplazamiento / -15% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 20% / Health decreased by 15%",
+        "translation": "Vitesse de déplacement : +20 % / Points de vie : -15 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 20% / Health decreased by 15%",
+        "translation": "Velocidade de movimento aumentada em 20% / Pontos de vida reduzidos em 15%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 20% / Health decreased by 15%",
+        "translation": "20% к скорости передвижения. / При этом теряется 15% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 15% / Health decreased by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_astro_go_go_go",
+  "is_new": false,
+  "items": [
+    "perk_hero_astro_go_go_go_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Go Go Go! III",
+        "translation": "Los, los, los! III"
+      },
+      "es": {
+        "original": "Go Go Go! III",
+        "translation": "No te detengas III"
+      },
+      "fr": {
+        "original": "Go Go Go! III",
+        "translation": "Vitesse supraluminique III"
+      },
+      "pt": {
+        "original": "Go Go Go! III",
+        "translation": "Abre o Gás III"
+      },
+      "ru": {
+        "original": "Go Go Go! III",
+        "translation": "Пошел, пошел, пошел! III"
+      }
+    },
+    "text": "Go Go Go! III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

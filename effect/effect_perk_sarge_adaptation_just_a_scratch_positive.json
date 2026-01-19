@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_sarge_adaptation_just_a_scratch_positive",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_perk_sarge_adaptation_just_a_scratch_positive_regen_health"
+    ],
+    "health_threshold": 0.4,
+    "type": "on_low_health"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

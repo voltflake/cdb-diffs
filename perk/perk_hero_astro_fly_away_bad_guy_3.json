@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_astro_fly_away_bad_guy_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Saucer Launcher knockback is 20% more powerful / Saucer Launcher has 15% less ammo",
+        "translation": "+40 % Trefferwucht von fliegenden Untertassen / -10 % Untertassen-Munition"
+      },
+      "es": {
+        "original": "Saucer Launcher knockback is 20% more powerful / Saucer Launcher has 15% less ammo",
+        "translation": "+40% daño de Lanzaplatillos / -10% municiones de Lanzaplatillos"
+      },
+      "fr": {
+        "original": "Saucer Launcher knockback is 20% more powerful / Saucer Launcher has 15% less ammo",
+        "translation": "Lance-soucoupes – Effet de recul : +40 % / Lance-soucoupes – Munitions : -10 %"
+      },
+      "pt": {
+        "original": "Saucer Launcher knockback is 20% more powerful / Saucer Launcher has 15% less ammo",
+        "translation": "O efeito de arremesso do lança-discos é 40% mais poderoso / O lança-discos possui 10% a menos de munição"
+      },
+      "ru": {
+        "original": "Saucer Launcher knockback is 20% more powerful / Saucer Launcher has 15% less ammo",
+        "translation": "При стрельбе из тарелкомета врага будет отбрасывать на 40% дальше. / Боекомплект будет на 10% меньше."
+      }
+    },
+    "text": "Saucer Launcher knockback is 20% more powerful / Saucer Launcher has 15% less ammo"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_astro",
+  "icon": "shop_perk_hero_astro_away_bad_guy",
+  "label": "fly_away_bad_guy",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Guten Flug!"
+      },
+      "es": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Vete a otra galaxia"
+      },
+      "fr": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Soucoupe mortelle"
+      },
+      "pt": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Vira o Disco"
+      },
+      "ru": {
+        "original": "Fly Away Bad Guy",
+        "translation": "Скатертью дорожка"
+      }
+    },
+    "text": "Fly Away Bad Guy"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_astro_saucer_launcher",
+      "replace_to": "gear_astro_saucer_launcher_fly_away_bad_guy_3",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

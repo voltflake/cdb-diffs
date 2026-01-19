@@ -291,111 +291,183 @@
     "swim_sprint_speed": 3.5,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Klass Klown"
+          "data": {
+            "de": {
+              "original": "Title: Klass Klown & Gold Bars: 100",
+              "translation": "Titel: Klassenclown & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Klass Klown & Gold Bars: 100",
+              "translation": "Título: Payaso con clase\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Klass Klown & Gold Bars: 100",
+              "translation": "Titre : Le pitre, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Klass Klown & Gold Bars: 100",
+              "translation": "Título: Palhaço da Turma e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Klass Klown & Gold Bars: 100",
+              "translation": "Звание: Классный клоун, бонус золота: 100"
+            }
+          },
+          "text": "Title: Klass Klown & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_kreepy_class_clown"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Multi-brick"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_block_brick_kreepy",
-          "badge_icon_kreepy_multi_brick"
-        ]
-      },
-      "10": {
-        "description": {
-          "data": {},
-          "text": "Title: Joker"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_kreepy_joker"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Jacks Caltrops"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_generic_caltrops_kreepy",
-          "badge_icon_kreepy_jacks_caltrops"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
-          "text": "Border: Klown hats"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_kreepy_hats"
-        ]
-      },
-      "50": {
-        "description": {
-          "data": {},
-          "text": "Badge: Clown Hat"
+          "data": {
+            "de": {
+              "original": "Badge: Clown Hat & Gold Bars: 100",
+              "translation": "Abzeichen: Clownhut & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Clown Hat & Gold Bars: 100",
+              "translation": "Distinción: Bonete\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Clown Hat & Gold Bars: 100",
+              "translation": "Insigne : Chapeau de clown, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Clown Hat & Gold Bars: 100",
+              "translation": "Distintivo: Chapéu de Palhaço e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Clown Hat & Gold Bars: 100",
+              "translation": "Значок: привет от клоуна, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Clown Hat & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_icon_kreepy_clown_hat"
         ]
       },
-      "75": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Hysterical"
+          "data": {
+            "de": {
+              "original": "Border: Klown Hats",
+              "translation": "Rahmen: Clownhüte"
+            },
+            "es": {
+              "original": "Border: Klown Hats",
+              "translation": "Borde: Sombreros de payaso"
+            },
+            "fr": {
+              "original": "Border: Klown Hats",
+              "translation": "Bordure : Chapeaux de clown"
+            },
+            "pt": {
+              "original": "Border: Klown Hats",
+              "translation": "Borda: Chapéus de Palhaço"
+            },
+            "ru": {
+              "original": "Border: Klown Hats",
+              "translation": "Рамка: Клоунские шляпы"
+            }
+          },
+          "text": "Border: Klown Hats"
         },
         "device_scope": "all",
         "items": [
-          "badge_title_kreepy_hysterical"
+          "badge_border_kreepy_hats"
         ]
       },
-      "100": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Hero"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Joker & Gold Bars: 200",
+              "translation": "Titel: Joker & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Joker & Gold Bars: 200",
+              "translation": "Título: Bufón\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Joker & Gold Bars: 200",
+              "translation": "Titre : Joker, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Joker & Gold Bars: 200",
+              "translation": "Título: Bufão e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Joker & Gold Bars: 200",
+              "translation": "Звание: Джокер, бонус золота: 200"
+            }
+          },
+          "text": "Title: Joker & Gold Bars: 200"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_kreepy_100"
+          "badge_title_kreepy_joker"
         ]
       },
-      "150": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Title: Send In The Clown"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_kreepy_send_in_the_klown"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
-          "text": "Border: Klown Horns"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_kreepy_horns"
-        ]
-      },
-      "250": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Badge: Balloon Animal",
+              "translation": "Abzeichen: Ballontier"
+            },
+            "es": {
+              "original": "Badge: Balloon Animal",
+              "translation": "Distinción: Animal de globos"
+            },
+            "fr": {
+              "original": "Badge: Balloon Animal",
+              "translation": "Insigne : Animal en ballon"
+            },
+            "pt": {
+              "original": "Badge: Balloon Animal",
+              "translation": "Distintivo: Animal de Balão"
+            },
+            "ru": {
+              "original": "Badge: Balloon Animal",
+              "translation": "Значок: надувное животное"
+            }
+          },
           "text": "Badge: Balloon Animal"
         },
         "device_scope": "all",
@@ -403,14 +475,429 @@
           "badge_icon_kreepy_ballon_animal"
         ]
       },
-      "500": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: Eater Of Worlds"
+          "data": {
+            "de": {
+              "original": "Border: Klown Horns",
+              "translation": "Rahmen: Clowntröten"
+            },
+            "es": {
+              "original": "Border: Klown Horns",
+              "translation": "Borde: Cornetas de payaso"
+            },
+            "fr": {
+              "original": "Border: Klown Horns",
+              "translation": "Bordure : Klaxon de clown"
+            },
+            "pt": {
+              "original": "Border: Klown Horns",
+              "translation": "Borda: Chifres de Palhaço"
+            },
+            "ru": {
+              "original": "Border: Klown Horns",
+              "translation": "Рамка: Клоунские рога"
+            }
+          },
+          "text": "Border: Klown Horns"
         },
         "device_scope": "all",
         "items": [
+          "badge_border_kreepy_horns"
+        ]
+      },
+      "8": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Hysterical",
+              "translation": "Titel: Hysterisch"
+            },
+            "es": {
+              "original": "Title: Hysterical",
+              "translation": "Título: Hazmerreír"
+            },
+            "fr": {
+              "original": "Title: Hysterical",
+              "translation": "Titre : Hystérique"
+            },
+            "pt": {
+              "original": "Title: Hysterical",
+              "translation": "Título: Histérico"
+            },
+            "ru": {
+              "original": "Title: Hysterical",
+              "translation": "Звание: Обхохочешься"
+            }
+          },
+          "text": "Title: Hysterical"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kreepy_hysterical"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Multi-Brick, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Multibaustein, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Multi-Brick, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo multicolor\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Multi-Brick, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Multi-briques, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Multi-Brick, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Multitijolo, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Multi-Brick, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: мультикирпич, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Multi-Brick, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_kreepy",
+          "badge_icon_kreepy_multi_brick"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Jacks Caltrops, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Jacks Krähenfüße, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Jacks Caltrops, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Abrojos plásticos\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Jacks Caltrops, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Chausse-trapes clownesques, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Jacks Caltrops, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Estrepes de Brinquedo, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Jacks Caltrops, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: шипы-чертики, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Jacks Caltrops, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_caltrops_kreepy",
+          "badge_icon_kreepy_jacks_caltrops",
+          "badge_title_kreepy_send_in_the_klown"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kreepy_100",
           "badge_title_kreepy_eater_of_worlds"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

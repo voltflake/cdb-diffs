@@ -3,7 +3,8 @@
   "category": "effect",
   "effect": {
     "constant_effects": [
-      "effect_status_dizzy"
+      "effect_status_dizzy",
+      "effect_earthquake_player_damage"
     ],
     "interval": 1,
     "interval_effects": [
@@ -15,7 +16,7 @@
           "mining": false,
           "objective_damage": 0,
           "player_damage": 0,
-          "world_damage": 7
+          "world_damage": 6
         },
         "range": 5,
         "type": "damage_blocks"

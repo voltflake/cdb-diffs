@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_eliza_splashing_damage_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Chem Grenade area of effect increased by 15% / Globe Gun ammo decreased by 20%",
+        "translation": "+15 % Chemiegranaten- Flächenwirkung / -20 % Säurekugelgewehr-Munition"
+      },
+      "es": {
+        "original": "Chem Grenade area of effect increased by 15% / Globe Gun ammo decreased by 20%",
+        "translation": "+15% área de efecto de granada química / -20% municiones de lanzaesferas"
+      },
+      "fr": {
+        "original": "Chem Grenade area of effect increased by 15% / Globe Gun ammo decreased by 20%",
+        "translation": "Grenade chimique – Zone d'effet : +15 % / Fusil corrosif – Munitions : -20 %"
+      },
+      "pt": {
+        "original": "Chem Grenade area of effect increased by 15% / Globe Gun ammo decreased by 20%",
+        "translation": "Área de efeito para a Granada Química aumentada em 15% / Munição para a Arma de Glóbulos reduzida em 20%"
+      },
+      "ru": {
+        "original": "Chem Grenade area of effect increased by 15% / Globe Gun ammo decreased by 20%",
+        "translation": "+15% к дальности поражения при взрыве химической гранаты. / Запас химических гранат будет на 20% меньше."
+      }
+    },
+    "text": "Chem Grenade area of effect increased by 15% / Globe Gun ammo decreased by 20%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_doc_eliza",
+  "icon": "shop_perk_hero_eliza_splashing_damage",
+  "label": "splashing_damage",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Splashing Damage",
+        "translation": "Volle Granate!"
+      },
+      "es": {
+        "original": "Splashing Damage",
+        "translation": "Daños colaterales"
+      },
+      "fr": {
+        "original": "Splashing Damage",
+        "translation": "Dégâts de zone"
+      },
+      "pt": {
+        "original": "Splashing Damage",
+        "translation": "Danos Colaterais"
+      },
+      "ru": {
+        "original": "Splashing Damage",
+        "translation": "Массовый урон"
+      }
+    },
+    "text": "Splashing Damage"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_doc_eliza_chem_grenade",
+      "replace_to": "gear_doc_eliza_chem_grenade_splashing_damage_2",
+      "type": "gear"
+    },
+    {
+      "replace_from": "gear_doc_eliza_bubble_gun",
+      "replace_to": "gear_doc_eliza_bubble_gun_splashing_damage_2",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

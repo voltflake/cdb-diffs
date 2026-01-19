@@ -1,0 +1,92 @@
+{
+  "_id": "perk_trondson_adaptation_echo_location",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2 ",
+        "translation": "+3 Reichweite des Schallstab-Echopulses / +2 Munitionsverbrauch durch den Schallstab-Echopuls"
+      },
+      "es": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2 ",
+        "translation": "+3 espacios rango de Báculo sónico / +2 consumo de municiones de Báculo sónico"
+      },
+      "fr": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2 ",
+        "translation": "Bâton sonique – Portée d'Onde de choc : +3 / Bâton sonique – Munitions utilisées par Onde de choc : +2"
+      },
+      "pt": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2 ",
+        "translation": "Aumenta o alcance do pulso de ecolocalização do Cajado Sônico em 3 / Aumenta a quantia de munição consumida pelo pulso de ecolocalização do Cajado Sônico em 2"
+      },
+      "ru": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2 ",
+        "translation": "Увеличивает дальность действия эхо-импульса сверхзвукового посоха на 3 / Увеличивает объем боеприпасов, расходуемый эхо-импульсом сверхзвукового посоха, на 2 "
+      }
+    },
+    "text": "Sonic Staff Echo Pulse range: +3 / Sonic Staff Echo Pulse ammo cost: +3"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": ""
+  },
+  "hero_dependency": "unit_hero_trondson",
+  "icon": "shop_perk_trondson_adaptation_echo_location",
+  "label": "echo_location",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Echo-Location III",
+        "translation": "Echoposition III"
+      },
+      "es": {
+        "original": "Echo-Location III",
+        "translation": "Sonar III"
+      },
+      "fr": {
+        "original": "Echo-Location III",
+        "translation": "Écholocalisation III"
+      },
+      "pt": {
+        "original": "Echo-Location III",
+        "translation": "Ecolocalização III"
+      },
+      "ru": {
+        "original": "Echo-Location III",
+        "translation": "Эхолокация III"
+      }
+    },
+    "text": "Echo-Location"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_trondson_sonic_staff",
+      "replace_to": "gear_trondson_sonic_staff_perk_echo_location",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

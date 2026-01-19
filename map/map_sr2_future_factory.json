@@ -1,0 +1,300 @@
+{
+  "_id": "map_sr2_future_factory",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      },
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 168,
+        "r": 120
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_factory",
+      "barrier_1_team_1": 103.5,
+      "barrier_1_team_2": 154.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "AcidPlane",
+      "plane_position": 0.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 258,
+      "y": 42,
+      "z": 84
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 20,
+          "z": 44.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 249.5,
+          "y": 20,
+          "z": 44.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 129,
+          "y": 17,
+          "z": 76
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 23,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 16,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 27,
+          "z": 65
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 23,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 21,
+          "z": 19
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 29,
+          "y": 18,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 61,
+          "y": 15,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 88,
+          "y": 14,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 225,
+          "y": 18,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 195,
+          "y": 15,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 168,
+          "y": 14,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Startet in dieser Arena eine industrielle Revolution. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "La cuna de la revolución industrial.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "La révolution industrielle est en marche ! Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Dê início a uma revolução industrial nesta arena. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Устройте в этой области промышленную революцию! Два куба и база."
+      }
+    },
+    "text": "Start an industrial revolution in this arena. Two Cubes and a Base."
+  },
+  "image": "https://i.gyazo.com/bfba88373f069f48dcd117541452829f.png",
+  "large_image": "https://i.gyazo.com/1c866c15ec106415dbe23fc3bfa7a531.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Future Factory",
+        "translation": "Future Factory"
+      },
+      "es": {
+        "original": "Future Factory",
+        "translation": "Future Factory"
+      },
+      "fr": {
+        "original": "Future Factory",
+        "translation": "Future Factory"
+      },
+      "pt": {
+        "original": "Future Factory",
+        "translation": "Future Factory"
+      },
+      "ru": {
+        "original": "Future Factory",
+        "translation": "Future Factory"
+      }
+    },
+    "text": "Future Factory"
+  },
+  "scope": "public"
+}

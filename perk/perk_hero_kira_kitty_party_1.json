@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_kira_kitty_party_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 15%",
+        "translation": "+1 Magazinplatz für den Kitty-Werfer / +15 % Nachladezeit beim Kitty-Werfer"
+      },
+      "es": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 15%",
+        "translation": "+1 munición de Lanzagatitos / +15% tiempo de recarga de Lanzagatitos"
+      },
+      "fr": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 15%",
+        "translation": "Lance-miaou – Capacité du chargeur : +1 / Lance-miaou – Temps de rechargement : +15 %"
+      },
+      "pt": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 15%",
+        "translation": "Tamanhos de pente de balas para o Lançador de Gatinho aumentados em 1 / Tempo de recarregamento do Lançador de Gatinho aumentado em 15%"
+      },
+      "ru": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 15%",
+        "translation": "+1 к размеру обоймы для кошкомета. / +15% ко времени перезарядки кошкомета."
+      }
+    },
+    "text": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kira",
+  "icon": "shop_perk_hero_kira_kitty_party",
+  "label": "kitty_party",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kitty Party",
+        "translation": "Kitty-Party"
+      },
+      "es": {
+        "original": "Kitty Party",
+        "translation": "Refugio para gatitos"
+      },
+      "fr": {
+        "original": "Kitty Party",
+        "translation": "Chat à sept vies"
+      },
+      "pt": {
+        "original": "Kitty Party",
+        "translation": "Gatos pra todo Lado"
+      },
+      "ru": {
+        "original": "Kitty Party",
+        "translation": "Кошкомет"
+      }
+    },
+    "text": "Kitty Party"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_kira_katty_launcher",
+      "replace_to": "gear_kira_katty_launcher_kitty_party_1",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

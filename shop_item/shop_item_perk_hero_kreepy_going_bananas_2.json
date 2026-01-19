@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_kreepy_going_bananas_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_kreepy_going_bananas_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Trick Banana ammo capacity increased by 2 / Exploding banana damage reduced from 30 to 25",
+        "translation": "+2 Magazinplätze für Scherzbananen / Schaden der explodierenden Bananen von 30 auf 25 reduziert"
+      },
+      "es": {
+        "original": "Trick Banana ammo capacity increased by 2 / Exploding banana damage reduced from 30 to 25",
+        "translation": "+2 municiones de Bananas / -5 daño de banana explosiva"
+      },
+      "fr": {
+        "original": "Trick Banana ammo capacity increased by 2 / Exploding banana damage reduced from 30 to 25",
+        "translation": "Bananes farceuses – Capacité en munitions : +2 / Bananes farceuses explosives – Dégâts : -5 (25 au lieu de 30)"
+      },
+      "pt": {
+        "original": "Trick Banana ammo capacity increased by 2 / Exploding banana damage reduced from 30 to 25",
+        "translation": "Capacidade de munição das Bananas Traiçoeiras aumentada em 2 / Dano da banana explosiva reduzido de 30 para 25"
+      },
+      "ru": {
+        "original": "Trick Banana ammo capacity increased by 2 / Exploding banana damage reduced from 30 to 25",
+        "translation": "+2 лжебанана. / При взрыве бомбобанана враг получает не 30, а 25 ед. урона."
+      }
+    },
+    "text": "Trick Banana ammo capacity increased by 2 / Exploding banana damage reduced 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kreepy_going_bananas",
+  "is_new": false,
+  "items": [
+    "perk_hero_kreepy_going_bananas_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Going Bananas II",
+        "translation": "Voll Banane II"
+      },
+      "es": {
+        "original": "Going Bananas II",
+        "translation": "Un poco loco II"
+      },
+      "fr": {
+        "original": "Going Bananas II",
+        "translation": "Farces et attrapes II"
+      },
+      "pt": {
+        "original": "Going Bananas II",
+        "translation": "Bananada II"
+      },
+      "ru": {
+        "original": "Going Bananas II",
+        "translation": "Банановое безумие II"
+      }
+    },
+    "text": "Going Bananas II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

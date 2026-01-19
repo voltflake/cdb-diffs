@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_kreepy_going_bananas_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Trick Banana ammo capacity increased by 3 / Exploding banana damage reduced from 30 to 25",
+        "translation": "+3 Magazinplätze für Scherzbananen / Schaden der explodierenden Bananen von 30 auf 25 reduziert"
+      },
+      "es": {
+        "original": "Trick Banana ammo capacity increased by 3 / Exploding banana damage reduced from 30 to 25",
+        "translation": "+3 municiones de Bananas / -5 daño de banana explosiva"
+      },
+      "fr": {
+        "original": "Trick Banana ammo capacity increased by 3 / Exploding banana damage reduced from 30 to 25",
+        "translation": "Bananes farceuses – Capacité en munitions : +3 / Bananes farceuses – Dégâts : -5 (25 au lieu de 30)"
+      },
+      "pt": {
+        "original": "Trick Banana ammo capacity increased by 3 / Exploding banana damage reduced from 30 to 25",
+        "translation": "Capacidade de munição das Bananas Traiçoeiras aumentada em 3 / Dano da banana explosiva reduzido de 30 para 25"
+      },
+      "ru": {
+        "original": "Trick Banana ammo capacity increased by 3 / Exploding banana damage reduced from 30 to 25",
+        "translation": "+3 лжебанана. / При взрыве бомбобанана враг получает не 30, а 25 ед. урона."
+      }
+    },
+    "text": "Trick Banana ammo capacity increased by 3 / Exploding banana damage reduced by 15%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kreepy",
+  "icon": "shop_perk_hero_kreepy_going_bananas",
+  "label": "going_bananas",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Going Bananas",
+        "translation": "Voll Banane!"
+      },
+      "es": {
+        "original": "Going Bananas",
+        "translation": "Un poco loco"
+      },
+      "fr": {
+        "original": "Going Bananas",
+        "translation": "Farces et attrapes"
+      },
+      "pt": {
+        "original": "Going Bananas",
+        "translation": "Bananada"
+      },
+      "ru": {
+        "original": "Going Bananas",
+        "translation": "Банановое безумие"
+      }
+    },
+    "text": "Going Bananas"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_kreepy_trick_bananas",
+      "replace_to": "gear_kreepy_trick_bananas_going_bananas_3",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

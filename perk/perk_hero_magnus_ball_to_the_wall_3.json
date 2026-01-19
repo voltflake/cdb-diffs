@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_magnus_ball_to_the_wall_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the ammo pool of Ball Lightning by 3 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "+3 Munitionsvorrat der Blitzball-Waffe / +0,5 Sekunden Nachladezeit der Blitzball-Waffe"
+      },
+      "es": {
+        "original": "Increases the ammo pool of Ball Lightning by 3 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "+3 reservas de municiones de Esfera luminosa / +0,5 segundos tiempo de recarga de Esfera luminosa"
+      },
+      "fr": {
+        "original": "Increases the ammo pool of Ball Lightning by 3 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "Foudre en boule – Munitions : +3 / Foudre en boule – Temps de rechargement : +0,5 sec."
+      },
+      "pt": {
+        "original": "Increases the ammo pool of Ball Lightning by 3 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "Aumenta o acervo de munição da arma Relâmpago Esférico em 3 / Aumenta o tempo de recarregamento da arma Relâmpago Esférico em 0,5 segundos"
+      },
+      "ru": {
+        "original": "Increases the ammo pool of Ball Lightning by 3 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "Увеличивает количество боеприпасов шаровой молнии на 3 / Увеличивает время ожидания повторной активации шаровой молнии на 0,5 сек."
+      }
+    },
+    "text": "Increases the ammo pool of Ball Lightning by 3 / Increases the reload time of the Ball Lightning weapon by 1 second"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_magnus",
+  "icon": "shop_perk_hero_magnus_ball_to_the_wall",
+  "label": "ball-to_the_wall",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ball To The Wall",
+        "translation": "Ballwall"
+      },
+      "es": {
+        "original": "Ball To The Wall",
+        "translation": "A su bola"
+      },
+      "fr": {
+        "original": "Ball To The Wall",
+        "translation": "Foudre ? Tonnerre !"
+      },
+      "pt": {
+        "original": "Ball To The Wall",
+        "translation": "Rápido e Rasteiro"
+      },
+      "ru": {
+        "original": "Ball To The Wall",
+        "translation": "Об стенку шаром"
+      }
+    },
+    "text": "Ball To The Wall"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_magnus_ball_lightning_0",
+      "replace_to": "gear_magnus_ball_lightning_3",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_magnus_lightning_builder_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_magnus_lightning_builder_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "15% increase to building speed / Ball Lightning does 15% less damage",
+        "translation": "+15 % Bautempo / -15 % Blitzball-Schaden"
+      },
+      "es": {
+        "original": "15% increase to building speed / Ball Lightning does 15% less damage",
+        "translation": "+15% velocidad de construcción / -15% daño de Esfera luminosa"
+      },
+      "fr": {
+        "original": "15% increase to building speed / Ball Lightning does 15% less damage",
+        "translation": "Vitesse de construction : +15 % / Foudre en boule – Dégâts : -15 %"
+      },
+      "pt": {
+        "original": "15% increase to building speed / Ball Lightning does 15% less damage",
+        "translation": "Aumento de 15% na velocidade de construção / Relâmpago Esférico causa 15% a menos de dano"
+      },
+      "ru": {
+        "original": "15% increase to building speed / Ball Lightning does 15% less damage",
+        "translation": "Постройки будут возводиться на 15% быстрее. / Но мощь шаровой молнии уменьшится на 15%."
+      }
+    },
+    "text": "Building speed increased by 30% / Building costs increased by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_magnus_lightning_builder",
+  "is_new": false,
+  "items": [
+    "perk_hero_magnus_lightning_builder_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Lightning Builder III",
+        "translation": "Blitzbau III"
+      },
+      "es": {
+        "original": "Lightning Builder III",
+        "translation": "Construcción relámpago III"
+      },
+      "fr": {
+        "original": "Lightning Builder III",
+        "translation": "Construction foudroyante III"
+      },
+      "pt": {
+        "original": "Lightning Builder III",
+        "translation": "Construção Relâmpago III"
+      },
+      "ru": {
+        "original": "Lightning Builder III",
+        "translation": "Почти как молния III"
+      }
+    },
+    "text": "Lightning Builder III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

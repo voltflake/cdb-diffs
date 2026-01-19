@@ -21,7 +21,7 @@
     "destroy_on_match_end"
   ],
   "level": 1,
-  "lifetime": 5,
+  "lifetime": 3,
   "material": "material_none",
   "movement": {
     "type": "static"
@@ -29,5 +29,5 @@
   "pivot_type": "center",
   "prefab": "Prefabs/Effects/Instant/RolyPolyTankBallRocketCloud",
   "scope": "public",
-  "treat_hits_as_owner_hits": false
+  "treat_hits_as_owner_hits": true
 }

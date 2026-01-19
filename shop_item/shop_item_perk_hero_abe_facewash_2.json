@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_abe_facewash_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_abe_facewash_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "SnowThrower has 35% more ammo / SnowThrower does 10% less damage",
+        "translation": "+35 % Munition für die Schneeschleuder / -10 % Schneeschleuder-Schaden"
+      },
+      "es": {
+        "original": "SnowThrower has 35% more ammo / SnowThrower does 10% less damage",
+        "translation": "+35% municiones de Cañón de nieve / -10% daño de Cañón de nieve"
+      },
+      "fr": {
+        "original": "SnowThrower has 35% more ammo / SnowThrower does 10% less damage",
+        "translation": "NivoAtomiseur – Munitions : +35 % / NivoAtomiseur – Dégâts : -10 %"
+      },
+      "pt": {
+        "original": "SnowThrower has 35% more ammo / SnowThrower does 10% less damage",
+        "translation": "SnowThrower possui 35% mais munição / SnowThrower causa 10% menos danos"
+      },
+      "ru": {
+        "original": "SnowThrower has 35% more ammo / SnowThrower does 10% less damage",
+        "translation": "Боекомплект Снегоуборщика увеличится на 35% / Но он будет наносить врагу на 10% меньше урона"
+      }
+    },
+    "text": "Gain a 15% shield near snow and ice / Base health reduced by 6.5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_abe_facewash",
+  "is_new": false,
+  "items": [
+    "perk_hero_abe_facewash_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Facewash II",
+        "translation": "Gesichtspeeling II"
+      },
+      "es": {
+        "original": "Facewash II",
+        "translation": "Nevada intensa II"
+      },
+      "fr": {
+        "original": "Facewash II",
+        "translation": "Tempête de neige II"
+      },
+      "pt": {
+        "original": "Facewash II",
+        "translation": "Cara Limpa II"
+      },
+      "ru": {
+        "original": "Facewash II",
+        "translation": "Охладись II"
+      }
+    },
+    "text": "Facewash II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

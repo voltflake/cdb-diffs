@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_roly_baller_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_roly_baller_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Healing from Chilling Out increased by 40% / All building costs increased by 10%",
+        "translation": "+40 % Heilung durch Chilling Out / +10 % auf alle Baukosten"
+      },
+      "es": {
+        "original": "Healing from Chilling Out increased by 40% / All building costs increased by 10%",
+        "translation": "+40% curaciones de Frío invernal / +10% costo de construcción"
+      },
+      "fr": {
+        "original": "Healing from Chilling Out increased by 40% / All building costs increased by 10%",
+        "translation": "Yéti-tude – Bonus de soins : + 40 % / Coûts de construction (tous) : + 10 %"
+      },
+      "pt": {
+        "original": "Healing from Chilling Out increased by 40% / All building costs increased by 10%",
+        "translation": "Cura de Fica Frio aumentada em 40% / Todos os custos de construção aumentados em 10%"
+      },
+      "ru": {
+        "original": "Healing from Chilling Out increased by 40% / All building costs increased by 10%",
+        "translation": "При использовании «Заморозки» эффективность лечения будет на 40% выше. / Стоимость строительства возрастет на 10%."
+      }
+    },
+    "text": "Tankball Booster ammo increased by 50% / Booster Vent consumes 8 ammo"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_roly_baller",
+  "is_new": false,
+  "items": [
+    "perk_hero_roly_baller_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Baller II",
+        "translation": "Ballern II"
+      },
+      "es": {
+        "original": "Baller II",
+        "translation": "Bolas que se corren II"
+      },
+      "fr": {
+        "original": "Baller II",
+        "translation": "Gadgeto-roquette II"
+      },
+      "pt": {
+        "original": "Baller II",
+        "translation": "Boleiro II"
+      },
+      "ru": {
+        "original": "Baller II",
+        "translation": "Артиллерист II"
+      }
+    },
+    "text": "Baller II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

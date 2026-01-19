@@ -6,7 +6,7 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "active_ability_key": "ability_magnus_lightning_cage",
+    "active_ability_key": "ability_magnus_lightning_cage_0",
     "aim_assist_ads_size": {
       "x": 2,
       "y": 2,
@@ -50,7 +50,7 @@
     "gears": [
       "gear_magnus_electric_shovel",
       "gear_magnus_static_gloves",
-      "gear_magnus_ball_lightning"
+      "gear_magnus_ball_lightning_0"
     ],
     "ground_acceleration_mod": 1,
     "gui_info": {
@@ -293,51 +293,92 @@
     "swim_sprint_speed": 3.5,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Shocking"
+          "data": {
+            "de": {
+              "original": "Title: Shocking & Gold Bars: 100",
+              "translation": "Titel: Schockierend & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Shocking & Gold Bars: 100",
+              "translation": "Título: Alto voltaje\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Shocking & Gold Bars: 100",
+              "translation": "Titre : Électrochoc, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Shocking & Gold Bars: 100",
+              "translation": "Título: Chocante e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Shocking & Gold Bars: 100",
+              "translation": "Звание: Великий и ужасный, бонус золота: 100"
+            }
+          },
+          "text": "Title: Shocking & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_magnus_shocking"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Black Bricks"
+          "data": {
+            "de": {
+              "original": "Badge: Tesla Coil & Gold Bars: 100",
+              "translation": "Abzeichen: Teslaspule & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Tesla Coil & Gold Bars: 100",
+              "translation": "Título: Bobina Tesla\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Tesla Coil & Gold Bars: 100",
+              "translation": "Insigne : Bobine Tesla, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Tesla Coil & Gold Bars: 100",
+              "translation": "Distintivo: Bobina de Tesla e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Tesla Coil & Gold Bars: 100",
+              "translation": "Значок: катушка Теслы, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Tesla Coil & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_brick_magnus",
-          "badge_icon_magnus_black_bricks"
+          "badge_icon_magnus_tesla"
         ]
       },
-      "10": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Overcharged"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_magnus_overcharged"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Disco Force Gate"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_block_force_gate_disco",
-          "badge_icon_magnus_disco_force_gate"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Equalizer",
+              "translation": "Rahmen: Equalizer"
+            },
+            "es": {
+              "original": "Border: Equalizer",
+              "translation": "Borde: Ecualizador"
+            },
+            "fr": {
+              "original": "Border: Equalizer",
+              "translation": "Bordure : Égaliseur"
+            },
+            "pt": {
+              "original": "Border: Equalizer",
+              "translation": "Borda: Equalizador"
+            },
+            "ru": {
+              "original": "Border: Equalizer",
+              "translation": "Рамка: Эквалайзер"
+            }
+          },
           "text": "Border: Equalizer"
         },
         "device_scope": "all",
@@ -345,59 +386,90 @@
           "badge_border_magnus_1"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Ball Lighting"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Overcharged & Gold Bars: 200",
+              "translation": "Titel: Voll geladen & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Overcharged & Gold Bars: 200",
+              "translation": "Título: Sobretensión\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Overcharged & Gold Bars: 200",
+              "translation": "Titre : Survolté, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Overcharged & Gold Bars: 200",
+              "translation": "Título: Sobrecarregado e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Overcharged & Gold Bars: 200",
+              "translation": "Звание: Живчик, бонус золота: 200"
+            }
+          },
+          "text": "Title: Overcharged & Gold Bars: 200"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_magnus_tesla"
+          "badge_title_magnus_overcharged"
         ]
       },
-      "75": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Title: Electrocutioner"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_magnus_electrocutioner"
-        ]
-      },
-      "100": {
-        "description": {
-          "data": {},
-          "text": "Badge: hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_magnus_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Bringing The Lighting"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_magnus_bringing_the_lightning"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
-          "text": "Border: Tesla Towers"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_magnus_2"
-        ]
-      },
-      "250": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Badge: Thundercloud",
+              "translation": "Abzeichen: Gewitterwolke"
+            },
+            "es": {
+              "original": "Badge: Thundercloud",
+              "translation": "Distinción: Tormenta eléctrica"
+            },
+            "fr": {
+              "original": "Badge: Thundercloud",
+              "translation": "Insigne : Cumulonimbus"
+            },
+            "pt": {
+              "original": "Badge: Thundercloud",
+              "translation": "Distintivo: Nuvem de Trovoada"
+            },
+            "ru": {
+              "original": "Badge: Thundercloud",
+              "translation": "Значок: грозовое облако"
+            }
+          },
           "text": "Badge: Thundercloud"
         },
         "device_scope": "all",
@@ -405,14 +477,429 @@
           "badge_icon_magnus_thundercloud"
         ]
       },
-      "500": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: God Of Thunder"
+          "data": {
+            "de": {
+              "original": "Border: Tesla Towers",
+              "translation": "Rahmen: Teslaspulen"
+            },
+            "es": {
+              "original": "Border: Tesla Towers",
+              "translation": "Borde: Rayos eléctricos"
+            },
+            "fr": {
+              "original": "Border: Tesla Towers",
+              "translation": "Bordure : Tours Tesla"
+            },
+            "pt": {
+              "original": "Border: Tesla Towers",
+              "translation": "Borda: Torres de Tesla"
+            },
+            "ru": {
+              "original": "Border: Tesla Towers",
+              "translation": "Рамка: Башни Теслы"
+            }
+          },
+          "text": "Border: Tesla Towers"
         },
         "device_scope": "all",
         "items": [
+          "badge_border_magnus_2"
+        ]
+      },
+      "8": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Electrocutioner",
+              "translation": "Titel: Stromschläger"
+            },
+            "es": {
+              "original": "Title: Electrocutioner",
+              "translation": "Título: Electricista"
+            },
+            "fr": {
+              "original": "Title: Electrocutioner",
+              "translation": "Titre : Électrocuteur"
+            },
+            "pt": {
+              "original": "Title: Electrocutioner",
+              "translation": "Título: Eletrocutor"
+            },
+            "ru": {
+              "original": "Title: Electrocutioner",
+              "translation": "Звание: Электроманьяк"
+            }
+          },
+          "text": "Title: Electrocutioner"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_magnus_electrocutioner"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Black Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Schwarze Bausteine, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Black Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo negro\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Black Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques noires, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Black Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolos Pretos, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Black Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: черный кирпич, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Black Bricks, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_magnus",
+          "badge_icon_magnus_black_bricks"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Disco Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Discokraftfeld, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Disco Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Campo de fuerza disco\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Disco Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Champ de force disco, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Disco Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Barreira de Força de Disco, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Disco Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: диско-силовое поле, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Disco Force Gate, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_force_gate_disco",
+          "badge_icon_magnus_disco_force_gate",
+          "badge_title_magnus_bringing_the_lightning"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_magnus_100",
           "badge_title_magnus_god_of_thunder"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

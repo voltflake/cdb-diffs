@@ -2,7 +2,6 @@
   "_id": "map_sr2_refuge",
   "category": "map",
   "data": {
-    "blocks_data": "",
     "cameras": [],
     "color_palette": [
       {
@@ -30,7 +29,6 @@
         "r": 255
       }
     ],
-    "colors_data": "",
     "match": "shield_rush_2",
     "properties": {
       "audio_ambience": "map_ambience_kollosus",
@@ -102,34 +100,6 @@
         },
         "team": "team2",
         "unit_key": "unit_base_shield_rush"
-      },
-      {
-        "position": {
-          "x": 83,
-          "y": 23,
-          "z": 12
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "neutral",
-        "unit_key": "unit_special_drop_point"
-      },
-      {
-        "position": {
-          "x": 83,
-          "y": 23,
-          "z": 104
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "neutral",
-        "unit_key": "unit_special_drop_point"
       },
       {
         "position": {
@@ -256,61 +226,145 @@
         },
         "team": "team2",
         "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 105
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 95
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 23,
+          "z": 21
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 24,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 24,
+          "z": 83
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
       }
     ],
-    "version": 85
+    "version": 0
   },
   "description": {
     "data": {
       "de": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "es": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "fr": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "pt": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       },
       "ru": {
-        "original": "[DRAFT]",
-        "translation": "[DRAFT]"
+        "original": "A true masterpiece. One Base.",
+        "translation": "A true masterpiece. One Base."
       }
     },
-    "text": "[DRAFT]"
+    "text": "A true masterpiece. One Base."
   },
-  "image": "https://www.blocknload.com/wp-content/uploads/2015/07/arena-block-docks.jpg",
-  "large_image": "",
+  "image": "https://i.gyazo.com/3fe9a52f06370aa21a66ff653924bb3f.png",
+  "large_image": "https://i.gyazo.com/85f7c1b9b08afb399b54f0259beee53f.jpg",
   "name": {
     "data": {
       "de": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "es": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "fr": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "pt": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       },
       "ru": {
-        "original": "[DRAFT] Refuge",
-        "translation": "[DRAFT] Refuge"
+        "original": "Refuge",
+        "translation": "Refuge"
       }
     },
-    "text": "[DRAFT] Refuge"
+    "text": "Refuge"
   },
   "scope": "public"
 }

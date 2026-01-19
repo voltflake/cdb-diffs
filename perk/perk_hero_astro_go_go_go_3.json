@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_astro_go_go_go_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 15% and Jump height increased by 50% / Health decreased by 15%",
+        "translation": "+15 % Bewegungstempo / -15 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 15% and Jump height increased by 50% / Health decreased by 15%",
+        "translation": "+15% velocidad de desplazamiento / -15% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 15% and Jump height increased by 50% / Health decreased by 15%",
+        "translation": "Vitesse de déplacement : +15 % / Points de vie : -15 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 15% and Jump height increased by 50% / Health decreased by 15%",
+        "translation": "Velocidade de movimento aumentada em 15% / Pontos de vida reduzidos em 15%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 15% and Jump height increased by 50% / Health decreased by 15%",
+        "translation": "+15% к скорости передвижения. / При этом теряется 15% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 15% and Jump height increased by 50% / Health decreased by 15%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_astro",
+  "icon": "shop_perk_hero_astro_go_go_go",
+  "label": "go_go_go",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Go Go Go!",
+        "translation": "Los, los, los!"
+      },
+      "es": {
+        "original": "Go Go Go!",
+        "translation": "No te detengas"
+      },
+      "fr": {
+        "original": "Go Go Go!",
+        "translation": "Vitesse supraluminique"
+      },
+      "pt": {
+        "original": "Go Go Go!",
+        "translation": "Abre o Gás"
+      },
+      "ru": {
+        "original": "Go Go Go!",
+        "translation": "Вперед и только вперед!"
+      }
+    },
+    "text": "Go Go Go!"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_go_go_go_pos_3"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_go_go_go_neg_3"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

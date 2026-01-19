@@ -1,0 +1,94 @@
+{
+  "_id": "perk_trondson_adaptation_love_handles",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 10% default Hero health pool / Default movement speed is slower by 7.5%",
+        "translation": "+10 % Basisgesundheit / -7,5 % Standard-Bewegungstempo"
+      },
+      "es": {
+        "original": "Gain 10% default Hero health pool / Default movement speed is slower by 7.5%",
+        "translation": "+10% reserva de salud estándar / -7,5% velocidad de desplazamiento estándar"
+      },
+      "fr": {
+        "original": "Gain 10% default Hero health pool / Default movement speed is slower by 7.5%",
+        "translation": "Points de vie de base : +10 % / Vitesse de déplacement de base : -7,5 %"
+      },
+      "pt": {
+        "original": "Gain 10% default Hero health pool / Default movement speed is slower by 7.5%",
+        "translation": "Ganha 10% do total padrão de pontos de vida do herói / Reduz 7,5% da velocidade de movimento padrão"
+      },
+      "ru": {
+        "original": "Gain 10% default Hero health pool / Default movement speed is slower by 7.5%",
+        "translation": "+10% к общему запасу здоровья. / Скорость передвижения снижается на 7,5%."
+      }
+    },
+    "text": "Health: +15% / Movement speed: -15%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_trondson",
+  "icon": "shop_perk_trondson_adaptation_love_handles",
+  "label": "love_handles",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Healthy",
+        "translation": "Voll gesund"
+      },
+      "es": {
+        "original": "Healthy",
+        "translation": "Salud"
+      },
+      "fr": {
+        "original": "Healthy",
+        "translation": "Bon pied, bon œil"
+      },
+      "pt": {
+        "original": "Healthy",
+        "translation": "Que Saúde"
+      },
+      "ru": {
+        "original": "Healthy",
+        "translation": "Здоров как бык"
+      }
+    },
+    "text": "Love Handles"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_trondson_adaptation_love_handles_positive",
+        "effect_perk_trondson_adaptation_love_handles_negative"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

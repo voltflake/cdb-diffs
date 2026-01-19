@@ -33,7 +33,7 @@
   },
   "drop_time": 0.2,
   "equip_effects": [
-    "effect_digtool_speed"
+    "effect_status_digtools_speed_5pct"
   ],
   "icon": "weaponicon_trondson_tool",
   "killscore_icon": "icon_killscore_trondson_tool",
@@ -84,7 +84,7 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "crit_modifier": 1.5,
+        "crit_modifier": 1,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,

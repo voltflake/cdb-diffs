@@ -1,0 +1,82 @@
+{
+  "_id": "effect_hero_sarge_suppressive_fire",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "cof_bonus": 0.8,
+      "player_damage": 0.2,
+      "world_damage": 0.2
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "description": {
+      "data": {
+        "de": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "es": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "fr": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "pt": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "ru": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        }
+      },
+      "text": "Warmonger"
+    },
+    "icon": "gameplayeffects_dizzy",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive",
+    "name": {
+      "data": {
+        "de": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "es": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "fr": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "pt": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        },
+        "ru": {
+          "original": "Warmonger",
+          "translation": "Warmonger"
+        }
+      },
+      "text": "Warmonger"
+    }
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericDizzy",
+  "scope": "public"
+}

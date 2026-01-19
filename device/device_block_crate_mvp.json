@@ -7,56 +7,65 @@
   "description": {
     "data": {
       "de": {
-        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
-        "translation": "Baublock. Gemacht aus ungehobelten Holzstücken einer alten Scheune, was jedoch nicht bedeutet, dass die Kiste weniger effektiv als die Normalversion ist. Yee Haw!"
+        "original": "Building Block. A low cost block which can be destroyed fairly easily but is great for quickly creating stairs or temporary cover.",
+        "translation": "Baublock. Ein günstiger Block, der recht leicht zerstört werden kann, sich aber sehr gut für schnell errichtete Treppen oder Deckungen eignet."
       },
       "es": {
-        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
-        "translation": "De iguales características que las cajas normales, pese a su aspecto diferente."
+        "original": "Building Block. A low cost block which can be destroyed fairly easily but is great for quickly creating stairs or temporary cover.",
+        "translation": "Frágil y barata. Ideal para construir escaleras o defensas rápidamente."
       },
       "fr": {
-        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
-        "translation": "Bloc de construction. Un bloc brut de décoffrage, fait avec les planches de la grange à foin ! Aussi robuste que les caisses ordinaires. Yee ha !"
+        "original": "Building Block. A low cost block which can be destroyed fairly easily but is great for quickly creating stairs or temporary cover.",
+        "translation": "Bloc de construction. Un bloc à bas coût facilement destructible, mais idéal pour bâtir rapidement un escalier ou se couvrir."
       },
       "pt": {
-        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
-        "translation": "Bloco de construção. Caixote robusto do bom e velho celeiro. Não parece ser nada pior que os caixotes normais. Iiiiiirrá!"
+        "original": "Building Block. A low cost block which can be destroyed fairly easily but is great for quickly creating stairs or temporary cover.",
+        "translation": "Bloco de construção. Bloco de baixo custo que pode ser facilmente destruído. Ótimo para criar degraus ou um abrigo temporário num instante."
       },
       "ru": {
-        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
-        "translation": "Блок. Ящик, сделанный наспех из обшивки со старого сенного амбара. Совершенно нет оснований считать, что он хуже обычных ящиков. Йи-хо!"
+        "original": "Building Block. A low cost block which can be destroyed fairly easily but is great for quickly creating stairs or temporary cover.",
+        "translation": "Блок. Дешевый блок. Его довольно легко разрушить, но он отлично подходит для быстрого возведения ступеней или временного укрытия."
       }
     },
-    "text": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!"
+    "text": "Building Block. A low cost block which can be destroyed fairly easily but is great for quickly creating stairs or temporary cover."
   },
   "device_levels": [
-    "block_crate_mvp"
+    "block_crate_mvp_lvl01",
+    "block_crate_mvp_lvl02",
+    "block_crate_mvp_lvl03",
+    "block_crate_mvp_lvl04",
+    "block_crate_mvp_lvl05",
+    "block_crate_mvp_lvl06",
+    "block_crate_mvp_lvl07",
+    "block_crate_mvp_lvl08",
+    "block_crate_mvp_lvl09",
+    "block_crate_mvp_lvl10"
   ],
   "full_block": true,
   "group_key": "device_group_block_crate",
-  "icon": "block_planks_MVP",
+  "icon": "block_planks_mvp",
   "inverse_direction": false,
   "name": {
     "data": {
       "de": {
-        "original": "Whitewashed Wood Crate",
-        "translation": "Gekalkte Holzkiste"
+        "original": "Crate",
+        "translation": "Kiste"
       },
       "es": {
-        "original": "Whitewashed Wood Crate",
-        "translation": "Caja de madera clara"
+        "original": "Crate",
+        "translation": "Caja"
       },
       "fr": {
-        "original": "Whitewashed Wood Crate",
-        "translation": "Caisse en bois blanchi"
+        "original": "Crate",
+        "translation": "Caisse"
       },
       "pt": {
-        "original": "Whitewashed Wood Crate",
-        "translation": "Caixote de Madeira Caiada"
+        "original": "Crate",
+        "translation": "Caixote"
       },
       "ru": {
-        "original": "Whitewashed Wood Crate",
-        "translation": "Побеленный деревянный ящик"
+        "original": "Crate",
+        "translation": "Ящик"
       }
     },
     "text": "MVP Crate"

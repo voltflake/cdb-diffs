@@ -1,0 +1,257 @@
+{
+  "_id": "gear_magnus_static_gloves_aftershock",
+  "ammo": [
+    {
+      "mag_size": 40,
+      "pool": {
+        "base_regen": 1,
+        "pool_size": 50
+      }
+    }
+  ],
+  "animation_tag": "",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 2,
+    "crouch_mod": -2,
+    "jump_mod": 15,
+    "max_bloom": 10,
+    "move_mod": 4,
+    "reset_delay": 0.5,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Unleash bolts of lightning that deal moderate damage to enemies or activate Tesla Coils. Hold <BINDING_CAST2> to channel a continuous beam of lightning for close range combat.",
+        "translation": "Entfessel die Mächte der Elektrizität, richte bei deinen Gegnern Schaden an oder aktiviere deine Teslaspulen. Halte die <BINDING_CAST2> gedrückt, um im Nahkampf einen kontinuierlichen Strahl aus Blitzen abzufeuern."
+      },
+      "es": {
+        "original": "Unleash bolts of lightning that deal moderate damage to enemies or activate Tesla Coils. Hold <BINDING_CAST2> to channel a continuous beam of lightning for close range combat.",
+        "translation": "Descarga rayos que causan daño moderado a enemigos o activan bobinas tesla. Oprime <BINDING_CAST2> para canalizar un rayo de luz continuo útil para combatir de cerca."
+      },
+      "fr": {
+        "original": "Unleash bolts of lightning that deal moderate damage to enemies or activate Tesla Coils. Hold <BINDING_CAST2> to channel a continuous beam of lightning for close range combat.",
+        "translation": "Déchaînez des éclairs pour infliger des dégâts à vos ennemis ou activer les bobines Tesla. Maintenez le <BINDING_CAST2> enfoncé pour canaliser une décharge électrique continue, idéale en combat rapproché."
+      },
+      "pt": {
+        "original": "Unleash bolts of lightning that deal moderate damage to enemies or activate Tesla Coils. Hold <BINDING_CAST2> to channel a continuous beam of lightning for close range combat.",
+        "translation": "Solte raios relâmpagos que causam um dano moderado em inimigos ou ative Bobinas de Tesla. Segure <BINDING_CAST2> para direcionar um feixe contínuo de raios para combate de curta distância."
+      },
+      "ru": {
+        "original": "Unleash bolts of lightning that deal moderate damage to enemies or activate Tesla Coils. Hold <BINDING_CAST2> to channel a continuous beam of lightning for close range combat.",
+        "translation": "Стреляй во врага электрическими разрядами (наносят врагу травмы средней степени тяжести) или пропусти их через катушки Теслы. Нажми и держи <BINDING_CAST2>, если хочешь непрерывно жечь врага лучом энергии."
+      }
+    },
+    "text": "Unleash bolts of lightning that deal moderate damage to enemies or activate Tesla Coils. Hold <BINDING_CAST2> to channel a continuous beam of lightning for close range combat."
+  },
+  "drop_time": 0,
+  "equip_effects": [],
+  "icon": "weaponicon_vandergraaf_W1",
+  "killscore_icon": "icon_killscore_staticgloves",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Static Gloves",
+        "translation": "Statikhandschuhe"
+      },
+      "es": {
+        "original": "Static Gloves",
+        "translation": "Guantes voltaicos"
+      },
+      "fr": {
+        "original": "Static Gloves",
+        "translation": "Gants statiques"
+      },
+      "pt": {
+        "original": "Static Gloves",
+        "translation": "Luvas Estáticas"
+      },
+      "ru": {
+        "original": "Static Gloves",
+        "translation": "Наэлектризованные перчатки"
+      }
+    },
+    "text": "Static Gloves"
+  },
+  "pickup_time": 0.5,
+  "prefab": "static_gloves",
+  "primary_fire_icon": "vandergraaf_icon_W1_staticgloves",
+  "reload": {
+    "reload_time": 3,
+    "type": "full_clip"
+  },
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 15,
+      "preview_max_range": 30,
+      "show_in_ads": true,
+      "type": "broken_circle"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 5,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.4,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_aftershock"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1.5,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 20,
+              "world_damage": 20
+            },
+            "falloff": {
+              "max_damage_range": 20,
+              "max_range": 30,
+              "min_damage_range": 30,
+              "reduction_coeff": 0.7
+            },
+            "targeting": {
+              "affected_team": "both",
+              "affected_units": [
+                "common",
+                "player",
+                "landmine",
+                "bomb",
+                "turret",
+                "pickup",
+                "mortar",
+                "projectile",
+                "skybeam",
+                "cloud",
+                "piggy_bank",
+                "drill"
+              ],
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "damage"
+          },
+          {
+            "charges": 1,
+            "targeting": {
+              "affected_team": "friendly",
+              "affected_units": [
+                "tesla_coil"
+              ],
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "charge_tesla"
+          },
+          {
+            "crit_modifier": 1.5,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 20,
+              "world_damage": 20
+            },
+            "falloff": {
+              "max_damage_range": 20,
+              "max_range": 30,
+              "min_damage_range": 30,
+              "reduction_coeff": 0.7
+            },
+            "targeting": {
+              "affected_team": "opponent",
+              "affected_units": [
+                "tesla_coil"
+              ],
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": false,
+      "range": 30,
+      "timing": {
+        "attack_time": 0.56,
+        "pre_attack_time": 0.1
+      },
+      "type": "shot"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "bloom": 0,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_aftershock"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1.25,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 5,
+              "world_damage": 5
+            },
+            "falloff": {
+              "max_damage_range": 10,
+              "max_range": 15,
+              "min_damage_range": 15,
+              "reduction_coeff": 0.7
+            },
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "range": 15,
+      "spinup_time": 0.5,
+      "timing": {
+        "attack_time": 0.1
+      },
+      "type": "spinup"
+    }
+  ]
+}

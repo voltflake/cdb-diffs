@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_sarge_aggression_quick_fingers_positive",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "weapon_reload": 0.3
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

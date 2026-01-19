@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_sarge_behind_enemy_lines_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 7.5% / Health reduced by 10%",
+        "translation": "+7,5 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 7.5% / Health reduced by 10%",
+        "translation": "+7,5% velocidad de desplazamiento / -10% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 7.5% / Health reduced by 10%",
+        "translation": "Vitesse de déplacement : +7,5 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 7.5% / Health reduced by 10%",
+        "translation": "Velocidade de movimento aumentada em 7,5% / Pontos de vida reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 7.5% / Health reduced by 10%",
+        "translation": "+7,5% к скорости передвижения. / При этом теряется 10% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 7% / Health reduced by 5%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_sarge_stone",
+  "icon": "shop_perk_hero_sarge_behind_enemy_lines",
+  "label": "behind_enemy_lines",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Behind Enemy Lines",
+        "translation": "Turbotempo"
+      },
+      "es": {
+        "original": "Behind Enemy Lines",
+        "translation": "Detrás de líneas enemigas"
+      },
+      "fr": {
+        "original": "Behind Enemy Lines",
+        "translation": "En territoire ennemi"
+      },
+      "pt": {
+        "original": "Behind Enemy Lines",
+        "translation": "Atrás das Linhas Inimigas"
+      },
+      "ru": {
+        "original": "Behind Enemy Lines",
+        "translation": "В тылу врага"
+      }
+    },
+    "text": "Behind Enemy Lines"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_behind_enemy_lines_pos_1"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_behind_enemy_lines_neg_1"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

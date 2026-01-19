@@ -1,0 +1,187 @@
+{
+  "_id": "gear_trondson_sonic_staff_echo_location_3",
+  "ammo": [
+    {
+      "mag_size": 50,
+      "pool": {
+        "base_regen": 15,
+        "pool_size": 200
+      }
+    }
+  ],
+  "animation_tag": "",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -1,
+    "jump_mod": 15,
+    "max_bloom": 2,
+    "move_mod": 1,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Trondson's trusty Sonic Staff acts as a multi-purpose tool and weapon. <BINDING_CAST1> fires pulses of destructive sonic energy while <BINDING_CAST2> briefly detects all enemies around Trondson.",
+        "translation": "Trondsons treuer Schallstab ist gleichzeitig Werkzeug und Waffe. Feuer zerstörerische Schallenergie ab (<BINDING_CAST1>) oder finde für kurze Zeit alle Feinde um Trondson herum (<BINDING_CAST2>)."
+      },
+      "es": {
+        "original": "Trondson's trusty Sonic Staff acts as a multi-purpose tool and weapon. <BINDING_CAST1> fires pulses of destructive sonic energy while <BINDING_CAST2> briefly detects all enemies around Trondson.",
+        "translation": "<BINDING_CAST1> para disparar. <BINDING_CAST2> para detectar todos los enemigos cercanos."
+      },
+      "fr": {
+        "original": "Trondson's trusty Sonic Staff acts as a multi-purpose tool and weapon. <BINDING_CAST1> fires pulses of destructive sonic energy while <BINDING_CAST2> briefly detects all enemies around Trondson.",
+        "translation": "Le fidèle bâton sonique de Trondson lui sert à la fois d'outil polyvalent et d'arme. Son action principale (<BINDING_CAST1>) dégage une onde d'énergie sonique destructrice tandis que son action secondaire (<BINDING_CAST2>) détecte brièvement tous les ennemis à proximité de Trondson."
+      },
+      "pt": {
+        "original": "Trondson's trusty Sonic Staff acts as a multi-purpose tool and weapon. <BINDING_CAST1> fires pulses of destructive sonic energy while <BINDING_CAST2> briefly detects all enemies around Trondson.",
+        "translation": "O Cajado Sônico de Trondson atua como ferramenta e arma multiuso. <BINDING_CAST1> dispara pulsos de energia destrutiva, enquanto <BINDING_CAST2> brevemente detecta todos os inimigos ao redor de Trondson."
+      },
+      "ru": {
+        "original": "Trondson's trusty Sonic Staff acts as a multi-purpose tool and weapon. <BINDING_CAST1> fires pulses of destructive sonic energy while <BINDING_CAST2> briefly detects all enemies around Trondson.",
+        "translation": "Надежный сверхзвуковой посох Trondson действует как многоцелевой инструмент, а также как оружие. <BINDING_CAST1> — создание импульсов разрушительной звуковой энергии, <BINDING_CAST2> — мгновенное обнаружение всех врагов поблизости от посоха."
+      }
+    },
+    "text": "Trondson's trusty Sonic Staff acts as a multi-purpose tool and weapon. <BINDING_CAST1> fires pulses of destructive sonic energy while <BINDING_CAST2> briefly detects all enemies around Trondson."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_trondson_W1",
+  "killscore_icon": "icon_killscore_trondson_sonicstaff",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Sonic Staff",
+        "translation": "Schallstab"
+      },
+      "es": {
+        "original": "Sonic Staff",
+        "translation": "Báculo sónico"
+      },
+      "fr": {
+        "original": "Sonic Staff",
+        "translation": "Bâton sonique"
+      },
+      "pt": {
+        "original": "Sonic Staff",
+        "translation": "Cajado Sônico"
+      },
+      "ru": {
+        "original": "Sonic Staff",
+        "translation": "Сверхзвуковой посох"
+      }
+    },
+    "text": "Sonic Staff"
+  },
+  "pickup_time": 0.3,
+  "prefab": "sonic_staff",
+  "primary_fire_icon": "trondson_icon_W1_sonic_staff",
+  "reload": {
+    "reload_time": 2,
+    "type": "full_clip"
+  },
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 15,
+      "preview_max_range": 30,
+      "show_in_ads": false,
+      "type": "crosshair"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.3,
+      "bullet": {
+        "min_speed": 85,
+        "projectile_key": "projectile_trondson_sonic_staff_projectile",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 8,
+          "world_damage": 4
+        },
+        "falloff": {
+          "max_damage_range": 15,
+          "max_range": 30,
+          "min_damage_range": 30,
+          "reduction_coeff": 0.7
+        },
+        "impact": "impact_bullet_common",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 20,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "first_modifier": 1,
+        "horizontal_tolerance": 5,
+        "magnitude": 1.5,
+        "magnitude_variance": 0.5,
+        "persistent_recovery": true,
+        "recovery": 9,
+        "vertical_tolerance": 7
+      },
+      "timing": {
+        "attack_time": 0.125
+      },
+      "type": "shot"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 8,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": false,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_hero_trondson_sonic_staff_marker"
+        ],
+        "impact": "impact_trondson_sonic_staff_secondary_hit",
+        "instant": [],
+        "range": 8,
+        "type": "all_units_bunch"
+      },
+      "hit_on_out_of_range": true,
+      "range": 0,
+      "timing": {
+        "attack_time": 0,
+        "pre_attack_time": 0.5
+      },
+      "type": "shot"
+    }
+  ]
+}

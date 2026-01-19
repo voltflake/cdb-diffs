@@ -28,9 +28,7 @@
     "text": "Cog's Grinder arm does big damage to blocks and objectives and is just as good at building. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
   },
   "drop_time": 0,
-  "equip_effects": [
-    "effect_digtool_speed"
-  ],
+  "equip_effects": [],
   "icon": "weaponicon_cogwheel_dig",
   "killscore_icon": "icon_killscore_chainsaw",
   "name": {
@@ -61,7 +59,7 @@
   "pickup_time": 0.5,
   "prefab": "cogwheel_tool",
   "primary_fire_icon": "cogwheel_icon_tool",
-  "render_fov": 30,
+  "render_fov": 35,
   "reticles": [
     {
       "application": "opponent_only",
@@ -80,7 +78,7 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "crit_modifier": 1.5,
+        "crit_modifier": 1,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,

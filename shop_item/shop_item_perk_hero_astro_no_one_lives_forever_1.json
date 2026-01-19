@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_astro_no_one_lives_forever_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 15% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "+15 % Magazinplätze und Munitionsvorrat für die P.P.P. / +0,5 Sekunden Nachladezeit der P.P.P."
+      },
+      "es": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 15% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "+15% cantidad de municiones de Pistolas galácticas / +0,5 segundos tiempo de recarga de Pistolas galácticas"
+      },
+      "fr": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 15% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "P.P.P. – Cartouche et munitions : +15 % / P.P.P. – Temps de rechargement : +0,5 sec."
+      },
+      "pt": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 15% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "Aumenta o tamanho do pente e a quantidade de munição para a P.P.P. em 15% / Aumenta o tempo de recarregamento da P.P.P em 0,5 segundos"
+      },
+      "ru": {
+        "original": "Increases the clip size and ammo pool for the P.P.P. by 15% / Increases the P.P.P. reload time by 0.5 second",
+        "translation": "Увеличивает вместимость и количество боеприпасов для плазмомета на 15% / Увеличивает время перезарядки плазмомета на 0,5 сек."
+      }
+    },
+    "text": "Increases the clip size and ammo pool for the P.P.P. by 15% / Increases the P.P.P. reload time by 0.5 second"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_astro_no_one_lives_forever",
+  "is_new": false,
+  "items": [
+    "perk_hero_astro_no_one_lives_forever_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "No One Lives Forever I",
+        "translation": "Niemand lebt ewig I"
+      },
+      "es": {
+        "original": "No One Lives Forever I",
+        "translation": "Nadie vive para siempre I"
+      },
+      "fr": {
+        "original": "No One Lives Forever I",
+        "translation": "No One Lives Forever I"
+      },
+      "pt": {
+        "original": "No One Lives Forever I",
+        "translation": "Ninguém Vive Para Sempre I"
+      },
+      "ru": {
+        "original": "No One Lives Forever I",
+        "translation": "Все мы смертны I"
+      }
+    },
+    "text": "No One Lives Forever I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

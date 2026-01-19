@@ -1,0 +1,348 @@
+{
+  "_id": "map_sr2_paradise",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 197,
+        "g": 197,
+        "r": 197
+      },
+      {
+        "a": 255,
+        "b": 37,
+        "g": 80,
+        "r": 92
+      },
+      {
+        "a": 255,
+        "b": 60,
+        "g": 131,
+        "r": 151
+      },
+      {
+        "a": 255,
+        "b": 103,
+        "g": 174,
+        "r": 194
+      },
+      {
+        "a": 255,
+        "b": 183,
+        "g": 183,
+        "r": 183
+      },
+      {
+        "a": 255,
+        "b": 209,
+        "g": 209,
+        "r": 209
+      },
+      {
+        "a": 255,
+        "b": 249,
+        "g": 198,
+        "r": 113
+      },
+      {
+        "a": 255,
+        "b": 179,
+        "g": 184,
+        "r": 211
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 130,
+        "g": 109,
+        "r": 245
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_island_assault",
+      "barrier_1_team_1": 113.5,
+      "barrier_1_team_2": 142.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 1.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 256,
+      "y": 48,
+      "z": 96
+    },
+    "spawn_points": [
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 34.5,
+          "y": 11,
+          "z": 59.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 221.5,
+          "y": 11,
+          "z": 59.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 128,
+          "y": 9,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 7,
+          "z": 91
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 13,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 71,
+          "y": 14,
+          "z": 65
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 7,
+          "z": 9
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 9,
+          "z": 76.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 11,
+          "z": 59
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 97,
+          "y": 9,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 52,
+          "y": 21,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 183,
+          "y": 14,
+          "z": 65
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 157,
+          "y": 9,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 200,
+          "y": 21,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Swim, jump, dig, and build your way to victory.  Two Cubes and a Base.",
+        "translation": "Schwimmt, springt, baut und buddelt euch zum Sieg. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Swim, jump, dig, and build your way to victory.  Two Cubes and a Base.",
+        "translation": "Cava más, salta más, construye más y... nada más.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Swim, jump, dig, and build your way to victory.  Two Cubes and a Base.",
+        "translation": "Tous à l’eau pour rafler la victoire ! Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Swim, jump, dig, and build your way to victory.  Two Cubes and a Base.",
+        "translation": "Nade, pule, cave e construa para sair vitorioso. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Swim, jump, dig, and build your way to victory.  Two Cubes and a Base.",
+        "translation": "Прыгай, ныряй, строй, побеждай. Два куба и база."
+      }
+    },
+    "text": "Swim, jump, dig, and build your way to victory.  Two Cubes and a Base."
+  },
+  "image": "https://i.gyazo.com/1d169ab03e2b13536b1f06ebe8d3319e.png",
+  "large_image": "https://i.gyazo.com/5b50a11de845b9faad464a8593eace49.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Paradise",
+        "translation": "Paradise"
+      },
+      "es": {
+        "original": "Paradise",
+        "translation": "Paradise"
+      },
+      "fr": {
+        "original": "Paradise",
+        "translation": "Paradise"
+      },
+      "pt": {
+        "original": "Paradise",
+        "translation": "Paradise"
+      },
+      "ru": {
+        "original": "Paradise",
+        "translation": "Paradise"
+      }
+    },
+    "text": "Paradise"
+  },
+  "scope": "public"
+}

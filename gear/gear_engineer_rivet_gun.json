@@ -81,7 +81,7 @@
     "reload_time": 2,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -112,23 +112,23 @@
         "type": "projectile"
       },
       "bullets": {
-        "count": 11
+        "count": 14
       },
       "hit_effect": {
-        "crit_modifier": 1.35,
+        "crit_modifier": 1.25,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,
           "melee": false,
           "mining": false,
           "objective_damage": 0,
-          "player_damage": 3,
-          "world_damage": 3
+          "player_damage": 2,
+          "world_damage": 2
         },
         "falloff": {
-          "max_damage_range": 8,
+          "max_damage_range": 5,
           "max_range": 30,
-          "min_damage_range": 20,
+          "min_damage_range": 15,
           "reduction_coeff": 0.8
         },
         "impact": "impact_engineer_nail_gun_hit",

@@ -1,0 +1,93 @@
+{
+  "_id": "perk_off_breadwinner_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Your kills earn team mates 50 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "+50 Bausteine pro Kill von dir für dein Team / -40 % Bausteine pro Kill für dich"
+      },
+      "es": {
+        "original": "Your kills earn team mates 50 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "+50 cubos adicionales para tu equipo cuando mates enemigos / -40% cubos por víctima para ti"
+      },
+      "fr": {
+        "original": "Your kills earn team mates 50 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "Briques récupérées : +50 par victime (équipe) / Briques récupérées : -40 % par victime (individuel)"
+      },
+      "pt": {
+        "original": "Your kills earn team mates 50 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "Seus abates rendem 50 tijolos a mais para seus colegas de equipe / Você recebe 40% a menos de tijolos por abate"
+      },
+      "ru": {
+        "original": "Your kills earn team mates 50 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "Ваша команда получает 50 дополнительных кирпичей за убитых вами врагов. / При этом вы получаете за убитых врагов на 40% меньше кирпичей."
+      }
+    },
+    "text": "Your kills earn team mates 100 extra Bricks / You earn 60% less Bricks per kill"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_breadwinner",
+  "label": "breadwinner",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Breadwinner ",
+        "translation": "Brotverdiener"
+      },
+      "es": {
+        "original": "Breadwinner ",
+        "translation": "Ganarse el pan"
+      },
+      "fr": {
+        "original": "Breadwinner ",
+        "translation": "Gagne-pain"
+      },
+      "pt": {
+        "original": "Breadwinner ",
+        "translation": "Provedor"
+      },
+      "ru": {
+        "original": "Breadwinner ",
+        "translation": "Добытчик"
+      }
+    },
+    "text": "Breadwinner "
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_breadwinner_pos_3",
+        "effect_perk_breadwinner_neg_3"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "offensive"
+}

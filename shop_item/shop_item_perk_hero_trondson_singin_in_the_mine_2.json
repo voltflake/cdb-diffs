@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_trondson_singin_in_the_mine_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_trondson_singin_in_the_mine_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 4 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "+4 Flächenerweiterung der aktiven Fähigkeit 'Heigh-Ho' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Heigh-Ho'"
+      },
+      "es": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 4 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "+4 espacios radio de la destreza Hey ho / +5 segundos tiempo de recarga de la destreza Hey ho"
+      },
+      "fr": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 4 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Appel de la mine – Portée : +4 / Appel de la mine – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 4 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Escavando e Cantando em 4 / Aumenta o tempo de espera da Habilidade Ativa Escavando e Cantando em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the radius of Heigh-Ho Active Ability by 4 / Increases Heigh-Ho Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Хей-хо! на 4 / Повышает время перезарядки активной способности Хей-хо! на 5 сек."
+      }
+    },
+    "text": "Increases the radius of Heigh-Ho Active Ability by 4 / Increases Heigh-Ho Active Ability cooldown by 6 seconds"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_trondson_sing",
+  "is_new": false,
+  "items": [
+    "perk_hero_trondson_singin_in_the_mine_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Singin' in the Mine II",
+        "translation": "Minengesang II"
+      },
+      "es": {
+        "original": "Singin' in the Mine II",
+        "translation": "Cantando en la mina II"
+      },
+      "fr": {
+        "original": "Singin' in the Mine II",
+        "translation": "On rentre du boulot II"
+      },
+      "pt": {
+        "original": "Singin' in the Mine II",
+        "translation": "Cantando na Mina II"
+      },
+      "ru": {
+        "original": "Singin' in the Mine II",
+        "translation": "Пение на рудниках II"
+      }
+    },
+    "text": "Singin' in the Mine II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros"
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

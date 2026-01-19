@@ -1,0 +1,15 @@
+{
+  "_id": "effect_levelup_engineer_8",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "objective_resource_bonus": 0.1
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

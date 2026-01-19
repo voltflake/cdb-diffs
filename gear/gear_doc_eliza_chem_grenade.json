@@ -4,7 +4,7 @@
     {
       "pool": {
         "base_regen": 0.25,
-        "pool_size": 6
+        "pool_size": 8
       }
     }
   ],
@@ -67,7 +67,7 @@
   "pickup_time": 0.3,
   "prefab": "acid_grenade",
   "primary_fire_icon": "eliza_icon_w2_grenade",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",

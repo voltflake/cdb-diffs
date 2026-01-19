@@ -1,0 +1,171 @@
+{
+  "_id": "gear_astro_raygun_auto_2",
+  "ammo": [
+    {
+      "mag_size": 37,
+      "pool": {
+        "base_regen": 15,
+        "pool_size": 238
+      }
+    }
+  ],
+  "animation_tag": "raygun",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -0.5,
+    "jump_mod": 1,
+    "max_bloom": 3,
+    "move_mod": 1,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Rapid firing plasma projector. <BINDING_CAST2> to aim.",
+        "translation": "Schnell feuernde Plasma-Projektile. <BINDING_CAST2> zum Zielen."
+      },
+      "es": {
+        "original": "Rapid firing plasma projector. <BINDING_CAST2> to aim.",
+        "translation": "Arma de rayos. <BINDING_CAST2> para apuntar con precisión."
+      },
+      "fr": {
+        "original": "Rapid firing plasma projector. <BINDING_CAST2> to aim.",
+        "translation": "Un puissant projecteur de plasma. L'action secondaire (<BINDING_CAST2>) permet de viser."
+      },
+      "pt": {
+        "original": "Rapid firing plasma projector. <BINDING_CAST2> to aim.",
+        "translation": "Projetor de plasma de disparos rápidos. Aperte <BINDING_CAST2> para mirar."
+      },
+      "ru": {
+        "original": "Rapid firing plasma projector. <BINDING_CAST2> to aim.",
+        "translation": "Скорострельное плазменное оружие. Используй <BINDING_CAST2> для прицеливания."
+      }
+    },
+    "text": "Rapid firing plasma projector. <BINDING_CAST2> to aim."
+  },
+  "drop_time": 0.1,
+  "equip_effects": [],
+  "icon": "weaponicon_astro_W1",
+  "killscore_icon": "icon_killscore_raygun",
+  "name": {
+    "data": {
+      "de": {
+        "original": "P.P.P.",
+        "translation": "P.P.P."
+      },
+      "es": {
+        "original": "P.P.P.",
+        "translation": "Pistola galáctica"
+      },
+      "fr": {
+        "original": "P.P.P.",
+        "translation": "P.P.P."
+      },
+      "pt": {
+        "original": "P.P.P.",
+        "translation": "P.P.P."
+      },
+      "ru": {
+        "original": "P.P.P.",
+        "translation": "Плазмомет"
+      }
+    },
+    "text": "P.P.P."
+  },
+  "pickup_time": 0.4,
+  "prefab": "raygun",
+  "primary_fire_icon": "astro_icon_W1_raygun",
+  "reload": {
+    "reload_time": 2.25,
+    "type": "full_clip"
+  },
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 25,
+      "preview_max_range": 40,
+      "show_in_ads": true,
+      "type": "crosshair"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.1,
+      "bullet": {
+        "min_speed": 400,
+        "projectile_key": "projectile_astro_raygun_pulse",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.25,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 6,
+          "world_damage": 6
+        },
+        "falloff": {
+          "max_damage_range": 25,
+          "max_range": 40,
+          "min_damage_range": 40,
+          "reduction_coeff": 0.7
+        },
+        "impact": "impact_astro_raygun_hit",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": true,
+      "range": 40,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 30,
+        "clearance": 0.5,
+        "first_modifier": 1,
+        "horizontal_tolerance": 1.5,
+        "magnitude": 0.5,
+        "magnitude_variance": 0.5,
+        "persistent_recovery": true,
+        "recovery": 3,
+        "vertical_tolerance": 1.5
+      },
+      "timing": {
+        "attack_time": 0.175,
+        "pre_attack_time": 0.0001
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "camera_fov": 45,
+      "cone_of_fire": {
+        "angle": 0.5,
+        "crouch_mod": -0.5,
+        "jump_mod": 1,
+        "max_bloom": 3,
+        "move_mod": 1,
+        "reset_delay": 0.2,
+        "reset_speed": 15
+      },
+      "move_speed_mod": 0.5,
+      "scope": false,
+      "type": "aiming"
+    }
+  ]
+}

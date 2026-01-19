@@ -1,0 +1,87 @@
+{
+  "_id": "shop_item_bundle_brainspack",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Here's a Brainy bundle for players who are in it to win it! At only 1150 Platinum, this is a better than 33% discount off buying them separately! \n\nSupport your team with Doc Eliza, our devious doctor who's as happy to harm as she is to heal. Also included is Vander Graaf, the master of madcap dance moves and electrical destruction. Rounding out the trio is Dream Genie - every hero's nightmare - who will take to the battlefield and turn the tide with her Jinx ability, long-range building and deadly magical shards.  ",
+        "translation": "Wer schlau ist, holt sich unser Geniehelden-Paket! Mit nur 1.150 Platinbarren ist es günstiger, als ein Rabatt von 33 % auf individuelle Helden!\n\nUnterstütze dein Team mit Doc Eliza, unserer verschlagene Doktorin, die dein Team genauso gerne heilt wie sie andere Helden vernichtet. Außerdem bekommst du Vander Graaf, den Meister der elektrischen Zerstörung. Das Trio wird durch Dream Genie komplettiert, die mit ihren Flüchen, Baufähigkeiten auf Distanz und tödlichen Magiesplittern der Albtraum eines jeden Helden ist."
+      },
+      "es": {
+        "original": "Here's a Brainy bundle for players who are in it to win it! At only 1150 Platinum, this is a better than 33% discount off buying them separately! \n\nSupport your team with Doc Eliza, our devious doctor who's as happy to harm as she is to heal. Also included is Vander Graaf, the master of madcap dance moves and electrical destruction. Rounding out the trio is Dream Genie - every hero's nightmare - who will take to the battlefield and turn the tide with her Jinx ability, long-range building and deadly magical shards.  ",
+        "translation": "¡Tres personajes de clase Inteligencia por 1150 barras de platino!\n¡Ahorra más del 33% que si los compraras por separado!\n\n¡Adquiere este paquete y podrás jugar con Eliza, Vander Graaf y Dream Genie cuando quieras!"
+      },
+      "fr": {
+        "original": "Here's a Brainy bundle for players who are in it to win it! At only 1150 Platinum, this is a better than 33% discount off buying them separately! \n\nSupport your team with Doc Eliza, our devious doctor who's as happy to harm as she is to heal. Also included is Vander Graaf, the master of madcap dance moves and electrical destruction. Rounding out the trio is Dream Genie - every hero's nightmare - who will take to the battlefield and turn the tide with her Jinx ability, long-range building and deadly magical shards.  ",
+        "translation": "Un pack de héros de la classe « Cerveaux » pour seulement 1150 lingots de platine ! Voilà qui est encore plus intéressant qu'une réduction de 33 % sur leur prix individuel !\n\nSoutenez votre équipe avec Doc Eliza, notre docteur fou qui aime autant torturer que soigner, ou devenez le roi du dance-floor et le maître de l'électricité avec Vander Graff. Et si cela ne vous suffit pas, incarnez Dream Genie, le cauchemar de tout héros, qui peut changer le cours d'une bataille grâce à sa capacité Malédiction, ses constructions à longue distance et ses pointes d'énergie mortelles."
+      },
+      "pt": {
+        "original": "Here's a Brainy bundle for players who are in it to win it! At only 1150 Platinum, this is a better than 33% discount off buying them separately! \n\nSupport your team with Doc Eliza, our devious doctor who's as happy to harm as she is to heal. Also included is Vander Graaf, the master of madcap dance moves and electrical destruction. Rounding out the trio is Dream Genie - every hero's nightmare - who will take to the battlefield and turn the tide with her Jinx ability, long-range building and deadly magical shards.  ",
+        "translation": "Aqui está um pacote mental para os jogadores que querem vencer! Por apenas 1150 barras de platina, isso é melhor que um desconto de 33% comprando-os separadamente! \n\nApoie sua equipe com Doc Eliza, nossa maliciosa doutora que fica tão feliz em ferir quanto curar. Também está incluso Vander Graaf, o mestre da dança e da destruição elétrica. Fechando o trio, temos Dream Genie - o pesadelo de todos os heróis - que toma conta do campo de batalha e vira o jogo com sua habilidade de Maldição, construção à distância e fragmentos mágicos mortais."
+      },
+      "ru": {
+        "original": "Here's a Brainy bundle for players who are in it to win it! At only 1150 Platinum, this is a better than 33% discount off buying them separately! \n\nSupport your team with Doc Eliza, our devious doctor who's as happy to harm as she is to heal. Also included is Vander Graaf, the master of madcap dance moves and electrical destruction. Rounding out the trio is Dream Genie - every hero's nightmare - who will take to the battlefield and turn the tide with her Jinx ability, long-range building and deadly magical shards.  ",
+        "translation": "А вот и набор для самых мозговитых! Всего за 1150 платиновых слитков, что выгоднее, чем скидка 33% на каждого по отдельности! \n\n Поддержку своей команде обеспечит безумная Doc Eliza: женщина-ученый, которая одинаково хорошо и лечит, и убивает. Здесь есть и Vander Graaf — повелитель электричества и просто убийственный танцор. И заканчивает тройку героев ужасающая Dream Genie: она способна строить сооружения с большого расстояния, колдовать наступательную магию и переворачивать все с ног на голову с помощью способности «Проклятье». "
+      }
+    },
+    "text": "Here's a Brainy bundle for players who are in it to win it! At only 1150 Platinum, this is a better than 33% discount off buying them separately! \n\nSupport your team with Doc Eliza, our devious doctor who's as happy to harm as she is to heal. Also included is Vander Graaf, the master of madcap dance moves and electrical destruction. Rounding out the trio is Dream Genie - every hero's nightmare - who will take to the battlefield and turn the tide with her Jinx ability, long-range building and deadly magical shards.  "
+  },
+  "featured_image": "shop_brains_bundle_featured",
+  "free_to_try": false,
+  "image": "shop_brains_bundle_featured",
+  "is_new": false,
+  "items": [
+    "unit_hero_magnus",
+    "unit_hero_djinn",
+    "unit_hero_doc_eliza"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Brains Hero Pack",
+        "translation": "Geniehelden-Paket"
+      },
+      "es": {
+        "original": "Brains Hero Pack",
+        "translation": "Personajes - Inteligencia"
+      },
+      "fr": {
+        "original": "Brains Hero Pack",
+        "translation": "Pack de héros (Cerveaux)"
+      },
+      "pt": {
+        "original": "Brains Hero Pack",
+        "translation": "Pacote de Heróis (Mente)"
+      },
+      "ru": {
+        "original": "Brains Hero Pack",
+        "translation": "Набор героев «Голова»"
+      }
+    },
+    "text": "Brains Hero Pack"
+  },
+  "price_real": 2100,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "",
+        "translation": ""
+      },
+      "es": {
+        "original": "",
+        "translation": ""
+      },
+      "fr": {
+        "original": "",
+        "translation": ""
+      },
+      "pt": {
+        "original": "",
+        "translation": ""
+      }
+    },
+    "text": ""
+  }
+}

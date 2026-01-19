@@ -6,7 +6,7 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "active_ability_key": "ability_kira_jpop_star",
+    "active_ability_key": "ability_kira_jpop_star_0",
     "aim_assist_ads_size": {
       "x": 2,
       "y": 2,
@@ -292,51 +292,92 @@
     "swim_sprint_speed": 4,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Diva"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_kira_diva"
-        ]
-      },
-      "5": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Pink Camo Sandbag"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_block_sandbag_kira",
-          "badge_icon_kira_pink_camo_sandbag"
-        ]
-      },
-      "10": {
-        "description": {
-          "data": {},
-          "text": "Title: Kawaii"
+          "data": {
+            "de": {
+              "original": "Title: Kawaii & Gold Bars: 100",
+              "translation": "Titel: Kawaii & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Kawaii & Gold Bars: 100",
+              "translation": "Título: Kawaii\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Kawaii & Gold Bars: 100",
+              "translation": "Titre : Kawaii, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Kawaii & Gold Bars: 100",
+              "translation": "Título: Kawaii e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Kawaii & Gold Bars: 100",
+              "translation": "Звание: Милашка, бонус золота: 100"
+            }
+          },
+          "text": "Title: Kawaii & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_kira_kawaii"
         ]
       },
-      "15": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Pink Bounce Pad"
+          "data": {
+            "de": {
+              "original": "Badge: Kitty Doll & Gold Bars: 100",
+              "translation": "Abzeichen: Kitty-Puppe & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Kitty Doll & Gold Bars: 100",
+              "translation": "Distinción: Gato volador\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Kitty Doll & Gold Bars: 100",
+              "translation": "Insigne : Chaton mignon, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Kitty Doll & Gold Bars: 100",
+              "translation": "Distintivo: Gatinho e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Kitty Doll & Gold Bars: 100",
+              "translation": "Значок: игрушечный котенок, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Kitty Doll & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_bounce_kira",
-          "badge_icon_kira_pink_bounce_pad"
+          "badge_icon_kira_kitty_doll"
         ]
       },
-      "25": {
+      "3": {
         "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Kitties!",
+              "translation": "Rahmen: Kätzchen!"
+            },
+            "es": {
+              "original": "Border: Kitties!",
+              "translation": "Borde: Gatitos"
+            },
+            "fr": {
+              "original": "Border: Kitties!",
+              "translation": "Bordure : Miaou !"
+            },
+            "pt": {
+              "original": "Border: Kitties!",
+              "translation": "Borda: Gatinhos!"
+            },
+            "ru": {
+              "original": "Border: Kitties!",
+              "translation": "Рамка: Котята!"
+            }
+          },
           "text": "Border: Kitties!"
         },
         "device_scope": "all",
@@ -344,59 +385,90 @@
           "badge_border_kira_1"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Kitty Doll"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
         },
         "device_scope": "all",
-        "items": [
-          "badge_icon_kira_kitty_doll"
-        ]
+        "items": []
       },
-      "75": {
+      "5": {
         "description": {
-          "data": {},
-          "text": "Title: Otaku"
+          "data": {
+            "de": {
+              "original": "Title Otaku & Gold Bars: 200",
+              "translation": "Titel: Otaku & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title Otaku & Gold Bars: 200",
+              "translation": "Título: Otaku\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title Otaku & Gold Bars: 200",
+              "translation": "Titre : Otaku, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title Otaku & Gold Bars: 200",
+              "translation": "Título: Otaku e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title Otaku & Gold Bars: 200",
+              "translation": "Звание: Фанатик, бонус золота: 200"
+            }
+          },
+          "text": "Title Otaku & Gold Bars: 200"
         },
         "device_scope": "all",
         "items": [
           "badge_title_kira_otaku"
         ]
       },
-      "100": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Badge: Hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_kira_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Pop Idol"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_kira_pop_idol"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
-          "text": "Border: Pretty!"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_kira_2"
-        ]
-      },
-      "250": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Badge: Microphone",
+              "translation": "Abzeichen: Mikrofon"
+            },
+            "es": {
+              "original": "Badge: Microphone",
+              "translation": "Distinción: Micrófono"
+            },
+            "fr": {
+              "original": "Badge: Microphone",
+              "translation": "Insigne : Microphone"
+            },
+            "pt": {
+              "original": "Badge: Microphone",
+              "translation": "Distintivo: Microfone"
+            },
+            "ru": {
+              "original": "Badge: Microphone",
+              "translation": "Значок: микрофон"
+            }
+          },
           "text": "Badge: Microphone"
         },
         "device_scope": "all",
@@ -404,14 +476,429 @@
           "badge_icon_kira_microphone"
         ]
       },
-      "500": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: Shooting Star"
+          "data": {
+            "de": {
+              "original": "Border: Pretty! ",
+              "translation": "Rahmen: Schick!"
+            },
+            "es": {
+              "original": "Border: Pretty! ",
+              "translation": "Borde: Corazones y flores"
+            },
+            "fr": {
+              "original": "Border: Pretty! ",
+              "translation": "Bordure : Kawaii"
+            },
+            "pt": {
+              "original": "Border: Pretty! ",
+              "translation": "Borda: Que Bonitinho!"
+            },
+            "ru": {
+              "original": "Border: Pretty! ",
+              "translation": "Рамка: Просто прелесть! "
+            }
+          },
+          "text": "Border: Pretty! "
         },
         "device_scope": "all",
         "items": [
+          "badge_border_kira_2"
+        ]
+      },
+      "8": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Pop Idol",
+              "translation": "Titel: Pop-Idol"
+            },
+            "es": {
+              "original": "Title: Pop Idol",
+              "translation": "Título: Estrella pop"
+            },
+            "fr": {
+              "original": "Title: Pop Idol",
+              "translation": "Titre : Idole de la pop"
+            },
+            "pt": {
+              "original": "Title: Pop Idol",
+              "translation": "Título: Ídolo Pop"
+            },
+            "ru": {
+              "original": "Title: Pop Idol",
+              "translation": "Звание: Кумир миллионов"
+            }
+          },
+          "text": "Title: Pop Idol"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kira_pop_idol"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Pink Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Pinker Tarnsandsack, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Pink Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Arena camuflada rosa\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Pink Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Bloc de sable camouflé rose, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Pink Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Saco de Areia Camuflado Rosa, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Pink Camo Sandbag, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: розовый камуфляжный мешок с песком, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Pink Camo Sandbag, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_sandbag_kira",
+          "badge_icon_kira_pink_camo_sandbag"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Pink Bounce Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Pinker Sprungblock, Abzeichen, Title & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Pink Bounce Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Resorte rosa\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Pink Bounce Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Bloc à ressort rose, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Pink Bounce Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Pula-pula Rosa, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Pink Bounce Pad, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: розовый батут, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Pink Bounce Pad, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_bounce_kira",
+          "badge_icon_kira_pink_bounce_pad",
           "badge_title_kira_shooting_star"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kira_100",
+          "badge_title_kira_diva"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

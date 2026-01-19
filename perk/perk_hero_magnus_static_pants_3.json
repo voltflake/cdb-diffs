@@ -1,0 +1,127 @@
+{
+  "_id": "perk_hero_magnus_static_pants_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo regeneration when sprinting increased by 40% / Weapon swap time increased by 30%",
+        "translation": "+40 % Munitionserneuerung beim Rennen / +30 % Waffenwechselzeit"
+      },
+      "es": {
+        "original": "Ammo regeneration when sprinting increased by 40% / Weapon swap time increased by 30%",
+        "translation": "+40% regeneración de municiones al correr / -30% velocidad de cambio de arma"
+      },
+      "fr": {
+        "original": "Ammo regeneration when sprinting increased by 40% / Weapon swap time increased by 30%",
+        "translation": "Munitions récupérées (mode course) : +40 % / Temps de changement d'arme : +30 %"
+      },
+      "pt": {
+        "original": "Ammo regeneration when sprinting increased by 40% / Weapon swap time increased by 30%",
+        "translation": "Regeneração de munição ao dar arrancadas aumentada em 40% / Tempo de troca de armas aumentado em 30%"
+      },
+      "ru": {
+        "original": "Ammo regeneration when sprinting increased by 40% / Weapon swap time increased by 30%",
+        "translation": "Во время бега запас боеприпасов будет восполняться на 40% быстрее. / Смена оружия будет занимать на 30% дольше времени."
+      }
+    },
+    "text": "Ammo regeneration when sprinting increased by 60% / Weapon swap time increased by 75%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_magnus",
+  "icon": "shop_perk_hero_magnus_static_pants",
+  "label": "static_pants",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Static Pants",
+        "translation": "Statikhosen"
+      },
+      "es": {
+        "original": "Static Pants",
+        "translation": "Pantalones electroestáticos"
+      },
+      "fr": {
+        "original": "Static Pants",
+        "translation": "L'électricité dans la peau"
+      },
+      "pt": {
+        "original": "Static Pants",
+        "translation": "Calças Estáticas"
+      },
+      "ru": {
+        "original": "Static Pants",
+        "translation": "Наэлектризованные штаны"
+      }
+    },
+    "text": "Static Pants"
+  },
+  "perk_mods": [
+    {
+      "replace_effects": [
+        "effect_hero_magnus_static_boots_static_pants_3"
+      ],
+      "type": "passive"
+    },
+    {
+      "constant": [
+        "effect_perk_static_pants_neg_3"
+      ],
+      "type": "effect"
+    },
+    {
+      "replace_from": [
+        "device_block_ice",
+        "device_astro_orbital_beacon",
+        "device_boxer_gravity_well",
+        "device_cogwheel_mortar",
+        "device_djinn_lamp",
+        "device_eliza_acid_trap",
+        "device_engineer_turret",
+        "device_hunter_tiki",
+        "device_kira_portal",
+        "device_kreepy_box",
+        "device_ninja_nest",
+        "device_ninja_nest_bird",
+        "device_roly_toxic_waste",
+        "device_sarge_bomb",
+        "device_generic_respawn_point",
+        "device_generic_respawn_point_sarge",
+        "device_generic_respawn_point_cogwheel",
+        "device_generic_radar",
+        "device_generic_radar_cogwheel",
+        "device_generic_radar_engineer",
+        "device_block_bounce",
+        "device_block_fast_movement"
+      ],
+      "replace_to": "device_block_crate",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

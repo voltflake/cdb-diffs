@@ -1,0 +1,200 @@
+{
+  "_id": "gear_roly_tank_ball_rocket_fatmobile_3",
+  "ammo": [
+    {
+      "pool": {
+        "base_regen": 1,
+        "pool_size": 20
+      }
+    }
+  ],
+  "animation_tag": "",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -0.5,
+    "jump_mod": 12,
+    "max_bloom": 12,
+    "move_mod": 6,
+    "reset_delay": 0.2,
+    "reset_speed": 2
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Fire the TankBall's boosters with <BINDING_CAST1> for a short dashing attack. Use <BINDING_CAST2> to vent booster fuel, creating pools of bubbling Toxic Goo behind Roly Poly Fat Fat.",
+        "translation": "Feuer die Booster des TankBalls für einen kurzen Sturmangriff ab (<BINDING_CAST1>) oder entlass deinen Boostertreibstoff, um schön giftigen Glibber hinter Roly Poly Fat Fat zu verteilen (<BINDING_CAST2>)."
+      },
+      "es": {
+        "original": "Fire the TankBall's boosters with <BINDING_CAST1> for a short dashing attack. Use <BINDING_CAST2> to vent booster fuel, creating pools of bubbling Toxic Goo behind Roly Poly Fat Fat.",
+        "translation": "Oprime <BINDING_CAST1> para propulsarte rápidamente durante un instante. Oprime <BINDING_CAST2> para liberar lastre de combustible y dejar un charco de líquido tóxico pegajoso."
+      },
+      "fr": {
+        "original": "Fire the TankBall's boosters with <BINDING_CAST1> for a short dashing attack. Use <BINDING_CAST2> to vent booster fuel, creating pools of bubbling Toxic Goo behind Roly Poly Fat Fat.",
+        "translation": "Actionnez le Roquettoboost grâce à l'action principale (<BINDING_CAST1>) pour foncer sur vos ennemis. L'action secondaire (<BINDING_CAST2>) laisse des flaques de boue toxique derrière Roly Poly Fat Fat."
+      },
+      "pt": {
+        "original": "Fire the TankBall's boosters with <BINDING_CAST1> for a short dashing attack. Use <BINDING_CAST2> to vent booster fuel, creating pools of bubbling Toxic Goo behind Roly Poly Fat Fat.",
+        "translation": "Acione os propulsores da TanqueBola com <BINDING_CAST1> para realizar um curto ataque de propulsão. Use <BINDING_CAST2> para liberar o combustível dos propulsores, criando poças de Gosma Tóxica borbulhante atrás de Roly Poly Fat Fat."
+      },
+      "ru": {
+        "original": "Fire the TankBall's boosters with <BINDING_CAST1> for a short dashing attack. Use <BINDING_CAST2> to vent booster fuel, creating pools of bubbling Toxic Goo behind Roly Poly Fat Fat.",
+        "translation": "<BINDING_CAST1> — выстрел с использованием пушечного усилителя (позволит сделать небольшой рывок в сторону врага). <BINDING_CAST2> — слить реактивное топливо (Roly Poly Fat Fat окутает облако едкого, ядовитого дыма)."
+      }
+    },
+    "text": "Fire the TankBall's boosters with <BINDING_CAST1> for a short dashing attack. Use <BINDING_CAST2> to vent booster fuel, creating pools of bubbling Toxic Goo behind Roly Poly Fat Fat."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_roly_W2",
+  "killscore_icon": "icon_killscore_roly_rocket",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Booster Rockets",
+        "translation": "Booster-Raketen"
+      },
+      "es": {
+        "original": "Booster Rockets",
+        "translation": "Propulsores"
+      },
+      "fr": {
+        "original": "Booster Rockets",
+        "translation": "Roquettoboost"
+      },
+      "pt": {
+        "original": "Booster Rockets",
+        "translation": "Foguetes Propulsores"
+      },
+      "ru": {
+        "original": "Booster Rockets",
+        "translation": "Реактивные ракеты"
+      }
+    },
+    "text": "Booster Rockets"
+  },
+  "pickup_time": 0.3,
+  "prefab": "tank_ball_rocket",
+  "primary_fire_icon": "roly_icon_W2_rocket",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 5,
+      "preview_max_range": 10,
+      "show_in_ads": false,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "can_hold_charge": false,
+      "charge_root": false,
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 10,
+              "world_damage": 10
+            },
+            "impact": "impact_melee_common",
+            "type": "damage"
+          },
+          {
+            "affect_caster": false,
+            "effect_range": 2,
+            "force": 10,
+            "linear_falloff": false,
+            "midair_force": 10,
+            "type": "knockback"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_without_collision": false,
+      "max_ammo_rate_multiplier": 1,
+      "max_charge_time": 0,
+      "max_dash_distance": 3.5,
+      "max_dash_time": 0.33,
+      "max_hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 10,
+              "world_damage": 10
+            },
+            "impact": "impact_melee_common",
+            "type": "damage"
+          },
+          {
+            "affect_caster": false,
+            "effect_range": 3,
+            "force": 10,
+            "linear_falloff": false,
+            "midair_force": 10,
+            "type": "knockback"
+          }
+        ],
+        "type": "bunch"
+      },
+      "min_ammo_rate_multiplier": 1,
+      "min_charge_time": 0,
+      "min_dash_distance": 3.5,
+      "min_dash_time": 0.33,
+      "type": "dash"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_roly_rocket_toxic_cloud"
+      },
+      "hit_on_out_of_range": true,
+      "range": 0,
+      "timing": {
+        "attack_time": 0.3
+      },
+      "type": "shot"
+    }
+  ]
+}

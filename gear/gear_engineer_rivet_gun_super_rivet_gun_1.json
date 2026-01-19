@@ -1,0 +1,173 @@
+{
+  "_id": "gear_engineer_rivet_gun_super_rivet_gun_1",
+  "ammo": [
+    {
+      "mag_size": 8,
+      "pool": {
+        "base_regen": 2,
+        "pool_size": 36
+      }
+    }
+  ],
+  "animation_tag": "Shotgun",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 12.5,
+    "crouch_mod": -2,
+    "jump_mod": 15,
+    "max_bloom": 20,
+    "move_mod": 1,
+    "reset_delay": 0.45,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Improvised short range \"shotgun\" for construction site warfare. Aim for concentrated shots.",
+        "translation": "Eine Art improvisierte \"Schrotflinte\" für das Schlachtfeld. Sehr gut für konzentrierte Angriffe auf kurze Distanz."
+      },
+      "es": {
+        "original": "Improvised short range \"shotgun\" for construction site warfare. Aim for concentrated shots.",
+        "translation": "Solía ser una herramienta de construcción, pero hoy es una escopeta de corto alcance. Haz clic derecho para apuntar con precisión."
+      },
+      "fr": {
+        "original": "Improvised short range \"shotgun\" for construction site warfare. Aim for concentrated shots.",
+        "translation": "Un « fusil » de courte portée improvisé, parfait pour les combats de chantiers. Visez pour un tir plus précis."
+      },
+      "pt": {
+        "original": "Improvised short range \"shotgun\" for construction site warfare. Aim for concentrated shots.",
+        "translation": "Uma pistola de curto alcance improvisada para batalhas no canteiro de obra. Mire para dar tiros concentrados."
+      },
+      "ru": {
+        "original": "Improvised short range \"shotgun\" for construction site warfare. Aim for concentrated shots.",
+        "translation": "Самодельный дробовик малой дальности для боевых действий на строительной площадке. Прицеливайся для ведения прицельного огня."
+      }
+    },
+    "text": "Improvised short range \"shotgun\" for construction site warfare. Aim for concentrated shots."
+  },
+  "drop_time": 0.1,
+  "equip_effects": [],
+  "icon": "weaponicon_engineer_W2",
+  "killscore_icon": "icon_killscore_nailgun",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Rivet Gun",
+        "translation": "Nietpistole"
+      },
+      "es": {
+        "original": "Rivet Gun",
+        "translation": "Pistola de remaches"
+      },
+      "fr": {
+        "original": "Rivet Gun",
+        "translation": "Fusil à rivets"
+      },
+      "pt": {
+        "original": "Rivet Gun",
+        "translation": "Pistola de Rebite"
+      },
+      "ru": {
+        "original": "Rivet Gun",
+        "translation": "Дробовик"
+      }
+    },
+    "text": "Rivet Gun"
+  },
+  "pickup_time": 0.4,
+  "prefab": "nail_gun",
+  "primary_fire_icon": "cyrus_icon_w1_nailgun",
+  "reload": {
+    "reload_time": 2.6,
+    "type": "full_clip"
+  },
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 5,
+      "preview_max_range": 30,
+      "show_in_ads": true,
+      "type": "crosshair"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 5,
+      "bullet": {
+        "min_speed": 150,
+        "projectile_key": "projectile_engineer_rivet_bullet",
+        "type": "projectile"
+      },
+      "bullets": {
+        "count": 14
+      },
+      "hit_effect": {
+        "crit_modifier": 1.25,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 2,
+          "world_damage": 2
+        },
+        "falloff": {
+          "max_damage_range": 5,
+          "max_range": 30,
+          "min_damage_range": 15,
+          "reduction_coeff": 0.8
+        },
+        "impact": "impact_engineer_nail_gun_hit",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 30,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "first_modifier": 1,
+        "horizontal_tolerance": 5,
+        "magnitude": 5,
+        "magnitude_variance": 2,
+        "persistent_recovery": true,
+        "recovery": 15,
+        "vertical_tolerance": 10
+      },
+      "timing": {
+        "attack_time": 0.5
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "camera_fov": 40,
+      "cone_of_fire": {
+        "angle": 8.5,
+        "crouch_mod": -2,
+        "jump_mod": 15,
+        "max_bloom": 15,
+        "move_mod": 1,
+        "reset_delay": 0.5,
+        "reset_speed": 15
+      },
+      "move_speed_mod": 0.5,
+      "scope": false,
+      "type": "aiming"
+    }
+  ]
+}

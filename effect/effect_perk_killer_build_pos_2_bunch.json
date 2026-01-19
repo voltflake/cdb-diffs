@@ -1,0 +1,21 @@
+{
+  "_id": "effect_perk_killer_build_pos_2_bunch",
+  "category": "effect",
+  "duration": 12,
+  "effect": {
+    "buffs": {
+      "build_speed": 0.75
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_buildspeed",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

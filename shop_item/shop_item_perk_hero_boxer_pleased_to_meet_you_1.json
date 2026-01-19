@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_boxer_pleased_to_meet_you_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Graviton Stance ammo increased by 1 / Graviton Stance reload time increased by 10%",
+        "translation": "+1 Munition für Gravitonhaltung / +10 % Nachladezeit für Gravitonhaltung "
+      },
+      "es": {
+        "original": "Graviton Stance ammo increased by 1 / Graviton Stance reload time increased by 10%",
+        "translation": "+1 munición de Puños de titanio / +10% tiempo de recarga de Puños de titanio"
+      },
+      "fr": {
+        "original": "Graviton Stance ammo increased by 1 / Graviton Stance reload time increased by 10%",
+        "translation": "Combat gravitationnel – Munitions : +1 / Combat gravitationnel – Temps de rechargement : +10 %"
+      },
+      "pt": {
+        "original": "Graviton Stance ammo increased by 1 / Graviton Stance reload time increased by 10%",
+        "translation": "Munição de Postura de Gráviton aumentada em 1 / Tempo de recarregamento de Postura de Gráviton aumentado em 10%"
+      },
+      "ru": {
+        "original": "Graviton Stance ammo increased by 1 / Graviton Stance reload time increased by 10%",
+        "translation": "+1 заряд энергии для притягивания врага к себе из стойки «Гравитон». / При этом скорость восстановления способности снижается на 10%."
+      }
+    },
+    "text": "Graviton Stance reload time reduced by 10% / Graviton Stance ammo pool size reduced by 1"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_boxer_to_meet_you",
+  "is_new": false,
+  "items": [
+    "perk_hero_boxer_pleased_to_meet_you_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Pleased To Meet You I",
+        "translation": "Kaffeekränzchen I"
+      },
+      "es": {
+        "original": "Pleased To Meet You I",
+        "translation": "Encuentros cercanos I"
+      },
+      "fr": {
+        "original": "Pleased To Meet You I",
+        "translation": "Enchanté ! I"
+      },
+      "pt": {
+        "original": "Pleased To Meet You I",
+        "translation": "Prazer em Conhecer I"
+      },
+      "ru": {
+        "original": "Pleased To Meet You I",
+        "translation": "Приятно познакомиться I"
+      }
+    },
+    "text": "Pleased To Meet You I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

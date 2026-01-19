@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_roly_adapatation_energy_drill_positive",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "mining_ammo_refill": 0.15,
+      "mining_health_refill": 0.2
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

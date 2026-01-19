@@ -1,0 +1,26 @@
+{
+  "_id": "effect_status_regen_ammo_extra",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "ammo_regen": 0.25
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericAmmo",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericIconAmmo",
+  "scope": "public",
+  "scores": 15
+}

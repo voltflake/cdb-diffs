@@ -1,0 +1,206 @@
+{
+  "_id": "gear_ninja_shuriken_bloody_bleeding_1",
+  "ammo": [
+    {
+      "pool": {
+        "base_regen": 1,
+        "pool_size": 30
+      }
+    }
+  ],
+  "animation_tag": "NinjaStar",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -0.5,
+    "jump_mod": 1,
+    "max_bloom": 3,
+    "move_mod": 1,
+    "reset_delay": 0.75,
+    "reset_speed": 3
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Throws a shuriken for damage and a bleed.  Alt-Fire to throw three at once.",
+        "translation": "Füg deinen Gegnern mit Shuriken Schaden zu und bringt sie zum Bluten. Dreifachladung mit Rechtsklick."
+      },
+      "es": {
+        "original": "Throws a shuriken for damage and a bleed.  Alt-Fire to throw three at once.",
+        "translation": "Haz clic para arrojar una estrella o clic derecho para lanzar tres a la vez."
+      },
+      "fr": {
+        "original": "Throws a shuriken for damage and a bleed.  Alt-Fire to throw three at once.",
+        "translation": "Permet de lancer un shuriken causant des dégâts et un effet de saignement. Utilisez l'action secondaire pour en lancer trois simultanément."
+      },
+      "pt": {
+        "original": "Throws a shuriken for damage and a bleed.  Alt-Fire to throw three at once.",
+        "translation": "Arremessa uma shuriken para causar danos e sangramento. Use o tiro secundário para lançar três de uma vez."
+      },
+      "ru": {
+        "original": "Throws a shuriken for damage and a bleed.  Alt-Fire to throw three at once.",
+        "translation": "Брось сюрикен, чтобы нанести урон и вызвать кровотечение. ПКМ позволяет швырнуть три сюрикена сразу."
+      }
+    },
+    "text": "Throws a shuriken for damage and a bleed.  Alt-Fire to throw three at once."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_ninja_W2",
+  "killscore_icon": "icon_killscore_ninjastar",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ninja Star",
+        "translation": "Ninja-Stern"
+      },
+      "es": {
+        "original": "Ninja Star",
+        "translation": "Estrella ninja"
+      },
+      "fr": {
+        "original": "Ninja Star",
+        "translation": "Shuriken"
+      },
+      "pt": {
+        "original": "Ninja Star",
+        "translation": "Estrela Ninja"
+      },
+      "ru": {
+        "original": "Ninja Star",
+        "translation": "Сюрикен"
+      }
+    },
+    "text": "Ninja Star"
+  },
+  "pickup_time": 0.3,
+  "prefab": "shuriken",
+  "primary_fire_icon": "shadow_icon_W2_shuriken",
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 20,
+      "preview_max_range": 40,
+      "show_in_ads": true,
+      "type": "broken_circle"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.5,
+      "bullet": {
+        "min_speed": 80,
+        "projectile_key": "projectile_ninja_shuriken_arc",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_bleed_bloody_bleeding_1"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1.5,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 13.5,
+              "world_damage": 13.5
+            },
+            "falloff": {
+              "max_damage_range": 20,
+              "max_range": 40,
+              "min_damage_range": 40,
+              "reduction_coeff": 0.7
+            },
+            "impact": "impact_melee_common",
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": true,
+      "range": 40,
+      "timing": {
+        "attack_time": 0.5,
+        "pre_attack_time": 0.1
+      },
+      "type": "shot"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 3,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 1,
+      "bullet": {
+        "min_speed": 80,
+        "projectile_key": "projectile_ninja_shuriken_arc",
+        "type": "projectile"
+      },
+      "bullets": {
+        "angle": 10,
+        "count": 3
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_bleed_bloody_bleeding_1"
+        ],
+        "impact": "impact_bullet_common",
+        "instant": [
+          {
+            "crit_modifier": 1.5,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 9,
+              "world_damage": 9
+            },
+            "falloff": {
+              "max_damage_range": 20,
+              "max_range": 40,
+              "min_damage_range": 40,
+              "reduction_coeff": 0.7
+            },
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": true,
+      "range": 30,
+      "timing": {
+        "attack_time": 0.7,
+        "pre_attack_time": 0.3
+      },
+      "type": "shot"
+    }
+  ]
+}

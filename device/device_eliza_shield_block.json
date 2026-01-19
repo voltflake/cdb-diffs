@@ -1,0 +1,66 @@
+{
+  "_id": "device_eliza_shield_block",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "es": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "fr": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "pt": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      },
+      "ru": {
+        "original": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station.",
+        "translation": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+      }
+    },
+    "text": "Device Block. Heals and grants ammo to any allied hero standing nearby. Stronger than a normal health or ammo station."
+  },
+  "device_levels": [
+    "unit_device_eliza_shield_block"
+  ],
+  "full_block": true,
+  "ghost_radius": 3.5,
+  "group_key": "device_group_eliza_shield_block",
+  "icon": "block_eliza_shield",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Super Supply Station",
+        "translation": "Heilstation"
+      },
+      "es": {
+        "original": "Super Supply Station",
+        "translation": "Bloque curativo"
+      },
+      "fr": {
+        "original": "Super Supply Station",
+        "translation": "Station de soins"
+      },
+      "pt": {
+        "original": "Super Supply Station",
+        "translation": "Estação de Cura"
+      },
+      "ru": {
+        "original": "Super Supply Station",
+        "translation": "Лечебный блок"
+      }
+    },
+    "text": "Super Supply Station"
+  },
+  "scope": "public"
+}

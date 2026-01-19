@@ -1,0 +1,856 @@
+{
+  "_id": "map_sr2_eco_city",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 234,
+        "g": 209,
+        "r": 96
+      },
+      {
+        "a": 255,
+        "b": 55,
+        "g": 55,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 145
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 234,
+        "g": 209,
+        "r": 96
+      },
+      {
+        "a": 255,
+        "b": 55,
+        "g": 55,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "barrier_1_team_1": 58.5,
+      "barrier_1_team_2": 85.5,
+      "barrier_2_team_1": 60.5,
+      "barrier_2_team_2": 84.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 3.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 6,
+    "size": {
+      "x": 144,
+      "y": 48,
+      "z": 84
+    },
+    "spawn_points": [
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 21,
+          "z": 19.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 21,
+          "z": 64.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 135.5,
+          "y": 21,
+          "z": 19.5
+        },
+        "team": "team2"
+      },
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 135.5,
+          "y": 21,
+          "z": 64.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 72,
+          "y": 23,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 72,
+          "y": 23,
+          "z": 21
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 72,
+          "y": 17,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 72,
+          "y": 17,
+          "z": 9
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 72,
+          "y": 30,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 42.5,
+          "y": 18.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 18.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 29,
+          "y": 16,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 18.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 18.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 42.5,
+          "y": 18.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 18.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 27.5,
+          "z": 42.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 18.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 18.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 111,
+          "y": 16,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 88.5,
+          "y": 18.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 106.5,
+          "y": 18.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 88.5,
+          "y": 18.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 101.5,
+          "y": 18.5,
+          "z": 79.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 106.5,
+          "y": 18.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 101.5,
+          "y": 18.5,
+          "z": 4.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 88.5,
+          "y": 18.5,
+          "z": 22.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 88.5,
+          "y": 18.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 112.5,
+          "y": 27.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {},
+    "text": "One base."
+  },
+  "image": "https://i.gyazo.com/af5b89accb0abb401a52e4b8a2eda50d.png",
+  "large_image": "Gui/Maps/map_sr2_eco_city",
+  "name": {
+    "data": {},
+    "text": "Eco City"
+  },
+  "scope": "public"
+}

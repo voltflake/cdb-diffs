@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_cogwheel_specialization_ballistic_armor_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "ammo_gain": -0.15
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

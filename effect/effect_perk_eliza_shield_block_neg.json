@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_eliza_shield_block_neg",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "ammo_regen": -0.1
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

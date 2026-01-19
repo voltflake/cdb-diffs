@@ -24,14 +24,14 @@
     "type": "on_damage_taken"
   },
   "gui_info": {
-    "icon": "gameplayeffects_shielded",
+    "icon": "gameplayeffects_electrification",
     "icon_form_type": "round",
     "icon_pos_type": "positive"
   },
   "labels": [],
   "positive": true,
-  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
-  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "prefab_player": "Prefabs/Effects/Constant/Player/SSAntimatterShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSAntimatterShield",
   "scope": "public",
   "scores": 15
 }

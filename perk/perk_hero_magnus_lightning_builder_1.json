@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_magnus_lightning_builder_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "15% increase to building speed / 10% increase to building costs",
+        "translation": "+15 % Bautempo / +10 % Baukosten"
+      },
+      "es": {
+        "original": "15% increase to building speed / 10% increase to building costs",
+        "translation": "+15% velocidad de construcción / +10% costo de construcción"
+      },
+      "fr": {
+        "original": "15% increase to building speed / 10% increase to building costs",
+        "translation": "Vitesse de construction : +15 % / Coûts de construction : +10 %"
+      },
+      "pt": {
+        "original": "15% increase to building speed / 10% increase to building costs",
+        "translation": "Aumento de 15% na velocidade de construção / Aumento de 10% no custo de construção"
+      },
+      "ru": {
+        "original": "15% increase to building speed / 10% increase to building costs",
+        "translation": "Постройки будут возводиться на 15% быстрее. / Стоимость строительства возрастет на 10%."
+      }
+    },
+    "text": "Building speed increased by 15% / Building costs increased by 5%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_magnus",
+  "icon": "shop_perk_hero_magnus_lightning_builder",
+  "label": "lightning_builder",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Lightning Builder",
+        "translation": "Blitzbau"
+      },
+      "es": {
+        "original": "Lightning Builder",
+        "translation": "Construcción relámpago"
+      },
+      "fr": {
+        "original": "Lightning Builder",
+        "translation": "Construction foudroyante"
+      },
+      "pt": {
+        "original": "Lightning Builder",
+        "translation": "Construção Relâmpago"
+      },
+      "ru": {
+        "original": "Lightning Builder",
+        "translation": "Светило строительства"
+      }
+    },
+    "text": "Lightning Builder"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_lightning_builder_pos_1"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_lightning_builder_neg_1"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

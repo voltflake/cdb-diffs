@@ -1,0 +1,26 @@
+{
+  "_id": "effect_hero_kreepy_banana_peel_daze",
+  "category": "effect",
+  "duration": 3,
+  "effect": {
+    "buffs": {
+      "sway": 15
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_kreepy",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Player/KreepyKillerKlownDebuff",
+  "prefab_unit": "",
+  "scope": "public",
+  "sound_for_player": {
+    "container_name": "character_sfx_kreepy",
+    "end_event_name": "ability_loop_end",
+    "start_event_name": "ability_loop_start"
+  }
+}

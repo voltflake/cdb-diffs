@@ -1,0 +1,93 @@
+{
+  "_id": "perk_off_killer_ammo_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "+10 % Munition beim Töten eines Gegners / -10 % Munitionsvorrat für alle Waffen"
+      },
+      "es": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "+10% municiones al matar enemigos / -10% reserva de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "Munitions récupérées (par victime) : +10 % / Munitions (toutes armes confondues) : -10 %"
+      },
+      "pt": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "Ganha 10% de munição ao matar heróis inimigos / Acervo de munição para todas as armas reduzido em 10%"
+      },
+      "ru": {
+        "original": "Gain 10% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%",
+        "translation": "+10% к боеприпасам, полученных при убийстве вражеского героя. / Количество боеприпасов для всего оружия уменьшится на 10%."
+      }
+    },
+    "text": "Gain 15% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_killer_ammo",
+  "label": "killer_ammo",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Ammo ",
+        "translation": "Killermunition"
+      },
+      "es": {
+        "original": "Killer Ammo ",
+        "translation": "Munición mortal"
+      },
+      "fr": {
+        "original": "Killer Ammo ",
+        "translation": "Artillerie lourde"
+      },
+      "pt": {
+        "original": "Killer Ammo ",
+        "translation": "Munição Assassina"
+      },
+      "ru": {
+        "original": "Killer Ammo ",
+        "translation": "Убить за патроны"
+      }
+    },
+    "text": "Killer Ammo "
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_killer_ammo_pos_1",
+        "effect_perk_killer_ammo_neg_1"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "offensive"
+}

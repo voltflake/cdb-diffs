@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_kira_kitty_party_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 10%",
+        "translation": "+1 Magazinplatz für den Kitty-Werfer / +10 % Nachladezeit beim Kitty-Werfer"
+      },
+      "es": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 10%",
+        "translation": "+1 munición de Lanzagatitos / +10% tiempo de recarga de Lanzagatitos"
+      },
+      "fr": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 10%",
+        "translation": "Lance-miaou – Capacité du chargeur : +1 / Lance-miaou – Temps de rechargement : +10 %"
+      },
+      "pt": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 10%",
+        "translation": "Tamanhos de pente de balas para o Lançador de Gatinho aumentados em 1 / Tempo de recarregamento do Lançador de Gatinho aumentado em 10%"
+      },
+      "ru": {
+        "original": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 10%",
+        "translation": "+1 к размеру обоймы для кошкомета. / +10% ко времени перезарядки кошкомета."
+      }
+    },
+    "text": "Kitty Launcher clip size increased by 1 / Kitty Launcher reload time increased by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kira_kitty_party",
+  "is_new": false,
+  "items": [
+    "perk_hero_kira_kitty_party_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kitty Party I",
+        "translation": "Kitty-Party I"
+      },
+      "es": {
+        "original": "Kitty Party I",
+        "translation": "Refugio para gatitos I"
+      },
+      "fr": {
+        "original": "Kitty Party I",
+        "translation": "Chat à sept vies I"
+      },
+      "pt": {
+        "original": "Kitty Party I",
+        "translation": "Gatos pra todo Lado I"
+      },
+      "ru": {
+        "original": "Kitty Party I",
+        "translation": "Котопульта I"
+      }
+    },
+    "text": "Kitty Party I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

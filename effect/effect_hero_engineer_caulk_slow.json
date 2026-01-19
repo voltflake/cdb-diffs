@@ -8,8 +8,7 @@
       "dash_time": 0.25,
       "jump_height": -0.5,
       "run_speed": -0.5,
-      "sprint_speed": -0.5,
-      "swim_speed": -0.5
+      "sprint_speed": -0.5
     },
     "targeting": {
       "affected_team": "opponent",
@@ -30,7 +29,8 @@
     "soft_control"
   ],
   "positive": false,
-  "prefab_player": "Prefabs/Effects/Constant/Unit/GenericSlow",
+  "prefab_player": "",
   "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericSlow",
-  "scope": "public"
+  "scope": "public",
+  "scores": 15
 }

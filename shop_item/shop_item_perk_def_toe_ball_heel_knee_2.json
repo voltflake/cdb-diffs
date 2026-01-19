@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_def_toe_ball_heel_knee_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_def_toe_ball_heel_knee_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "-65 % Fallschaden / -10 % Bewegungstempo"
+      },
+      "es": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "-65% daño por caída / -10% velocidad de desplazamiento"
+      },
+      "fr": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "Dégâts en cas de chute : - 65 % / Vitesse de déplacement : - 10 %"
+      },
+      "pt": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "Dano de queda reduzido em 65% / Velocidade de movimento reduzida em 10%"
+      },
+      "ru": {
+        "original": "Take 65% less fall damage / Movement speed is 10% slower",
+        "translation": "+65% к защите от травм при падении. / Скорость передвижения снижается на 10%."
+      }
+    },
+    "text": "Take 70% less fall damage / Reduce default Hero health pool by 6%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_ball_heel_knee",
+  "is_new": false,
+  "items": [
+    "perk_def_toe_ball_heel_knee_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Sanfte Landung II"
+      },
+      "es": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Caída libre II"
+      },
+      "fr": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Roulé-boulé II"
+      },
+      "pt": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Cai, Cai, Balão II"
+      },
+      "ru": {
+        "original": "Toe, Ball, Heel, Knee II",
+        "translation": "Кошачьи лапки II"
+      }
+    },
+    "text": "Toe, Ball, Heel, Knee II"
+  },
+  "price_virtual": 2500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "effect_hero_magnus_lightning_cage_perk_enter_the_thunderdome",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_hero_magnus_lightning_cage_hitting"
+    ],
+    "enter_effect": {
+      "crit_modifier": 1,
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 20,
+        "world_damage": 0
+      },
+      "targeting": {
+        "affected_team": "opponent",
+        "affected_units": [
+          "player"
+        ],
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "damage"
+    },
+    "interval": 1,
+    "interval_effects": [
+      {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 1.5,
+          "world_damage": 0
+        },
+        "targeting": {
+          "affected_team": "opponent",
+          "affected_units": [
+            "player"
+          ],
+          "caster_owned_only": false,
+          "ignore_caster": false
+        },
+        "type": "damage"
+      }
+    ],
+    "outer_radius": 5.5,
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

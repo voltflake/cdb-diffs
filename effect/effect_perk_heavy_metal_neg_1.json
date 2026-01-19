@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_heavy_metal_neg_1",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "run_speed": -0.05,
+      "sprint_speed": -0.05
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

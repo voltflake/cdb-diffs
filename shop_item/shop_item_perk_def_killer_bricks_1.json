@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_def_killer_bricks_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 10% extra Bricks for killing a Hero / Build times are 10% longer",
+        "translation": "+10 % Bausteine beim Töten eines Gegners / +10 % auf Bauzeiten"
+      },
+      "es": {
+        "original": "Gain 10% extra Bricks for killing a Hero / Build times are 10% longer",
+        "translation": "+10% cubos al matar a un enemigo / +10% tiempo de construcción"
+      },
+      "fr": {
+        "original": "Gain 10% extra Bricks for killing a Hero / Build times are 10% longer",
+        "translation": "Briques récupérées (par victime) : +10 % / Temps de construction (tous) : +10 %"
+      },
+      "pt": {
+        "original": "Gain 10% extra Bricks for killing a Hero / Build times are 10% longer",
+        "translation": "Ganha 10% mais tijolos ao matar um herói / Tempo de construção aumenta em 10%"
+      },
+      "ru": {
+        "original": "Gain 10% extra Bricks for killing a Hero / Build times are 10% longer",
+        "translation": "+10% к объему кирпичей, полученных за убийство вражеского героя. / Постройки будут возводиться на 10% дольше."
+      }
+    },
+    "text": "Gain 50% extra Bricks for killing a Hero and teammates gain 50 Bricks / Build times are 5% longer"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_killer_bricks",
+  "is_new": false,
+  "items": [
+    "perk_def_killer_bricks_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Bricks I",
+        "translation": "Killerbausteine I"
+      },
+      "es": {
+        "original": "Killer Bricks I",
+        "translation": "Cubos mortales I"
+      },
+      "fr": {
+        "original": "Killer Bricks I",
+        "translation": "Briques en série I"
+      },
+      "pt": {
+        "original": "Killer Bricks I",
+        "translation": "Tijolos Assassinos I"
+      },
+      "ru": {
+        "original": "Killer Bricks I",
+        "translation": "Убийственные кирпичи I"
+      }
+    },
+    "text": "Killer Bricks I"
+  },
+  "price_virtual": 500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_abe_earthquake",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds"
+      },
+      "es": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds"
+      },
+      "fr": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds"
+      },
+      "pt": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds"
+      },
+      "ru": {
+        "original": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds",
+        "translation": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds"
+      }
+    },
+    "text": "Changes active ability to Earthquake: Summon an earthquake block that damages all blocks in range / Increases Active Ability cooldown by 10 seconds"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_abe",
+  "icon": "shop_perk_def_killer_bricks",
+  "label": "earthquake",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "es": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "fr": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "pt": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      },
+      "ru": {
+        "original": "Earthquake",
+        "translation": "Earthquake"
+      }
+    },
+    "text": "Earthquake"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_abe_earthquake",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

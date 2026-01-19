@@ -1,0 +1,15 @@
+{
+  "_id": "effect_levelup_sarge_8",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "supply_resource_bonus": 0.1
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

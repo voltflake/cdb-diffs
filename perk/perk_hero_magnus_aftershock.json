@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_magnus_aftershock",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%",
+        "translation": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%"
+      },
+      "es": {
+        "original": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%",
+        "translation": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%"
+      },
+      "fr": {
+        "original": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%",
+        "translation": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%"
+      },
+      "pt": {
+        "original": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%",
+        "translation": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%"
+      },
+      "ru": {
+        "original": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%",
+        "translation": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%"
+      }
+    },
+    "text": "Targets hit by Vander's weapons suffer 3 seconds of 40% reduced healing / Decreases the magazine size of both weapons by 20%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_magnus",
+  "icon": "shop_perk_hero_boxer_static_disruption",
+  "label": "aftershock",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Aftershock",
+        "translation": "Aftershock"
+      },
+      "es": {
+        "original": "Aftershock",
+        "translation": "Aftershock"
+      },
+      "fr": {
+        "original": "Aftershock",
+        "translation": "Aftershock"
+      },
+      "pt": {
+        "original": "Aftershock",
+        "translation": "Aftershock"
+      },
+      "ru": {
+        "original": "Aftershock",
+        "translation": "Aftershock"
+      }
+    },
+    "text": "Aftershock"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_magnus_static_gloves",
+      "replace_to": "gear_magnus_static_gloves_aftershock",
+      "type": "gear"
+    },
+    {
+      "replace_from": "gear_magnus_ball_lightning_0",
+      "replace_to": "gear_magnus_ball_lightning_aftershock",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

@@ -1,6 +1,6 @@
 {
   "_id": "block_caltrops",
-  "base_cost": 50,
+  "base_cost": 35,
   "block_id": 31,
   "can_stay_in_air": false,
   "can_swim": false,
@@ -33,22 +33,36 @@
   "skylight_transparent": true,
   "solid": false,
   "special": {
-    "inside_effects": [
-      "effect_status_bleed_caltrop"
-    ],
     "interval": 0.33,
     "interval_effect": {
       "effect": {
-        "crit_modifier": 1,
-        "damage": {
-          "ignore_defences": false,
-          "ignore_invincibility": false,
-          "melee": true,
-          "mining": false,
-          "objective_damage": 0,
-          "player_damage": 7,
-          "world_damage": 0
-        },
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_bleed_caltrops"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": true,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 7,
+              "world_damage": 0
+            },
+            "targeting": {
+              "affected_team": "opponent",
+              "affected_units": [
+                "player"
+              ],
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "damage"
+          }
+        ],
         "targeting": {
           "affected_team": "opponent",
           "affected_units": [
@@ -57,7 +71,7 @@
           "caster_owned_only": false,
           "ignore_caster": false
         },
-        "type": "damage"
+        "type": "bunch"
       },
       "target_self": false,
       "target_unit": true

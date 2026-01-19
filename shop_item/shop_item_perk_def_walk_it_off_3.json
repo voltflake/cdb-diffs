@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_def_walk_it_off_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_def_walk_it_off_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Take 25% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "-25 % Schaden durch Explosionen und Flächenschaden / -5 % Bewegungstempo"
+      },
+      "es": {
+        "original": "Take 25% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "-25% daño por explosiones / -5% velocidad de desplazamiento"
+      },
+      "fr": {
+        "original": "Take 25% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "Dégâts subis (zone et explosions) : -25 % / Vitesse de déplacement : -5 %"
+      },
+      "pt": {
+        "original": "Take 25% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "Dano de estilhaço e explosões reduzido em 25% / Velocidade de movimento reduzida em 5%"
+      },
+      "ru": {
+        "original": "Take 25% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "+25% к защите от взрывов и атак, причиняющих массовый урон. / Скорость передвижения снижается на 5%."
+      }
+    },
+    "text": "Take 25% less damage from splash damage and explosions / Movement speed is 15% slower"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_walk_it_off",
+  "is_new": false,
+  "items": [
+    "perk_def_walk_it_off_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Walk It Off III",
+        "translation": "Und weiter geht's III"
+      },
+      "es": {
+        "original": "Walk It Off III",
+        "translation": "Salir airoso III"
+      },
+      "fr": {
+        "original": "Walk It Off III",
+        "translation": "Même pas mal III"
+      },
+      "pt": {
+        "original": "Walk It Off III",
+        "translation": "Fazendo o Quilo III"
+      },
+      "ru": {
+        "original": "Walk It Off III",
+        "translation": "Спиной к взрыву III"
+      }
+    },
+    "text": "Walk It Off III"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

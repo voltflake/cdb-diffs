@@ -6,7 +6,7 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "active_ability_key": "ability_trondson_heigh_ho",
+    "active_ability_key": "ability_trondson_heigh_ho_0",
     "aim_assist_ads_size": {
       "x": 2,
       "y": 2,
@@ -287,51 +287,92 @@
     "swim_sprint_speed": 3.5,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Tunnel Rat"
+          "data": {
+            "de": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Titel: Tunnelratte & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Título: Rata de túnel\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Titre : Rat de tunnel, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Título: Rato de Túnel e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Tunnel Rat & Gold Bars: 100",
+              "translation": "Звание: Тоннельная крыса, бонус золота: 100"
+            }
+          },
+          "text": "Title: Tunnel Rat & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_trondson_tunnel_rat"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Mossy Bricks"
+          "data": {
+            "de": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Abzeichen: Tunnel-Torpedo & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Distinción: Torpedo excavador\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Insigne : Torpille lourde, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Distintivo: Torpedo Penetrante e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Tunnelling Torpedo & Gold Bars: 100",
+              "translation": "Значок: Быстрая торпеда, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Tunnelling Torpedo & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_brick_trondson",
-          "badge_icon_trondson_brick"
+          "badge_icon_trondson_lamp"
         ]
       },
-      "10": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Norse Force"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_trondson_norse_force"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Brass Heal Station"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_generic_heal_station_trondson",
-          "badge_icon_trondson_heal"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Leather",
+              "translation": "Rahmen: Leder"
+            },
+            "es": {
+              "original": "Border: Leather",
+              "translation": "Borde: Cuero"
+            },
+            "fr": {
+              "original": "Border: Leather",
+              "translation": "Bordure : Cuir"
+            },
+            "pt": {
+              "original": "Border: Leather",
+              "translation": "Borda: Couro"
+            },
+            "ru": {
+              "original": "Border: Leather",
+              "translation": "Рамка: Кожа"
+            }
+          },
           "text": "Border: Leather"
         },
         "device_scope": "all",
@@ -339,49 +380,121 @@
           "badge_border_trondson_1"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Kobold Lamp"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Titel: Heigh-ho! & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Título: ¡Hey, ho!\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Titre : Hey ho !, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Título: Escavando e Cantando e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Heigh-ho! & Gold Bars: 200",
+              "translation": "Звание: Хей-хо!, бонус золота: 200"
+            }
+          },
+          "text": "Title: Heigh-ho! & Gold Bars: 200"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_trondson_lamp"
+          "badge_title_trondson_norse_force"
         ]
       },
-      "75": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Title: Heigh-ho!"
+          "data": {
+            "de": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Abzeichen: Kobold-Lampen"
+            },
+            "es": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Distinción: Faroles kobold"
+            },
+            "fr": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Insigne : Lampes Kobold"
+            },
+            "pt": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Distintivo: Lâmpadas de Kobold"
+            },
+            "ru": {
+              "original": "Badge: Kobold Lamps",
+              "translation": "Значок: Кобольдовые фонари"
+            }
+          },
+          "text": "Badge: Kobold Lamps"
         },
         "device_scope": "all",
         "items": [
-          "badge_title_trondson_heigh_ho"
+          "badge_icon_trondson_torpedo"
         ]
       },
-      "100": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Badge: Hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_trondson_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Digging Deep"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_trondson_digging_deep"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Tunnel",
+              "translation": "Rahmen: Tunnel"
+            },
+            "es": {
+              "original": "Border: Tunnel",
+              "translation": "Borde: Túnel"
+            },
+            "fr": {
+              "original": "Border: Tunnel",
+              "translation": "Bordure : Tunnel"
+            },
+            "pt": {
+              "original": "Border: Tunnel",
+              "translation": "Borda: Túnel"
+            },
+            "ru": {
+              "original": "Border: Tunnel",
+              "translation": "Рамка: Тоннель"
+            }
+          },
           "text": "Border: Tunnel"
         },
         "device_scope": "all",
@@ -389,24 +502,398 @@
           "badge_border_trondson_2"
         ]
       },
-      "250": {
+      "8": {
         "description": {
-          "data": {},
-          "text": "Badge: Tunneling Torpedo"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Digging Deep",
+              "translation": "Titel: Tiefgründig"
+            },
+            "es": {
+              "original": "Title: Digging Deep",
+              "translation": "Título: Cavando profundo"
+            },
+            "fr": {
+              "original": "Title: Digging Deep",
+              "translation": "Titre : Pelleteuse"
+            },
+            "pt": {
+              "original": "Title: Digging Deep",
+              "translation": "Título: Indo a Fundo"
+            },
+            "ru": {
+              "original": "Title: Digging Deep",
+              "translation": "Звание: Глубоко копаем"
+            }
+          },
+          "text": "Title: Digging Deep"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_trondson_torpedo"
+          "badge_title_trondson_heigh_ho"
         ]
       },
-      "500": {
+      "10": {
         "description": {
-          "data": {},
-          "text": "Title: Dwarven Prince"
+          "data": {
+            "de": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Moosbausteine, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo con musgo\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques moussues, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolo com Musgo, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: замшелый кирпич, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Mossy Brick, Badge & Gold Bars: 1,000"
         },
         "device_scope": "all",
         "items": [
+          "device_block_brick_trondson",
+          "badge_icon_trondson_brick"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Messingheilstation, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Bloque curativo de latón\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Station de soins en cuivre, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Estação de Cura de Latão, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: латунный лечебный блок, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Brass Heal Station, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_heal_station_trondson",
+          "badge_icon_trondson_heal",
+          "badge_title_trondson_digging_deep"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title, & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title, & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_trondson_100",
           "badge_title_trondson_dwarven_prince"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

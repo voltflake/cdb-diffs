@@ -1,10 +1,10 @@
 {
   "_id": "unit_device_eliza_acid_trap",
   "allow_underwater": false,
-  "base_cost": 200,
+  "base_cost": 100,
   "block_binding": "destroy",
   "block_movement": false,
-  "build_time": 2,
+  "build_time": 1,
   "can_rotate": true,
   "category": "unit",
   "data": {
@@ -15,7 +15,7 @@
       "type": "unit_spawn",
       "unit_key": "unit_dummy_eliza_acid_cloud"
     },
-    "trigger_radius": 2,
+    "trigger_radius": 3,
     "type": "landmine"
   },
   "device_type": "hero",

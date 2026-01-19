@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_def_fleet_footed_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_def_fleet_footed_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "15% faster movement speed / Maximum health lowered by 5%",
+        "translation": "+15 % Bewegungstempo / -5 % Maximalgesundheit"
+      },
+      "es": {
+        "original": "15% faster movement speed / Maximum health lowered by 5%",
+        "translation": "+15% velocidad de desplazamiento / -5% salud máxima"
+      },
+      "fr": {
+        "original": "15% faster movement speed / Maximum health lowered by 5%",
+        "translation": "Vitesse de déplacement : +15 % / Points de vie max. : -5 %"
+      },
+      "pt": {
+        "original": "15% faster movement speed / Maximum health lowered by 5%",
+        "translation": "Velocidade de movimento 15% mais rápida / Reduz 5% do máximo de pontos de vida"
+      },
+      "ru": {
+        "original": "15% faster movement speed / Maximum health lowered by 5%",
+        "translation": "+10% к скорости передвижения. / При этом теряется 5% Максимум здоровья."
+      }
+    },
+    "text": "15% faster movement speed / Maximum health lowered by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_fleet_footed",
+  "is_new": false,
+  "items": [
+    "perk_def_fleet_footed_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fleet Footed III",
+        "translation": "Eilschritt III"
+      },
+      "es": {
+        "original": "Fleet Footed III",
+        "translation": "Pies veloces III"
+      },
+      "fr": {
+        "original": "Fleet Footed III",
+        "translation": "Pied léger III"
+      },
+      "pt": {
+        "original": "Fleet Footed III",
+        "translation": "Leveza nos Pés III"
+      },
+      "ru": {
+        "original": "Fleet Footed III",
+        "translation": "Скороход III"
+      }
+    },
+    "text": "Fleet Footed III"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

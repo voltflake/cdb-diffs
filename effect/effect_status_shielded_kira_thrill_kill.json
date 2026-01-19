@@ -1,0 +1,22 @@
+{
+  "_id": "effect_status_shielded_kira_thrill_kill",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "shield": 0.2
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "scope": "public"
+}

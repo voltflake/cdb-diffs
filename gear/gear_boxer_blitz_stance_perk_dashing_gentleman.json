@@ -1,0 +1,223 @@
+{
+  "_id": "gear_boxer_blitz_stance_perk_dashing_gentleman",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 0
+  },
+  "ammo": [
+    {
+      "mag_size": 2,
+      "pool": {
+        "base_regen": 1,
+        "pool_size": 5
+      }
+    }
+  ],
+  "animation_tag": "Shovel",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Quick punches on <BINDING_CAST1>, dash attack on <BINDING_CAST2>. Dash attack can be charged up for an improved dash with longer range and splash damage.",
+        "translation": "Nutz die <BINDING_CAST1> für schnelle Fausthiebe, die <BINDING_CAST2> für einen Sturmangriff. Lade den Sturmangriff für eine bessere Reichweite und Flächenschaden auf."
+      },
+      "es": {
+        "original": "Quick punches on <BINDING_CAST1>, dash attack on <BINDING_CAST2>. Dash attack can be charged up for an improved dash with longer range and splash damage.",
+        "translation": "<BINDING_CAST1> para lanzar trompadas rápidas. <BINDING_CAST2> para correr y empujar (cuanto más lo mantengas presionado, más lejos correrá y más daño causará)."
+      },
+      "fr": {
+        "original": "Quick punches on <BINDING_CAST1>, dash attack on <BINDING_CAST2>. Dash attack can be charged up for an improved dash with longer range and splash damage.",
+        "translation": "Des coups rapides avec l'action principale (<BINDING_CAST1>), une attaque éclair avec l'action secondaire (<BINDING_CAST2>). Vous pouvez augmenter la puissance de cette attaque pour plus de rapidité, plus de portée et des dégâts dispersés."
+      },
+      "pt": {
+        "original": "Quick punches on <BINDING_CAST1>, dash attack on <BINDING_CAST2>. Dash attack can be charged up for an improved dash with longer range and splash damage.",
+        "translation": "Socos rápidos com <BINDING_CAST1>, investida com <BINDING_CAST2>. A investida pode ser carregada para ter um alcance maior e causar dano de estilhaço."
+      },
+      "ru": {
+        "original": "Quick punches on <BINDING_CAST1>, dash attack on <BINDING_CAST2>. Dash attack can be charged up for an improved dash with longer range and splash damage.",
+        "translation": "При нажатии <BINDING_CAST1> выполняются быстрые удары, а <BINDING_CAST2> позволяет атаковать с разбега. Зажми и держи <BINDING_CAST2>, чтобы увеличить дальность атаки с разбега и повысить урон по области."
+      }
+    },
+    "text": "Quick punches on <BINDING_CAST1>, dash attack on <BINDING_CAST2>. Dash attack can be charged up for an improved dash with longer range and splash damage."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_sweetscience_W1",
+  "killscore_icon": "icon_killscore_blitzstance",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Blitz Stance",
+        "translation": "Kobrahaltung"
+      },
+      "es": {
+        "original": "Blitz Stance",
+        "translation": "Puños de mármol"
+      },
+      "fr": {
+        "original": "Blitz Stance",
+        "translation": "Combat éclair"
+      },
+      "pt": {
+        "original": "Blitz Stance",
+        "translation": "Postura Relâmpago"
+      },
+      "ru": {
+        "original": "Blitz Stance",
+        "translation": "Стойка «Молния»"
+      }
+    },
+    "text": "Blitz Stance"
+  },
+  "pickup_time": 0.3,
+  "prefab": "blitz",
+  "primary_fire_icon": "sweetscience_icon_W1_blitz",
+  "reload": {
+    "reload_time": 1.05,
+    "type": "full_clip"
+  },
+  "render_fov": 47,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 10,
+      "preview_max_range": 5,
+      "show_in_ads": true,
+      "type": "dot"
+    },
+    {
+      "application": "opponent_only",
+      "melee_arc_angle": 80,
+      "melee_heeling_angle": 0,
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "melee"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "arc_angle": 40,
+      "attack_type": "auto",
+      "auto_switch": true,
+      "heeling_angle": 0,
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "impact": "impact_boxer_blitz_stance",
+        "instant": [
+          {
+            "crit_modifier": 1.25,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 8,
+              "world_damage": 8
+            },
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "range": 3,
+      "timing": {
+        "attack_time": 0.15,
+        "pre_attack_time": 0.1
+      },
+      "type": "melee"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "can_hold_charge": false,
+      "charge_root": false,
+      "hit_effect": {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": true,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 15,
+          "world_damage": 25
+        },
+        "impact": "impact_boxer_blitz_secondary_min",
+        "type": "damage"
+      },
+      "hit_without_collision": true,
+      "max_ammo_rate_multiplier": 2,
+      "max_charge_time": 0.8,
+      "max_dash_distance": 10,
+      "max_dash_time": 0.5,
+      "max_hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "impact": "impact_boxer_blitz_secondary_max",
+        "instant": [
+          {
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 30,
+              "world_damage": 45
+            },
+            "radius": 2,
+            "targeting": {
+              "affected_team": "opponent",
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "splash_damage",
+            "unit_const_effects": [],
+            "unit_inst_effects": []
+          },
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 5,
+              "world_damage": 10
+            },
+            "targeting": {
+              "affected_team": "opponent",
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "damage"
+          }
+        ],
+        "targeting": {
+          "affected_team": "opponent",
+          "caster_owned_only": false,
+          "ignore_caster": false
+        },
+        "type": "bunch"
+      },
+      "min_ammo_rate_multiplier": 1,
+      "min_charge_time": 0,
+      "min_dash_distance": 5,
+      "min_dash_time": 0.25,
+      "type": "dash"
+    }
+  ]
+}

@@ -34,9 +34,9 @@
   "skylight_transparent": false,
   "solid": true,
   "special": {
-    "acceleration_mod": 0.1,
+    "acceleration_mod": 0.2,
     "affect_team": "opponent",
-    "friction_mod": 0.3,
+    "friction_mod": 0.15,
     "type": "slippery"
   },
   "splash_falloff": 0,

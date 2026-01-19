@@ -69,7 +69,7 @@
   "prefab": "graviton",
   "primary_fire_icon": "sweetscience_icon_W2_graviton",
   "reload": {
-    "reload_time": 1.8,
+    "reload_time": 2.088,
     "type": "full_clip"
   },
   "render_fov": 47,
@@ -92,7 +92,7 @@
     },
     {
       "application": "opponent_only",
-      "melee_arc_angle": 5,
+      "melee_arc_angle": 100,
       "melee_heeling_angle": 0,
       "preview_damage_range": 10,
       "preview_max_range": 10,
@@ -145,7 +145,7 @@
         "rate": 1,
         "reload_message_bullets_count": 0
       },
-      "arc_angle": 5,
+      "arc_angle": 100,
       "attack_type": "once",
       "auto_switch": true,
       "heeling_angle": 0,

@@ -33,7 +33,7 @@
   },
   "drop_time": 0.2,
   "equip_effects": [
-    "effect_digtool_speed"
+    "effect_status_digtools_speed_5pct"
   ],
   "icon": "weaponicon_seargent_dig",
   "killscore_icon": "icon_killscore_trenchtool",
@@ -65,7 +65,7 @@
   "pickup_time": 0.3,
   "prefab": "trench_tool",
   "primary_fire_icon": "sargestone_icon_tool",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -84,7 +84,7 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "crit_modifier": 1.5,
+        "crit_modifier": 1,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,

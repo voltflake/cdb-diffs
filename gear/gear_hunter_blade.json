@@ -32,9 +32,7 @@
     "text": "Nigel uses his trusty blade to dig, build and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
   },
   "drop_time": 0.1,
-  "equip_effects": [
-    "effect_digtool_speed"
-  ],
+  "equip_effects": [],
   "icon": "weaponicon_hunter_dig",
   "killscore_icon": "icon_killscore_knife",
   "name": {
@@ -65,7 +63,7 @@
   "pickup_time": 0.4,
   "prefab": "knife",
   "primary_fire_icon": "sirsmith_icon_tool",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -84,7 +82,7 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "crit_modifier": 1.5,
+        "crit_modifier": 1,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,

@@ -43,14 +43,14 @@
         ],
         "instant": [
           {
-            "crit_modifier": 1,
+            "crit_modifier": 1.25,
             "damage": {
               "ignore_defences": false,
               "ignore_invincibility": false,
               "melee": true,
               "mining": false,
               "objective_damage": 0,
-              "player_damage": 50,
+              "player_damage": 30,
               "world_damage": 500
             },
             "targeting": {

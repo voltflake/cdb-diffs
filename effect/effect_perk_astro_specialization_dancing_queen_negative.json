@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_astro_specialization_dancing_queen_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_cap": -0.15
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

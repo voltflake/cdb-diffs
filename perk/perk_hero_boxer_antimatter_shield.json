@@ -1,0 +1,98 @@
+{
+  "_id": "perk_hero_boxer_antimatter_shield",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker",
+        "translation": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker"
+      },
+      "es": {
+        "original": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker",
+        "translation": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker"
+      },
+      "fr": {
+        "original": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker",
+        "translation": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker"
+      },
+      "pt": {
+        "original": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker",
+        "translation": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker"
+      },
+      "ru": {
+        "original": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker",
+        "translation": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker"
+      }
+    },
+    "text": "Changes active ability to Antimatter Shield: For 10 seconds, deal 10 damage to enemies in a 3 block radius upon taking damage / Kinetic shield is 15% weaker"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_boxer",
+  "icon": "shop_perk_off_killer_shield",
+  "label": "antimatter_shield",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Return to Sender",
+        "translation": "Return to Sender"
+      },
+      "es": {
+        "original": "Return to Sender",
+        "translation": "Return to Sender"
+      },
+      "fr": {
+        "original": "Return to Sender",
+        "translation": "Return to Sender"
+      },
+      "pt": {
+        "original": "Return to Sender",
+        "translation": "Return to Sender"
+      },
+      "ru": {
+        "original": "Return to Sender",
+        "translation": "Return to Sender"
+      }
+    },
+    "text": "Return to Sender"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_boxer_antimatter_shield",
+      "type": "ability"
+    },
+    {
+      "replace_effects": [
+        "effect_hero_boxer_kinetic_shield_antimatter_neg",
+        "effect_hero_boxer_reactive_ammo"
+      ],
+      "type": "passive"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

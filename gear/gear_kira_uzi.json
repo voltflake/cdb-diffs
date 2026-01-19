@@ -81,7 +81,7 @@
     "reload_time": 2,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -126,9 +126,9 @@
           "world_damage": 4
         },
         "falloff": {
-          "max_damage_range": 30,
+          "max_damage_range": 20,
           "max_range": 60,
-          "min_damage_range": 50,
+          "min_damage_range": 40,
           "reduction_coeff": 0.7
         },
         "impact": "impact_kira_uzi",
@@ -166,7 +166,7 @@
       },
       "auto_fire": true,
       "auto_switch": true,
-      "bloom": 0.675,
+      "bloom": 0.75,
       "bullet": {
         "type": "hitscan"
       },
@@ -191,9 +191,6 @@
           "reduction_coeff": 0.7
         },
         "impact": "impact_kira_uzi",
-        "interrupt": {
-          "recall": true
-        },
         "type": "damage"
       },
       "hit_on_out_of_range": false,

@@ -76,7 +76,7 @@
   "pickup_time": 0.3,
   "prefab": "snow_thrower",
   "primary_fire_icon": "abe_icon_W2_snowthrower",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -112,7 +112,7 @@
         ],
         "instant": [
           {
-            "crit_modifier": 1,
+            "crit_modifier": 1.25,
             "damage": {
               "ignore_defences": false,
               "ignore_invincibility": false,
@@ -176,9 +176,7 @@
       },
       "hit_effect": {
         "break_on_effect_fail": false,
-        "constant": [
-          "effect_hero_abe_snow_thrower_slow"
-        ],
+        "constant": [],
         "instant": [
           {
             "crit_modifier": 1.25,

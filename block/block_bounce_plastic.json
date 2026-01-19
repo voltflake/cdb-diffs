@@ -1,8 +1,8 @@
 {
   "_id": "block_bounce_plastic",
   "base_cost": 25,
-  "block_id": 3000,
-  "build_time": 0.3,
+  "block_id": 1070,
+  "build_time": 0.25,
   "can_stay_in_air": false,
   "can_swim": false,
   "category": "block",
@@ -26,7 +26,6 @@
   "passable_block_falling": false,
   "replaceable": false,
   "reward": {
-    "enemy_reward": 13,
     "mining": true,
     "player_reward": 13
   },
@@ -35,7 +34,7 @@
   "skylight_transparent": true,
   "solid": false,
   "special": {
-    "bounce_force": 11,
+    "bounce_force": 10,
     "type": "bounce"
   },
   "splash_falloff": 0,
@@ -47,7 +46,7 @@
     "material": "material_metal",
     "prefabs": [
       {
-        "icon": "block_bounce",
+        "icon": "block_bounce_plastic",
         "is_back": false,
         "is_bottom": true,
         "is_forward": false,
@@ -58,29 +57,29 @@
         "name": {
           "data": {
             "de": {
-              "original": "Bounce Pad",
-              "translation": "Sprungblock"
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
             },
             "es": {
-              "original": "Bounce Pad",
-              "translation": "Resorte"
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
             },
             "fr": {
-              "original": "Bounce Pad",
-              "translation": "Bloc à ressort"
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
             },
             "pt": {
-              "original": "Bounce Pad",
-              "translation": "Pula-pula"
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
             },
             "ru": {
-              "original": "Bounce Pad",
-              "translation": "Батут"
+              "original": "Plastic Bounce Pad",
+              "translation": "Plastic Bounce Pad"
             }
           },
-          "text": "Bounce Pad"
+          "text": "Plastic Bounce Pad"
         },
-        "prefab": "prefabs/blocks/bounceblockhunterplastic"
+        "prefab": "Prefabs/Blocks/BounceBlockHunterPlastic"
       }
     ],
     "rotation": false,

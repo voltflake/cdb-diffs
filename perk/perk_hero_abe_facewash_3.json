@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_abe_facewash_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "SnowThrower does 45% more damage / SnowThrower ammo reduced by 25%",
+        "translation": "+45 % Schneeschleuder-Schaden / -25 % Schneeschleuder-Munition"
+      },
+      "es": {
+        "original": "SnowThrower does 45% more damage / SnowThrower ammo reduced by 25%",
+        "translation": "+45% daño de Cañón de nieve / -25% municiones de Cañón de nieve"
+      },
+      "fr": {
+        "original": "SnowThrower does 45% more damage / SnowThrower ammo reduced by 25%",
+        "translation": "NivoAtomiseur – Dégâts : +45 % / NivoAtomiseur – Munitions : -25 %"
+      },
+      "pt": {
+        "original": "SnowThrower does 45% more damage / SnowThrower ammo reduced by 25%",
+        "translation": "SnowThrower causa 45% mais danos / Reduz munição do SnowThrower em 25%"
+      },
+      "ru": {
+        "original": "SnowThrower does 45% more damage / SnowThrower ammo reduced by 25%",
+        "translation": "Снегоуборщик будет наносить врагу на 45% больше урона. / Но и его боекомплект уменьшится на 25%."
+      }
+    },
+    "text": "Gain a 15% shield near snow and ice / Base health reduced by 6.5%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_abe",
+  "icon": "shop_perk_hero_abe_facewash",
+  "label": "facewash",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Facewash",
+        "translation": "Gesichtspeeling"
+      },
+      "es": {
+        "original": "Facewash",
+        "translation": "Nevada intensa"
+      },
+      "fr": {
+        "original": "Facewash",
+        "translation": "Tempête de neige"
+      },
+      "pt": {
+        "original": "Facewash",
+        "translation": "Cara Limpa"
+      },
+      "ru": {
+        "original": "Facewash",
+        "translation": "Умойся"
+      }
+    },
+    "text": "Facewash"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_abe_facewash_shield_15"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_abe_facewash_health_neg_065"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

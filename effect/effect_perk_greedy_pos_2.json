@@ -1,0 +1,18 @@
+{
+  "_id": "effect_perk_greedy_pos_2",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "kill_resource_bonus": 0.2,
+      "mining_bonus": 0.2,
+      "objective_resource_bonus": 0.2,
+      "supply_resource_bonus": 0.2
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

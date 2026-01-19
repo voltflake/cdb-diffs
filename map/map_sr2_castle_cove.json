@@ -1,0 +1,436 @@
+{
+  "_id": "map_sr2_castle_cove",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 162
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 211,
+        "g": 211,
+        "r": 211
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 196,
+        "r": 236
+      },
+      {
+        "a": 255,
+        "b": 64,
+        "g": 132,
+        "r": 205
+      },
+      {
+        "a": 255,
+        "b": 190,
+        "g": 190,
+        "r": 190
+      },
+      {
+        "a": 255,
+        "b": 170,
+        "g": 170,
+        "r": 170
+      },
+      {
+        "a": 255,
+        "b": 131,
+        "g": 1,
+        "r": 69
+      },
+      {
+        "a": 255,
+        "b": 81,
+        "g": 7,
+        "r": 124
+      },
+      {
+        "a": 255,
+        "b": 108,
+        "g": 182,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 126,
+        "g": 209,
+        "r": 174
+      },
+      {
+        "a": 255,
+        "b": 98,
+        "g": 172,
+        "r": 147
+      },
+      {
+        "a": 255,
+        "b": 183,
+        "g": 230,
+        "r": 209
+      },
+      {
+        "a": 255,
+        "b": 216,
+        "g": 234,
+        "r": 235
+      },
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 157,
+        "r": 60
+      },
+      {
+        "a": 255,
+        "b": 119,
+        "g": 187,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 130
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_island_assault",
+      "barrier_1_team_1": 70.5,
+      "barrier_1_team_2": 129.5,
+      "barrier_2_team_1": 83.5,
+      "barrier_2_team_2": 116.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 3.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 200,
+      "y": 52,
+      "z": 76
+    },
+    "spawn_points": [
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 191.5,
+          "y": 21,
+          "z": 21.5
+        },
+        "team": "team2"
+      },
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 21,
+          "z": 21.5
+        },
+        "team": "team1"
+      }
+    ],
+    "triggers": [
+      {
+        "labels": [
+          "audio"
+        ],
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 256,
+          "y": 256,
+          "z": 256
+        },
+        "tag": "map_ambience_island_assault",
+        "type": "box"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 100,
+          "y": 14,
+          "z": 13
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 10,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 11,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 9,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 7,
+          "z": 4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 8,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 138.5,
+          "y": 7.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_roly_toxic_waste"
+      },
+      {
+        "position": {
+          "x": 183,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 140,
+          "y": 6,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 192,
+          "y": 11,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 61.5,
+          "y": 7.5,
+          "z": 36.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_roly_toxic_waste"
+      },
+      {
+        "position": {
+          "x": 13,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 6,
+          "y": 11,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 58,
+          "y": 6,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base.",
+        "translation": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base."
+      },
+      "es": {
+        "original": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base.",
+        "translation": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base."
+      },
+      "fr": {
+        "original": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base.",
+        "translation": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base."
+      },
+      "pt": {
+        "original": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base.",
+        "translation": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base."
+      },
+      "ru": {
+        "original": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base.",
+        "translation": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base."
+      }
+    },
+    "text": "Cube Cove has received fortifications! Think you can tough it out in this expanded battleground? Two Cubes and a Base."
+  },
+  "image": "https://i.gyazo.com/65291fc3cec5ee5f7b4f8ddfdaf3d309.png",
+  "large_image": "https://i.gyazo.com/824cefae96f2cdfcda2cab751ae92120.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Castle Cove",
+        "translation": "Castle Cove"
+      },
+      "es": {
+        "original": "Castle Cove",
+        "translation": "Castle Cove"
+      },
+      "fr": {
+        "original": "Castle Cove",
+        "translation": "Castle Cove"
+      },
+      "pt": {
+        "original": "Castle Cove",
+        "translation": "Castle Cove"
+      },
+      "ru": {
+        "original": "Castle Cove",
+        "translation": "Castle Cove"
+      }
+    },
+    "text": "Castle Cove"
+  },
+  "scope": "public"
+}

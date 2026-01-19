@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_cogwheel_last_bot_shooting_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_cogwheel_last_bot_shooting_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo from Hero loot pickups increased by 50% / Ammo capacity for all weapons reduced by 15%",
+        "translation": "+50 % Munition durch Heldenbeute / -15 % Munitionskapazität für alle Waffen"
+      },
+      "es": {
+        "original": "Ammo from Hero loot pickups increased by 50% / Ammo capacity for all weapons reduced by 15%",
+        "translation": "+50% municiones de botines recolectados / -15% capacidad de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Ammo from Hero loot pickups increased by 50% / Ammo capacity for all weapons reduced by 15%",
+        "translation": "Munitions récupérées (butins) : +50 % / Capacité en munitions (toutes armes confondues) : -15 %"
+      },
+      "pt": {
+        "original": "Ammo from Hero loot pickups increased by 50% / Ammo capacity for all weapons reduced by 15%",
+        "translation": "Munição coletada de espólios de heróis aumentada em 50% / Capacidade de munição para todas as armas reduzida em 15%"
+      },
+      "ru": {
+        "original": "Ammo from Hero loot pickups increased by 50% / Ammo capacity for all weapons reduced by 15%",
+        "translation": "+50% к количеству боеприпасов, найденных героем. / Боекомплект всего оружия будет на 15% меньше."
+      }
+    },
+    "text": "Ammo capacity for all weapons increased by 30% / Ammo gained from Heavy Metal (Passive Ability) reduced by 60%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_cogwheel_last_bot_shooting",
+  "is_new": false,
+  "items": [
+    "perk_hero_cogwheel_last_bot_shooting_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Last Bot Shooting III",
+        "translation": "Füll die Taschen III"
+      },
+      "es": {
+        "original": "Last Bot Shooting III",
+        "translation": "Último robot en pie III"
+      },
+      "fr": {
+        "original": "Last Bot Shooting III",
+        "translation": "Le dernier des bots III"
+      },
+      "pt": {
+        "original": "Last Bot Shooting III",
+        "translation": "O Último dos Robôs III"
+      },
+      "ru": {
+        "original": "Last Bot Shooting III",
+        "translation": "До последнего патрона III"
+      }
+    },
+    "text": "Last Bot Shooting III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

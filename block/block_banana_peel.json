@@ -16,7 +16,7 @@
     "shield": 0,
     "toughness": 0
   },
-  "killscore_icon": "prefabs/blocks/bananapeel",
+  "killscore_icon": "icon_killscore_flame",
   "level": 1,
   "light_fade": 1,
   "light_transparent": true,
@@ -31,8 +31,32 @@
     "enter_effect": {
       "effect": {
         "break_on_effect_fail": false,
-        "constant": [],
+        "constant": [
+          "effect_hero_kreepy_banana_peel_slow",
+          "effect_hero_kreepy_banana_peel_daze"
+        ],
         "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 20,
+              "world_damage": 0
+            },
+            "targeting": {
+              "affected_team": "opponent",
+              "affected_units": [
+                "player"
+              ],
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "damage"
+          },
           {
             "direction_angle_random": 240,
             "distance_from": 5,
@@ -57,11 +81,10 @@
   "visual": {
     "collider": "none",
     "face_align": false,
-    "icon": "kreepy_icon_W2_bananas",
     "material": "material_banana_peel",
     "prefabs": [
       {
-        "icon": "kreepy_icon_W2_bananas",
+        "icon": "block_fire",
         "is_back": false,
         "is_bottom": false,
         "is_forward": false,
@@ -92,7 +115,7 @@
               "translation": "Пламя"
             }
           },
-          "text": "Banana peel"
+          "text": "Fire"
         },
         "prefab": "Prefabs/Blocks/BananaPeel"
       }

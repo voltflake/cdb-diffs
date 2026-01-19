@@ -30,7 +30,7 @@
   "featured_image": "shop_trondson_s1_featured",
   "free_to_try": false,
   "image": "shop_trondson_s1",
-  "is_new": false,
+  "is_new": true,
   "items": [
     "unit_hero_trondson"
   ],
@@ -59,7 +59,8 @@
     },
     "text": "Trondson XIII"
   },
-  "price_virtual": 0,
+  "price_real": 1600,
+  "price_virtual": 24000,
   "scope": "public",
   "short_description": {
     "data": {

@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_engineer_wider_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_engineer_wider_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 4 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+4 Radiuserweiterung von Tonys aktiver Fähigkeit 'Besser, schneller, härter!' / +5 Sekunden Aufladezeit der aktiven Fähigkeit"
+      },
+      "es": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 4 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+4 espacios radio de la destreza Construcción rápida / +5 segundos tiempo de recarga de la destreza activa"
+      },
+      "fr": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 4 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Construction express – Portée : +4 / Construction express – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 4 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Veloz e Furioso de Tony em 4 / Aumenta o tempo de espera da Habilidade Ativa em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 4 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Tony Быстрее, выше, сильнее на 4 / Повышает время перезарядки активной способности на 5 сек."
+      }
+    },
+    "text": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 4 / Increases Active Ability cooldown by 5 seconds"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_engineer_wider",
+  "is_new": false,
+  "items": [
+    "perk_hero_engineer_wider_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Wider II",
+        "translation": "Weiter II"
+      },
+      "es": {
+        "original": "Wider II",
+        "translation": "Labores extendidas II"
+      },
+      "fr": {
+        "original": "Wider II",
+        "translation": "Et que ça saute II"
+      },
+      "pt": {
+        "original": "Wider II",
+        "translation": "Amplitude II"
+      },
+      "ru": {
+        "original": "Wider II",
+        "translation": "Шире II"
+      }
+    },
+    "text": "Wider II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

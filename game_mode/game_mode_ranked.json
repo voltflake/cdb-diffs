@@ -17,15 +17,74 @@
   "availability_times": {
     "DEV": {
       "start_enabled": true,
-      "triggers": []
+      "triggers": [
+        {
+          "day": "monday",
+          "time": "14:52"
+        },
+        {
+          "day": "monday",
+          "time": "14:55"
+        },
+        {
+          "day": "tuesday",
+          "time": "12:45"
+        },
+        {
+          "day": "tuesday",
+          "time": "13:00"
+        },
+        {
+          "day": "thursday",
+          "time": "10:38"
+        },
+        {
+          "day": "thursday",
+          "time": "10:39"
+        }
+      ]
     },
     "EU": {
-      "start_enabled": true,
-      "triggers": []
+      "start_enabled": false,
+      "triggers": [
+        {
+          "day": "friday",
+          "time": "17:00"
+        },
+        {
+          "day": "friday",
+          "time": "22:00"
+        },
+        {
+          "day": "saturday",
+          "time": "13:00"
+        },
+        {
+          "day": "saturday",
+          "time": "22:00"
+        },
+        {
+          "day": "sunday",
+          "time": "13:00"
+        },
+        {
+          "day": "sunday",
+          "time": "22:00"
+        }
+      ]
     },
     "GAME": {
-      "start_enabled": true,
-      "triggers": []
+      "start_enabled": false,
+      "triggers": [
+        {
+          "day": "thursday",
+          "time": "18:00"
+        },
+        {
+          "day": "thursday",
+          "time": "19:00"
+        }
+      ]
     },
     "PTE": {
       "start_enabled": true,
@@ -121,9 +180,15 @@
   "category": "game_mode",
   "closing_tag": "popup_game_mode_closed_ranked",
   "currency_logic": {
-    "currency_per_minute": {},
-    "max_cap": {},
-    "min_cap": {}
+    "currency_per_minute": {
+      "virtual": 3.33
+    },
+    "max_cap": {
+      "virtual": 500
+    },
+    "min_cap": {
+      "virtual": 250
+    }
   },
   "exit_match_behaviour": "restricted",
   "hero_limit": {
@@ -131,7 +196,7 @@
     "limit_option": "per_class"
   },
   "heroes_reqs": {
-    "min_hero_level": 1,
+    "min_hero_level": 15,
     "min_heroes_available": 3
   },
   "lobby_mode": {
@@ -141,7 +206,12 @@
     "type": "draft_pick",
     "wait_time": 10
   },
-  "loss_crate_weighted_reward": [],
+  "loss_crate_weighted_reward": [
+    {
+      "crate_key": "loot_crate_common",
+      "weight": 30
+    }
+  ],
   "match_mode": "match_shield_rush_v2_ranked",
   "matchmaker": {
     "queue_max_slot": 80,
@@ -171,22 +241,32 @@
     },
     "squad_boost_by_size": {}
   },
-  "max_players_in_squad": 2,
+  "max_players_in_squad": 5,
   "min_players_in_squad": 1,
   "name": "RANKED",
   "players_per_team": 5,
   "ranking": "ranked",
   "reward_logic": {
     "bonuses": {
-      "victory": 0
+      "backfilling": 0.5,
+      "victory": 0.5
     }
   },
   "scope": "public",
   "selection_maps_count": 1,
-  "win_crate_weighted_reward": [],
+  "win_crate_weighted_reward": [
+    {
+      "crate_key": "loot_crate_common",
+      "weight": 75
+    },
+    {
+      "crate_key": "loot_crate_rare",
+      "weight": 10
+    }
+  ],
   "xp_logic": {
-    "max_xp_cap": 1,
-    "min_xp_cap": 1e-05,
-    "xp_per_minute": 1e-05
+    "max_xp_cap": 600,
+    "min_xp_cap": 133,
+    "xp_per_minute": 13.34
   }
 }

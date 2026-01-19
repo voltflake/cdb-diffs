@@ -2,10 +2,10 @@
   "_id": "match_shield_rush_mad",
   "category": "match",
   "data": {
-    "build_1_time": 300,
+    "build_1_time": 120,
     "end_match_delay": 7,
     "type": "shield_rush_2",
-    "use_map_build_time": false,
+    "use_map_build_time": true,
     "use_map_starting_resources": false
   },
   "devices_logic": {

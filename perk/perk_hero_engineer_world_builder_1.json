@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_engineer_world_builder_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build costs reduced by 10% / Ammo regeneration reduced by 5%",
+        "translation": "-10 % Baukosten / -5 % Munitionsregeneration"
+      },
+      "es": {
+        "original": "Build costs reduced by 10% / Ammo regeneration reduced by 5%",
+        "translation": "-10% costo de construcción / -5% regeneración de munición"
+      },
+      "fr": {
+        "original": "Build costs reduced by 10% / Ammo regeneration reduced by 5%",
+        "translation": "Coûts de construction (tous) : -10 % / Régénération des munitions : -5 %"
+      },
+      "pt": {
+        "original": "Build costs reduced by 10% / Ammo regeneration reduced by 5%",
+        "translation": "Custos de construção reduzidos em 10% / Regeneração de munição reduzida em 5%"
+      },
+      "ru": {
+        "original": "Build costs reduced by 10% / Ammo regeneration reduced by 5%",
+        "translation": "Стоимость строительства снизится на 10%. / Регенерация боеприпасов снижена на 5%."
+      }
+    },
+    "text": "Build costs reduced by 10% / Ammo regeneration reduced by 5%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_engineer",
+  "icon": "shop_perk_hero_engineer_world_builder",
+  "label": "world_builder",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "World Builder",
+        "translation": "Weltenerbauer"
+      },
+      "es": {
+        "original": "World Builder",
+        "translation": "Creador de mundos"
+      },
+      "fr": {
+        "original": "World Builder",
+        "translation": "Bâtisseur de l'extrême"
+      },
+      "pt": {
+        "original": "World Builder",
+        "translation": "Construtor Global"
+      },
+      "ru": {
+        "original": "World Builder",
+        "translation": "Глобальная застройка"
+      }
+    },
+    "text": "World Builder"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_world_builder_pos_1"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_world_builder_neg_1"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

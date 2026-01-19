@@ -76,7 +76,7 @@
   "pickup_time": 0.3,
   "prefab": "shuriken",
   "primary_fire_icon": "shadow_icon_W2_shuriken",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -136,9 +136,9 @@
         "type": "bunch"
       },
       "hit_on_out_of_range": true,
-      "range": 50,
+      "range": 40,
       "timing": {
-        "attack_time": 0.45,
+        "attack_time": 0.5,
         "pre_attack_time": 0.1
       },
       "type": "shot"

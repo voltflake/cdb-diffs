@@ -2,7 +2,7 @@
   "_id": "gear_doc_eliza_bubble_gun",
   "ammo": [
     {
-      "mag_size": 8,
+      "mag_size": 6,
       "pool": {
         "base_regen": 2,
         "pool_size": 40
@@ -82,7 +82,7 @@
     "reload_time": 0.8,
     "type": "partial"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -128,9 +128,7 @@
             },
             "impact": "impact_eliza_explosion_globe_1",
             "radius": 2.5,
-            "type": "splash_damage",
-            "unit_const_effects": [],
-            "unit_inst_effects": []
+            "type": "splash_damage"
           },
           {
             "crit_modifier": 1,
@@ -146,6 +144,14 @@
             "type": "damage"
           }
         ],
+        "targeting": {
+          "affected_team": "opponent",
+          "affected_units": [
+            "player"
+          ],
+          "caster_owned_only": false,
+          "ignore_caster": true
+        },
         "type": "bunch"
       },
       "hit_on_out_of_range": true,
@@ -201,9 +207,7 @@
             },
             "impact": "impact_eliza_explosion_globe_2",
             "radius": 2.5,
-            "type": "splash_damage",
-            "unit_const_effects": [],
-            "unit_inst_effects": []
+            "type": "splash_damage"
           },
           {
             "crit_modifier": 1,
@@ -219,6 +223,14 @@
             "type": "damage"
           }
         ],
+        "targeting": {
+          "affected_team": "opponent",
+          "affected_units": [
+            "player"
+          ],
+          "caster_owned_only": false,
+          "ignore_caster": true
+        },
         "type": "bunch"
       },
       "hit_on_out_of_range": false,

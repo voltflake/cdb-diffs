@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_engineer_world_builder_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_engineer_world_builder_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "-20 % Baukosten / -5 % Gesundheit"
+      },
+      "es": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "-20% costo de construcción / -5% salud"
+      },
+      "fr": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "Coûts de construction (tous) : -20 % / Points de vie : -5 %"
+      },
+      "pt": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "Custos de construção reduzidos em 20% / Pontos de vida reduzidos em 5%"
+      },
+      "ru": {
+        "original": "Build costs reduced by 20% / Health reduced by 5%",
+        "translation": "Стоимость строительства снизится на 20%. / При этом теряется 5% здоровья."
+      }
+    },
+    "text": "Build costs reduced by 20% / Health reduced by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_engineer_world_builder",
+  "is_new": false,
+  "items": [
+    "perk_hero_engineer_world_builder_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "World Builder III",
+        "translation": "Weltenerbauer III"
+      },
+      "es": {
+        "original": "World Builder III",
+        "translation": "Creador de mundos III"
+      },
+      "fr": {
+        "original": "World Builder III",
+        "translation": "Bâtisseur de l'extrême III"
+      },
+      "pt": {
+        "original": "World Builder III",
+        "translation": "Construtor Global III"
+      },
+      "ru": {
+        "original": "World Builder III",
+        "translation": "Мировой строитель III"
+      }
+    },
+    "text": "World Builder III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

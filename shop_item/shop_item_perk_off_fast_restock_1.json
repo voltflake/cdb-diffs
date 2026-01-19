@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_off_fast_restock_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "10% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "+10 % Heilung und Munition durch Heilstation und Munitionskisten / -5 % Bausteinverdienst"
+      },
+      "es": {
+        "original": "10% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "+10% curación y municiones de bloques curativos y cajas de municiones / -5% ganancias de cubos"
+      },
+      "fr": {
+        "original": "10% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "Stations de soins, Caisses de munitions – Bonus conférés : +10 % / Briques récupérées : -5 %"
+      },
+      "pt": {
+        "original": "10% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "10% de aumento em cura e restauração de munição com Estações de Cura e Caixotes de Munição / Rendimento de tijolos reduzido em 5%"
+      },
+      "ru": {
+        "original": "10% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "+10% к эффект. лечения и темп восполнения боеприпасов, используя лечебные блоки и ящики с боеприпасами. / Объем поставки кирпича сократятся на 5%."
+      }
+    },
+    "text": "10% increased healing and ammo regeneration / Brick income reduced by 5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_fast_restock",
+  "is_new": false,
+  "items": [
+    "perk_off_fast_restock_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fast Restock I",
+        "translation": "Blitzlader I"
+      },
+      "es": {
+        "original": "Fast Restock I",
+        "translation": "Reabastecimiento rápido I"
+      },
+      "fr": {
+        "original": "Fast Restock I",
+        "translation": "Ravitaillement express I"
+      },
+      "pt": {
+        "original": "Fast Restock I",
+        "translation": "Reabastecimento Rápido I"
+      },
+      "ru": {
+        "original": "Fast Restock I",
+        "translation": "Быстрое восстановление I"
+      }
+    },
+    "text": "Fast Restock I"
+  },
+  "price_virtual": 500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

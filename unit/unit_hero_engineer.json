@@ -6,7 +6,7 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "active_ability_key": "ability_engineer_bfs",
+    "active_ability_key": "ability_engineer_betterfasterstronger",
     "aim_assist_ads_size": {
       "x": 2,
       "y": 2,
@@ -286,58 +286,100 @@
       "skin_engineer_s5"
     ],
     "special_devices": [
-      "device_engineer_turret"
+      "device_engineer_turret",
+      "device_engineer_turret_snowman"
     ],
     "sprint_speed": 7,
     "swim_speed": 1.75,
     "swim_sprint_speed": 3.5,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Safety First"
+          "data": {
+            "de": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Titel: Sicherheitsfreund & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Título: Obrero ejemplar\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Titre : Sécurité maximale, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Título: Segurança em 1° Lugar e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Safety First & Gold Bars: 100",
+              "translation": "Звание: Безопасность превыше всего, бонус золота: 100"
+            }
+          },
+          "text": "Title: Safety First & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_engineer_safety_first"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: White Bricks"
+          "data": {
+            "de": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Abzeichen: Schutzhelm & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Distinción: Casco de construcción\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Insigne : Casque de chantier, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Distintivo: Capacete de Segurança e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Hard Hat & Gold Bars: 100",
+              "translation": "Значок: защитная каска, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Hard Hat & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_brick_concrete",
-          "badge_icon_engineer_white_bricks"
+          "badge_icon_engineer_hard_hat"
         ]
       },
-      "10": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Foreman"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_engineer_foreman"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: ACME Ammo Crate"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_generic_ammo_resupply_engineer",
-          "badge_icon_engineer_acme_ammo_crate"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Hazardous",
+              "translation": "Rahmen: Gefährlich"
+            },
+            "es": {
+              "original": "Border: Hazardous",
+              "translation": "Borde: Cintas de peligro"
+            },
+            "fr": {
+              "original": "Border: Hazardous",
+              "translation": "Bordure : Attention, chantier"
+            },
+            "pt": {
+              "original": "Border: Hazardous",
+              "translation": "Borda: Tóxico"
+            },
+            "ru": {
+              "original": "Border: Hazardous",
+              "translation": "Рамка: Сама опасность"
+            }
+          },
           "text": "Border: Hazardous"
         },
         "device_scope": "all",
@@ -345,59 +387,90 @@
           "badge_border_engineer_riveted"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Hard Hat"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Titel: Baumeister & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Título: Capataz\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Titre : Contremaître, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Título: Contramestre e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Foreman & Gold Bars 200",
+              "translation": "Звание: Бригадир, бонус золота: 200"
+            }
+          },
+          "text": "Title: Foreman & Gold Bars 200"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_engineer_hard_hat"
+          "badge_title_engineer_foreman"
         ]
       },
-      "75": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Title: Ace Of Base"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_engineer_ace_of_base"
-        ]
-      },
-      "100": {
-        "description": {
-          "data": {},
-          "text": "Badge: Hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_engineer_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Man At Work"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_engineer_man_at_work"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
-          "text": "Border: Girders"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_engineer_riveted_big"
-        ]
-      },
-      "250": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Abzeichen: NY-Hotdog"
+            },
+            "es": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Distinción: Comida rápida"
+            },
+            "fr": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Insigne : Hot dog"
+            },
+            "pt": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Distintivo: Cachorro Quente"
+            },
+            "ru": {
+              "original": "Badge: NY Hot Dog",
+              "translation": "Значок: хот-дог"
+            }
+          },
           "text": "Badge: NY Hot Dog"
         },
         "device_scope": "all",
@@ -405,14 +478,429 @@
           "badge_icon_engineer_hot_dog"
         ]
       },
-      "500": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: Da Boss"
+          "data": {
+            "de": {
+              "original": "Border: Girders",
+              "translation": "Rahmen: Balken"
+            },
+            "es": {
+              "original": "Border: Girders",
+              "translation": "Borde: Vigas"
+            },
+            "fr": {
+              "original": "Border: Girders",
+              "translation": "Bordure : Poutrelles"
+            },
+            "pt": {
+              "original": "Border: Girders",
+              "translation": "Borda: Viga de Aço"
+            },
+            "ru": {
+              "original": "Border: Girders",
+              "translation": "Рамка: Балкоукладчик"
+            }
+          },
+          "text": "Border: Girders"
         },
         "device_scope": "all",
         "items": [
+          "badge_border_engineer_riveted_big"
+        ]
+      },
+      "8": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Ace of Base",
+              "translation": "Titel: Ace of Base"
+            },
+            "es": {
+              "original": "Title: Ace of Base",
+              "translation": "Título: Albañil experto"
+            },
+            "fr": {
+              "original": "Title: Ace of Base",
+              "translation": "Titre : Chef de la base"
+            },
+            "pt": {
+              "original": "Title: Ace of Base",
+              "translation": "Título: Ás do Alicerce"
+            },
+            "ru": {
+              "original": "Title: Ace of Base",
+              "translation": "Звание: Козырный туз"
+            }
+          },
+          "text": "Title: Ace of Base"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_engineer_ace_of_base"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Weiße Bausteine, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo blanco\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques blanches, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolos Brancos, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: White Bricks, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: белый кирпич, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: White Bricks, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_concrete",
+          "badge_icon_engineer_white_bricks"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Kojoten-Munitionskiste, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Caja de municiones acme\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Caisse de munitions Acme, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Caixa de Munição Acme, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: улучшенный ящик с боеприпасами, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Acme Ammo Crate, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_ammo_resupply_engineer",
+          "badge_icon_engineer_acme_ammo_crate",
+          "badge_title_engineer_man_at_work"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_engineer_100",
           "badge_title_engineer_da_boss"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_abe_facewash_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "SnowThrower has 20% more ammo / SnowThrower does 5% less damage",
+        "translation": "+20 % Munition für die Schneeschleuder / -5 % Schneeschleuder-Schaden"
+      },
+      "es": {
+        "original": "SnowThrower has 20% more ammo / SnowThrower does 5% less damage",
+        "translation": "+20% municiones de Cañón de nieve / -5% daño de Cañón de nieve"
+      },
+      "fr": {
+        "original": "SnowThrower has 20% more ammo / SnowThrower does 5% less damage",
+        "translation": "NivoAtomiseur – Munitions : +20 % / NivoAtomiseur – Dégâts : -5 %"
+      },
+      "pt": {
+        "original": "SnowThrower has 20% more ammo / SnowThrower does 5% less damage",
+        "translation": "SnowThrower possui 20% mais munição / SnowThrower causa 5% menos danos"
+      },
+      "ru": {
+        "original": "SnowThrower has 20% more ammo / SnowThrower does 5% less damage",
+        "translation": "Боекомплект Снегоуборщика увеличится на 20% / Но он будет наносить врагу на 5% меньше урона"
+      }
+    },
+    "text": "Gain a 15% shield near snow and ice / Base health reduced by 6.5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_abe_facewash",
+  "is_new": false,
+  "items": [
+    "perk_hero_abe_facewash_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Facewash I",
+        "translation": "Gesichtspeeling I"
+      },
+      "es": {
+        "original": "Facewash I",
+        "translation": "Nevada intensa I"
+      },
+      "fr": {
+        "original": "Facewash I",
+        "translation": "Tempête de neige I"
+      },
+      "pt": {
+        "original": "Facewash I",
+        "translation": "Cara Limpa I"
+      },
+      "ru": {
+        "original": "Facewash I",
+        "translation": "Охладись I"
+      }
+    },
+    "text": "Facewash I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

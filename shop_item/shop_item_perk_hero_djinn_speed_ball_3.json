@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_djinn_speed_ball_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_djinn_speed_ball_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "+100 % Tempo beim alternativen Angriff von Ifrits Rache / -15 % Schaden durch den alternativen Angriff (Explosion)"
+      },
+      "es": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "+100% velocidad de ataque secundario de Venganza del ifrit / -15% daño de ataque secundario Venganza del ifrit"
+      },
+      "fr": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "Rancune d'ifrit – Vitesse de déplacement : +100 % / Rancune d'ifrit – Dégâts (action secondaire) : -15 %"
+      },
+      "pt": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "O tiro secundário do Rancor de Ifrit fica 100% mais rápido / O tiro secundário do Rancor de Ifrit causa 15% a menos de dano"
+      },
+      "ru": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "Если при использовании способности «Гнев ифрита» стрельба ведется в альтернативном режиме, скорострельность повышается на 100%. / Но при этом выстрелы причиняют врагу на 15% меньше вреда."
+      }
+    },
+    "text": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 30% less damage"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_djinn_speed_ball",
+  "is_new": false,
+  "items": [
+    "perk_hero_djinn_speed_ball_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Speed Ball III",
+        "translation": "Tempoball III"
+      },
+      "es": {
+        "original": "Speed Ball III",
+        "translation": "Bola rápida III"
+      },
+      "fr": {
+        "original": "Speed Ball III",
+        "translation": "Orbe véloce III"
+      },
+      "pt": {
+        "original": "Speed Ball III",
+        "translation": "Velocidade Máxima III"
+      },
+      "ru": {
+        "original": "Speed Ball III",
+        "translation": "Заряд скорости III"
+      }
+    },
+    "text": "Speed Ball III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_off_bags_off_bullets_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_off_bags_of_bullets_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "+25 % Munitionsvorrat für alle Waffen / +10 % Nachladezeit bei allen Waffen"
+      },
+      "es": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "+25% reserva de municiones para todas las armas / +10% tiempo de recarga para todas las armas"
+      },
+      "fr": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "Munitions (toutes armes confondues) : +25 % / Temps de rechargement (toutes armes confondues) : +10 %"
+      },
+      "pt": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "Acervo de munição para todas as armas aumentado em 25% / Tempo de recarregamento de todas as armas aumentado em 10%"
+      },
+      "ru": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "+25% к общему количеству боеприпасов для всего оружия. / 10% ко времени перезарядки всего оружия."
+      }
+    },
+    "text": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_bags_off_bullets",
+  "is_new": false,
+  "items": [
+    "perk_off_bags_of_bullets_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bags of Bullets III",
+        "translation": "Kugelregen III"
+      },
+      "es": {
+        "original": "Bags of Bullets III",
+        "translation": "Montón de balas III"
+      },
+      "fr": {
+        "original": "Bags of Bullets III",
+        "translation": "Cartouchière en bandoulière III"
+      },
+      "pt": {
+        "original": "Bags of Bullets III",
+        "translation": "Saco de Balas III"
+      },
+      "ru": {
+        "original": "Bags of Bullets III",
+        "translation": "Куча патронов III"
+      }
+    },
+    "text": "Bags of Bullets III"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

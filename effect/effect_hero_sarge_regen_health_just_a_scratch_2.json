@@ -1,0 +1,31 @@
+{
+  "_id": "effect_hero_sarge_regen_health_just_a_scratch_2",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_regen": 4
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_regenhealth",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "heal"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericHeal",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericIconHeal",
+  "scope": "public",
+  "scores": 3
+}

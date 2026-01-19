@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_off_killer_shield_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 10% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "+10 % Schildkraft für 5 Sek. nach Töten eines Gegners / -10 % auf Heileffekte"
+      },
+      "es": {
+        "original": "Gain 10% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "+10% protección durante 5 segundos al matar a un enemigo / -10% efectos curativos"
+      },
+      "fr": {
+        "original": "Gain 10% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "Bouclier (par victime) : +10 % pendant 5 sec. / Effets de soins : -10 %"
+      },
+      "pt": {
+        "original": "Gain 10% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "Ganha 10% de proteção por 5 segundos ao matar um herói inimigo / Efeitos de cura reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Gain 10% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 10%",
+        "translation": "+10% к крепости щита за убийство вражеского героя. / При этом эффективность лечения снижается на 10%"
+      }
+    },
+    "text": "Gain 10% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_killer_shield",
+  "is_new": false,
+  "items": [
+    "perk_off_killer_shield_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Shield I",
+        "translation": "Killerschild I"
+      },
+      "es": {
+        "original": "Killer Shield I",
+        "translation": "Escudo mortal I"
+      },
+      "fr": {
+        "original": "Killer Shield I",
+        "translation": "Bouclier indestructible I"
+      },
+      "pt": {
+        "original": "Killer Shield I",
+        "translation": "Escudo Assassino I"
+      },
+      "ru": {
+        "original": "Killer Shield I",
+        "translation": "Убойный щит I"
+      }
+    },
+    "text": "Killer Shield I"
+  },
+  "price_virtual": 500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

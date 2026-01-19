@@ -1,0 +1,324 @@
+{
+  "_id": "map_sr2_bugs",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 64,
+        "g": 255,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 64,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 160,
+        "g": 66,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 29,
+        "g": 51,
+        "r": 252
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 255,
+        "r": 255
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_elf_city",
+      "barrier_1_team_1": 73.5,
+      "barrier_1_team_2": 130.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 2,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "",
+      "plane_position": 6,
+      "render": ""
+    },
+    "schema": 4,
+    "size": {
+      "x": 204,
+      "y": 64,
+      "z": 72
+    },
+    "spawn_points": [
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 6.5,
+          "y": 18,
+          "z": 13.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 6.5,
+          "y": 18,
+          "z": 58.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 197.5,
+          "y": 18,
+          "z": 13.5
+        },
+        "team": "team2"
+      },
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 197.5,
+          "y": 18,
+          "z": 58.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 22,
+          "y": 8,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 26.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 26.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 178,
+          "y": 8,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 168.5,
+          "y": 26.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 168.5,
+          "y": 26.5,
+          "z": 13.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 27,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 13,
+          "z": 36
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 27,
+          "z": 17
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 27,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 27,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Squash your foes like bugs. One Base.",
+        "translation": "Zerquetscht eure Feinde wie Käfer. Eine Basis."
+      },
+      "es": {
+        "original": "Squash your foes like bugs. One Base.",
+        "translation": "Aplasta a tus enemigos como bichos.\nUn núcleo."
+      },
+      "fr": {
+        "original": "Squash your foes like bugs. One Base.",
+        "translation": "Écrasez vos ennemis comme de vulgaires fourmis. Une base."
+      },
+      "pt": {
+        "original": "Squash your foes like bugs. One Base.",
+        "translation": "Esmague os inimigos como insetos. Uma Base."
+      },
+      "ru": {
+        "original": "Squash your foes like bugs. One Base.",
+        "translation": "Дави врагов, как тараканов. Одна база."
+      }
+    },
+    "text": "Squash your foes like bugs. One Base."
+  },
+  "image": "https://i.gyazo.com/36e2c18e4ad9c66f2b3afa8edf235c68.png",
+  "large_image": "Gui/Maps/arena-bugz",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bugz",
+        "translation": "Bugz"
+      },
+      "es": {
+        "original": "Bugz",
+        "translation": "Bugz"
+      },
+      "fr": {
+        "original": "Bugz",
+        "translation": "Bugz"
+      },
+      "pt": {
+        "original": "Bugz",
+        "translation": "Bugz"
+      },
+      "ru": {
+        "original": "Bugz",
+        "translation": "Bugz"
+      }
+    },
+    "text": "Bugz"
+  },
+  "scope": "public"
+}

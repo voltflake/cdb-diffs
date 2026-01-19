@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_cogwheel_stoic",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "es": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "fr": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "pt": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      },
+      "ru": {
+        "original": "Immune to knockback / Movement speed decreased by 15%",
+        "translation": "Immune to knockback / Movement speed decreased by 15%"
+      }
+    },
+    "text": "Immune to knockback / Movement speed decreased by 15%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_cogwheel",
+  "icon": "shop_perk_hero_roly_rolling_wild",
+  "label": "stoic",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "es": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "fr": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "pt": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      },
+      "ru": {
+        "original": "Stoic",
+        "translation": "Stoic"
+      }
+    },
+    "text": "Stoic"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_stoic"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_heavy_metal_neg_3"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

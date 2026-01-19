@@ -81,7 +81,7 @@
     "reload_time": 3,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -89,13 +89,6 @@
       "preview_max_range": 100,
       "show_in_ads": true,
       "type": "crosshair"
-    },
-    {
-      "application": "opponent_only",
-      "preview_damage_range": 80,
-      "preview_max_range": 100,
-      "show_in_ads": true,
-      "type": "dot"
     }
   ],
   "scope": "public",
@@ -153,7 +146,7 @@
         "vertical_tolerance": 20
       },
       "timing": {
-        "attack_time": 1.2075,
+        "attack_time": 1.15,
         "pre_attack_time": 0.0001
       },
       "type": "shot"

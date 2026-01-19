@@ -1,0 +1,30 @@
+{
+  "_id": "effect_perk_abe_facewash_shield_15",
+  "category": "effect",
+  "effect": {
+    "blocks": [
+      "block_snow",
+      "block_ice",
+      "block_ice_lvl01",
+      "block_ice_lvl02",
+      "block_ice_lvl03",
+      "block_ice_lvl04",
+      "block_ice_lvl05",
+      "block_ice_lvl06",
+      "block_ice_lvl07",
+      "block_ice_lvl08",
+      "block_ice_lvl09",
+      "block_ice_lvl10"
+    ],
+    "effects": [
+      "effect_perk_abe_facewash_shield_15_buff"
+    ],
+    "radius": 2.5,
+    "type": "on_nearby_block"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "scope": "public"
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_engineer_super_rivet_gun_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_engineer_super_rivet_gun_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Rivet Gun fires 4 extra rivets per shot / All build times increased by 10%",
+        "translation": "+4 extra Nieten pro Schuss mit der Nietpistole / +10 % auf alle Bauzeiten"
+      },
+      "es": {
+        "original": "Rivet Gun fires 4 extra rivets per shot / All build times increased by 10%",
+        "translation": "+4 municiones de pistola de remaches / +10% tiempo de construcción"
+      },
+      "fr": {
+        "original": "Rivet Gun fires 4 extra rivets per shot / All build times increased by 10%",
+        "translation": "Fusil à rivets – Projectiles tirés (par coup) : +4 / Temps de construction (tous) : +10 %"
+      },
+      "pt": {
+        "original": "Rivet Gun fires 4 extra rivets per shot / All build times increased by 10%",
+        "translation": "A Pistola de Rebite dispara 4 rebites adicionais por tiro / Todos os tempos de construção aumentam em 10%"
+      },
+      "ru": {
+        "original": "Rivet Gun fires 4 extra rivets per shot / All build times increased by 10%",
+        "translation": "В каждом выстреле дробовика на 4 дроби больше. / Время создания увеличено на 10%."
+      }
+    },
+    "text": "Rivet Gun clip size increased to 8 / Reload time increased by 30%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_engineer_super_rivet_gun",
+  "is_new": false,
+  "items": [
+    "perk_hero_engineer_super_rivet_gun_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Super Rivet Gun II",
+        "translation": "Supernietpistole II"
+      },
+      "es": {
+        "original": "Super Rivet Gun II",
+        "translation": "Superpistola de remaches II"
+      },
+      "fr": {
+        "original": "Super Rivet Gun II",
+        "translation": "Super fusil à rivets II"
+      },
+      "pt": {
+        "original": "Super Rivet Gun II",
+        "translation": "Superpistola de Rebite II"
+      },
+      "ru": {
+        "original": "Super Rivet Gun II",
+        "translation": "Супердробовик II"
+      }
+    },
+    "text": "Super Rivet Gun II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

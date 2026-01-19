@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_hunter_specialization_for_the_empire_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "build_cost_reduction": -0.15
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

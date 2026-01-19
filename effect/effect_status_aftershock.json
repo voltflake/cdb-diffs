@@ -1,0 +1,32 @@
+{
+  "_id": "effect_status_aftershock",
+  "category": "effect",
+  "duration": 3,
+  "effect": {
+    "buffs": {
+      "health_gain": -0.4
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_double_healing",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "dot_organic"
+  ],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/SSAbilityStunned",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSAbilityStunned",
+  "scope": "public",
+  "scores": 10
+}

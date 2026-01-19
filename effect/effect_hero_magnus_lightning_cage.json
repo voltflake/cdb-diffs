@@ -13,7 +13,7 @@
         "melee": false,
         "mining": false,
         "objective_damage": 0,
-        "player_damage": 15,
+        "player_damage": 20,
         "world_damage": 0
       },
       "targeting": {
@@ -26,8 +26,7 @@
       },
       "type": "damage"
     },
-    "inner_radius": 4.5,
-    "interval": 0.1,
+    "interval": 1,
     "interval_effects": [
       {
         "crit_modifier": 1,
@@ -37,7 +36,7 @@
           "melee": false,
           "mining": false,
           "objective_damage": 0,
-          "player_damage": 1,
+          "player_damage": 1.5,
           "world_damage": 0
         },
         "targeting": {

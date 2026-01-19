@@ -20,9 +20,15 @@
   },
   "category": "game_mode",
   "currency_logic": {
-    "currency_per_minute": {},
-    "max_cap": {},
-    "min_cap": {}
+    "currency_per_minute": {
+      "virtual": 3.33
+    },
+    "max_cap": {
+      "virtual": 500
+    },
+    "min_cap": {
+      "virtual": 250
+    }
   },
   "exit_match_behaviour": "demerit",
   "lobby_mode": {
@@ -31,7 +37,12 @@
     "selection_time": 60,
     "type": "free_pick"
   },
-  "loss_crate_weighted_reward": [],
+  "loss_crate_weighted_reward": [
+    {
+      "crate_key": "loot_crate_common",
+      "weight": 30
+    }
+  ],
   "match_mode": "match_shield_rush_v2",
   "matchmaker": {
     "queue_max_slot": 70,
@@ -96,19 +107,30 @@
     "noob_level_threshold": 6,
     "noobs_per_match_threshold": 2
   },
-  "players_per_team": 3,
+  "players_per_team": 5,
   "ranking": "friendly",
   "reward_logic": {
     "bonuses": {
-      "victory": 0
+      "backfilling": 0.5,
+      "daily_win": 2,
+      "victory": 0.5
     }
   },
   "scope": "public",
   "selection_maps_count": 3,
-  "win_crate_weighted_reward": [],
+  "win_crate_weighted_reward": [
+    {
+      "crate_key": "loot_crate_common",
+      "weight": 50
+    },
+    {
+      "crate_key": "loot_crate_rare",
+      "weight": 10
+    }
+  ],
   "xp_logic": {
-    "max_xp_cap": 1,
-    "min_xp_cap": 1e-05,
-    "xp_per_minute": 1e-05
+    "max_xp_cap": 600,
+    "min_xp_cap": 133,
+    "xp_per_minute": 13.34
   }
 }

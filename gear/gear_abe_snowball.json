@@ -67,7 +67,7 @@
   "pickup_time": 0.3,
   "prefab": "snowball",
   "primary_fire_icon": "abe_icon_W1_snowball",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -97,7 +97,7 @@
         "type": "projectile"
       },
       "hit_effect": {
-        "crit_modifier": 1.7,
+        "crit_modifier": 1.725,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,
@@ -130,14 +130,14 @@
       },
       "auto_switch": true,
       "bullet": {
-        "hold_interval": 0.4,
+        "hold_interval": 0.5,
         "max_speed": 75,
         "min_speed": 25,
         "projectile_key": "projectile_abe_snowball_secondary",
         "type": "projectile"
       },
       "hit_effect": {
-        "crit_modifier": 1.7,
+        "crit_modifier": 1.725,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,

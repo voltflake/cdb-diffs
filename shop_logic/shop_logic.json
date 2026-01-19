@@ -56,7 +56,7 @@
       },
       "image": {
         "data": {},
-        "original": "main_nigel_kreepy_promo_featured"
+        "original": "main_bounty_boxes_promo_featured"
       },
       "text": {
         "data": {
@@ -84,32 +84,6 @@
         "text": "We’ve got a new selection of Block Skins, along with sweeping changes to the Block Levelling system and Bounty Blocks."
       },
       "url": ""
-    },
-    {
-      "header": {
-        "data": {},
-        "text": ""
-      },
-      "image": {
-        "original": "main_genie_s5_featured"
-      },
-      "text": {
-        "data": {},
-        "text": ""
-      }
-    },
-    {
-      "header": {
-        "data": {},
-        "text": ""
-      },
-      "image": {
-        "original": "main_boxer_s6_featured"
-      },
-      "text": {
-        "data": {},
-        "text": ""
-      }
     }
   ],
   "scope": "public",
@@ -117,8 +91,9 @@
     "categories": [
       {
         "items": [
-          "shop_item_perks_bundle",
-          "shop_item_hero_skins_bundle"
+          "shop_item_skin_kreepy_s4",
+          "shop_item_hero_trondson",
+          "shop_item_chest_tier_3_x10"
         ],
         "label": "featured",
         "name": {
@@ -147,6 +122,49 @@
           "text": "FEATURED"
         },
         "type": "featured"
+      },
+      {
+        "items": [
+          "shop_item_chest_tier_1",
+          "shop_item_chest_tier_2",
+          "shop_item_chest_tier_3",
+          "shop_item_chest_tier_1_x10",
+          "shop_item_chest_tier_2_x10",
+          "shop_item_chest_tier_3_x10",
+          "shop_item_chest_tier_1_x25",
+          "shop_item_chest_tier_2_x25",
+          "shop_item_chest_tier_3_x25",
+          "shop_item_chest_tier_1_x50",
+          "shop_item_chest_tier_2_x50",
+          "shop_item_chest_tier_3_x50"
+        ],
+        "label": "lootboxes",
+        "name": {
+          "data": {
+            "de": {
+              "original": "BOUNTY BLOCKS",
+              "translation": "BEUTE-BLÖCKE"
+            },
+            "es": {
+              "original": "BOUNTY BLOCKS",
+              "translation": "REGABLOQUES"
+            },
+            "fr": {
+              "original": "BOUNTY BLOCKS",
+              "translation": "BLOCS DE BUTIN"
+            },
+            "pt": {
+              "original": "BOUNTY BLOCKS",
+              "translation": "BLOCOS PREMIADOS"
+            },
+            "ru": {
+              "original": "BOUNTY BLOCKS",
+              "translation": "БЛОКИ НАЖИВЫ"
+            }
+          },
+          "text": "BOUNTY BLOCKS"
+        },
+        "type": "lootboxes"
       },
       {
         "featured": "shop_item_hero_trondson",
@@ -196,7 +214,7 @@
         "type": "common"
       },
       {
-        "featured": "shop_item_skin_trondson_s3",
+        "featured": "shop_item_skin_kreepy_s4",
         "items": [
           "shop_item_skin_abe_s3",
           "shop_item_skin_abe_s2",
@@ -248,10 +266,9 @@
           "shop_item_skin_astarella_s6",
           "shop_item_skin_astarella_s2",
           "shop_item_skin_trondson_s2",
+          "shop_item_skin_genie_s5",
           "shop_item_skin_trondson_s3",
-          "shop_item_skin_boxer_s6",
-          "shop_item_skin_boxer_s4",
-          "shop_item_skin_genie_s5"
+          "shop_item_skin_boxer_s6"
         ],
         "label": "hero_skin",
         "name": {
@@ -282,27 +299,7 @@
         "type": "common"
       },
       {
-        "featured": "shop_item_block_skin_foam_soap",
-        "items": [
-          "shop_item_block_skin_ammo_djinn_ghost",
-          "shop_item_block_skin_bounce_hunter",
-          "shop_item_block_skin_bounce_plastic",
-          "shop_item_block_skin_brick_engineer",
-          "shop_item_block_skin_caltrops_astro",
-          "shop_item_block_skin_crate_mvp",
-          "shop_item_block_skin_fire_trap_genie",
-          "shop_item_block_skin_foam_soap",
-          "shop_item_block_skin_glue_alien",
-          "shop_item_block_skin_heal_eliza",
-          "shop_item_block_skin_heal_first_aid",
-          "shop_item_block_skin_heal_oasis",
-          "shop_item_block_skin_large_bomb_gift_wrapped",
-          "shop_item_block_skin_mine_golden",
-          "shop_item_block_skin_nuke_doomsday",
-          "shop_item_block_skin_radar_bolt",
-          "shop_item_block_skin_respawn_cog",
-          "shop_item_block_skin_thorn_bush_pale"
-        ],
+        "items": [],
         "label": "none",
         "name": {
           "data": {
@@ -333,84 +330,183 @@
       },
       {
         "items": [
-          "shop_item_perk_def_greedy",
-          "shop_item_perk_def_fleet_footed",
-          "shop_item_perk_def_killer_bricks",
-          "shop_item_perk_def_killer_build",
-          "shop_item_perk_def_killer_speed",
-          "shop_item_perk_def_toe_ball_heel_knee",
-          "shop_item_perk_def_walk_it_off",
-          "shop_item_perk_def_fast_restock",
-          "shop_item_perk_def_health_scavenger",
-          "shop_item_perk_def_rapid_supplys",
-          "shop_item_perk_def_last_stand_momentum",
-          "shop_item_perk_off_quick_draw",
-          "shop_item_perk_off_nerves_of_steel",
-          "shop_item_perk_off_dig_that_health_and_ammo",
-          "shop_item_perk_off_quick_fingers",
-          "shop_item_perk_off_bags_off_bullets",
-          "shop_item_perk_off_killer_shield",
-          "shop_item_perk_off_killer_ammo",
-          "shop_item_perk_off_mags_off_bullets",
-          "shop_item_perk_off_rapid_reset",
-          "shop_item_perk_hero_engineer_wider",
-          "shop_item_perk_hero_engineer_world_builder",
-          "shop_item_perk_hero_engineer_lil_buddy_boost",
-          "shop_item_perk_hero_engineer_super_rivet_gun",
-          "shop_item_perk_hero_hunter_for_the_empire",
-          "shop_item_perk_hero_hunter_hunter_sense",
-          "shop_item_perk_hero_hunter_tiki_terror",
-          "shop_item_perk_hero_hunter_spot_shot",
-          "shop_item_perk_hero_kira_kitty_party",
-          "shop_item_perk_hero_kira_idoru",
-          "shop_item_perk_hero_kira_thrills_for_days",
-          "shop_item_perk_hero_kira_portal_party",
-          "shop_item_perk_hero_magnus_lightning_builder",
-          "shop_item_perk_hero_magnus_static_pants",
-          "shop_item_perk_hero_magnus_ball_to_the_wall",
-          "shop_item_perk_hero_magnus_tesla_tough_guy",
-          "shop_item_perk_hero_ninja_bloody_bleeding",
-          "shop_item_perk_hero_ninja_mystical_teleport",
-          "shop_item_perk_hero_ninja_shadow_lizard",
-          "shop_item_perk_hero_ninja_vanisher",
-          "shop_item_perk_hero_abe_chill_dude",
-          "shop_item_perk_hero_abe_yury_n_ice",
-          "shop_item_perk_hero_abe_ice_ice_baby",
-          "shop_item_perk_hero_astro_fly_away_bad_guy",
-          "shop_item_perk_hero_astro_go_go_go",
-          "shop_item_perk_hero_astro_multi_tasker",
-          "shop_item_perk_hero_astro_no_one_lives_forever",
-          "shop_item_perk_hero_boxer_dashing_gentleman",
-          "shop_item_perk_hero_boxer_pleased_to_meet_you",
-          "shop_item_perk_hero_boxer_static_disruption",
-          "shop_item_perk_hero_boxer_deep_grav_wells",
-          "shop_item_perk_hero_cogwheel_last_bot_shooting",
-          "shop_item_perk_hero_cogwheel_pusher",
-          "shop_item_perk_hero_cogwheel_upgraded_gears",
-          "shop_item_perk_hero_djinn_djinns_jinx",
-          "shop_item_perk_hero_djinn_magic_builder",
-          "shop_item_perk_hero_djinn_speed_ball",
-          "shop_item_perk_hero_djinn_djinns_bounty",
-          "shop_item_perk_hero_eliza_alive",
-          "shop_item_perk_hero_eliza_wasnt_me",
-          "shop_item_perk_hero_eliza_splashing_heals",
-          "shop_item_perk_hero_eliza_beautiful_bubbles",
-          "shop_item_perk_hero_sarge_behind_enemy_lines",
-          "shop_item_perk_hero_sarge_grenade_blast",
-          "shop_item_perk_hero_sarge_kobe",
-          "shop_item_perk_hero_sarge_just_a_scratch",
-          "shop_item_perk_hero_sarge_c4_you_know_it",
-          "shop_item_perk_hero_roly_baller",
-          "shop_item_perk_hero_roly_rolling_wild",
-          "shop_item_perk_hero_roly_the_runs",
-          "shop_item_perk_hero_kreepy_going_bananas",
-          "shop_item_perk_hero_kreepy_nightmare_fuel",
-          "shop_item_perk_hero_kreepy_psycho_circus",
-          "shop_item_perk_hero_kreepy_whats_in_the_box",
-          "shop_item_perk_hero_trondson_echo_location",
-          "shop_item_perk_hero_trondson_fire_lamps",
-          "shop_item_perk_hero_trondson_singin_in_the_mine",
-          "shop_item_perk_hero_bomber_man"
+          "shop_item_perk_def_dig_that_health_1",
+          "shop_item_perk_def_dig_that_health_2",
+          "shop_item_perk_def_dig_that_health_3",
+          "shop_item_perk_def_fleet_footed_1",
+          "shop_item_perk_def_fleet_footed_2",
+          "shop_item_perk_def_fleet_footed_3",
+          "shop_item_perk_def_greedy_1",
+          "shop_item_perk_def_greedy_2",
+          "shop_item_perk_def_greedy_3",
+          "shop_item_perk_def_killer_bricks_1",
+          "shop_item_perk_def_killer_bricks_2",
+          "shop_item_perk_def_killer_bricks_3",
+          "shop_item_perk_def_killer_build_1",
+          "shop_item_perk_def_killer_build_2",
+          "shop_item_perk_def_killer_build_3",
+          "shop_item_perk_def_killer_speed_1",
+          "shop_item_perk_def_killer_speed_2",
+          "shop_item_perk_def_killer_speed_3",
+          "shop_item_perk_def_toe_ball_heel_knee_1",
+          "shop_item_perk_def_toe_ball_heel_knee_2",
+          "shop_item_perk_def_toe_ball_heel_knee_3",
+          "shop_item_perk_def_walk_it_off_1",
+          "shop_item_perk_def_walk_it_off_2",
+          "shop_item_perk_def_walk_it_off_3",
+          "shop_item_perk_hero_engineer_wider_1",
+          "shop_item_perk_hero_engineer_wider_2",
+          "shop_item_perk_hero_engineer_wider_3",
+          "shop_item_perk_hero_engineer_super_rivet_gun_1",
+          "shop_item_perk_hero_engineer_super_rivet_gun_2",
+          "shop_item_perk_hero_engineer_super_rivet_gun_3",
+          "shop_item_perk_hero_engineer_world_builder_1",
+          "shop_item_perk_hero_engineer_world_builder_2",
+          "shop_item_perk_hero_engineer_world_builder_3",
+          "shop_item_perk_hero_hunter_for_the_empire_1",
+          "shop_item_perk_hero_hunter_for_the_empire_2",
+          "shop_item_perk_hero_hunter_for_the_empire_3",
+          "shop_item_perk_hero_hunter_high_caliber_rounds_1",
+          "shop_item_perk_hero_hunter_high_caliber_rounds_2",
+          "shop_item_perk_hero_hunter_high_caliber_rounds_3",
+          "shop_item_perk_hero_hunter_hunter_sense_1",
+          "shop_item_perk_hero_hunter_hunter_sense_2",
+          "shop_item_perk_hero_hunter_hunter_sense_3",
+          "shop_item_perk_hero_kira_kitty_party_1",
+          "shop_item_perk_hero_kira_kitty_party_2",
+          "shop_item_perk_hero_kira_kitty_party_3",
+          "shop_item_perk_hero_kira_idoru_1",
+          "shop_item_perk_hero_kira_idoru_2",
+          "shop_item_perk_hero_kira_idoru_3",
+          "shop_item_perk_hero_kira_thrills_for_days_1",
+          "shop_item_perk_hero_kira_thrills_for_days_2",
+          "shop_item_perk_hero_kira_thrills_for_days_3",
+          "shop_item_perk_hero_magnus_lightning_builder_1",
+          "shop_item_perk_hero_magnus_lightning_builder_2",
+          "shop_item_perk_hero_magnus_lightning_builder_3",
+          "shop_item_perk_hero_magnus_static_pants_1",
+          "shop_item_perk_hero_magnus_static_pants_2",
+          "shop_item_perk_hero_magnus_static_pants_3",
+          "shop_item_perk_hero_magnus_ball_to_the_wall_1",
+          "shop_item_perk_hero_magnus_ball_to_the_wall_2",
+          "shop_item_perk_hero_magnus_ball_to_the_wall_3",
+          "shop_item_perk_hero_ninja_bloody_bleeding_1",
+          "shop_item_perk_hero_ninja_bloody_bleeding_2",
+          "shop_item_perk_hero_ninja_bloody_bleeding_3",
+          "shop_item_perk_hero_ninja_mystical_teleport_1",
+          "shop_item_perk_hero_ninja_mystical_teleport_2",
+          "shop_item_perk_hero_ninja_mystical_teleport_3",
+          "shop_item_perk_hero_ninja_shadow_lizard_1",
+          "shop_item_perk_hero_ninja_shadow_lizard_2",
+          "shop_item_perk_hero_ninja_shadow_lizard_3",
+          "shop_item_perk_hero_abe_chill_dude_1",
+          "shop_item_perk_hero_abe_chill_dude_2",
+          "shop_item_perk_hero_abe_chill_dude_3",
+          "shop_item_perk_hero_abe_facewash_1",
+          "shop_item_perk_hero_abe_facewash_2",
+          "shop_item_perk_hero_abe_facewash_3",
+          "shop_item_perk_hero_abe_yuri_n_ice_1",
+          "shop_item_perk_hero_abe_yuri_n_ice_2",
+          "shop_item_perk_hero_abe_yuri_n_ice_3",
+          "shop_item_perk_hero_astro_fly_away_bad_guy_1",
+          "shop_item_perk_hero_astro_fly_away_bad_guy_2",
+          "shop_item_perk_hero_astro_fly_away_bad_guy_3",
+          "shop_item_perk_hero_astro_go_go_go_1",
+          "shop_item_perk_hero_astro_go_go_go_2",
+          "shop_item_perk_hero_astro_go_go_go_3",
+          "shop_item_perk_hero_astro_no_one_lives_forever_1",
+          "shop_item_perk_hero_astro_no_one_lives_forever_2",
+          "shop_item_perk_hero_astro_no_one_lives_forever_3",
+          "shop_item_perk_hero_boxer_dashing_gentleman_1",
+          "shop_item_perk_hero_boxer_dashing_gentleman_2",
+          "shop_item_perk_hero_boxer_dashing_gentleman_3",
+          "shop_item_perk_hero_boxer_pleased_to_meet_you_1",
+          "shop_item_perk_hero_boxer_pleased_to_meet_you_2",
+          "shop_item_perk_hero_boxer_pleased_to_meet_you_3",
+          "shop_item_perk_hero_boxer_static_disruption_1",
+          "shop_item_perk_hero_boxer_static_disruption_2",
+          "shop_item_perk_hero_boxer_static_disruption_3",
+          "shop_item_perk_hero_cogwheel_last_bot_shooting_1",
+          "shop_item_perk_hero_cogwheel_last_bot_shooting_2",
+          "shop_item_perk_hero_cogwheel_last_bot_shooting_3",
+          "shop_item_perk_hero_cogwheel_pusher_1",
+          "shop_item_perk_hero_cogwheel_pusher_2",
+          "shop_item_perk_hero_cogwheel_pusher_3",
+          "shop_item_perk_hero_djinn_djinns_jinx_1",
+          "shop_item_perk_hero_djinn_djinns_jinx_2",
+          "shop_item_perk_hero_djinn_djinns_jinx_3",
+          "shop_item_perk_hero_djinn_magic_builder_1",
+          "shop_item_perk_hero_djinn_magic_builder_2",
+          "shop_item_perk_hero_djinn_magic_builder_3",
+          "shop_item_perk_hero_djinn_speed_ball_1",
+          "shop_item_perk_hero_djinn_speed_ball_2",
+          "shop_item_perk_hero_djinn_speed_ball_3",
+          "shop_item_perk_hero_eliza_alive_1",
+          "shop_item_perk_hero_eliza_alive_2",
+          "shop_item_perk_hero_eliza_alive_3",
+          "shop_item_perk_hero_eliza_beautiful_bubbles_1",
+          "shop_item_perk_hero_eliza_beautiful_bubbles_2",
+          "shop_item_perk_hero_eliza_beautiful_bubbles_3",
+          "shop_item_perk_hero_eliza_splashing_damage_1",
+          "shop_item_perk_hero_eliza_splashing_damage_2",
+          "shop_item_perk_hero_eliza_splashing_damage_3",
+          "shop_item_perk_off_bags_off_bullets_1",
+          "shop_item_perk_off_bags_off_bullets_2",
+          "shop_item_perk_off_bags_off_bullets_3",
+          "shop_item_perk_off_breadwinner_1",
+          "shop_item_perk_off_breadwinner_2",
+          "shop_item_perk_off_breadwinner_3",
+          "shop_item_perk_off_health_scavenger_1",
+          "shop_item_perk_off_health_scavenger_2",
+          "shop_item_perk_off_health_scavenger_3",
+          "shop_item_perk_off_killer_ammo_1",
+          "shop_item_perk_off_killer_ammo_2",
+          "shop_item_perk_off_killer_ammo_3",
+          "shop_item_perk_off_nerves_of_steel_1",
+          "shop_item_perk_off_nerves_of_steel_2",
+          "shop_item_perk_off_nerves_of_steel_3",
+          "shop_item_perk_off_quick_fingers_1",
+          "shop_item_perk_off_quick_fingers_2",
+          "shop_item_perk_off_quick_fingers_3",
+          "shop_item_perk_off_fast_restock_1",
+          "shop_item_perk_off_fast_restock_2",
+          "shop_item_perk_off_fast_restock_3",
+          "shop_item_perk_off_killer_shield_1",
+          "shop_item_perk_off_killer_shield_2",
+          "shop_item_perk_off_killer_shield_3",
+          "shop_item_perk_hero_sarge_behind_enemy_lines_1",
+          "shop_item_perk_hero_sarge_behind_enemy_lines_2",
+          "shop_item_perk_hero_sarge_behind_enemy_lines_3",
+          "shop_item_perk_hero_sarge_grenade_blast_1",
+          "shop_item_perk_hero_sarge_grenade_blast_2",
+          "shop_item_perk_hero_sarge_grenade_blast_3",
+          "shop_item_perk_hero_sarge_just_a_scratch_1",
+          "shop_item_perk_hero_sarge_just_a_scratch_2",
+          "shop_item_perk_hero_sarge_just_a_scratch_3",
+          "shop_item_perk_hero_roly_baller_1",
+          "shop_item_perk_hero_roly_baller_2",
+          "shop_item_perk_hero_roly_baller_3",
+          "shop_item_perk_hero_roly_rolling_wild_1",
+          "shop_item_perk_hero_roly_rolling_wild_2",
+          "shop_item_perk_hero_roly_rolling_wild_3",
+          "shop_item_perk_hero_kreepy_going_bananas_1",
+          "shop_item_perk_hero_kreepy_going_bananas_2",
+          "shop_item_perk_hero_kreepy_going_bananas_3",
+          "shop_item_perk_hero_kreepy_nightmare_fuel_1",
+          "shop_item_perk_hero_kreepy_nightmare_fuel_2",
+          "shop_item_perk_hero_kreepy_nightmare_fuel_3",
+          "shop_item_perk_hero_kreepy_psycho_circus_1",
+          "shop_item_perk_hero_kreepy_psycho_circus_2",
+          "shop_item_perk_hero_kreepy_psycho_circus_3",
+          "shop_item_perk_hero_trondson_echo_location_1",
+          "shop_item_perk_hero_trondson_echo_location_2",
+          "shop_item_perk_hero_trondson_echo_location_3",
+          "shop_item_perk_hero_trondson_fire_lamps_1",
+          "shop_item_perk_hero_trondson_fire_lamps_2",
+          "shop_item_perk_hero_trondson_fire_lamps_3",
+          "shop_item_perk_hero_trondson_singin_in_the_mine_1",
+          "shop_item_perk_hero_trondson_singin_in_the_mine_2",
+          "shop_item_perk_hero_trondson_singin_in_the_mine_3"
         ],
         "label": "perks",
         "name": {
@@ -439,6 +535,83 @@
           "text": "PERKS"
         },
         "type": "perks"
+      },
+      {
+        "items": [
+          "shop_item_booster_xp_doubler",
+          "shop_item_booster_xp_1_day",
+          "shop_item_booster_xp_3_day",
+          "shop_item_booster_xp_7_day",
+          "shop_item_booster_xp_14_day",
+          "shop_item_booster_xp_30_day",
+          "shop_item_booster_gold_doubler",
+          "shop_item_booster_gold_1_day",
+          "shop_item_booster_gold_3_day",
+          "shop_item_booster_gold_7_day",
+          "shop_item_booster_gold_14_day",
+          "shop_item_booster_gold_30_day"
+        ],
+        "label": "none",
+        "name": {
+          "data": {
+            "de": {
+              "original": "DOUBLERS",
+              "translation": "VERDOPPLER"
+            },
+            "es": {
+              "original": "DOUBLERS",
+              "translation": "DUPLICADORES"
+            },
+            "fr": {
+              "original": "DOUBLERS",
+              "translation": "BOOSTERS"
+            },
+            "pt": {
+              "original": "DOUBLERS",
+              "translation": "DUPLICADORES"
+            },
+            "ru": {
+              "original": "DOUBLERS",
+              "translation": "ДВОЙНАЯ ВЫГОДА"
+            }
+          },
+          "text": "DOUBLERS"
+        },
+        "type": "boosters"
+      },
+      {
+        "items": [
+          "shop_item_bundle_brawnpack",
+          "shop_item_bundle_brainspack",
+          "shop_item_bundle_skillpack"
+        ],
+        "label": "none",
+        "name": {
+          "data": {
+            "de": {
+              "original": "BUNDLES",
+              "translation": "PAKETE"
+            },
+            "es": {
+              "original": "BUNDLES",
+              "translation": "PAQUETES"
+            },
+            "fr": {
+              "original": "BUNDLES",
+              "translation": "PACKS"
+            },
+            "pt": {
+              "original": "BUNDLES",
+              "translation": "PACOTES"
+            },
+            "ru": {
+              "original": "BUNDLES",
+              "translation": "БОЛЬШИЕ НАБОРЫ"
+            }
+          },
+          "text": "BUNDLES"
+        },
+        "type": "bundles"
       }
     ]
   },

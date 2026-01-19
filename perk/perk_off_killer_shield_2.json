@@ -1,0 +1,93 @@
+{
+  "_id": "perk_off_killer_shield_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 15% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 15%",
+        "translation": "+15 % Schildkraft für 5 Sek. nach Töten eines Gegners / -15 % auf Heileffekte"
+      },
+      "es": {
+        "original": "Gain 15% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 15%",
+        "translation": "+15% escudo durante 5 segundos al matar a un enemigo / -15% efectos curativos"
+      },
+      "fr": {
+        "original": "Gain 15% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 15%",
+        "translation": "Bouclier (par victime) : +15 % pendant 5 sec. / Effets de soins : -15 %"
+      },
+      "pt": {
+        "original": "Gain 15% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 15%",
+        "translation": "Ganha 15% de proteção por 5 segundos ao matar um herói inimigo / Efeitos de cura reduzidos em 15%"
+      },
+      "ru": {
+        "original": "Gain 15% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 15%",
+        "translation": "+15% к крепости щита за убийство вражеского героя. / При этом эффективность лечения снижается на 15%."
+      }
+    },
+    "text": "Gain 15% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 15%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_killer_shield",
+  "label": "killer_shield",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Shield",
+        "translation": "Killerschild"
+      },
+      "es": {
+        "original": "Killer Shield",
+        "translation": "Escudo mortal"
+      },
+      "fr": {
+        "original": "Killer Shield",
+        "translation": "Bouclier indestructible"
+      },
+      "pt": {
+        "original": "Killer Shield",
+        "translation": "Escudo Assassino"
+      },
+      "ru": {
+        "original": "Killer Shield",
+        "translation": "Щит убийцы"
+      }
+    },
+    "text": "Killer Shield"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_killer_shield_pos_2",
+        "effect_perk_killer_shield_neg_2"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "offensive"
+}

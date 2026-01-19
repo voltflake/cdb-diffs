@@ -1,0 +1,214 @@
+{
+  "_id": "gear_magnus_ball_lightning_1",
+  "ammo": [
+    {
+      "mag_size": 5,
+      "pool": {
+        "base_regen": 0.1,
+        "pool_size": 6
+      }
+    }
+  ],
+  "animation_tag": "",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 2,
+    "crouch_mod": -2,
+    "jump_mod": 15,
+    "max_bloom": 10,
+    "move_mod": 4,
+    "reset_delay": 0.5,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Fling crackling balls of electrical energy that explode on contact with enemies or blocks. <BINDING_CAST2> to trigger multiple smaller balls directly in front of you.",
+        "translation": "Schmeiß mit knisternden Bällen elektrischer Energie um dich, die bei Kontakt mit Gegnern oder deren Blöcken explodieren. Die <BINDING_CAST2> löst mehrere kleinere Bälle vor Vander aus."
+      },
+      "es": {
+        "original": "Fling crackling balls of electrical energy that explode on contact with enemies or blocks. <BINDING_CAST2> to trigger multiple smaller balls directly in front of you.",
+        "translation": "<BINDING_CAST1> para lanzar una bola de energía eléctrica que explota al tocar enemigos o bloques. <BINDING_CAST2> para lanzar varias bolas pequeñas."
+      },
+      "fr": {
+        "original": "Fling crackling balls of electrical energy that explode on contact with enemies or blocks. <BINDING_CAST2> to trigger multiple smaller balls directly in front of you.",
+        "translation": "Décochez des boules de foudre crépitantes qui exploseront au contact d'ennemis ou de blocs. L'action secondaire (<BINDING_CAST2>) permet d'envoyer plusieurs décharges plus petites droit devant vous."
+      },
+      "pt": {
+        "original": "Fling crackling balls of electrical energy that explode on contact with enemies or blocks. <BINDING_CAST2> to trigger multiple smaller balls directly in front of you.",
+        "translation": "Arremesse esferas de energia elétrica que explodem ao atingir inimigos ou blocos. Aperte <BINDING_CAST2> para disparar múltiplas esferas menores diretamente à sua frente."
+      },
+      "ru": {
+        "original": "Fling crackling balls of electrical energy that explode on contact with enemies or blocks. <BINDING_CAST2> to trigger multiple smaller balls directly in front of you.",
+        "translation": "Запускай во врагов электрические шары, которые взрываются при попадании в цель. Нажми <BINDING_CAST2>, чтобы создать щит из таких шаров перед собой."
+      }
+    },
+    "text": "Fling crackling balls of electrical energy that explode on contact with enemies or blocks. <BINDING_CAST2> to trigger multiple smaller balls directly in front of you."
+  },
+  "drop_time": 0,
+  "equip_effects": [],
+  "icon": "weaponicon_vandergraaf_W2",
+  "killscore_icon": "icon_killscore_balllighting",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ball Lightning",
+        "translation": "Blitzball"
+      },
+      "es": {
+        "original": "Ball Lightning",
+        "translation": "Esfera luminosa"
+      },
+      "fr": {
+        "original": "Ball Lightning",
+        "translation": "Foudre en boule"
+      },
+      "pt": {
+        "original": "Ball Lightning",
+        "translation": "Relâmpago Esférico"
+      },
+      "ru": {
+        "original": "Ball Lightning",
+        "translation": "Шаровая молния"
+      }
+    },
+    "text": "Ball Lightning"
+  },
+  "pickup_time": 0.5,
+  "prefab": "ball_lightning",
+  "primary_fire_icon": "vandergraaf_icon_W2_balllighting",
+  "reload": {
+    "reload_time": 4.25,
+    "type": "full_clip"
+  },
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 0,
+      "preview_max_range": 0,
+      "show_in_ads": true,
+      "type": "hashed"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.4,
+      "bullet": {
+        "min_speed": 25,
+        "projectile_key": "projectile_magnus_ball_lightning",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "impact": "impact_magnus_ball_lightning",
+        "instant": [
+          {
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 20,
+              "world_damage": 20
+            },
+            "radius": 3,
+            "targeting": {
+              "affected_team": "both",
+              "caster_owned_only": false,
+              "ignore_caster": true
+            },
+            "type": "splash_damage",
+            "unit_const_effects": [],
+            "unit_inst_effects": []
+          },
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 10,
+              "world_damage": 10
+            },
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": false,
+      "range": 60,
+      "timing": {
+        "attack_time": 0.8
+      },
+      "type": "shot"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 5,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0,
+      "bullet": {
+        "min_speed": 10,
+        "projectile_key": "projectile_magnus_lightning_storm",
+        "type": "projectile"
+      },
+      "bullets": {
+        "angle": 90,
+        "count": 5
+      },
+      "hit_effect": {
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 13,
+          "world_damage": 13
+        },
+        "impact": "impact_magnus_ball_lightning_splash",
+        "radius": 2,
+        "targeting": {
+          "affected_team": "both",
+          "caster_owned_only": false,
+          "ignore_caster": true
+        },
+        "type": "splash_damage",
+        "unit_const_effects": [],
+        "unit_inst_effects": []
+      },
+      "hit_on_out_of_range": true,
+      "range": 3.5,
+      "timing": {
+        "attack_time": 0.5,
+        "pre_attack_time": 0.3
+      },
+      "type": "shot"
+    }
+  ]
+}

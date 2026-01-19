@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_ninja_shadow_lizard_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_ninja_shadow_lizard_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 40% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "+40 % Tempo der passiven Fähigkeit 'Kletterpartie' / -10 TP Heilung durch die aktive Fähigkeit 'Verschwinden'"
+      },
+      "es": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 40% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "+40% la velocidad de la destreza Antigravedad / -10 puntos de salud de la destreza activa Desaparecer"
+      },
+      "fr": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 40% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Antigravité – Vitesse de déplacement : +40 % / Disparition – Points de vie récupérés : -10"
+      },
+      "pt": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 40% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Aumenta a velocidade da habilidade passiva Escalar Paredes em 40% / Diminui a quantia de cura proporcionada pela Habilidade Ativa Desaparecer em 10 Pontos de Vida"
+      },
+      "ru": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 40% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Увеличивает скорость пассивной способности Влезть по стенке на стену на 40% / Уменьшает лечения от активной способности Исчезновение на 10 очков здоровья"
+      }
+    },
+    "text": "Increases the speed of the Wall Climb Passive Ability by 40% / Decreases the amount of Healing of the Vanish Active Ability by 30%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_ninja_shadow_lizard",
+  "is_new": false,
+  "items": [
+    "perk_hero_ninja_shadow_lizard_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Shadow Lizard III",
+        "translation": "Schattenechse III"
+      },
+      "es": {
+        "original": "Shadow Lizard III",
+        "translation": "Como una lagartija III"
+      },
+      "fr": {
+        "original": "Shadow Lizard III",
+        "translation": "Lézard des ombres III"
+      },
+      "pt": {
+        "original": "Shadow Lizard III",
+        "translation": "Lagarto Sombrio III"
+      },
+      "ru": {
+        "original": "Shadow Lizard III",
+        "translation": "Тень ящерицы III"
+      }
+    },
+    "text": "Shadow Lizard III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "effect_status_shielded_djinn_lamp_5",
+  "category": "effect",
+  "duration": 5,
+  "effect": {
+    "constant_effects": [
+      "effect_status_shielded_djinn_lamp"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "self"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

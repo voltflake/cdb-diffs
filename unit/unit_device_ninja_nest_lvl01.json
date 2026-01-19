@@ -1,7 +1,7 @@
 {
   "_id": "unit_device_ninja_nest_lvl01",
   "allow_underwater": false,
-  "base_cost": 250,
+  "base_cost": 200,
   "block_binding": "detach",
   "block_movement": false,
   "build_time": 2,
@@ -35,7 +35,7 @@
     }
   },
   "init_effects": [
-    "effect_device_buff_splash_damage_reduction"
+    "effect_device_buff_splash_damage_reduction_0"
   ],
   "killscore_icon": "",
   "labels": [

@@ -6,7 +6,7 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "active_ability_key": "ability_astro_boost",
+    "active_ability_key": "ability_astro_boost_0",
     "aim_assist_ads_size": {
       "x": 2,
       "y": 2,
@@ -49,7 +49,7 @@
     "double_jump_height": 1.1,
     "drown_damage": 20,
     "force_fall": {
-      "min_height": 1.6,
+      "min_height": 1.2,
       "speed": 10
     },
     "gears": [
@@ -299,79 +299,222 @@
     "swim_sprint_speed": 3.5,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Pew Pew Pew"
+          "data": {
+            "de": {
+              "original": "Title: PPP & Gold Bars: 100",
+              "translation": "Titel: P.P.P. & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: PPP & Gold Bars: 100",
+              "translation": "Título: ¡Pium, pium!\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: PPP & Gold Bars: 100",
+              "translation": "Titre : Pan Pan Pan, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: PPP & Gold Bars: 100",
+              "translation": "Título: P.P.P. e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: PPP & Gold Bars: 100",
+              "translation": "Звание: Плазмомет, бонус золота: 100"
+            }
+          },
+          "text": "Title: PPP & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_astro_ppp"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Silver Bricks"
+          "data": {
+            "de": {
+              "original": "Badge: Rocket & Gold Bars: 100",
+              "translation": "Abzeichen: Rakete & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Rocket & Gold Bars: 100",
+              "translation": "Distinción: Cohete\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Rocket & Gold Bars: 100",
+              "translation": "Insigne : Fusée spatiale, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Rocket & Gold Bars: 100",
+              "translation": "Distintivo: Foguete e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Rocket & Gold Bars: 100",
+              "translation": "Значок: ракета, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Rocket & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_brick_astro",
-          "badge_icon_astro_silver_bricks"
+          "badge_icon_astro_rocket"
         ]
       },
-      "10": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Space Cadet"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_astro_space_cadet"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Electro Lazer Beartrap"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_generic_bear_trap_astro",
-          "badge_icon_astro_electro_lazer_trap"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
-          "text": "Border: It's Full Of Stars"
+          "data": {
+            "de": {
+              "original": "Border: It's Full of Stars",
+              "translation": "Rahmen: So viele Sterne"
+            },
+            "es": {
+              "original": "Border: It's Full of Stars",
+              "translation": "Borde: Estrellas"
+            },
+            "fr": {
+              "original": "Border: It's Full of Stars",
+              "translation": "Bordure : Étoile filante"
+            },
+            "pt": {
+              "original": "Border: It's Full of Stars",
+              "translation": "Borda: Cheio de Estrelas"
+            },
+            "ru": {
+              "original": "Border: It's Full of Stars",
+              "translation": "Рамка: Звездопад"
+            }
+          },
+          "text": "Border: It's Full of Stars"
         },
         "device_scope": "all",
         "items": [
           "badge_border_astro_1"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Bubble Helmet"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Space Cadet & Gold Bars: 200",
+              "translation": "Titel: Weltraumkadett & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Space Cadet & Gold Bars: 200",
+              "translation": "Título: Cadete espacial\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Space Cadet & Gold Bars: 200",
+              "translation": "Titre : Astronaute junior, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Space Cadet & Gold Bars: 200",
+              "translation": "Título: Cadete Espacial e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Space Cadet & Gold Bars: 200",
+              "translation": "Звание: Космонавт-стажер, бонус золота: 200"
+            }
+          },
+          "text": "Title: Space Cadet & Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_astro_space_cadet"
+        ]
+      },
+      "6": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge: Helmet",
+              "translation": "Abzeichen: Helm"
+            },
+            "es": {
+              "original": "Badge: Helmet",
+              "translation": "Distinción: Escafandra"
+            },
+            "fr": {
+              "original": "Badge: Helmet",
+              "translation": "Insigne : Casque bullaire"
+            },
+            "pt": {
+              "original": "Badge: Helmet",
+              "translation": "Distintivo: Capacete"
+            },
+            "ru": {
+              "original": "Badge: Helmet",
+              "translation": "Значок: шлем"
+            }
+          },
+          "text": "Badge: Helmet"
         },
         "device_scope": "all",
         "items": [
           "badge_icon_astro_helmet"
         ]
       },
-      "75": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: FAB"
+          "data": {
+            "de": {
+              "original": "Border: Rocket Girl",
+              "translation": "Rahmen: Raketengirl"
+            },
+            "es": {
+              "original": "Border: Rocket Girl",
+              "translation": "Borde: Cohetes"
+            },
+            "fr": {
+              "original": "Border: Rocket Girl",
+              "translation": "Bordure : Bombe spatiale"
+            },
+            "pt": {
+              "original": "Border: Rocket Girl",
+              "translation": "Borda: Menina-foguete"
+            },
+            "ru": {
+              "original": "Border: Rocket Girl",
+              "translation": "Рамка: Реактивная девочка"
+            }
+          },
+          "text": "Border: Rocket Girl"
         },
         "device_scope": "all",
         "items": [
-          "badge_title_astro_fab"
+          "badge_border_astro_2"
         ]
       },
-      "100": {
+      "8": {
         "description": {
           "data": {
             "de": {
@@ -395,51 +538,374 @@
               "translation": "Бонус золота: 200"
             }
           },
-          "text": "Badge: Hero"
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Fab",
+              "translation": "Titel: FAB"
+            },
+            "es": {
+              "original": "Title: Fab",
+              "translation": "Título: Muñeca estelar"
+            },
+            "fr": {
+              "original": "Title: Fab",
+              "translation": "Titre : Sensass"
+            },
+            "pt": {
+              "original": "Title: Fab",
+              "translation": "Título: Fabuloso"
+            },
+            "ru": {
+              "original": "Title: Fab",
+              "translation": "Звание: Просто космос"
+            }
+          },
+          "text": "Title: Fab"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_astro_100"
+          "badge_title_astro_fab"
         ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Silver Brick, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Silber-Bausteine, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Silver Brick, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo gris\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Silver Brick, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques argentées, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Silver Brick, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolo de Prata, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Silver Brick, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: серебряный кирпич, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Silver Brick, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_astro",
+          "badge_icon_astro_silver_bricks"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Electro Lazer Trap, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Schocklaserfalle, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Electro Lazer Trap, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Trampa láser\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Electro Lazer Trap, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Piège électro-laser, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Electro Lazer Trap, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Armadilha Eletrolaser, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Electro Lazer Trap, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: лазерная ловушка, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Electro Lazer Trap, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_bear_trap_astro",
+          "badge_icon_astro_electro_lazer_trap",
+          "badge_title_astro_ignition_sequence_start"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_astro_100",
+          "badge_title_astro_mission_commander"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
       },
       "150": {
         "description": {
           "data": {},
-          "text": "Title: Ignition Sequence Start"
+          "text": "Gold Bounty Block"
         },
         "device_scope": "all",
-        "items": [
-          "badge_title_astro_ignition_sequence_start"
-        ]
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
       },
       "200": {
         "description": {
           "data": {},
-          "text": "Border: Rocket Girl"
+          "text": "Diamond Bounty Block"
         },
         "device_scope": "all",
         "items": [
-          "badge_border_astro_2"
-        ]
-      },
-      "250": {
-        "description": {
-          "data": {},
-          "text": "Badge: Astro Rocket"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_astro_rocket"
-        ]
-      },
-      "500": {
-        "description": {
-          "data": {},
-          "text": "Title: Mission Commander"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_astro_mission_commander"
+          "device_block_crate_level_200_hero"
         ]
       }
     }

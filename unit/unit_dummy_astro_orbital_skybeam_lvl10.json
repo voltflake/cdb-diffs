@@ -18,7 +18,7 @@
             "mining": false,
             "objective_damage": 0,
             "player_damage": 45,
-            "world_damage": 40
+            "world_damage": 30
           },
           "impact": "impact_explosion_orbital_beacon_skybeam",
           "radius": 3.5,
@@ -34,7 +34,7 @@
             "mining": false,
             "objective_damage": 0,
             "player_damage": 0,
-            "world_damage": 15
+            "world_damage": 10
           },
           "radius": 2.5,
           "type": "splash_damage",
@@ -49,7 +49,7 @@
             "mining": false,
             "objective_damage": 0,
             "player_damage": 0,
-            "world_damage": 7
+            "world_damage": 5
           },
           "radius": 1.5,
           "type": "splash_damage",
@@ -82,7 +82,7 @@
     "destroy_on_match_end"
   ],
   "level": 1,
-  "lifetime": 5.5,
+  "lifetime": 5,
   "material": "material_metal",
   "movement": {
     "type": "static"

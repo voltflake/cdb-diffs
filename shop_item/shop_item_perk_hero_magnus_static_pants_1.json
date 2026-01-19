@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_magnus_static_pants_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "+10 % Munitionserneuerung beim Rennen / +10 % Waffenwechselzeit"
+      },
+      "es": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "+10% regeneración de municiones al correr / -10% velocidad de cambio de arma"
+      },
+      "fr": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Munitions récupérées (mode course) : +10 % / Temps de changement d'arme : +10 %"
+      },
+      "pt": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Regeneração de munição ao dar arrancadas aumentada em 10% / Tempo de troca de armas aumentado em 10%"
+      },
+      "ru": {
+        "original": "Ammo regeneration when sprinting increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Во время бега запас боеприпасов будет восполняться на 10% быстрее. / Смена оружия будет занимать на 10% дольше времени."
+      }
+    },
+    "text": "Ammo regeneration when sprinting increased by 20% / Weapon swap time increased by 25%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_magnus_static_pants",
+  "is_new": false,
+  "items": [
+    "perk_hero_magnus_static_pants_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Static Pants I",
+        "translation": "Statikhosen I"
+      },
+      "es": {
+        "original": "Static Pants I",
+        "translation": "Pantalones electroestáticos I"
+      },
+      "fr": {
+        "original": "Static Pants I",
+        "translation": "L'électricité dans la peau I"
+      },
+      "pt": {
+        "original": "Static Pants I",
+        "translation": "Calças Estáticas I"
+      },
+      "ru": {
+        "original": "Static Pants I",
+        "translation": "Электроштаны I"
+      }
+    },
+    "text": "Static Pants I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

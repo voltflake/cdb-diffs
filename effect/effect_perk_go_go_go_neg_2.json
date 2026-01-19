@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_go_go_go_neg_2",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_cap": -0.1
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

@@ -1,0 +1,265 @@
+{
+  "_id": "map_sr2_doom",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_day_map",
+      "barrier_1_team_1": 124.5,
+      "barrier_1_team_2": 153.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 3.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 3.5,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 278,
+      "y": 60,
+      "z": 70
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 15.5,
+          "y": 24,
+          "z": 34.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 262.5,
+          "y": 24,
+          "z": 35.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [
+      {
+        "labels": [
+          "audio"
+        ],
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "tag": "new_box",
+        "type": "box"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 139,
+          "y": 13,
+          "z": 29
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 13,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 23,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 23,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 14,
+          "y": 36,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 61,
+          "y": 23,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 112,
+          "y": 25,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 260,
+          "y": 36,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 215,
+          "y": 23,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 164,
+          "y": 25,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "es": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "fr": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "pt": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      },
+      "ru": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base.",
+        "translation": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+      }
+    },
+    "text": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge? Two Cubes and a Base."
+  },
+  "image": "https://i.gyazo.com/c9c086c90d4e4e3530b61f463cff9ff5.png",
+  "large_image": "https://i.gyazo.com/0e84251f3a9e0911636f208038950605.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "es": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "fr": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "pt": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      },
+      "ru": {
+        "original": "DOOM!",
+        "translation": "DOOM!"
+      }
+    },
+    "text": "DOOM!"
+  },
+  "scope": "public"
+}

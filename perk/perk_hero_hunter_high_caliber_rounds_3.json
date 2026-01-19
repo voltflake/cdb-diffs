@@ -1,0 +1,96 @@
+{
+  "_id": "perk_hero_hunter_high_caliber_rounds_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Nellie's damage increased by 20% / Nellie's clip size is reduced by 1",
+        "translation": "+20 % Schaden durch Nellie / -1 Magazinplätze für Nellie"
+      },
+      "es": {
+        "original": "Nellie's damage increased by 20% / Nellie's clip size is reduced by 1",
+        "translation": "+20% daño de Escopeta / -1 munición de Escopeta"
+      },
+      "fr": {
+        "original": "Nellie's damage increased by 20% / Nellie's clip size is reduced by 1",
+        "translation": "Lucille – Dégâts : +20 % / Lucille – Capacité du chargeur : -1"
+      },
+      "pt": {
+        "original": "Nellie's damage increased by 20% / Nellie's clip size is reduced by 1",
+        "translation": "Dano da Nellie aumentado em 20% / Tamanhos de pente de balas para Nellie reduzidos em 1"
+      },
+      "ru": {
+        "original": "Nellie's damage increased by 20% / Nellie's clip size is reduced by 1",
+        "translation": "+20% к огневой мощи ружья Нелли. / Но вместимость магазина уменьшится на 1 патрона."
+      }
+    },
+    "text": "Nellie shots spot enemies on hit for 5s / Spot Prey charges reduced to 1"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_hunter",
+  "icon": "shop_perk_hero_hunter_high_caliber_rounds",
+  "label": "high_caliber_rounds",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "High Caliber Rounds",
+        "translation": "Großkaliber"
+      },
+      "es": {
+        "original": "High Caliber Rounds",
+        "translation": "Grueso calibre"
+      },
+      "fr": {
+        "original": "High Caliber Rounds",
+        "translation": "Gros calibre"
+      },
+      "pt": {
+        "original": "High Caliber Rounds",
+        "translation": "Projéteis de Alto Calibre"
+      },
+      "ru": {
+        "original": "High Caliber Rounds",
+        "translation": "Убойные пули"
+      }
+    },
+    "text": "High Caliber Rounds"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_hunter_spot_prey_high_caliber_rounds",
+      "type": "ability"
+    },
+    {
+      "replace_from": "gear_hunter_rifle",
+      "replace_to": "gear_hunter_rifle_high_caliber_rounds_3",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

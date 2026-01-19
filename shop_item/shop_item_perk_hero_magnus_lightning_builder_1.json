@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_magnus_lightning_builder_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "5% increase to building speed / Ball Lightning does 5% less damage",
+        "translation": "+5 % Bautempo / -5 % Blitzball-Schaden"
+      },
+      "es": {
+        "original": "5% increase to building speed / Ball Lightning does 5% less damage",
+        "translation": "+5% velocidad de construcción / -5% daño de Esfera luminosa"
+      },
+      "fr": {
+        "original": "5% increase to building speed / Ball Lightning does 5% less damage",
+        "translation": "Vitesse de construction : +5 % / Foudre en boule – Dégâts : -5 %"
+      },
+      "pt": {
+        "original": "5% increase to building speed / Ball Lightning does 5% less damage",
+        "translation": "Aumento de 5% na velocidade de construção / Relâmpago Esférico causa 5% a menos de dano"
+      },
+      "ru": {
+        "original": "5% increase to building speed / Ball Lightning does 5% less damage",
+        "translation": "Постройки будут возводиться на 5% быстрее. / Но мощь шаровой молнии уменьшится на 5%."
+      }
+    },
+    "text": "Building speed increased by 15% / Building costs increased by 5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_magnus_lightning_builder",
+  "is_new": false,
+  "items": [
+    "perk_hero_magnus_lightning_builder_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Lightning Builder I",
+        "translation": "Blitzbau I"
+      },
+      "es": {
+        "original": "Lightning Builder I",
+        "translation": "Construcción relámpago I"
+      },
+      "fr": {
+        "original": "Lightning Builder I",
+        "translation": "Construction foudroyante I"
+      },
+      "pt": {
+        "original": "Lightning Builder I",
+        "translation": "Construção Relâmpago I"
+      },
+      "ru": {
+        "original": "Lightning Builder I",
+        "translation": "Почти как молния I"
+      }
+    },
+    "text": "Lightning Builder I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "ability_boxer_power_surge_1",
+  "behavior": {
+    "application": {
+      "include_self_unit": true,
+      "type": "self"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "impact": "impact_boxer_ability_cast",
+      "instant": [
+        {
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_hero_boxer_power_surge_1"
+          ],
+          "instant": [],
+          "range": 8,
+          "targeting": {
+            "affected_team": "opponent",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "all_units_bunch"
+        },
+        {
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_status_regen_health_4s"
+          ],
+          "instant": [],
+          "type": "caster_bunch"
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 60,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "icon_killscore_sweetsciencepowersurge",
+  "prefab": "Prefabs/Effects/GenericBigShakeFlash",
+  "scope": "public"
+}

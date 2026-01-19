@@ -81,7 +81,7 @@
     "reload_time": 1,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -123,7 +123,7 @@
           "world_damage": 10
         },
         "falloff": {
-          "max_damage_range": 15,
+          "max_damage_range": 10,
           "max_range": 20,
           "min_damage_range": 20,
           "reduction_coeff": 0.7

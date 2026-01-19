@@ -1,0 +1,264 @@
+{
+  "_id": "map_sr2_deja_vu",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 151,
+        "g": 151,
+        "r": 151
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 130
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 128,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 214,
+        "r": 168
+      },
+      {
+        "a": 255,
+        "b": 214,
+        "g": 214,
+        "r": 214
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "barrier_1_team_1": 77.5,
+      "barrier_1_team_2": 114.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 191.5,
+      "kill_position": 3.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "AcidPlane",
+      "plane_position": 3.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 192,
+      "y": 64,
+      "z": 96
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 9.5,
+          "y": 12,
+          "z": 47.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 182.5,
+          "y": 12,
+          "z": 48.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 8,
+          "y": 19,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 23,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 14,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 14,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 95.5,
+          "y": 25,
+          "z": 5.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 96.5,
+          "y": 25,
+          "z": 90.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 63,
+          "y": 14,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 180,
+          "y": 19,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 14,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Kämpft euch über den Damm oder nutzt die Türme. Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Cruza el viaducto o sube a las torres.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Affrontez-vous sur la chaussée ou partez à l'assaut des tours. Un cube et une base."
+      },
+      "pt": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Trave uma emocionante batalha neste clássico cenário. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Сражайтесь на насыпи или пробивайся к башням. Один куб и база."
+      }
+    },
+    "text": "Fight over the causeway or branch out to the towers. One Cube and a Base."
+  },
+  "image": "https://i.gyazo.com/309806560487a17c494c5ae371a88c50.png",
+  "large_image": "https://i.gyazo.com/d3e11cece97c15c99fc1692ef6168ec2.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Deja Vu",
+        "translation": "Deja Vu"
+      },
+      "es": {
+        "original": "Deja Vu",
+        "translation": "Deja Vu"
+      },
+      "fr": {
+        "original": "Deja Vu",
+        "translation": "Deja Vu"
+      },
+      "pt": {
+        "original": "Deja Vu",
+        "translation": "Deja Vu"
+      },
+      "ru": {
+        "original": "Deja Vu",
+        "translation": "Deja Vu"
+      }
+    },
+    "text": "Deja Vu"
+  },
+  "scope": "public"
+}

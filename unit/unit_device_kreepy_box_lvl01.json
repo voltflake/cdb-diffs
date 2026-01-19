@@ -36,11 +36,6 @@
             "world_damage": 35
           },
           "impact": "impact_kreepy_box",
-          "targeting": {
-            "affected_team": "opponent",
-            "caster_owned_only": false,
-            "ignore_caster": false
-          },
           "type": "damage"
         },
         {
@@ -105,7 +100,7 @@
   "icon_map_editor": "block_kreepy_box",
   "init_effects": [
     "effect_device_immunity_bleed",
-    "effect_device_buff_splash_damage_reduction"
+    "effect_device_buff_splash_damage_reduction_0"
   ],
   "killscore_icon": "icon_killscore_kreepybox",
   "labels": [

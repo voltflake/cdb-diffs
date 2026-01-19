@@ -1,0 +1,93 @@
+{
+  "_id": "perk_def_toe_ball_heel_knee_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Take 45% less fall damage / Movement speed is slower by 5%",
+        "translation": "-45 % Fallschaden / -5 % Bewegungstempo"
+      },
+      "es": {
+        "original": "Take 45% less fall damage / Movement speed is slower by 5%",
+        "translation": "-45% daño por caída / -5% velocidad de desplazamiento"
+      },
+      "fr": {
+        "original": "Take 45% less fall damage / Movement speed is slower by 5%",
+        "translation": "Dégâts en cas de chute : -45 % / Vitesse de déplacement : -5 %"
+      },
+      "pt": {
+        "original": "Take 45% less fall damage / Movement speed is slower by 5%",
+        "translation": "Dano de queda reduzido em 45% / Velocidade de movimento reduzida em 5%"
+      },
+      "ru": {
+        "original": "Take 45% less fall damage / Movement speed is slower by 5%",
+        "translation": "+45% к защите от травм при падении. / Скорость передвижения снижается на 5%."
+      }
+    },
+    "text": "Take 70% less fall damage / Reduce default Hero health pool by 6%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_def_ball_heel_knee",
+  "label": "toe_ball_heel_knee",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Toe, Ball, Heel, Knee",
+        "translation": "Sanfte Landung"
+      },
+      "es": {
+        "original": "Toe, Ball, Heel, Knee",
+        "translation": "Caída libre"
+      },
+      "fr": {
+        "original": "Toe, Ball, Heel, Knee",
+        "translation": "Roulé-boulé"
+      },
+      "pt": {
+        "original": "Toe, Ball, Heel, Knee",
+        "translation": "Cai, Cai, Balão"
+      },
+      "ru": {
+        "original": "Toe, Ball, Heel, Knee",
+        "translation": "От пяток до макушки"
+      }
+    },
+    "text": "Toe, Ball, Heel, Knee"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_toe_ball_heel_knee_pos_2",
+        "effect_perk_toe_ball_heel_knee_neg_2"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

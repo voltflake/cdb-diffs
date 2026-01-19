@@ -4,7 +4,7 @@
     {
       "mag_size": 4,
       "pool": {
-        "base_regen": 2.1,
+        "base_regen": 3,
         "pool_size": 32
       }
     }
@@ -78,10 +78,10 @@
   "prefab": "saucer_launcher",
   "primary_fire_icon": "astro_icon_W2_saucer",
   "reload": {
-    "reload_time": 3,
+    "reload_time": 2,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",

@@ -1,21 +1,25 @@
 {
   "_id": "unit_device_eliza_shield_block",
   "allow_underwater": false,
-  "block_binding": "destroy",
+  "base_cost": 350,
+  "block_binding": "detach",
   "block_movement": false,
+  "build_time": 2.5,
   "can_rotate": false,
   "category": "unit",
   "data": {
     "type": "common"
   },
-  "device_type": "none",
-  "enabled_effects": [],
+  "device_type": "device",
+  "enabled_effects": [
+    "effect_device_eliza_shield_block_supply_aura"
+  ],
   "fall_hit_modifier": 0,
   "ground_only": true,
   "health": {
     "health": {
       "health_type": "world",
-      "max_health": 200,
+      "max_health": 250,
       "melee_only": false,
       "mining_only": false,
       "shield": 0,
@@ -23,22 +27,67 @@
     },
     "kill_reward": {
       "mining": true,
-      "player_reward": 100
+      "player_reward": 175
     }
   },
-  "init_effects": [
-    "effect_device_heal_station_aura"
-  ],
+  "indicator": {
+    "display_range": 20,
+    "icon": "block_eliza_shield"
+  },
+  "init_effects": [],
   "killscore_icon": "",
   "labels": [
     "repairable",
     "health_supply"
   ],
   "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_medikit_heal_station_lvl01"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_medikit_heal_station_enemy_lvl09"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": true,
+    "spawn_on_undefined_kill": true
+  },
   "material": "material_metal",
   "minimap_type": "health_supply",
   "movement": {
-    "type": "static"
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "es": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "fr": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "pt": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      },
+      "ru": {
+        "original": "Super Supply Station",
+        "translation": "Super Supply Station"
+      }
+    },
+    "text": "Super Supply Station"
   },
   "pivot_type": "center",
   "prefab": "Prefabs/Devices/ShieldBlockEliza",

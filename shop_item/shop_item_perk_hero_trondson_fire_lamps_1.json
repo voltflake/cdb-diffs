@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_trondson_fire_lamps_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 2 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Fügt der Kobold-Lampe für 2 Sekunden einen Brenneffekt zu / -1 max. Munitionsvorrat der Kobold-Lampen"
+      },
+      "es": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 2 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "+2 segundos duración del efecto incendiario de los faroles kobold / -1 reserva de municiones máxima de los faroles kobold"
+      },
+      "fr": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 2 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Lampes Kobold – Durée de combustion : +2 sec. / Lampes Kobold – Munitions max. : -1"
+      },
+      "pt": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 2 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Adiciona um efeito flamejante às Lâmpadas de Kobold que dura 2 segundos / Reduz o acervo de munição máximo das Lâmpadas de Kobold em 1"
+      },
+      "ru": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 2 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Добавляет эффект горения к кобольдовым фонарям на 2 сек. / Снижает максимальное количество доступных кобольдовых фонарей на 1"
+      }
+    },
+    "text": "Adds a Burning effect to the Kobold Lamps that lasts for 2.5 seconds / Reduces max ammo pool of Kobold Lamps by 1"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_trondson_fire_lamps",
+  "is_new": false,
+  "items": [
+    "perk_hero_trondson_fire_lamps_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fire Lamps I",
+        "translation": "Feuerlampen I"
+      },
+      "es": {
+        "original": "Fire Lamps I",
+        "translation": "Faroles de fuego I"
+      },
+      "fr": {
+        "original": "Fire Lamps I",
+        "translation": "Lampes de feu I"
+      },
+      "pt": {
+        "original": "Fire Lamps I",
+        "translation": "Lâmpadas de Fogo I"
+      },
+      "ru": {
+        "original": "Fire Lamps I",
+        "translation": "Огненные светильники I"
+      }
+    },
+    "text": "Fire Lamps I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

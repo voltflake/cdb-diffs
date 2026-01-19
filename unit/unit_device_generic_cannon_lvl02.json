@@ -10,7 +10,7 @@
   "cost_inc_per_unit": 200,
   "data": {
     "attack_range": 10,
-    "attack_time": 2,
+    "attack_time": 3,
     "azimuth_angle": 0,
     "cone_of_fire": {
       "angle": 0,
@@ -58,7 +58,7 @@
     "predict_target_movement": false,
     "prediction_modifier": 0,
     "projectile_key": "projectile_device_cannon",
-    "projectile_speed": 15,
+    "projectile_speed": 10,
     "requires_target": false,
     "spinup_time": 0,
     "type": "turret",

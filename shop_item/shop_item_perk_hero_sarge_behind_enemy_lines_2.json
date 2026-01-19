@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_sarge_behind_enemy_lines_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_sarge_behind_enemy_lines_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "+15 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "+15% velocidad de desplazamiento / -10% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "Vitesse de déplacement : +15 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "Velocidade de movimento aumentada em 15% / Pontos de vida reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 15% / Health reduced by 10%",
+        "translation": "+15% к скорости передвижения. / При этом теряется 10% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 14% / Health reduced by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_sarge_behind_enemy_lines",
+  "is_new": false,
+  "items": [
+    "perk_hero_sarge_behind_enemy_lines_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Behind Enemy Lines II",
+        "translation": "Turbotempo II"
+      },
+      "es": {
+        "original": "Behind Enemy Lines II",
+        "translation": "Detrás de líneas enemigas II"
+      },
+      "fr": {
+        "original": "Behind Enemy Lines II",
+        "translation": "En territoire ennemi II"
+      },
+      "pt": {
+        "original": "Behind Enemy Lines II",
+        "translation": "Atrás das Linhas Inimigas II"
+      },
+      "ru": {
+        "original": "Behind Enemy Lines II",
+        "translation": "В тылу врага II"
+      }
+    },
+    "text": "Behind Enemy Lines II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_def_killer_bricks_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_def_killer_bricks_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 20% extra Bricks for killing a Hero / Build times are 14% longer",
+        "translation": "+20 % Bausteine beim Töten eines Gegners / +14 % auf Bauzeiten"
+      },
+      "es": {
+        "original": "Gain 20% extra Bricks for killing a Hero / Build times are 14% longer",
+        "translation": "+20% cubos al matar a un enemigo / +14% tiempo de construcción"
+      },
+      "fr": {
+        "original": "Gain 20% extra Bricks for killing a Hero / Build times are 14% longer",
+        "translation": "Briques récupérées (par victime) : +20 % / Temps de construction (tous) : +14 %"
+      },
+      "pt": {
+        "original": "Gain 20% extra Bricks for killing a Hero / Build times are 14% longer",
+        "translation": "Ganha 20% mais tijolos ao matar um herói / Tempo de construção aumenta em 14%"
+      },
+      "ru": {
+        "original": "Gain 20% extra Bricks for killing a Hero / Build times are 14% longer",
+        "translation": "+20% к объему кирпичей, полученных за убийство вражеского героя. / Постройки будут возводиться на 14% дольше."
+      }
+    },
+    "text": "Gain 70% extra Bricks for killing a Hero and teammates gain 50 Bricks / Build times are 15% longer"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_killer_bricks",
+  "is_new": false,
+  "items": [
+    "perk_def_killer_bricks_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Bricks III",
+        "translation": "Killerbausteine III"
+      },
+      "es": {
+        "original": "Killer Bricks III",
+        "translation": "Cubos mortales III"
+      },
+      "fr": {
+        "original": "Killer Bricks III",
+        "translation": "Briques en série III"
+      },
+      "pt": {
+        "original": "Killer Bricks III",
+        "translation": "Tijolos Assassinos III"
+      },
+      "ru": {
+        "original": "Killer Bricks III",
+        "translation": "Убийственные кирпичи III"
+      }
+    },
+    "text": "Killer Bricks III"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

@@ -1,10 +1,10 @@
 {
   "_id": "unit_device_generic_fan_lvl01",
   "allow_underwater": false,
-  "base_cost": 1,
+  "base_cost": 50,
   "block_binding": "detach",
   "block_movement": false,
-  "build_time": 0.2,
+  "build_time": 1,
   "can_rotate": false,
   "category": "unit",
   "data": {
@@ -21,16 +21,11 @@
       "reset_speed": 0.01
     },
     "hit_effect": {
-      "affect_caster": true,
+      "affect_caster": false,
       "effect_range": 5,
       "force": 6,
       "linear_falloff": true,
-      "midair_force": 1,
-      "targeting": {
-        "affected_team": "both",
-        "caster_owned_only": false,
-        "ignore_caster": false
-      },
+      "midair_force": 6,
       "type": "knockback"
     },
     "pre_attack_time": 0,

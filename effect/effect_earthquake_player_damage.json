@@ -1,0 +1,39 @@
+{
+  "_id": "effect_earthquake_player_damage",
+  "category": "effect",
+  "effect": {
+    "interval": 1,
+    "interval_effects": [
+      {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 10,
+          "world_damage": 0
+        },
+        "type": "damage"
+      }
+    ],
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "interval"
+  },
+  "labels": [
+    "dot_organic"
+  ],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericSlow",
+  "prefab_unit": "",
+  "scope": "public",
+  "scores": 15
+}

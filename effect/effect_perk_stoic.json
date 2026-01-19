@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_stoic",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "knockback_ignore": 1
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

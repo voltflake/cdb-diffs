@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_ninja_shadow_lizard_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "+30 % Tempo der passiven Fähigkeit 'Kletterpartie' / -10 TP Heilung durch die aktive Fähigkeit 'Verschwinden'"
+      },
+      "es": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "+30% velocidad de la destreza Antigravedad / -10 puntos de salud de la destreza activa Desaparecer"
+      },
+      "fr": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Antigravité – Vitesse de déplacement : +30 % / Disparition – Points de vie récupérés : -10"
+      },
+      "pt": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Aumenta a velocidade da habilidade passiva Escalar Paredes em 30% / Diminui a quantia de cura proporcionada pela Habilidade Ativa Desaparecer em 10 Pontos de Vida"
+      },
+      "ru": {
+        "original": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 10 HP",
+        "translation": "Увеличивает скорость пассивной способности Влезть по стенке на 30% / Уменьшает лечения от активной способности Исчезновение на 10 очков здоровья"
+      }
+    },
+    "text": "Increases the speed of the Wall Climb Passive Ability by 30% / Decreases the amount of Healing of the Vanish Active Ability by 20%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_ninja",
+  "icon": "shop_perk_hero_ninja_shadow_lizard",
+  "label": "shadow_lizard",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Shadow Lizard",
+        "translation": "Schattenechse"
+      },
+      "es": {
+        "original": "Shadow Lizard",
+        "translation": "Como una lagartija"
+      },
+      "fr": {
+        "original": "Shadow Lizard",
+        "translation": "Lézard des ombres"
+      },
+      "pt": {
+        "original": "Shadow Lizard",
+        "translation": "Lagarto Sombrio"
+      },
+      "ru": {
+        "original": "Shadow Lizard",
+        "translation": "Тень ящерицы"
+      }
+    },
+    "text": "Shadow Lizard"
+  },
+  "perk_mods": [
+    {
+      "replace_effects": [
+        "effect_hero_ninja_wall_climb_2"
+      ],
+      "type": "passive"
+    },
+    {
+      "replace_ability": "ability_ninja_vanish_2",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_magnus_specialization_walk_like_an_egyptian_positive",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "run_speed": 0.15,
+      "sprint_speed": 0.15
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

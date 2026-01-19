@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_sarge_grenade_blast_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 1 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "+1 Radiuserweiterung der Explosion der aktiven Fähigkeit 'Splittergranate' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Splittergranate'"
+      },
+      "es": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 1 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "+1 espacio radio de explosión de la destreza Granada / +5 segundos tiempo de recarga de la destreza Granada"
+      },
+      "fr": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 1 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "Grenade à fragmentation – Portée de l'explosion : +1 / Grenade à fragmentation – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 1 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta o raio da explosão da habilidade ativa Granada de Fragmentação em 1 / Aumenta o tempo de espera da Habilidade Ativa Granada de Fragmentação em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the radius of the Frag Grenade Active Ability explosion by 1 / Increases Frag Grenade Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус взрыва при использовании активной способности Осколочная граната на 1 / Повышает время перезарядки активной способности Осколочная граната на 5 сек."
+      }
+    },
+    "text": "Increases the radius of the Frag Grenade Active Ability explosion by 1 / Increases Frag Grenade Active Ability cooldown by 6 seconds"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_sarge_stone",
+  "icon": "shop_perk_hero_sarge_grenade_blast",
+  "label": "grenade_blast",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Grenade Blast",
+        "translation": "Granateneinschlag"
+      },
+      "es": {
+        "original": "Grenade Blast",
+        "translation": "Esquirlas de granada"
+      },
+      "fr": {
+        "original": "Grenade Blast",
+        "translation": "Explosion contrôlée"
+      },
+      "pt": {
+        "original": "Grenade Blast",
+        "translation": "Granada Explosiva"
+      },
+      "ru": {
+        "original": "Grenade Blast",
+        "translation": "Взрыв гранаты"
+      }
+    },
+    "text": "Grenade Blast"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_sarge_grenade_blast_2",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

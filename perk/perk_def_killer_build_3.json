@@ -1,0 +1,93 @@
+{
+  "_id": "perk_def_killer_build_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 100% build speed for 10 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "+100 % Bautempo für 10 Sek. nach Töten eines Gegners / -10 % Bausteine pro Kill"
+      },
+      "es": {
+        "original": "Gain 100% build speed for 10 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "+100% velocidad de construcción durante 10 segundos al matar a un enemigo / -10% cubos por cada víctima"
+      },
+      "fr": {
+        "original": "Gain 100% build speed for 10 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "Vitesse de construction (par victime) : +100 % pendant 10 sec. / Briques récupérées (par victime) : -10 %"
+      },
+      "pt": {
+        "original": "Gain 100% build speed for 10 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "Aumenta em 100% a velocidade de construção por 10 segundos ao matar um herói inimigo / Ganha 10% a menos de tijolos por abate"
+      },
+      "ru": {
+        "original": "Gain 100% build speed for 10 sec on killing an enemy Hero / Earn 10% less Bricks per kill",
+        "translation": "+100% к темпам строительства за убийство вражеского героя (5 секунд). / За каждое убийство будет даваться на 10% меньше кирпичей."
+      }
+    },
+    "text": "Gain 100% build speed for 12 sec on killing an enemy Hero / Earn 20% less Bricks per kill"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_def_killer_build",
+  "label": "killer_build",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Build",
+        "translation": "Killerbautempo"
+      },
+      "es": {
+        "original": "Killer Build",
+        "translation": "Construcción mortal"
+      },
+      "fr": {
+        "original": "Killer Build",
+        "translation": "Construction éclair"
+      },
+      "pt": {
+        "original": "Killer Build",
+        "translation": "Construção Assassina"
+      },
+      "ru": {
+        "original": "Killer Build",
+        "translation": "Безумный строитель"
+      }
+    },
+    "text": "Killer Build"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_killer_build_pos_3",
+        "effect_perk_killer_build_neg_3"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

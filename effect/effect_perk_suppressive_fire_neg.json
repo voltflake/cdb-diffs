@@ -1,0 +1,17 @@
+{
+  "_id": "effect_perk_suppressive_fire_neg",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "splash_damage_reduction": -10
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "effect_hero_kreepy_banana_peel_slow",
+  "category": "effect",
+  "duration": 3,
+  "effect": {
+    "buffs": {
+      "dash_distance": -0.25,
+      "dash_time": 0.25,
+      "jump_height": -0.5,
+      "run_speed": -0.5,
+      "sprint_speed": -0.5
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_slow",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "soft_control"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericSlow",
+  "scope": "public",
+  "scores": 15
+}

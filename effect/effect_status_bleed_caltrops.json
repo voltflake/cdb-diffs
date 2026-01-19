@@ -1,0 +1,24 @@
+{
+  "_id": "effect_status_bleed_caltrops",
+  "category": "effect",
+  "duration": 3,
+  "effect": {
+    "buffs": {
+      "bleeding": 2.5
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_bleed",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "dot_organic"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public",
+  "scores": 10
+}

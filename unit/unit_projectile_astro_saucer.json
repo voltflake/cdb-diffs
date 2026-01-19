@@ -19,8 +19,8 @@
             "melee": false,
             "mining": false,
             "objective_damage": 0,
-            "player_damage": 26,
-            "world_damage": 26
+            "player_damage": 20,
+            "world_damage": 20
           },
           "impact": "impact_explosion_astro_saucer",
           "radius": 2.5,
@@ -79,7 +79,7 @@
     }
   },
   "init_effects": [],
-  "killscore_icon": "icon_killscore_earthorb",
+  "killscore_icon": "icon_killscore_saucerlauncher",
   "labels": [
     "astro_disc"
   ],

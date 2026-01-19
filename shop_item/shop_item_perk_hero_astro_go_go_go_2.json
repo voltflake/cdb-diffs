@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_astro_go_go_go_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_astro_go_go_go_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15% velocidad de desplazamiento / -10% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "Vitesse de déplacement : +15 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "Velocidade de movimento aumentada em 15% / Pontos de vida reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15% к скорости передвижения. / При этом теряется 10% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 10% / Health decreased by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_astro_go_go_go",
+  "is_new": false,
+  "items": [
+    "perk_hero_astro_go_go_go_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Go Go Go! II",
+        "translation": "Los, los, los! II"
+      },
+      "es": {
+        "original": "Go Go Go! II",
+        "translation": "No te detengas II"
+      },
+      "fr": {
+        "original": "Go Go Go! II",
+        "translation": "Vitesse supraluminique II"
+      },
+      "pt": {
+        "original": "Go Go Go! II",
+        "translation": "Abre o Gás II"
+      },
+      "ru": {
+        "original": "Go Go Go! II",
+        "translation": "Пошел, пошел, пошел! II"
+      }
+    },
+    "text": "Go Go Go! II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

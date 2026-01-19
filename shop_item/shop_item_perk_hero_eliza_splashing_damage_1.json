@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_eliza_splashing_damage_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Chem Grenade area of effect increased by 10% / Globe Gun ammo decreased by 5%",
+        "translation": "+10 % Chemiegranaten- Flächenwirkung / -5 % Säurekugelgewehr- Munition"
+      },
+      "es": {
+        "original": "Chem Grenade area of effect increased by 10% / Globe Gun ammo decreased by 5%",
+        "translation": "+10% área de efecto de granada química / -5% municiones de lanzaesferas"
+      },
+      "fr": {
+        "original": "Chem Grenade area of effect increased by 10% / Globe Gun ammo decreased by 5%",
+        "translation": "Grenade chimique – Zone d'effet : +10 % / Fusil corrosif – Munitions : -5 %"
+      },
+      "pt": {
+        "original": "Chem Grenade area of effect increased by 10% / Globe Gun ammo decreased by 5%",
+        "translation": "Área de efeito para a Granada Química aumentada em 10% / Munição para a Arma de Glóbulos reduzida em 5%"
+      },
+      "ru": {
+        "original": "Chem Grenade area of effect increased by 10% / Globe Gun ammo decreased by 5%",
+        "translation": "+10% к дальности поражения при взрыве химической гранаты. / Запас химических гранат будет на 5% меньше."
+      }
+    },
+    "text": "Chem Grenade area of effect increased by 10% / Globe Gun ammo decreased by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_eliza_splashing_damage",
+  "is_new": false,
+  "items": [
+    "perk_hero_eliza_splashing_damage_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Beautiful Bubbles I",
+        "translation": "Säureregen I"
+      },
+      "es": {
+        "original": "Beautiful Bubbles I",
+        "translation": "Burbujas hermosas I"
+      },
+      "fr": {
+        "original": "Beautiful Bubbles I",
+        "translation": "Jolies bulles I"
+      },
+      "pt": {
+        "original": "Beautiful Bubbles I",
+        "translation": "Glóbulos Fatais I"
+      },
+      "ru": {
+        "original": "Beautiful Bubbles I",
+        "translation": "Красивые пузырьки I"
+      }
+    },
+    "text": "Beautiful Bubbles I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

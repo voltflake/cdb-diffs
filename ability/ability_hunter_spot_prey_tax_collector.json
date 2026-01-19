@@ -1,0 +1,65 @@
+{
+  "_id": "ability_hunter_spot_prey_tax_collector",
+  "behavior": {
+    "application": {
+      "hit_on_out_of_range": true,
+      "include_target_unit": true,
+      "range": 100,
+      "type": "hitscan"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "instant": [
+        {
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_hero_hunter_spot_prey_5s"
+          ],
+          "impact": "impact_hunter_spot_ability",
+          "instant": [],
+          "range": 10,
+          "targeting": {
+            "affected_team": "opponent",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "all_units_bunch"
+        },
+        {
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_hero_hunter_brick_tax"
+          ],
+          "instant": [],
+          "range": 10,
+          "targeting": {
+            "affected_team": "opponent",
+            "affected_units": [
+              "player"
+            ],
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "all_units_bunch"
+        }
+      ],
+      "targeting": {
+        "affected_team": "opponent",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 30,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public"
+}

@@ -291,51 +291,92 @@
     "swim_sprint_speed": 3.5,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Trickster"
+          "data": {
+            "de": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Titel: Trickster & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Título: Embustera\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Titre : Illusionniste, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Título: Charlatão e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Trickster & Gold Bars: 100",
+              "translation": "Звание: Хитрец, бонус золота: 100"
+            }
+          },
+          "text": "Title: Trickster & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_djinn_trickster"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Buff Bricks"
+          "data": {
+            "de": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Abzeichen: Das Auge von Si'lat & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Distinción: Ojo de silat\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Insigne : Œil du Si'lat, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Distintivo: Olho de Si'lat e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Eye of Si'lat & Gold Bars: 100",
+              "translation": "Значок: Око Си'лата, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Eye of Si'lat & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_brick_djinn",
-          "badge_icon_djinn_buff_bricks"
+          "badge_icon_djinn_eye"
         ]
       },
-      "10": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Seraph"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_djinn_seraph"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Magical Ammo Crate"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_generic_ammo_resupply_djinn",
-          "badge_icon_djinn_magical_ammo_crate"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Rahmen: Ifrits Flamme"
+            },
+            "es": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Borde: Remolinos de arena"
+            },
+            "fr": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Bordure : Flamme d'ifrit"
+            },
+            "pt": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Borda: Chamas de Ifrit"
+            },
+            "ru": {
+              "original": "Border: Ifrit's Flame",
+              "translation": "Рамка: Пламя ифрита"
+            }
+          },
           "text": "Border: Ifrit's Flame"
         },
         "device_scope": "all",
@@ -343,49 +384,121 @@
           "badge_border_djinn_1"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Eye Of Si'lat"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Titel: Seraph & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Título: Bella genio\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Titre : Séraphin, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Título: Serafim e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Seraph & Gold Bars: 200",
+              "translation": "Звание: Серафим, бонус золота: 200"
+            }
+          },
+          "text": "Title: Seraph & Gold Bars: 200"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_djinn_eye"
+          "badge_title_djinn_seraph"
         ]
       },
-      "75": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Title: Free Spirit"
+          "data": {
+            "de": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Abzeichen: Marids Segen"
+            },
+            "es": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Distinción: Lámpara mágica"
+            },
+            "fr": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Insigne : Bénédiction du Marid"
+            },
+            "pt": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Distintivo: Dádiva de Marid"
+            },
+            "ru": {
+              "original": "Badge: Marid's Boon",
+              "translation": "Значок: Дар марида"
+            }
+          },
+          "text": "Badge: Marid's Boon"
         },
         "device_scope": "all",
         "items": [
-          "badge_title_djinn_free_spirit"
+          "badge_icon_djinn_lamp"
         ]
       },
-      "100": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Badge: Hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_djinn_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Lighting The Lamp"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_djinn_lighting_the_lamp"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Marid's Rest",
+              "translation": "Rahmen: Marids Ruhe"
+            },
+            "es": {
+              "original": "Border: Marid's Rest",
+              "translation": "Borde: Grabados arábigos"
+            },
+            "fr": {
+              "original": "Border: Marid's Rest",
+              "translation": "Bordure : Repos du Marid"
+            },
+            "pt": {
+              "original": "Border: Marid's Rest",
+              "translation": "Borda: Descanso de Marid"
+            },
+            "ru": {
+              "original": "Border: Marid's Rest",
+              "translation": "Рамка: Покой марида"
+            }
+          },
           "text": "Border: Marid's Rest"
         },
         "device_scope": "all",
@@ -393,24 +506,398 @@
           "badge_border_djinn_2"
         ]
       },
-      "250": {
+      "8": {
         "description": {
-          "data": {},
-          "text": "Badge: Ifrit's Grudge"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Free Spirit",
+              "translation": "Titel: Freigeist"
+            },
+            "es": {
+              "original": "Title: Free Spirit",
+              "translation": "Título: Espíritu libre"
+            },
+            "fr": {
+              "original": "Title: Free Spirit",
+              "translation": "Titre : Esprit libre"
+            },
+            "pt": {
+              "original": "Title: Free Spirit",
+              "translation": "Título: Espírito Livre"
+            },
+            "ru": {
+              "original": "Title: Free Spirit",
+              "translation": "Звание: Свободный дух"
+            }
+          },
+          "text": "Title: Free Spirit"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_djinn_lamp"
+          "badge_title_djinn_free_spirit"
         ]
       },
-      "500": {
+      "10": {
         "description": {
-          "data": {},
-          "text": "Title: Your Wish Is Their Command"
+          "data": {
+            "de": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Harte Bausteine, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo de arenisca\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques jaunes, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolo de Efeito, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: кирпич-усилитель, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Buff Brick, Badge & Gold Bars: 1,000"
         },
         "device_scope": "all",
         "items": [
+          "device_block_brick_djinn",
+          "badge_icon_djinn_buff_bricks"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Magische Munitionskiste, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Caja de municiones mágica\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Caisse de munitions magique, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Caixa de Munição Mágica, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: ящик с магическими боеприпасами, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Magical Ammo Crate, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_ammo_resupply_djinn_ghost",
+          "badge_icon_djinn_magical_ammo_crate",
+          "badge_title_djinn_lighting_the_lamp"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_djinn_100",
           "badge_title_djinn_your_wish_is_their_command"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

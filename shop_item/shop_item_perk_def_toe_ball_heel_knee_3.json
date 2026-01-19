@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_def_toe_ball_heel_knee_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_def_toe_ball_heel_knee_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Take 75% less fall damage / Movement speed is 15% slower",
+        "translation": "-75 % Fallschaden / -15 % Bewegungstempo"
+      },
+      "es": {
+        "original": "Take 75% less fall damage / Movement speed is 15% slower",
+        "translation": "-75% daño por caída / -15% velocidad de desplazamiento"
+      },
+      "fr": {
+        "original": "Take 75% less fall damage / Movement speed is 15% slower",
+        "translation": "Dégâts en cas de chute : - 75 % / Vitesse de déplacement : - 15 %"
+      },
+      "pt": {
+        "original": "Take 75% less fall damage / Movement speed is 15% slower",
+        "translation": "Dano de queda reduzido em 75% / Velocidade de movimento reduzida em 15%"
+      },
+      "ru": {
+        "original": "Take 75% less fall damage / Movement speed is 15% slower",
+        "translation": "+75% к защите от травм при падении. / Скорость передвижения снижается на 15%."
+      }
+    },
+    "text": "Take 75% less fall damage / Reduce default Hero health pool by 9%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_ball_heel_knee",
+  "is_new": false,
+  "items": [
+    "perk_def_toe_ball_heel_knee_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Toe, Ball, Heel, Knee III",
+        "translation": "Sanfte Landung III"
+      },
+      "es": {
+        "original": "Toe, Ball, Heel, Knee III",
+        "translation": "Caída libre III"
+      },
+      "fr": {
+        "original": "Toe, Ball, Heel, Knee III",
+        "translation": "Roulé-boulé III"
+      },
+      "pt": {
+        "original": "Toe, Ball, Heel, Knee III",
+        "translation": "Cai, Cai, Balão III"
+      },
+      "ru": {
+        "original": "Toe, Ball, Heel, Knee III",
+        "translation": "Кошачьи лапки III"
+      }
+    },
+    "text": "Toe, Ball, Heel, Knee III"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

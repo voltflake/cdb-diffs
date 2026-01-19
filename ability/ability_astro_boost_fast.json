@@ -1,0 +1,49 @@
+{
+  "_id": "ability_astro_boost_fast",
+  "behavior": {
+    "application": {
+      "include_self_unit": true,
+      "type": "self"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_status_boost_5",
+        "effect_status_safe_landing_5"
+      ],
+      "impact": "impact_astro_ability_cast",
+      "instant": [
+        {
+          "negative": true,
+          "positive": false,
+          "targeting": {
+            "affected_team": "friendly",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "purge"
+        }
+      ],
+      "range": 2.5,
+      "targeting": {
+        "affected_team": "friendly",
+        "affected_units": [
+          "player"
+        ],
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "all_units_bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 30,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public"
+}

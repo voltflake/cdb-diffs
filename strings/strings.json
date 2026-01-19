@@ -1496,8 +1496,29 @@
       "text": "Primary Weapon"
     },
     "first_win_of_the_day_available": {
-      "data": {},
-      "text": " "
+      "data": {
+        "de": {
+          "original": "First Win of the Day Bonus Available",
+          "translation": "1. Tagessieg-Bonus verfügbar"
+        },
+        "es": {
+          "original": "First Win of the Day Bonus Available",
+          "translation": "¡Gana tu primera partida del día!"
+        },
+        "fr": {
+          "original": "First Win of the Day Bonus Available",
+          "translation": "Bonus de 1e victoire du jour dispo"
+        },
+        "pt": {
+          "original": "First Win of the Day Bonus Available",
+          "translation": "Bônus de 1ª Vitória do Dia Disponível"
+        },
+        "ru": {
+          "original": "First Win of the Day Bonus Available",
+          "translation": "Доступен 1-ый ежедневный бонус за победу"
+        }
+      },
+      "text": "First Win of the Day Bonus Available"
     },
     "free": {
       "data": {
@@ -4307,6 +4328,10 @@
       },
       "text": "Progression"
     },
+    "projectile_speed": {
+      "data": {},
+      "text": "Cannonball Speed"
+    },
     "rank": {
       "data": {
         "de": {
@@ -4508,8 +4533,29 @@
       "text": "Relogin"
     },
     "requires_hero_level": {
-      "data": {},
-      "text": "Required Hero Wins"
+      "data": {
+        "de": {
+          "original": "Requires Hero Level",
+          "translation": "Erfordert Held auf Stufe"
+        },
+        "es": {
+          "original": "Requires Hero Level",
+          "translation": "Nivel requerido"
+        },
+        "fr": {
+          "original": "Requires Hero Level",
+          "translation": "Héros de niveau "
+        },
+        "pt": {
+          "original": "Requires Hero Level",
+          "translation": "Requer Herói Nível"
+        },
+        "ru": {
+          "original": "Requires Hero Level",
+          "translation": "Нужен уровень героя"
+        }
+      },
+      "text": "Requires Hero Level"
     },
     "requires_level": {
       "data": {

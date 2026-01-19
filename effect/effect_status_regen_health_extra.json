@@ -1,0 +1,26 @@
+{
+  "_id": "effect_status_regen_health_extra",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_regen": 2.5
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "heal"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericHeal",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericIconHeal",
+  "scope": "public",
+  "scores": 15
+}

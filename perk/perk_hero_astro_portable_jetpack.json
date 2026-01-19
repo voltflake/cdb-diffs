@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_astro_portable_jetpack",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%",
+        "translation": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%"
+      },
+      "es": {
+        "original": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%",
+        "translation": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%"
+      },
+      "fr": {
+        "original": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%",
+        "translation": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%"
+      },
+      "pt": {
+        "original": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%",
+        "translation": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%"
+      },
+      "ru": {
+        "original": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%",
+        "translation": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%"
+      }
+    },
+    "text": "Astarella's Active Ability holds 2 charges and recharges 10 seconds faster / Uptime reduced by 5 seconds and range reduced by 50%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_astro",
+  "icon": "shop_perk_hero_roly_baller",
+  "label": "portable_jetpack",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Portable Jetpack",
+        "translation": "Portable Jetpack"
+      },
+      "es": {
+        "original": "Portable Jetpack",
+        "translation": "Portable Jetpack"
+      },
+      "fr": {
+        "original": "Portable Jetpack",
+        "translation": "Portable Jetpack"
+      },
+      "pt": {
+        "original": "Portable Jetpack",
+        "translation": "Portable Jetpack"
+      },
+      "ru": {
+        "original": "Portable Jetpack",
+        "translation": "Portable Jetpack"
+      }
+    },
+    "text": "Portable Jetpack"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_astro_boost_fast",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

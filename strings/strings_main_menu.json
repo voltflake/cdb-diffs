@@ -26,7 +26,7 @@
           "translation": "Набери в команду до 4 игроков и попытайся занять место в списке лидеров. Для игры в этом режиме нужен как минимум <LEVEL> уровень. \nКвалификационный режим доступен в следующее время:\n<color=#cf9637>Европейский сервер:</color> в пятницу с 17:00 GMT до 22:00 GMT\nв субботу и воскресенье с 13:00 GMT до 22:00 GMT\n<color=#cf9637>Североамериканский сервер:</color> в пятницу с 17:00 СST до 22:00 CST\nв субботу и воскресенье с 13:00 CST до 22:00 CST"
         }
       },
-      "text": "Squad up and play for position on the Leaderboards. \n \n<color=#cf9637>Current Map Rotation:</color> \nMountain Express, Beach Base, Stone Temple, Block Docks, Shuko Style, Wilsons Bay, Phaeton Complex, Sphinx & Sandy Shores."
+      "text": "Squad up with up to 4 team-mates and play for position on the leaderboards. You must be at least level <LEVEL> to play in this mode. \nRanked mode is available at the following times:\n<color=#cf9637>EU Server:</color> Fridays, 5pm GMT to 10pm GMT\nSaturday and Sunday, 1pm GMT to 10pm GMT\n<color=#cf9637>NA Server:</color> Fridays, 5pm CST to 10pm CST\nSaturday and Sunday, 1pm CST to 10pm CST"
     },
     "challenge_header": {
       "data": {
@@ -1859,7 +1859,7 @@
           "translation": "ПОЛЬЗОВАТЕЛЬСКИЙ РЕЖИМ"
         }
       },
-      "text": "CUSTOM GAMES"
+      "text": "CUSTOM"
     },
     "main_menu_daily_login_collect_reward_button": {
       "data": {
@@ -2134,7 +2134,7 @@
           "translation": "Построй базу, пока не исчез барьер, а затем уничтожай вражеские кубы, защищая собственные. На арене может быть 1 цель. В этом режиме рейтинг не зарабатывается и не теряется."
         }
       },
-      "text": "Build your base until the barrier falls, then take down the enemy's Cubes while defending your own. Arenas can feature 1, 2 or 3 objectives. You do not gain or lose ranking in this mode."
+      "text": "Build your base until the barrier falls, then take down the enemy's Cubes while defending your own. Arenas can feature 1 objective. You do not gain or lose ranking in this mode."
     },
     "main_menu_friendly_title": {
       "data": {
@@ -2159,7 +2159,7 @@
           "translation": "КЛАССИЧЕСКИЙ"
         }
       },
-      "text": "CASUAL GAMEMODE"
+      "text": "CASUAL"
     },
     "main_menu_friends": {
       "data": {
@@ -4284,7 +4284,7 @@
           "translation": "Набери команду и попытайся занять место в списке лидеров. Для игры в этом режиме нужно 3 героя 15 уровня. \nКвалификационный режим доступен в следующее время:\n<color=#cf9637>Европейский сервер:</color> в пятницу с 17:00 GMT до 22:00 GMT\nв субботу и воскресенье с 13:00 GMT до 22:00 GMT\n<color=#cf9637>Североамериканский сервер:</color> в пятницу с 17:00 СST до 22:00 CST\nв субботу и воскресенье с 13:00 CST до 22:00 CST"
         }
       },
-      "text": "Squad up and play for position on the Leaderboards. \n \n<color=#cf9637>Current Map Rotation:</color> \nMountain Express, Beach Base, Stone Temple, Block Docks, Shuko Style, Wilsons Bay, Phaeton Complex, Sphinx & Sandy Shores."
+      "text": "Squad up and play for position on the leaderboards. You must have 3 level 15 Heroes to play in this mode. \nRanked mode is available at the following times:\n<color=#cf9637>EU Server:</color> Fridays, 5pm GMT to 10pm GMT\nSaturday and Sunday, 1pm GMT to 10pm GMT\n<color=#cf9637>NA Server:</color> Fridays, 5pm CST to 10pm CST\nSaturday and Sunday, 1pm CST to 10pm CST"
     },
     "main_menu_ranked_match_require_level": {
       "data": {
@@ -4334,7 +4334,7 @@
           "translation": "РАНГОВЫЙ РЕЖИМ"
         }
       },
-      "text": "RANKED GAMEMODE"
+      "text": "RANKED BETA"
     },
     "main_menu_rss_loading": {
       "data": {

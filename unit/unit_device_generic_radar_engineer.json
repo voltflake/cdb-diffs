@@ -31,6 +31,10 @@
     }
   },
   "icon_map_editor": "block_radar_engineer",
+  "indicator": {
+    "display_range": 10,
+    "icon": "wsi_radar"
+  },
   "init_effects": [],
   "killscore_icon": "",
   "labels": [

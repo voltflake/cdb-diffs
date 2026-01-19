@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_engineer_world_builder_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build costs reduced by 10% / Health reduced by 5%",
+        "translation": "-10 % Baukosten / -5 % Gesundheit"
+      },
+      "es": {
+        "original": "Build costs reduced by 10% / Health reduced by 5%",
+        "translation": "-10% costo de construcción / -5% salud"
+      },
+      "fr": {
+        "original": "Build costs reduced by 10% / Health reduced by 5%",
+        "translation": "Coûts de construction (tous) : -10 % / Points de vie : -5 %"
+      },
+      "pt": {
+        "original": "Build costs reduced by 10% / Health reduced by 5%",
+        "translation": "Custos de construção reduzidos em 10% / Pontos de vida reduzidos em 5%"
+      },
+      "ru": {
+        "original": "Build costs reduced by 10% / Health reduced by 5%",
+        "translation": "Стоимость строительства снизится на 10%. / При этом теряется 5% здоровья."
+      }
+    },
+    "text": "Build costs reduced by 10% / Health reduced by 5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_engineer_world_builder",
+  "is_new": false,
+  "items": [
+    "perk_hero_engineer_world_builder_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "World Builder I",
+        "translation": "Weltenerbauer I"
+      },
+      "es": {
+        "original": "World Builder I",
+        "translation": "Creador de mundos I"
+      },
+      "fr": {
+        "original": "World Builder I",
+        "translation": "Bâtisseur de l'extrême I"
+      },
+      "pt": {
+        "original": "World Builder I",
+        "translation": "Construtor Global I"
+      },
+      "ru": {
+        "original": "World Builder I",
+        "translation": "Мировой строитель I"
+      }
+    },
+    "text": "World Builder I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

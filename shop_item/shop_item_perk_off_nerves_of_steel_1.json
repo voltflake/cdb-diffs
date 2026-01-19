@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_off_nerves_of_steel_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Weapon accuracy increased by 10% / Weapon swap time increased by 10%",
+        "translation": "+10 % Waffengenauigkeit / +10 % Waffenwechselzeit"
+      },
+      "es": {
+        "original": "Weapon accuracy increased by 10% / Weapon swap time increased by 10%",
+        "translation": "+10% precisión de armas / -10% velocidad de cambio de arma"
+      },
+      "fr": {
+        "original": "Weapon accuracy increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Précision (toutes armes confondues) : +10 % / Temps de changement d'arme : +10 %"
+      },
+      "pt": {
+        "original": "Weapon accuracy increased by 10% / Weapon swap time increased by 10%",
+        "translation": "Precisão de armas aumentada em 10% / Tempo de troca de armas aumentado em 10%"
+      },
+      "ru": {
+        "original": "Weapon accuracy increased by 10% / Weapon swap time increased by 10%",
+        "translation": "+10% к точности оружия. / Смена оружия замедляется на 10%."
+      }
+    },
+    "text": "Weapon accuracy increased by 10% / Ammunition regeneration decreased by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_nerves_of_steel",
+  "is_new": false,
+  "items": [
+    "perk_off_nerves_of_steel_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nerves of Steel I",
+        "translation": "Nerven aus Stahl I"
+      },
+      "es": {
+        "original": "Nerves of Steel I",
+        "translation": "Nervios de acero I"
+      },
+      "fr": {
+        "original": "Nerves of Steel I",
+        "translation": "Nerfs d'acier I"
+      },
+      "pt": {
+        "original": "Nerves of Steel I",
+        "translation": "Nervos de Aço I"
+      },
+      "ru": {
+        "original": "Nerves of Steel I",
+        "translation": "Стальные нервы I"
+      }
+    },
+    "text": "Nerves of Steel I"
+  },
+  "price_virtual": 500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

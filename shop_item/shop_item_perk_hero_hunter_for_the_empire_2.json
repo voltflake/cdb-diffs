@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_hunter_for_the_empire_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_hunter_for_the_empire_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "+75 % extra Bausteine durch Kopfgeld / +10 % auf alle Baukosten"
+      },
+      "es": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "+75% cubos adicionales de Cazarrecompensas / +10% costo de construcción"
+      },
+      "fr": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "Abondance de butin – Briques récupérées : +75 % / Coûts de construction (tous) : +10 %"
+      },
+      "pt": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "75% de tijolos a mais de Caçador de Recompensas / Aumento de 10% em todos os custos de construção"
+      },
+      "ru": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "75% к количеству наживы ― кирпичей. / Стоимость строительства всех построек возрастет на 10%."
+      }
+    },
+    "text": "75% extra Bricks from Bounty / 10% increase to all build costs"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_hunter_for_the_empire",
+  "is_new": false,
+  "items": [
+    "perk_hero_hunter_for_the_empire_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "For the Empire! II",
+        "translation": "Für das Imperium! II"
+      },
+      "es": {
+        "original": "For the Empire! II",
+        "translation": "¡Por el nombre de la reina! II"
+      },
+      "fr": {
+        "original": "For the Empire! II",
+        "translation": "Pour l'empire ! II"
+      },
+      "pt": {
+        "original": "For the Empire! II",
+        "translation": "Pelo Império! II"
+      },
+      "ru": {
+        "original": "For the Empire! II",
+        "translation": "За императора! II"
+      }
+    },
+    "text": "For the Empire! II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

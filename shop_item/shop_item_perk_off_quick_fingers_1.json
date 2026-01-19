@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_off_quick_fingers_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "-10 % Nachladezeit bei allen Waffen / -10 % Munitionsvorrat für alle Waffen"
+      },
+      "es": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "-10% tiempo de recarga para todas las armas / -10% reserva de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "Temps de rechargement (toutes armes confondues) : - 10 % / Munitions (toutes armes confondues) : - 10 %"
+      },
+      "pt": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "Tempo de recarregamento para todas as armas reduzido em 10% / Acervo de munição para todas as armas reduzido em 10%"
+      },
+      "ru": {
+        "original": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 10%",
+        "translation": "Время перезарядки всего оружия сокращается на 10%. / Количество боеприпасов для всего оружия уменьшается на 10%."
+      }
+    },
+    "text": "Reload time for all weapons decreased by 10% / Ammo pool for all weapons decreased by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_quick_fingers",
+  "is_new": false,
+  "items": [
+    "perk_off_quick_fingers_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Quick Fingers I",
+        "translation": "Schnellfinger I"
+      },
+      "es": {
+        "original": "Quick Fingers I",
+        "translation": "Dedos rápidos I"
+      },
+      "fr": {
+        "original": "Quick Fingers I",
+        "translation": "As de la gâchette I"
+      },
+      "pt": {
+        "original": "Quick Fingers I",
+        "translation": "Dedos Ágeis I"
+      },
+      "ru": {
+        "original": "Quick Fingers I",
+        "translation": "Ловкие пальчики I"
+      }
+    },
+    "text": "Quick Fingers I"
+  },
+  "price_virtual": 500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

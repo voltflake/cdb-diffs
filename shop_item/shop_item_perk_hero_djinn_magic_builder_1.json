@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_djinn_magic_builder_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "All build times reduced by 15% / Bricks gained from kills reduced by 10%",
+        "translation": "-15 % auf alle Bauzeiten / -10 % Bausteine durch Kills"
+      },
+      "es": {
+        "original": "All build times reduced by 15% / Bricks gained from kills reduced by 10%",
+        "translation": "-15% tiempo de construcción / -10% cubos obtenidos al matar enemigos"
+      },
+      "fr": {
+        "original": "All build times reduced by 15% / Bricks gained from kills reduced by 10%",
+        "translation": "Temps de construction (tous) : - 15 % / Briques récupérées (par victime) : - 10 %"
+      },
+      "pt": {
+        "original": "All build times reduced by 15% / Bricks gained from kills reduced by 10%",
+        "translation": "Todos os tempos de construção reduzidos em 15% / Número de tijolos recebidos em abates reduzido em 10%"
+      },
+      "ru": {
+        "original": "All build times reduced by 15% / Bricks gained from kills reduced by 10%",
+        "translation": "Все постройки будут возводиться на 15% дольше. / Но за убийство врагов будет даваться на 10% меньше кирпичей."
+      }
+    },
+    "text": "All build times reduced by 15% / Bricks gained from kills reduced by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_djinn_magic_builder",
+  "is_new": false,
+  "items": [
+    "perk_hero_djinn_magic_builder_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Magic Builder I",
+        "translation": "Rekordbauer I"
+      },
+      "es": {
+        "original": "Magic Builder I",
+        "translation": "Constructores mágicos I"
+      },
+      "fr": {
+        "original": "Magic Builder I",
+        "translation": "Construction mystique I"
+      },
+      "pt": {
+        "original": "Magic Builder I",
+        "translation": "Construção Mágica I"
+      },
+      "ru": {
+        "original": "Magic Builder I",
+        "translation": "Суперстроитель I"
+      }
+    },
+    "text": "Magic Builder I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "perk_trondson_specialization_health_diggin",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "When digging blocks, earn 10% of the brick reward as health / Bricks gained from digging decreased by 10%",
+        "translation": "10 % des Bausteinverdiensts als Gesundheit beim Graben von Blöcken / -10 % Bausteine beim Graben"
+      },
+      "es": {
+        "original": "When digging blocks, earn 10% of the brick reward as health / Bricks gained from digging decreased by 10%",
+        "translation": "+10% salud al romper bloques / -10% cubos al romper bloques"
+      },
+      "fr": {
+        "original": "When digging blocks, earn 10% of the brick reward as health / Bricks gained from digging decreased by 10%",
+        "translation": "Points de vie récupérés (par bloc détruit) : 10 % des briques gagnées / Briques récupérées (par bloc détruit) : -10 %"
+      },
+      "pt": {
+        "original": "When digging blocks, earn 10% of the brick reward as health / Bricks gained from digging decreased by 10%",
+        "translation": "Ao escavar blocos, ganha 10% dos tijolos em pontos de vida / Reduz 10% dos tijolos ganhos escavando"
+      },
+      "ru": {
+        "original": "When digging blocks, earn 10% of the brick reward as health / Bricks gained from digging decreased by 10%",
+        "translation": "10% к здоровью за счет бонусных кирпичей, найденных при раскопках. / Но при раскопках будет даваться на 10% меньше кирпичей"
+      }
+    },
+    "text": "Bricks to Health conversion: 25% while digging / Bricks gain: -10% from digging"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "",
+        "translation": ""
+      },
+      "es": {
+        "original": "",
+        "translation": ""
+      },
+      "fr": {
+        "original": "",
+        "translation": ""
+      },
+      "pt": {
+        "original": "",
+        "translation": ""
+      },
+      "ru": {
+        "original": "",
+        "translation": ""
+      }
+    },
+    "text": ""
+  },
+  "hero_dependency": "unit_hero_trondson",
+  "icon": "shop_perk_trondson_specialization_health_diggin",
+  "label": "health_diggin",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Dig That Health",
+        "translation": "Heilungsgraben"
+      },
+      "es": {
+        "original": "Dig That Health",
+        "translation": "Cavar para sanar"
+      },
+      "fr": {
+        "original": "Dig That Health",
+        "translation": "Creuser, c'est la santé"
+      },
+      "pt": {
+        "original": "Dig That Health",
+        "translation": "Escava essa Vida Aí"
+      },
+      "ru": {
+        "original": "Dig That Health",
+        "translation": "Нарой себе здоровья"
+      }
+    },
+    "text": "Health Diggin'"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_trondson_specialization_health_diggin_positive",
+        "effect_perk_trondson_specialization_health_diggin_negative"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

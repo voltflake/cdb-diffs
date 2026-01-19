@@ -1,0 +1,20 @@
+{
+  "_id": "effect_perk_boxer_specialization_healing_sponge_positive_bunch",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_regen": 1
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_regenhealth",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

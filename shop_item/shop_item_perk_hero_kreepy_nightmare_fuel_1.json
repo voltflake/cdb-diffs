@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_kreepy_nightmare_fuel_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "+7,5 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "+7,5% velocidad de desplazamiento / -10% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "Vitesse de déplacement : +7,5 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "Velocidade de movimento aumentada em 7,5% / Pontos de vida reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 7.5% / Health decreased by 10%",
+        "translation": "+7,5% к скорости передвижения. / При этом теряется 10% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 5% / Health decreased by 5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kreepy_nightmare_fuel",
+  "is_new": false,
+  "items": [
+    "perk_hero_kreepy_nightmare_fuel_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nightmare Fuel I",
+        "translation": "Albtraumstoff I"
+      },
+      "es": {
+        "original": "Nightmare Fuel I",
+        "translation": "Pesadillas I"
+      },
+      "fr": {
+        "original": "Nightmare Fuel I",
+        "translation": "Hallucination I"
+      },
+      "pt": {
+        "original": "Nightmare Fuel I",
+        "translation": "Combustível dos Pesadelos I"
+      },
+      "ru": {
+        "original": "Nightmare Fuel I",
+        "translation": "Поддай жару I"
+      }
+    },
+    "text": "Nightmare Fuel I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

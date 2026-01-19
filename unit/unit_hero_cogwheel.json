@@ -277,7 +277,7 @@
     "passive": [
       "effect_hero_cogwheel_heavy_metal"
     ],
-    "run_speed": 2.8875,
+    "run_speed": 2.75,
     "skins": [
       "skin_cogwheel_s1",
       "skin_cogwheel_s2",
@@ -290,116 +290,188 @@
     "special_devices": [
       "device_cogwheel_mortar"
     ],
-    "sprint_speed": 5.775,
-    "swim_speed": 1.44375,
-    "swim_sprint_speed": 2.8875,
+    "sprint_speed": 5.5,
+    "swim_speed": 1.375,
+    "swim_sprint_speed": 2.75,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Gearhead"
+          "data": {
+            "de": {
+              "original": "Title: Gearhead & Gold Bars: 100",
+              "translation": "Titel: Getriebekopf & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Gearhead & Gold Bars: 100",
+              "translation": "Título: Tornillos flojos\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Gearhead & Gold Bars: 100",
+              "translation": "Titre : Mécano, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Gearhead & Gold Bars: 100",
+              "translation": "Título: Mecanicista e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Gearhead & Gold Bars: 100",
+              "translation": "Звание: Технарь, бонус золота: 100"
+            }
+          },
+          "text": "Title: Gearhead & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_cogwheel_gearhead"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Striped Bricks"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_block_brick_cogwheel",
-          "badge_icon_cogwheel_striped_bricks"
-        ]
-      },
-      "10": {
-        "description": {
-          "data": {},
-          "text": "Title: Steampowered"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_cogwheel_steampowered"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Bolt Radar"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_generic_radar_cogwheel",
-          "badge_icon_cogwheel_bolt_radar"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
-          "text": "Border: Grinding Gears"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_cogwheel_gears"
-        ]
-      },
-      "50": {
-        "description": {
-          "data": {},
-          "text": "Badge: Turning Gears"
+          "data": {
+            "de": {
+              "original": "Badge: Gears & Gold Bars: 100",
+              "translation": "Abzeichen: Zahnräder & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Gears & Gold Bars: 100",
+              "translation": "Distinción: Engranajes\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Gears & Gold Bars: 100",
+              "translation": "Insigne : Engrenages, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Gears & Gold Bars: 100",
+              "translation": "Distintivo: Engrenagens e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Gears & Gold Bars: 100",
+              "translation": "Значок: шестеренки, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Gears & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_icon_cogwheel_gears"
         ]
       },
-      "75": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Bombastic"
+          "data": {
+            "de": {
+              "original": "Border: Gears",
+              "translation": "Rahmen: Zahnräder"
+            },
+            "es": {
+              "original": "Border: Gears",
+              "translation": "Borde: Engranajes grandes"
+            },
+            "fr": {
+              "original": "Border: Gears",
+              "translation": "Bordure : Engrenages"
+            },
+            "pt": {
+              "original": "Border: Gears",
+              "translation": "Borda: Engrenagens"
+            },
+            "ru": {
+              "original": "Border: Gears",
+              "translation": "Рамка: Шестеренки"
+            }
+          },
+          "text": "Border: Gears"
         },
         "device_scope": "all",
         "items": [
-          "badge_title_cogwheel_bombastic"
+          "badge_border_cogwheel_gears"
         ]
       },
-      "100": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Hero"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Steampowered & Gold Bars: 200",
+              "translation": "Titel: Dampfkraftwerk & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Steampowered & Gold Bars: 200",
+              "translation": "Título: Máquina a vapor\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Steampowered & Gold Bars: 200",
+              "translation": "Titre : À toute vapeur, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Steampowered & Gold Bars: 200",
+              "translation": "Título: Máquina a Vapor e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Steampowered & Gold Bars: 200",
+              "translation": "Звание: На паровой тяге, бонус золота: 200"
+            }
+          },
+          "text": "Title: Steampowered & Gold Bars: 200"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_cogwheel_100"
+          "badge_title_cogwheel_steampowered"
         ]
       },
-      "150": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Title: Full Steam Ahead"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_cogwheel_full_steam_ahead"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
-          "text": "Border: Gears XX"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_cogwheel_gears_xx"
-        ]
-      },
-      "250": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Badge: Trophy",
+              "translation": "Abzeichen: Trophäe"
+            },
+            "es": {
+              "original": "Badge: Trophy",
+              "translation": "Distinción: Trofeo"
+            },
+            "fr": {
+              "original": "Badge: Trophy",
+              "translation": "Insigne : Trophée"
+            },
+            "pt": {
+              "original": "Badge: Trophy",
+              "translation": "Distintivo: Troféu"
+            },
+            "ru": {
+              "original": "Badge: Trophy",
+              "translation": "Значок: трофей"
+            }
+          },
           "text": "Badge: Trophy"
         },
         "device_scope": "all",
@@ -407,14 +479,429 @@
           "badge_icon_cogwheel_trophy"
         ]
       },
-      "500": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: Clockwork King"
+          "data": {
+            "de": {
+              "original": "Border: Gears XX",
+              "translation": "Rahmen: Megazahnräder"
+            },
+            "es": {
+              "original": "Border: Gears XX",
+              "translation": "Borde: Engranajes pequeños"
+            },
+            "fr": {
+              "original": "Border: Gears XX",
+              "translation": "Bordure : Rouages améliorés"
+            },
+            "pt": {
+              "original": "Border: Gears XX",
+              "translation": "Borda: Engrenagens Extremas"
+            },
+            "ru": {
+              "original": "Border: Gears XX",
+              "translation": "Рамка: Большие шестеренки"
+            }
+          },
+          "text": "Border: Gears XX"
         },
         "device_scope": "all",
         "items": [
+          "badge_border_cogwheel_gears_xx"
+        ]
+      },
+      "8": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Bombastic",
+              "translation": "Titel: Bombastisch"
+            },
+            "es": {
+              "original": "Title: Bombastic",
+              "translation": "Título: Bombástico"
+            },
+            "fr": {
+              "original": "Title: Bombastic",
+              "translation": "Titre : De la bombe"
+            },
+            "pt": {
+              "original": "Title: Bombastic",
+              "translation": "Título: Bombástico"
+            },
+            "ru": {
+              "original": "Title: Bombastic",
+              "translation": "Звание: Любитель пафоса"
+            }
+          },
+          "text": "Title: Bombastic"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_cogwheel_bombastic"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Striped Brick, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Gestreifte Bausteine, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Striped Brick, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Ladrillo a rayas\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Striped Brick, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Briques à rayures, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Striped Brick, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Tijolo Listrado, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Striped Brick, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: полосатый кирпич, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Striped Brick, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_cogwheel",
+          "badge_icon_cogwheel_striped_bricks"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Bolt Radar, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Bolzenradar, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Bolt Radar, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Radar plástico\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Bolt Radar, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Radar à boulons, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Bolt Radar, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Radar Rebitado, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Bolt Radar, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: винтовой радар, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Bolt Radar, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_radar_engineer",
+          "badge_icon_cogwheel_bolt_radar",
+          "badge_title_cogwheel_full_steam_ahead"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_cogwheel_100",
           "badge_title_cogwheel_clockwork_king"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

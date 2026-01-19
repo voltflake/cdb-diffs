@@ -54,13 +54,13 @@
   },
   "scope": "public",
   "server_counters": {
-    "damaged_by_block": 1,
-    "damaged_by_hero": 1,
-    "damaged_by_other": 1,
-    "damaged_critical_by_hero": 1,
-    "killed_by_block": 20,
-    "killed_by_hero": 20,
-    "killed_by_other": 20,
-    "killed_critical_by_hero": 20
+    "damaged_by_block": 0.33,
+    "damaged_by_hero": 0.33,
+    "damaged_by_other": 0.33,
+    "damaged_critical_by_hero": 0.33,
+    "killed_by_block": 7.5,
+    "killed_by_hero": 7.5,
+    "killed_by_other": 7.5,
+    "killed_critical_by_hero": 7.5
   }
 }

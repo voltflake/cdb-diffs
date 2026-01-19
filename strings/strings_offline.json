@@ -601,8 +601,8 @@
           "translation": "<color=#ffffffff>WICHTIGE GESUNDHEITSWARNUNG ZU VIDEOSPIELEN: PHOTOSENSITIVE ANFÄLLE</color>"
         },
         "en": {
-          "original": "<size=\"45\"><color=\"E83305\">Block</color> <color=\"F0BC03\">N</color> <color=\"7FB220\">load</color></size> <color=\"FFFFFF\">- Community Serversss",
-          "translation": "<size=\"45\"><color=\"E83305\">Block</color> <color=\"F0BC03\">N</color> <color=\"7FB220\">load</color></size> <color=\"FFFFFF\">- Community Serverss"
+          "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
+          "translation": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>"
         },
         "es": {
           "original": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>",
@@ -621,7 +621,7 @@
           "translation": "<color=#ffffffff>ПРЕДУПРЕЖДЕНИЕ О ВОЗМОЖНОЙ ОПАСНОСТИ ИГР ДЛЯ ЗДОРОВЬЯ: ФОТОГЕННАЯ ЭПИЛЕПСИЯ</color>"
         }
       },
-      "text": "<size=\"45\"><color=\"E83305\">Block</color> <color=\"F0BC03\">N</color> <color=\"7FB220\">load</color></size> <color=\"FFFFFF\">- Community Serverss"
+      "text": "<color=#ffffffff>IMPORTANT HEALTH WARNING ABOUT PLAYING VIDEO GAMES: PHOTOSENSITIVE SEIZURES</color>"
     },
     "intro_epilepsy_warning_text": {
       "data": {
@@ -650,7 +650,7 @@
           "translation": "В редких случаях некоторые люди подвержены приступам эпилепсии в результате воздействия вспышек света или мерцающих изображений, которые могут фигурировать в играх. Даже у лиц, ранее не страдавших от этого заболевания, возможно наличие недиагностированной эпилепсии, из-за которой во время игры может произойти фотогенный эпилептический припадок. Такие припадки могут сопровождаться различными симптомами: головокружение, нарушение зрительного восприятия, подергивание лицевых или глазных мышц, дрожание рук или ног, потеря ориентации, помрачение сознания или временное нарушение восприятия. В ходе припадков также возможна потеря сознания или возникновение судорог, которые могут привести к травмам в результате падения или столкновения с окружающими объектами. <color=#ffffffff>В СЛУЧАЕ ВОЗНИКНОВЕНИЯ ЛЮБОГО ИЗ ЭТИХ СИМПТОМОВ НЕМЕДЛЕННО ПРЕКРАТИТЕ ИГРУ И ПРОКОНСУЛЬТИРУЙТЕСЬ С ВРАЧОМ.</color>"
         }
       },
-      "text": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS..</color>"
+      "text": "A very small number of individuals may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even those with no history of seizures or epilepsy may have an undiagnosed condition that can cause “photosensitive epileptic seizures” whilst playing video games. These seizures can have a number of symptoms, including light headedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects. <color=#ffffffff>STOP PLAYING IMMEDIATELY AND CONSULT A DOCTOR IF YOU EXPERIENCE ANY OF THESE SYMPTOMS.</color>"
     },
     "jagex_error_BNL-1002-1": {
       "data": {
@@ -1359,7 +1359,7 @@
           "translation": "   Hey! To make your experience better, we at Toadman Interactive would like to gather some of your data. \n   That can be information about your progression, bugs you experience, your characters etc. \n    To learn more about types of data we collect and how we process it, please read our Privacy Policy"
         }
       },
-      "text": "Hey! To make your experience better, we at Toadman Interactive would like to gather some of your data. \n   That can be information about your progression, bugs you experience, your characters etc. \n    To learn more about types of data we collect and how we process it, please read our Privacy Policy"
+      "text": "   Hey! To make your experience better, we at Toadman Interactive would like to gather some of your data. \n   That can be information about your progression, bugs you experience, your characters etc. \n    To learn more about types of data we collect and how we process it, please read our Privacy Policy"
     },
     "login_screen_consent_description2": {
       "data": {
@@ -1381,7 +1381,7 @@
           "translation": "УВЕДОМЛЕНИЕ"
         }
       },
-      "text": "Community"
+      "text": "NOTICE"
     },
     "login_screen_consent_privacy_accept": {
       "data": {
@@ -1394,7 +1394,7 @@
           "translation": "ПРИНЯТЬ"
         }
       },
-      "text": "Play"
+      "text": "ACCEPT"
     },
     "login_server_select_caption": {
       "data": {

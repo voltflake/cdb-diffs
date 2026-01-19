@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_hunter_high_caliber_rounds_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Nellie's damage increased by 35% / Nellie's clip size is reduced by 1",
+        "translation": "+35 % Schaden durch Nellie / -1 Magazinplatz für Nellie"
+      },
+      "es": {
+        "original": "Nellie's damage increased by 35% / Nellie's clip size is reduced by 1",
+        "translation": "+35% daño de Escopeta / -1 munición de Escopeta"
+      },
+      "fr": {
+        "original": "Nellie's damage increased by 35% / Nellie's clip size is reduced by 1",
+        "translation": "Lucille – Dégâts : +35 % / Lucille – Capacité du chargeur : -1"
+      },
+      "pt": {
+        "original": "Nellie's damage increased by 35% / Nellie's clip size is reduced by 1",
+        "translation": "Dano da Nellie aumentado em 35% / Tamanhos de pente de balas para Nellie reduzidos em 1"
+      },
+      "ru": {
+        "original": "Nellie's damage increased by 35% / Nellie's clip size is reduced by 1",
+        "translation": "+35% к огневой мощи ружья Нелли. / Но вместимость магазина уменьшится на 1 патрон."
+      }
+    },
+    "text": "Nellie shots spot enemies on hit for 5s / Spot Prey charges reduced to 1"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_hunter_high_caliber_rounds",
+  "is_new": false,
+  "items": [
+    "perk_hero_hunter_high_caliber_rounds_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "High Caliber Rounds I",
+        "translation": "Großkaliber I"
+      },
+      "es": {
+        "original": "High Caliber Rounds I",
+        "translation": "Grueso calibre I"
+      },
+      "fr": {
+        "original": "High Caliber Rounds I",
+        "translation": "Gros calibre I"
+      },
+      "pt": {
+        "original": "High Caliber Rounds I",
+        "translation": "Projéteis de Alto Calibre I"
+      },
+      "ru": {
+        "original": "High Caliber Rounds I",
+        "translation": "Большой калибр I"
+      }
+    },
+    "text": "High Caliber Rounds I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

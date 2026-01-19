@@ -1,0 +1,312 @@
+{
+  "_id": "map_sr2_block_n_keep",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 133,
+        "g": 133,
+        "r": 133
+      },
+      {
+        "a": 255,
+        "b": 158,
+        "g": 158,
+        "r": 158
+      },
+      {
+        "a": 255,
+        "b": 180,
+        "g": 180,
+        "r": 180
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion  ",
+      "barrier_1_team_1": 104.5,
+      "barrier_1_team_2": 151.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 1.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 1.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 256,
+      "y": 58,
+      "z": 86
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 45.5,
+          "y": 8,
+          "z": 43.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 45.5,
+          "y": 8,
+          "z": 42.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 210.5,
+          "y": 8,
+          "z": 43.5
+        },
+        "team": "team2"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 210.5,
+          "y": 8,
+          "z": 42.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 9,
+          "y": 24,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 38,
+          "y": 18,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 71,
+          "y": 14,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 12,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 20,
+          "z": 43
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 11,
+          "z": 76
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 11,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 11,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 243,
+          "y": 24,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 216,
+          "y": 18,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 183,
+          "y": 14,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "A slightly flammable outer wall protects a more substantial keep. Two Cubes and a Base.",
+        "translation": "Eine leicht entflammbare Außenwand schützt eine zähe Festung. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "A slightly flammable outer wall protects a more substantial keep. Two Cubes and a Base.",
+        "translation": "Un muro externo protege cada fortaleza.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "A slightly flammable outer wall protects a more substantial keep. Two Cubes and a Base.",
+        "translation": "Une forteresse aux murs extérieurs inflammables. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "A slightly flammable outer wall protects a more substantial keep. Two Cubes and a Base.",
+        "translation": "Uma barreira ligeiramente inflamável protege uma fortaleza de grande porte. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "A slightly flammable outer wall protects a more substantial keep. Two Cubes and a Base.",
+        "translation": "Массивная крепость с внешними стенами из воспламенимого материала. Два куба и база."
+      }
+    },
+    "text": "A slightly flammable outer wall protects a more substantial keep. Two Cubes and a Base."
+  },
+  "image": "https://i.gyazo.com/a410022f782520e772edaeebe4f869be.png",
+  "large_image": "https://i.gyazo.com/1235fdcbad99648d1c904e6407c5d4a8.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Block N' Keep",
+        "translation": "Block N' Keep"
+      },
+      "es": {
+        "original": "Block N' Keep",
+        "translation": "Block N' Keep"
+      },
+      "fr": {
+        "original": "Block N' Keep",
+        "translation": "Block N' Keep"
+      },
+      "pt": {
+        "original": "Block N' Keep",
+        "translation": "Block N' Keep"
+      },
+      "ru": {
+        "original": "Block N' Keep",
+        "translation": "Block N' Keep"
+      }
+    },
+    "text": "Block N' Keep"
+  },
+  "scope": "public"
+}

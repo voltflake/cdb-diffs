@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_kreepy_nightmare_fuel_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_kreepy_nightmare_fuel_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15% velocidad de desplazamiento / -10% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "Vitesse de déplacement : +15 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "Velocidade de movimento aumentada em 15% / Pontos de vida reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15% к скорости передвижения. / При этом теряется 10% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 15% / Health decreased by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kreepy_nightmare_fuel",
+  "is_new": false,
+  "items": [
+    "perk_hero_kreepy_nightmare_fuel_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nightmare Fuel III",
+        "translation": "Albtraumstoff III"
+      },
+      "es": {
+        "original": "Nightmare Fuel III",
+        "translation": "Pesadillas III"
+      },
+      "fr": {
+        "original": "Nightmare Fuel III",
+        "translation": "Hallucination III"
+      },
+      "pt": {
+        "original": "Nightmare Fuel III",
+        "translation": "Combustível dos Pesadelos III"
+      },
+      "ru": {
+        "original": "Nightmare Fuel III",
+        "translation": "Поддай жару III"
+      }
+    },
+    "text": "Nightmare Fuel III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -5,18 +5,38 @@
   "devices": [
     "device_generic_cannon"
   ],
-  "gold_prices": [],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
   "is_upgradable": true,
   "rubble_key": "rubble_generic_cannon",
-  "rubble_prices": [],
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
   "scope": "public",
   "upgradable_stats": {
-    "attack_range": "{data.attack_range}",
     "attack_time": "{data.attack_time}",
     "base_cost": "{base_cost}",
     "blast_radius": "{data.hit_effect.instant[0].radius}",
     "build_time": "{build_time}",
     "max_health": "{health.health.max_health}",
-    "player_damage": "{data.hit_effect.instant[0].damage.player_damage}"
+    "player_damage": "{data.hit_effect.instant[0].damage.player_damage}",
+    "projectile_speed": "{data.projectile_speed}"
   }
 }

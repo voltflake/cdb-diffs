@@ -1,0 +1,174 @@
+{
+  "_id": "gear_ninja_katana_and_teleport_perk_hidden_dragon",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "ammo": [
+    {
+      "mag_size": 1,
+      "pool": {
+        "base_regen": 0.25,
+        "pool_size": 10
+      }
+    }
+  ],
+  "animation_tag": "Katana",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Swing to hit enemies for extreme damage and a bleed. Alt-Fire to throw a dizzying smoke bomb and teleport to the location.",
+        "translation": "Schade deinen Gegnern und bring sie zum Bluten. Wirf mit Rechtsklick eine Rauchbombe und teleportier dich zum Einschlagsort."
+      },
+      "es": {
+        "original": "Swing to hit enemies for extreme damage and a bleed. Alt-Fire to throw a dizzying smoke bomb and teleport to the location.",
+        "translation": "Haz clic para blandirla o clic derecho para lanzar una bomba de humo y teletransportarte."
+      },
+      "fr": {
+        "original": "Swing to hit enemies for extreme damage and a bleed. Alt-Fire to throw a dizzying smoke bomb and teleport to the location.",
+        "translation": "Tailladez vos ennemis pour leur infliger de sérieux dégâts et un effet de saignement. L'action secondaire lance une bombe fumigène étourdissante et vous téléporte au point d'impact."
+      },
+      "pt": {
+        "original": "Swing to hit enemies for extreme damage and a bleed. Alt-Fire to throw a dizzying smoke bomb and teleport to the location.",
+        "translation": "Golpeie para atingir inimigos, causando danos extremos e sangramento. Use o tiro secundário para jogar uma bomba de fumaça estonteadora e se teleportar para o local."
+      },
+      "ru": {
+        "original": "Swing to hit enemies for extreme damage and a bleed. Alt-Fire to throw a dizzying smoke bomb and teleport to the location.",
+        "translation": "Размахивай, чтобы наносить врагам большой урон и вызывать у них кровотечение. Нажимай ПКМ, чтобы бросить дымовую шашку и телепортироваться к ней."
+      }
+    },
+    "text": "Swing to hit enemies for extreme damage and a bleed. Alt-Fire to throw a dizzying smoke bomb and teleport to the location."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_ninja_W1",
+  "killscore_icon": "icon_killscore_katana",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Katana",
+        "translation": "Katana"
+      },
+      "es": {
+        "original": "Katana",
+        "translation": "Katana"
+      },
+      "fr": {
+        "original": "Katana",
+        "translation": "Katana"
+      },
+      "pt": {
+        "original": "Katana",
+        "translation": "Katana"
+      },
+      "ru": {
+        "original": "Katana",
+        "translation": "Катана"
+      }
+    },
+    "text": "Katana"
+  },
+  "pickup_time": 0.3,
+  "prefab": "katana",
+  "primary_fire_icon": "shadow_icon_W1_katana",
+  "reload": {
+    "reload_time": 2.6,
+    "type": "full_clip"
+  },
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 2.5,
+      "preview_max_range": 2.5,
+      "show_in_ads": true,
+      "type": "dot"
+    },
+    {
+      "application": "opponent_only",
+      "melee_arc_angle": 50,
+      "melee_heeling_angle": 20,
+      "preview_damage_range": 2.5,
+      "preview_max_range": 2.5,
+      "show_in_ads": true,
+      "type": "melee"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "arc_angle": 25,
+      "attack_type": "auto",
+      "auto_switch": false,
+      "heeling_angle": 20,
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_bleed"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1.25,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": true,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 25,
+              "world_damage": 25
+            },
+            "impact": "impact_melee_common",
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "range": 2.5,
+      "timing": {
+        "attack_time": 0.7,
+        "pre_attack_time": 0.05
+      },
+      "type": "melee"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": false,
+      "auto_switch": true,
+      "bullet": {
+        "min_speed": 40,
+        "projectile_key": "projectile_ninja_smoke_grenade",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "instant": [
+          {
+            "type": "teleport_to"
+          },
+          {
+            "type": "unit_spawn",
+            "unit_key": "unit_device_generic_smoketrap"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": true,
+      "range": 13,
+      "timing": {
+        "attack_time": 0.5
+      },
+      "type": "shot"
+    }
+  ]
+}

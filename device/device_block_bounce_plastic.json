@@ -7,30 +7,39 @@
   "description": {
     "data": {
       "de": {
-        "original": "Device Block. Launches heroes high into the air.  Pair with the Speed Block to make a great leap for mankind.",
-        "translation": "Geräteblock. Katapultiert dich hoch in die Luft. Kombiniert mit dem Beschleunigungsblock wird das ein großer Schritt für die Menschheit!"
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Geräteblock. Katapultiert darauf tretende Helden mit Stil und Elan hoch in die Luft."
       },
       "es": {
-        "original": "Device Block. Launches heroes high into the air.  Pair with the Speed Block to make a great leap for mankind.",
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
         "translation": "Lanza por el aire a quienes lo pisan. Ideal para combinarlo con el bloque acelerador."
       },
       "fr": {
-        "original": "Device Block. Launches heroes high into the air.  Pair with the Speed Block to make a great leap for mankind.",
-        "translation": "Dispositif. Envoie les héros dans les airs. À combiner à l'accélérateur pour permettre aux héros de faire des bonds de géant."
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Dispositif. Envoie les héros qui y posent le pied dans les airs. Now safe for kids."
       },
       "pt": {
-        "original": "Device Block. Launches heroes high into the air.  Pair with the Speed Block to make a great leap for mankind.",
-        "translation": "Bloco de dispositivo. Lança heróis a grandes alturas. Use-o com a Placa Aceleradora para dar um grande salto para a humanidade."
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Bloco de dispositivo. Lança qualquer herói que pise na plataforma a grandes alturas. Now safe for kids."
       },
       "ru": {
-        "original": "Device Block. Launches heroes high into the air.  Pair with the Speed Block to make a great leap for mankind.",
-        "translation": "Устройство. Подбрасывает героев высоко в воздух. Ставь рядом с ускорителем, чтобы совершить «огромный скачок для всего человечества»."
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids.",
+        "translation": "Устройство. Подбрасывает любого ступившего на него героя высоко в воздух. Now safe for kids."
       }
     },
-    "text": "Device Block. Launches heroes high into the air.  Pair with the Speed Block to make a great leap for mankind."
+    "text": "Device Block. Launches any hero stepping onto the block high into the air.  Now safe for kids."
   },
   "device_levels": [
-    "block_bounce_plastic"
+    "block_bounce_plastic_lvl01",
+    "block_bounce_plastic_lvl02",
+    "block_bounce_plastic_lvl03",
+    "block_bounce_plastic_lvl04",
+    "block_bounce_plastic_lvl05",
+    "block_bounce_plastic_lvl06",
+    "block_bounce_plastic_lvl07",
+    "block_bounce_plastic_lvl08",
+    "block_bounce_plastic_lvl09",
+    "block_bounce_plastic_lvl10"
   ],
   "full_block": false,
   "group_key": "device_group_block_bounce",
@@ -39,27 +48,27 @@
   "name": {
     "data": {
       "de": {
-        "original": "Bounce Pad",
-        "translation": "Sprungblock"
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
       },
       "es": {
-        "original": "Bounce Pad",
-        "translation": "Resorte"
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
       },
       "fr": {
-        "original": "Bounce Pad",
-        "translation": "Bloc à ressort"
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
       },
       "pt": {
-        "original": "Bounce Pad",
-        "translation": "Pula-pula"
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
       },
       "ru": {
-        "original": "Bounce Pad",
-        "translation": "Батут"
+        "original": "Plastic Bounce Pad",
+        "translation": "Plastic Bounce Pad"
       }
     },
-    "text": "Bounce Pad"
+    "text": "Plastic Bounce Pad"
   },
   "scope": "public"
 }

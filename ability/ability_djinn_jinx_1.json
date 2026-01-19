@@ -1,0 +1,20 @@
+{
+  "_id": "ability_djinn_jinx_1",
+  "behavior": {
+    "application": {
+      "speed": 5,
+      "type": "unit_projectile",
+      "unit_projectile_key": "unit_projectile_djinn_jinx_1"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 54,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public"
+}

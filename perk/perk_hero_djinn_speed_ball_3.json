@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_djinn_speed_ball_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "+100 % Tempo beim alternativen Angriff von Ifrits Rache / -15 % Schaden durch den alternativen Angriff (Explosion)"
+      },
+      "es": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "+100% velocidad de ataque secundario de Venganza del ifrit / -15% daño de ataque secundario Venganza del ifrit"
+      },
+      "fr": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "Rancune d'ifrit – Vitesse de déplacement : +100 % / Rancune d'ifrit – Dégâts (action secondaire) : -15 %"
+      },
+      "pt": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "O tiro secundário do Rancor de Ifrit fica 100% mais rápido / O tiro secundário do Rancor de Ifrit causa 15% a menos de dano"
+      },
+      "ru": {
+        "original": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 15% less damage",
+        "translation": "Если при использовании способности «Гнев ифрита» стрельба ведется в альтернативном режиме, скорострельность повышается на 100%. / Но при этом выстрелы причиняют врагу на 15% меньше вреда."
+      }
+    },
+    "text": "Ifrit's Grudge alt fire moves 100% faster / Ifrit's Grudge alt fire explosion deals 30% less damage"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_djinn",
+  "icon": "shop_perk_hero_djinn_speed_ball",
+  "label": "speed_ball",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Speed Ball",
+        "translation": "Tempoball"
+      },
+      "es": {
+        "original": "Speed Ball",
+        "translation": "Bola rápida"
+      },
+      "fr": {
+        "original": "Speed Ball",
+        "translation": "Orbe véloce"
+      },
+      "pt": {
+        "original": "Speed Ball",
+        "translation": "Velocidade Máxima"
+      },
+      "ru": {
+        "original": "Speed Ball",
+        "translation": "Быстрее пули"
+      }
+    },
+    "text": "Speed Ball"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_djinn_orbs",
+      "replace_to": "gear_djinn_orbs_speed_ball_3",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

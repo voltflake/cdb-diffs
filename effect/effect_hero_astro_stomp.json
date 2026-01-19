@@ -14,7 +14,7 @@
             "melee": false,
             "mining": false,
             "objective_damage": 0,
-            "player_damage": 20,
+            "player_damage": 5,
             "world_damage": 20
           },
           "radius": 2,
@@ -36,7 +36,7 @@
       "type": "bunch"
     },
     "force_only": true,
-    "min_height": 1.6,
+    "min_height": 1.2,
     "type": "on_fall"
   },
   "labels": [],

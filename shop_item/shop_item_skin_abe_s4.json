@@ -1,6 +1,6 @@
 {
   "_id": "shop_item_skin_abe_s4",
-  "available_in_shop": true,
+  "available_in_shop": false,
   "category": "shop_item",
   "dependency": "unit_hero_abe",
   "description": {
@@ -60,8 +60,8 @@
     },
     "text": "Ghillie"
   },
-  "price_virtual": 0,
-  "release_date": "2014-12-20T12:00:00",
+  "price_real": 400,
+  "release_date": "2014-12-20T22:00:00",
   "scope": "public",
   "short_description": {
     "data": {

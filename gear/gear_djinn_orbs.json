@@ -14,9 +14,9 @@
   "cone_of_fire": {
     "angle": 1,
     "crouch_mod": -0.5,
-    "jump_mod": 0,
-    "max_bloom": 0,
-    "move_mod": 0,
+    "jump_mod": 15,
+    "max_bloom": 10,
+    "move_mod": 4,
     "reset_delay": 1,
     "reset_speed": 15
   },
@@ -81,7 +81,7 @@
     "reload_time": 1.5,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -141,7 +141,7 @@
               "world_damage": 20
             },
             "impact": "impact_explosion_rocket",
-            "radius": 2,
+            "radius": 2.5,
             "type": "splash_damage",
             "unit_const_effects": [],
             "unit_inst_effects": []

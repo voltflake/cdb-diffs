@@ -1,0 +1,21 @@
+{
+  "_id": "effect_perk_hunter_specialization_back_to_back_reload_positive_bunch",
+  "category": "effect",
+  "duration": 5,
+  "effect": {
+    "buffs": {
+      "weapon_reload": 0.2
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "scope": "public"
+}

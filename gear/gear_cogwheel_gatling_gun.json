@@ -76,12 +76,12 @@
   "pickup_time": 0.5,
   "prefab": "gattling_gun",
   "primary_fire_icon": "cogwheel_icon_W1_gatlinggun",
-  "render_fov": 30,
+  "render_fov": 35,
   "reticles": [
     {
       "application": "opponent_only",
       "preview_damage_range": 20,
-      "preview_max_range": 40,
+      "preview_max_range": 50,
       "show_in_ads": true,
       "type": "broken_circle"
     }
@@ -118,8 +118,8 @@
         },
         "falloff": {
           "max_damage_range": 20,
-          "max_range": 40,
-          "min_damage_range": 40,
+          "max_range": 50,
+          "min_damage_range": 50,
           "reduction_coeff": 0.7
         },
         "impact": "impact_bullet_common",

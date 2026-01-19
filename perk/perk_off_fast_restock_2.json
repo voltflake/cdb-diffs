@@ -1,0 +1,93 @@
+{
+  "_id": "perk_off_fast_restock_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "15% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "+15 % Heilung und Munition durch Heilstationen und Munitionskisten / -5 % Bausteinverdienst"
+      },
+      "es": {
+        "original": "15% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "+15% curación y municiones de bloques curativos y cajas de municiones / -5% ganancias de cubos"
+      },
+      "fr": {
+        "original": "15% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "Stations de soins, Caisses de munitions – Bonus conférés : +15 % / Briques récupérées : -5 %"
+      },
+      "pt": {
+        "original": "15% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "15% de aumento em cura e restauração de munição com Estações de Cura e Caixotes de Munição / Rendimento de tijolos reduzido em 5%"
+      },
+      "ru": {
+        "original": "15% increased healing and ammo regen from Heal Stations and Ammo Crates / Brick income reduced by 5%",
+        "translation": "+15% к эффект. лечения и темп восполнения боеприпасов, используя лечебные блоки и ящики с боеприпасами. / Объем поставки кирпича сократятся на 5%."
+      }
+    },
+    "text": "15% increased healing and ammo regeneration / Brick income reduced by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_fast_restock",
+  "label": "fast_restock",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fast Restock ",
+        "translation": "Blitzlader"
+      },
+      "es": {
+        "original": "Fast Restock ",
+        "translation": "Reabastecimiento rápido"
+      },
+      "fr": {
+        "original": "Fast Restock ",
+        "translation": "Ravitaillement express"
+      },
+      "pt": {
+        "original": "Fast Restock ",
+        "translation": "Reabastecimento Rápido"
+      },
+      "ru": {
+        "original": "Fast Restock ",
+        "translation": "Снова в бой"
+      }
+    },
+    "text": "Fast Restock "
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_fast_restock_pos_2",
+        "effect_perk_fast_restock_neg_2"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

@@ -6,7 +6,7 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "active_ability_key": "ability_eliza_miracle_cure",
+    "active_ability_key": "ability_eliza_miracle_cure_0",
     "aim_assist_ads_size": {
       "x": 2,
       "y": 2,
@@ -293,101 +293,92 @@
     "swim_sprint_speed": 3.5,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Nerd"
+          "data": {
+            "de": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Titel: Nerd & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Título: Nerd\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Titre : Intello, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Título: Crânio e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Nerd & Gold Bars: 100",
+              "translation": "Звание: Зануда, бонус золота: 100"
+            }
+          },
+          "text": "Title: Nerd & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_eliza_nerd"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Chemical Crate"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_block_crate_eliza",
-          "badge_icon_eliza_chemical_crate"
-        ]
-      },
-      "10": {
-        "description": {
-          "data": {},
-          "text": "Title: Unstable"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_eliza_unstable"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Bubble Force Gate"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_block_force_gate_eliza",
-          "badge_icon_eliza_bubble_force_gate"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
-          "text": "Border: DNA"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_eliza_cells"
-        ]
-      },
-      "50": {
-        "description": {
-          "data": {},
-          "text": "Badge: Eliza's Eyeglasses"
+          "data": {
+            "de": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Abzeichen: Elizas Brille & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Distinción: Gafas de protección\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Insigne : Lunettes d'Eliza, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Distintivo: Óculos de Eliza e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Eliza's Eyeglasses & Gold Bars: 100",
+              "translation": "Значок: очки Eliza, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Eliza's Eyeglasses & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_icon_eliza_glasses"
         ]
       },
-      "75": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: PHD In AOE"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_eliza_phd"
-        ]
-      },
-      "100": {
-        "description": {
-          "data": {},
-          "text": "Badge: Hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_eliza_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Having A Gas"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_eliza_having_a_gas"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Acid Bubble",
+              "translation": "Rahmen: Säurekugel"
+            },
+            "es": {
+              "original": "Border: Acid Bubble",
+              "translation": "Borde: Burbujas de ácido"
+            },
+            "fr": {
+              "original": "Border: Acid Bubble",
+              "translation": "Bordure : Bulles d'acide"
+            },
+            "pt": {
+              "original": "Border: Acid Bubble",
+              "translation": "Borda: Bolha Ácida"
+            },
+            "ru": {
+              "original": "Border: Acid Bubble",
+              "translation": "Рамка: Кислотная лихорадка"
+            }
+          },
           "text": "Border: Acid Bubble"
         },
         "device_scope": "all",
@@ -395,9 +386,90 @@
           "badge_border_eliza_goo"
         ]
       },
-      "250": {
+      "4": {
         "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Titel: Instabil & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Título: Inestable\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Titre : L'instable, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Título: Instável e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Unstable & Gold Bars: 200",
+              "translation": "Звание: Изменчивая натура, бонус золота: 200"
+            }
+          },
+          "text": "Title: Unstable & Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_eliza_unstable"
+        ]
+      },
+      "6": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Abzeichen: Chemiegranaten"
+            },
+            "es": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Distinción: Granadas químicas"
+            },
+            "fr": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Insigne : Grenades chimiques"
+            },
+            "pt": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Distintivo: Granadas Químicas"
+            },
+            "ru": {
+              "original": "Badge: Chem Grenades",
+              "translation": "Значок: химическая граната"
+            }
+          },
           "text": "Badge: Chem Grenades"
         },
         "device_scope": "all",
@@ -405,14 +477,429 @@
           "badge_icon_eliza_gas_grenades"
         ]
       },
-      "500": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: Professor Of Pain"
+          "data": {
+            "de": {
+              "original": "Border: DNA",
+              "translation": "Rahmen: DNS"
+            },
+            "es": {
+              "original": "Border: DNA",
+              "translation": "Borde: ADN"
+            },
+            "fr": {
+              "original": "Border: DNA",
+              "translation": "Bordure : ADN"
+            },
+            "pt": {
+              "original": "Border: DNA",
+              "translation": "Borda: DNA"
+            },
+            "ru": {
+              "original": "Border: DNA",
+              "translation": "Рамка: ДНК"
+            }
+          },
+          "text": "Border: DNA"
         },
         "device_scope": "all",
         "items": [
+          "badge_border_eliza_cells"
+        ]
+      },
+      "8": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: PhD in AoE",
+              "translation": "Titel: Dr. der Zerstörung"
+            },
+            "es": {
+              "original": "Title: PhD in AoE",
+              "translation": "Título: Científica loca"
+            },
+            "fr": {
+              "original": "Title: PhD in AoE",
+              "translation": "Titre : Pro du labo"
+            },
+            "pt": {
+              "original": "Title: PhD in AoE",
+              "translation": "Título: Ph.D. em Área de Efeito"
+            },
+            "ru": {
+              "original": "Title: PhD in AoE",
+              "translation": "Звание: Доктор ликвидационных наук"
+            }
+          },
+          "text": "Title: PhD in AoE"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_eliza_phd"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Chemische Kiste, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Caja química\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Caisse chimique, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Caixote Químico, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: ящик с химикатами, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Chemical Crate, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_eliza",
+          "badge_icon_eliza_chemical_crate"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Luftblasenkraftfeld, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Campo de fuerza burbuja\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Champ de force bullaire, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Barreira de Força de Bolhas, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: пузырчатое силовое поле, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Bubble Force Gate, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_force_gate_eliza",
+          "badge_icon_eliza_bubble_force_gate",
+          "badge_title_eliza_having_a_gas"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_eliza_100",
           "badge_title_eliza_professor_of_pain"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

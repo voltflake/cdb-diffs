@@ -287,58 +287,100 @@
       "skin_ninja_s6"
     ],
     "special_devices": [
-      "device_ninja_nest"
+      "device_ninja_nest",
+      "device_ninja_nest_bird"
     ],
     "sprint_speed": 8,
     "swim_speed": 2.25,
     "swim_sprint_speed": 4,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Shadow"
+          "data": {
+            "de": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Titel: Der Schatten & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Título: Sombra asesina\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Titre : Ombre furtive, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Título: Sombra e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Shadow & Gold Bars: 100",
+              "translation": "Звание: Тень, бонус золота: 100"
+            }
+          },
+          "text": "Title: Shadow & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_ninja_shadow"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Bamboo Crate"
+          "data": {
+            "de": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Abzeichen: Shuriken & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Distinción: Shuriken\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Insigne : Vision nocturne, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Distintivo: Olhos no Escuro e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Eyes in the Dark & Gold Bars: 100",
+              "translation": "Значок: Глаза во тьме, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Eyes in the Dark & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_crate_ninja",
-          "badge_icon_ninja_bamboo_crate"
+          "badge_icon_ninja_eyes"
         ]
       },
-      "10": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Ninja!"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_ninja_ninja"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Shoji Speed Block"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_block_fast_movement_ninja",
-          "badge_icon_ninja_shoji_speed_block"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Dragon Sash",
+              "translation": "Rahmen: Drache"
+            },
+            "es": {
+              "original": "Border: Dragon Sash",
+              "translation": "Borde: Cinta oriental"
+            },
+            "fr": {
+              "original": "Border: Dragon Sash",
+              "translation": "Bordure : Parure du dragon"
+            },
+            "pt": {
+              "original": "Border: Dragon Sash",
+              "translation": "Borda: Cinturão de Dragão"
+            },
+            "ru": {
+              "original": "Border: Dragon Sash",
+              "translation": "Рамка: Дракон"
+            }
+          },
           "text": "Border: Dragon Sash"
         },
         "device_scope": "all",
@@ -346,74 +388,520 @@
           "badge_border_ninja_sash"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
-          "text": "Badge: Eyes In The Dark"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Titel: Ninja! & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Título: ¡Ninja!\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Titre : Ninja !, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Título: Ninja! e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Ninja! & Gold Bars: 200",
+              "translation": "Звание: Ниндзя!, бонус золота: 200"
+            }
+          },
+          "text": "Title: Ninja! & Gold Bars: 200"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_ninja_eyes"
+          "badge_title_ninja_ninja"
         ]
       },
-      "75": {
+      "6": {
         "description": {
-          "data": {},
-          "text": "Title: Master Assassin"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_ninja_master_assassin"
-        ]
-      },
-      "100": {
-        "description": {
-          "data": {},
-          "text": "Badge: Hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_ninja_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Way Of The Ninja"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_ninja_way_of_the_ninja"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
-          "text": "Border: Shhh-shhh-shuriken"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_border_ninja_shinto_shrine"
-        ]
-      },
-      "250": {
-        "description": {
-          "data": {},
-          "text": "Badge: Vanish"
+          "data": {
+            "de": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Abzeichen: Ninja-Schrein"
+            },
+            "es": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Distinción: Torii"
+            },
+            "fr": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Insigne : Temple ninja"
+            },
+            "pt": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Distintivo: Santuário Ninja"
+            },
+            "ru": {
+              "original": "Badge: Ninja Shrine ",
+              "translation": "Значок: портал ниндзя "
+            }
+          },
+          "text": "Badge: Ninja Shrine "
         },
         "device_scope": "all",
         "items": [
           "badge_icon_ninja_shinto_shrine"
         ]
       },
-      "500": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: Shadow Warrior"
+          "data": {
+            "de": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Rahmen: Shhh-Shhh-shuriken"
+            },
+            "es": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Borde: Shurikens"
+            },
+            "fr": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Bordure : Shhh-Shhh-shuriken"
+            },
+            "pt": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Borda: Estrela Ninja"
+            },
+            "ru": {
+              "original": "Border: Shhh-Shhh-Shuriken",
+              "translation": "Рамка: Сю-сю-сюрикен"
+            }
+          },
+          "text": "Border: Shhh-Shhh-Shuriken"
         },
         "device_scope": "all",
         "items": [
+          "badge_border_ninja_shinto_shrine"
+        ]
+      },
+      "8": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Master Assassin ",
+              "translation": "Titel: Meister-Assassine"
+            },
+            "es": {
+              "original": "Title: Master Assassin ",
+              "translation": "Título: Oriental letal"
+            },
+            "fr": {
+              "original": "Title: Master Assassin ",
+              "translation": "Titre : Maître assassin"
+            },
+            "pt": {
+              "original": "Title: Master Assassin ",
+              "translation": "Título: Assassino Mestre"
+            },
+            "ru": {
+              "original": "Title: Master Assassin ",
+              "translation": "Звание: Умелый убийца "
+            }
+          },
+          "text": "Title: Master Assassin "
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_master_assassin"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Blockskin: Bambuskiste, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Caja de bambú\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Caisse en bambous, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Caixote de Bambu, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: бамбуковый ящик, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Bamboo Crate, Badge & Gold Bars: 1,000"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_ninja",
+          "badge_icon_ninja_bamboo_crate"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: Shoji-Beschleunigungsblock-Landmine, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Acelerador shoji\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Accélérateur shoji, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Visual de Bloco: Placa Aceleradora Shoji, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: ускоритель седзи, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: Shoji Speed Block, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_fast_movement_ninja",
+          "badge_icon_ninja_shoji_speed_block",
+          "badge_title_ninja_way_of_the_ninja"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_ninja_100",
           "badge_title_ninja_shadow_warrior"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

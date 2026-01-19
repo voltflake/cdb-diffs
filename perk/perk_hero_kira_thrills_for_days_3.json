@@ -1,0 +1,103 @@
+{
+  "_id": "perk_hero_kira_thrills_for_days_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 1 sec",
+        "translation": "+20 % Munition für alle Waffen / -1 Sek. Dauer von Thrill-Kill"
+      },
+      "es": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 1 sec",
+        "translation": "+20% municiones para todas las armas / -1 seg. duración de Emoción perversa"
+      },
+      "fr": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 1 sec",
+        "translation": "Munitions (toutes armes confondues) : +20 % / Instinct de tueuse – Durée : -1 sec."
+      },
+      "pt": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 1 sec",
+        "translation": "Munição para todas as armas aumentada em 20% / Duração de Emoção Assassina reduzida em 1 segundos"
+      },
+      "ru": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 1 sec",
+        "translation": "+20% к запасам боеприпасов для всего оружия. / Кровавый угар будет длиться на 1 сек. меньше."
+      }
+    },
+    "text": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 1.5 sec"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kira",
+  "icon": "shop_perk_hero_kira_thrills_for_days",
+  "label": "thrills_for_days",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Thrills For Days",
+        "translation": "Munitionsmagnet"
+      },
+      "es": {
+        "original": "Thrills For Days",
+        "translation": "Emociones duraderas"
+      },
+      "fr": {
+        "original": "Thrills For Days",
+        "translation": "Suis ton instinct"
+      },
+      "pt": {
+        "original": "Thrills For Days",
+        "translation": "São Tantas Emoções"
+      },
+      "ru": {
+        "original": "Thrills For Days",
+        "translation": "Гуляй-стреляй"
+      }
+    },
+    "text": "Thrills For Days"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_kira_uzi",
+      "replace_to": "gear_kira_uzi_thrills_for_days_3",
+      "type": "gear"
+    },
+    {
+      "replace_from": "gear_kira_katty_launcher",
+      "replace_to": "gear_kira_katty_launcher_thrills_for_days_3",
+      "type": "gear"
+    },
+    {
+      "replace_effects": [
+        "effect_hero_kira_on_kill_thrills_for_days_3"
+      ],
+      "type": "passive"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

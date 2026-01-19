@@ -1,0 +1,93 @@
+{
+  "_id": "perk_def_killer_speed_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 40% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "+40 % Bewegungstempo für 5 Sek. nach Töten eines Gegners / +15 % Fallschaden"
+      },
+      "es": {
+        "original": "Gain 40% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "+40% velocidad durante 5 segundos al matar a un enemigo / +15% daño por caída"
+      },
+      "fr": {
+        "original": "Gain 40% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "Vitesse de déplacement (par victime) : +40 % pendant 5 sec. / Dégâts en cas de chute : +15 %"
+      },
+      "pt": {
+        "original": "Gain 40% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "Aumento de 40% na velocidade de movimento por 5 segundos ao matar um herói / Dano de queda reduzido em 15%"
+      },
+      "ru": {
+        "original": "Gain 40% movement speed for 5 sec on killing a Hero / Fall damage is increased by 15%",
+        "translation": "+40% к скорости за убийство героя. Эффект длится 5 секунд. / Травмы при падении будут на 15% опаснее."
+      }
+    },
+    "text": "Gain 40% movement speed for 7 sec on killing a Hero / Fall damage is increased by 35%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_def_killer_speed",
+  "label": "killer_speed",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Speed",
+        "translation": "Killertempo"
+      },
+      "es": {
+        "original": "Killer Speed",
+        "translation": "Velocidad mortal"
+      },
+      "fr": {
+        "original": "Killer Speed",
+        "translation": "Supersonique"
+      },
+      "pt": {
+        "original": "Killer Speed",
+        "translation": "Velocidade Assassina"
+      },
+      "ru": {
+        "original": "Killer Speed",
+        "translation": "Молниеносный убийца"
+      }
+    },
+    "text": "Killer Speed"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_killer_speed_pos_3",
+        "effect_perk_killer_speed_neg_3"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

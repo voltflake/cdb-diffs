@@ -1,0 +1,21 @@
+{
+  "_id": "effect_device_eliza_shield_block_supply_aura",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_status_regen_health",
+      "effect_status_regen_ammo",
+      "effect_status_regen_health_extra",
+      "effect_status_regen_ammo_extra"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "outer_radius": 3.5,
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

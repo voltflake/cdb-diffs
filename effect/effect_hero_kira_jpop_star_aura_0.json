@@ -1,0 +1,19 @@
+{
+  "_id": "effect_hero_kira_jpop_star_aura_0",
+  "category": "effect",
+  "duration": 10,
+  "effect": {
+    "constant_effects": [
+      "effect_hero_kira_jpop_star_teammates"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "outer_radius": 10,
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

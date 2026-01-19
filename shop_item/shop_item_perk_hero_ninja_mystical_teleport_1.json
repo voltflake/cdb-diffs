@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_ninja_mystical_teleport_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Katana smoke bomb ammo increased by 2 / Katana smoke bomb reload time increased by 10%",
+        "translation": "+2 Rauchbomben-Munition beim Katana / +10 % Nachladezeit bei den Rauchbomben"
+      },
+      "es": {
+        "original": "Katana smoke bomb ammo increased by 2 / Katana smoke bomb reload time increased by 10%",
+        "translation": "+2 municiones de bomba de humo de la katana / +10% tiempo de recarga de bomba de humo de la katana"
+      },
+      "fr": {
+        "original": "Katana smoke bomb ammo increased by 2 / Katana smoke bomb reload time increased by 10%",
+        "translation": "Katana – Bombes fumigènes : +2 / Katana – Temps de rechargement des bombes fumigènes : +10 %"
+      },
+      "pt": {
+        "original": "Katana smoke bomb ammo increased by 2 / Katana smoke bomb reload time increased by 10%",
+        "translation": "Munição da bomba de fumaça da Katana aumentada em 2 / Tempo de recarregamento da bomba de fumaça da katana aumentado em 10%"
+      },
+      "ru": {
+        "original": "Katana smoke bomb ammo increased by 2 / Katana smoke bomb reload time increased by 10%",
+        "translation": "+2 дымовые шашки, используемые в паре с катаной. / При этом время восстановления способности возрастает на 10%"
+      }
+    },
+    "text": "Katana smoke bomb ammo increased by 2 / Katana smoke bomb reload time increased by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_ninja_mystical_teleport",
+  "is_new": false,
+  "items": [
+    "perk_hero_ninja_mystical_teleport_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Mystical Teleport I",
+        "translation": "Mystischer Teleport I"
+      },
+      "es": {
+        "original": "Mystical Teleport I",
+        "translation": "Teletransporte místico I"
+      },
+      "fr": {
+        "original": "Mystical Teleport I",
+        "translation": "Téléportation mystique I"
+      },
+      "pt": {
+        "original": "Mystical Teleport I",
+        "translation": "Teleporte Místico I"
+      },
+      "ru": {
+        "original": "Mystical Teleport I",
+        "translation": "Волшебный телепорт I"
+      }
+    },
+    "text": "Mystical Teleport I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

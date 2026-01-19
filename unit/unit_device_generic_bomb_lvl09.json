@@ -1,7 +1,7 @@
 {
   "_id": "unit_device_generic_bomb_lvl09",
   "allow_underwater": false,
-  "base_cost": 475,
+  "base_cost": 400,
   "block_binding": "detach",
   "block_movement": false,
   "build_time": 1.6,
@@ -21,7 +21,7 @@
             "ignore_invincibility": false,
             "melee": false,
             "mining": false,
-            "objective_damage": 0,
+            "objective_damage": 112.5,
             "player_damage": 225,
             "world_damage": 225
           },

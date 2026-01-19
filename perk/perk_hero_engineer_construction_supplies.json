@@ -1,0 +1,96 @@
+{
+  "_id": "perk_hero_engineer_construction_supplies",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker",
+        "translation": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker"
+      },
+      "es": {
+        "original": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker",
+        "translation": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker"
+      },
+      "fr": {
+        "original": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker",
+        "translation": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker"
+      },
+      "pt": {
+        "original": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker",
+        "translation": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker"
+      },
+      "ru": {
+        "original": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker",
+        "translation": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker"
+      }
+    },
+    "text": "Gain construction supplies as a second hero block, replacing the block in your second slot / Tony's Better, Faster, Stronger Active Ability is 30% weaker"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_engineer",
+  "icon": "shop_perk_hero_abe_yuri_n_ice",
+  "label": "man_at_work",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Man at Work",
+        "translation": "Man at Work"
+      },
+      "es": {
+        "original": "Man at Work",
+        "translation": "Man at Work"
+      },
+      "fr": {
+        "original": "Man at Work",
+        "translation": "Man at Work"
+      },
+      "pt": {
+        "original": "Man at Work",
+        "translation": "Man at Work"
+      },
+      "ru": {
+        "original": "Man at Work",
+        "translation": "Man at Work"
+      }
+    },
+    "text": "Man at Work"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [],
+      "replace_to": "device_generic_construction_supplies",
+      "type": "device"
+    },
+    {
+      "replace_ability": "ability_engineer_bfs_man_at_work_neg",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

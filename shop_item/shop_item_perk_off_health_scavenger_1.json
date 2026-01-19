@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_off_health_scavenger_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+10 % Heilung von allen Quellen / -5 % Standardgesundheit"
+      },
+      "es": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+10% curación adicional de cualquier origen / -5% salud base"
+      },
+      "fr": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Points de vie régénérés (toutes sources confondues) : +10 % / Points de vie de base : -5 %"
+      },
+      "pt": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "10% a mais de cura de todas as fontes / Pontos de vida padrão reduzidos em 5%"
+      },
+      "ru": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Герой сможет восстанавливать (все источники) на 10% больше здоровья. / При этом общий запас здоровья снижается на 5%."
+      }
+    },
+    "text": "10% extra healing from all sources / Default health reduced by 5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_health_scavenger",
+  "is_new": false,
+  "items": [
+    "perk_off_health_scavenger_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Health Scavenger I",
+        "translation": "Gesundheit! I"
+      },
+      "es": {
+        "original": "Health Scavenger I",
+        "translation": "Recursos de salud I"
+      },
+      "fr": {
+        "original": "Health Scavenger I",
+        "translation": "Rapace I"
+      },
+      "pt": {
+        "original": "Health Scavenger I",
+        "translation": "Viciado em Cura I"
+      },
+      "ru": {
+        "original": "Health Scavenger I",
+        "translation": "Искатель здоровья I"
+      }
+    },
+    "text": "Health Scavenger I"
+  },
+  "price_virtual": 500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_off_breadwinner_2",
+  "available_in_shop": false,
+  "category": "shop_item",
+  "dependency": "perk_off_breadwinner_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Your kills earn team mates 40 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "+40 Bausteine pro Kill von dir für dein Team / -40 % Bausteine pro Kill für dich"
+      },
+      "es": {
+        "original": "Your kills earn team mates 40 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "+40 cubos adicionales para tu equipo cuando mates enemigos / -40% cubos por víctima para ti"
+      },
+      "fr": {
+        "original": "Your kills earn team mates 40 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "Briques récupérées : +40 par victime (équipe) / Briques récupérées : -40 % par victime (individuel)"
+      },
+      "pt": {
+        "original": "Your kills earn team mates 40 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "Seus abates rendem 40 tijolos a mais para seus colegas de equipe / Você recebe 40% a menos de tijolos por abate"
+      },
+      "ru": {
+        "original": "Your kills earn team mates 40 extra Bricks / You earn 40% less Bricks per kill",
+        "translation": "Ваша команда получает 40 дополнительных кирпичей за убитых вами врагов. / При этом вы получаете за убитых врагов на 40% меньше кирпичей"
+      }
+    },
+    "text": "Your kills earn team mates 80 extra Bricks / You earn 50% less Bricks per kill"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_breadwinner",
+  "is_new": false,
+  "items": [
+    "perk_off_breadwinner_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Breadwinner II",
+        "translation": "Brotverdiener II"
+      },
+      "es": {
+        "original": "Breadwinner II",
+        "translation": "Ganarse el pan II"
+      },
+      "fr": {
+        "original": "Breadwinner II",
+        "translation": "Gagne-pain II"
+      },
+      "pt": {
+        "original": "Breadwinner II",
+        "translation": "Provedor II"
+      },
+      "ru": {
+        "original": "Breadwinner II",
+        "translation": "Добытчик II"
+      }
+    },
+    "text": "Breadwinner II"
+  },
+  "price_virtual": 2500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

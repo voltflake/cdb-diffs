@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_hunter_for_the_empire_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "50% extra Bricks from Bounty / 5% increase to all build costs",
+        "translation": "+50 % extra Bausteine durch Kopfgeld / +5 % auf alle Baukosten"
+      },
+      "es": {
+        "original": "50% extra Bricks from Bounty / 5% increase to all build costs",
+        "translation": "+50% cubos adicionales de Cazarrecompensas / +5% costo de construcción"
+      },
+      "fr": {
+        "original": "50% extra Bricks from Bounty / 5% increase to all build costs",
+        "translation": "Abondance de butin – Briques récupérées : +50 % / Coûts de construction (tous) : +5 %"
+      },
+      "pt": {
+        "original": "50% extra Bricks from Bounty / 5% increase to all build costs",
+        "translation": "50% tijolos a mais de Caçador de Recompensas / Aumento de 5% em todos os custos de construção"
+      },
+      "ru": {
+        "original": "50% extra Bricks from Bounty / 5% increase to all build costs",
+        "translation": "50% к количеству наживы ― кирпичей. / Стоимость строительства всех построек возрастет на 5%."
+      }
+    },
+    "text": "50% extra Bricks from Bounty / 5% increase to all build costs"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_hunter_for_the_empire",
+  "is_new": false,
+  "items": [
+    "perk_hero_hunter_for_the_empire_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "For the Empire! I",
+        "translation": "Für das Imperium! I"
+      },
+      "es": {
+        "original": "For the Empire! I",
+        "translation": "¡Por el nombre de la reina! I"
+      },
+      "fr": {
+        "original": "For the Empire! I",
+        "translation": "Pour l'empire ! I"
+      },
+      "pt": {
+        "original": "For the Empire! I",
+        "translation": "Pelo Império! I"
+      },
+      "ru": {
+        "original": "For the Empire! I",
+        "translation": "За императора! I"
+      }
+    },
+    "text": "For the Empire! I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

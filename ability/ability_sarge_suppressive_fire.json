@@ -1,0 +1,28 @@
+{
+  "_id": "ability_sarge_suppressive_fire",
+  "behavior": {
+    "application": {
+      "include_self_unit": true,
+      "type": "self"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_hero_sarge_suppressive_fire_aura"
+      ],
+      "impact": "impact_sarge_suppressive_fire",
+      "instant": [],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 60,
+    "max_charges": 1
+  },
+  "icon": "activeability_icon_suppressivefire",
+  "killscore_icon": "icon_killscore_skull",
+  "prefab": "",
+  "scope": "public"
+}

@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_hunter_tax_collector",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges",
+        "translation": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges"
+      },
+      "es": {
+        "original": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges",
+        "translation": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges"
+      },
+      "fr": {
+        "original": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges",
+        "translation": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges"
+      },
+      "pt": {
+        "original": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges",
+        "translation": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges"
+      },
+      "ru": {
+        "original": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges",
+        "translation": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges"
+      }
+    },
+    "text": "Steal 10% of an enemy's bricks if you kill them while they are spotted / No bricks from bounty, spotted targets are only spotted for 5 seconds and you can only store 2 charges"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_hunter",
+  "icon": "shop_perk_hero_ninja_sneaky_trapper",
+  "label": "tax_collector",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tax Collector",
+        "translation": "Tax Collector"
+      },
+      "es": {
+        "original": "Tax Collector",
+        "translation": "Tax Collector"
+      },
+      "fr": {
+        "original": "Tax Collector",
+        "translation": "Tax Collector"
+      },
+      "pt": {
+        "original": "Tax Collector",
+        "translation": "Tax Collector"
+      },
+      "ru": {
+        "original": "Tax Collector",
+        "translation": "Tax Collector"
+      }
+    },
+    "text": "Tax Collector"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_hunter_spot_prey_tax_collector",
+      "type": "ability"
+    },
+    {
+      "replace_effects": [
+        "effect_hero_hunter_bounty_no_bricks"
+      ],
+      "type": "passive"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

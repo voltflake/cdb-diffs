@@ -2,7 +2,6 @@
   "_id": "map_sr2_insert_coin",
   "category": "map",
   "data": {
-    "blocks_data": "",
     "cameras": [],
     "color_palette": [
       {
@@ -46,9 +45,14 @@
         "b": 248,
         "g": 167,
         "r": 224
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
       }
     ],
-    "colors_data": "",
     "match": "shield_rush_2",
     "properties": {
       "audio_ambience": "map_ambience_valentines",
@@ -56,11 +60,11 @@
       "barrier_1_team_2": 90.5,
       "barrier_2_team_1": 0,
       "barrier_2_team_2": 0,
-      "kill_position": 3,
+      "kill_position": 9.5,
       "max_fall_height": 25,
       "min_fall_height": 5,
       "plane": "LavaPlane",
-      "plane_position": 3,
+      "plane_position": 9.5,
       "render": "DaytimeWarm"
     },
     "schema": 4,
@@ -71,16 +75,6 @@
     },
     "spawn_points": [
       {
-        "direction": "left",
-        "label": "base",
-        "position": {
-          "x": 145.5,
-          "y": 34,
-          "z": 46.5
-        },
-        "team": "team2"
-      },
-      {
         "direction": "right",
         "label": "base",
         "position": {
@@ -89,6 +83,16 @@
           "z": 46.5
         },
         "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 145.5,
+          "y": 34,
+          "z": 46.5
+        },
+        "team": "team2"
       }
     ],
     "triggers": [],
@@ -109,20 +113,6 @@
       },
       {
         "position": {
-          "x": 152,
-          "y": 58,
-          "z": 44
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
-        "unit_key": "unit_base_shield_rush"
-      },
-      {
-        "position": {
           "x": 53,
           "y": 38,
           "z": 45
@@ -133,20 +123,6 @@
           "z": 0
         },
         "team": "team1",
-        "unit_key": "unit_shield_line_1_to_base"
-      },
-      {
-        "position": {
-          "x": 113,
-          "y": 38,
-          "z": 45
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
         "unit_key": "unit_shield_line_1_to_base"
       },
       {
@@ -180,6 +156,34 @@
       {
         "position": {
           "x": 84,
+          "y": 65,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 65,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 84,
           "y": 52,
           "z": 46
         },
@@ -190,9 +194,37 @@
         },
         "team": "neutral",
         "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 152,
+          "y": 58,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 113,
+          "y": 38,
+          "z": 45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
       }
     ],
-    "version": 85
+    "version": 0
   },
   "description": {
     "data": {
@@ -219,8 +251,8 @@
     },
     "text": "Respawn to continue. One Cube and a Base."
   },
-  "image": "https://www.blocknload.com/wp-content/uploads/2015/07/arena-insert-coin.jpg",
-  "large_image": "",
+  "image": "https://i.gyazo.com/8a8514eea31caf190247be628b10426f.png",
+  "large_image": "Gui/Maps/arena-insert-coin",
   "name": {
     "data": {
       "de": {

@@ -36,7 +36,7 @@
           "pattern": {
             "block_key": "block_toxic_waste_rolydevice_lvl07",
             "fill_rate": 1,
-            "radius": 3,
+            "radius": 2,
             "type": "sphere"
           },
           "type": "blocks_spawn"
@@ -54,7 +54,7 @@
   "health": {
     "health": {
       "health_type": "world",
-      "max_health": 5,
+      "max_health": 4,
       "melee_only": false,
       "mining_only": false,
       "shield": 0,

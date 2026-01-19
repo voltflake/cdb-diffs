@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_kira_the_beat_goes_on",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "es": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "fr": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "pt": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      },
+      "ru": {
+        "original": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds",
+        "translation": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+      }
+    },
+    "text": "Kira's J-POP Star Active Ability, while in use, will refresh its duration after a kill / Increases Active Ability cooldown by 30 seconds"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kira",
+  "icon": "shop_perk_hero_trondson_sing",
+  "label": "the_beat_goes_on",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "es": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "fr": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "pt": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      },
+      "ru": {
+        "original": "The Beat Goes On",
+        "translation": "The Beat Goes On"
+      }
+    },
+    "text": "The Beat Goes On"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_kira_jpop_star_refresh",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

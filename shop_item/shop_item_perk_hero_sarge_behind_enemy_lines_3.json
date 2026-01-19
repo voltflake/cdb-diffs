@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_sarge_behind_enemy_lines_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_sarge_behind_enemy_lines_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 12.5% / Health reduced by 10%",
+        "translation": "+12,5 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 12.5% / Health reduced by 10%",
+        "translation": "+12,5% velocidad de desplazamiento / -10% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 12.5% / Health reduced by 10%",
+        "translation": "Vitesse de déplacement : +12,5 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 12.5% / Health reduced by 10%",
+        "translation": "Velocidade de movimento aumentada em 12,5% / Pontos de vida reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 12.5% / Health reduced by 10%",
+        "translation": "12,5% к скорости передвижения. / При этом теряется 10% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 21% / Health reduced by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_sarge_behind_enemy_lines",
+  "is_new": false,
+  "items": [
+    "perk_hero_sarge_behind_enemy_lines_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Behind Enemy Lines III",
+        "translation": "Turbotempo III"
+      },
+      "es": {
+        "original": "Behind Enemy Lines III",
+        "translation": "Detrás de líneas enemigas III"
+      },
+      "fr": {
+        "original": "Behind Enemy Lines III",
+        "translation": "En territoire ennemi III"
+      },
+      "pt": {
+        "original": "Behind Enemy Lines III",
+        "translation": "Atrás das Linhas Inimigas III"
+      },
+      "ru": {
+        "original": "Behind Enemy Lines III",
+        "translation": "В тылу врага III"
+      }
+    },
+    "text": "Behind Enemy Lines III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

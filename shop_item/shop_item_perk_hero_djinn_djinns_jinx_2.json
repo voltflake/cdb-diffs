@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_djinn_djinns_jinx_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_djinn_djinns_jinx_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the length of time the Eye of Si'Lat lasts after the Jinx Active Ability is used by 6 seconds / Increases the Jinx Active Ability cooldown by 5 seconds",
+        "translation": "+6 Sekunden Dauer des Auges von Si'Lat nach Einsatz der aktiven Fähigkeit 'Fluch' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Fluch'"
+      },
+      "es": {
+        "original": "Increases the length of time the Eye of Si'Lat lasts after the Jinx Active Ability is used by 6 seconds / Increases the Jinx Active Ability cooldown by 5 seconds",
+        "translation": "+6 segundos duración de Ojo de silat luego de usar la destreza Hechizo / +5 segundos tiempo de recarga de la destreza Hechizo"
+      },
+      "fr": {
+        "original": "Increases the length of time the Eye of Si'Lat lasts after the Jinx Active Ability is used by 6 seconds / Increases the Jinx Active Ability cooldown by 5 seconds",
+        "translation": "Œil du Si'lat – Durée d'activation après utilisation de Malédiction : +6 sec. / Œil du Si'lat – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the length of time the Eye of Si'Lat lasts after the Jinx Active Ability is used by 6 seconds / Increases the Jinx Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a duração de Olho de Si'lat depois que a habilidade ativa Maldição é usada em 6 segundos / Aumenta o tempo de espera da Habilidade Ativa Maldição em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the length of time the Eye of Si'Lat lasts after the Jinx Active Ability is used by 6 seconds / Increases the Jinx Active Ability cooldown by 5 seconds",
+        "translation": "Увеличивает время действия Ока Си'лата после использования активной способности Проклятие на 6 сек. / Увеличивает время перезарядки активной способности Проклятие на 5 сек."
+      }
+    },
+    "text": "Increases the length of time the Eye of Si'Lat lasts after the Jinx Active Ability is used by 6 seconds / Increases the Jinx Active Ability cooldown by 8 seconds"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_djinn_djinns_jinx",
+  "is_new": false,
+  "items": [
+    "perk_hero_djinn_djinns_jinx_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Djinn's Jinx II",
+        "translation": "Dschinnfluch II"
+      },
+      "es": {
+        "original": "Djinn's Jinx II",
+        "translation": "Profecía ominosa II"
+      },
+      "fr": {
+        "original": "Djinn's Jinx II",
+        "translation": "Malédiction du Djinn II"
+      },
+      "pt": {
+        "original": "Djinn's Jinx II",
+        "translation": "Maldição do Gênio II"
+      },
+      "ru": {
+        "original": "Djinn's Jinx II",
+        "translation": "Проклятие Джинна II"
+      }
+    },
+    "text": "Djinn's Jinx II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -81,7 +81,7 @@
     "reload_time": 1.5,
     "type": "full_clip"
   },
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "opponent_only",
@@ -112,15 +112,15 @@
         "type": "projectile"
       },
       "hit_effect": {
-        "crit_modifier": 1.5,
+        "crit_modifier": 1.25,
         "damage": {
           "ignore_defences": false,
           "ignore_invincibility": false,
           "melee": false,
           "mining": false,
           "objective_damage": 0,
-          "player_damage": 7,
-          "world_damage": 7
+          "player_damage": 6,
+          "world_damage": 6
         },
         "falloff": {
           "max_damage_range": 25,

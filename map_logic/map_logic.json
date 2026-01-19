@@ -1140,7 +1140,9 @@
         "block_fast_movement",
         "block_thorn_bush_lvl01",
         "block_foam_lvl01",
-        "unit_device_extra_world_damage"
+        "block_antigravity_lvl01",
+        "unit_device_generic_piggy_bank_lvl01",
+        "unit_device_generic_cannon_lvl01"
       ],
       "name": {
         "data": {
@@ -1176,8 +1178,7 @@
         "unit_device_djinn_lamp",
         "unit_device_eliza_acid_trap",
         "unit_device_hunter_tiki",
-        "unit_device_roly_toxic_waste",
-        "block_banana_peel"
+        "unit_device_roly_toxic_waste"
       ],
       "name": {
         "data": {
@@ -1247,7 +1248,8 @@
         "unit_device_generic_ammo_resupply_djinn_ghost",
         "unit_device_generic_radar_engineer",
         "block_brick_trondson",
-        "unit_device_extra_world_damage"
+        "unit_device_generic_fan_lvl01",
+        "unit_device_generic_cannon_lvl01"
       ],
       "name": {
         "data": {
@@ -1587,7 +1589,10 @@
     "base": [
       "unit_base_shield_capture"
     ],
-    "common": [],
+    "common": [
+      "unit_special_drop_point",
+      "unit_special_drop_point_blockbuster"
+    ],
     "line1": [
       "unit_shield_line_1_to_base_sc",
       "unit_shield_line_1_to_2_sc"

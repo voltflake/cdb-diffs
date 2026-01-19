@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_boxer_pleased_to_meet_you_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_boxer_pleased_to_meet_you_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Graviton Stance ammo increased by 2 / Graviton Stance reload time increased by 20%",
+        "translation": "+2 Munition für Gravitonhaltung / +20 % Nachladezeit für Gravitonhaltung "
+      },
+      "es": {
+        "original": "Graviton Stance ammo increased by 2 / Graviton Stance reload time increased by 20%",
+        "translation": "+2 municiones de Puños de titanio / +20% tiempo de recarga de Puños de titanio"
+      },
+      "fr": {
+        "original": "Graviton Stance ammo increased by 2 / Graviton Stance reload time increased by 20%",
+        "translation": "Combat gravitationnel – Munitions : +2 / Combat gravitationnel – Temps de rechargement : +20 %"
+      },
+      "pt": {
+        "original": "Graviton Stance ammo increased by 2 / Graviton Stance reload time increased by 20%",
+        "translation": "Munição de Postura de Gráviton aumentada em 2 / Tempo de recarregamento de Postura de Gráviton aumentado em 20%"
+      },
+      "ru": {
+        "original": "Graviton Stance ammo increased by 2 / Graviton Stance reload time increased by 20%",
+        "translation": "+2 заряда энергии для притягивания врага к себе из стойки «Гравитон». / При этом скорость восстановления способности снижается на 20%."
+      }
+    },
+    "text": "Graviton Stance reload time reduced by 20% / Graviton Stance ammo pool size reduced by 2"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_boxer_to_meet_you",
+  "is_new": false,
+  "items": [
+    "perk_hero_boxer_pleased_to_meet_you_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Pleased To Meet You II",
+        "translation": "Kaffeekränzchen II"
+      },
+      "es": {
+        "original": "Pleased To Meet You II",
+        "translation": "Encuentros cercanos II"
+      },
+      "fr": {
+        "original": "Pleased To Meet You II",
+        "translation": "Enchanté ! II"
+      },
+      "pt": {
+        "original": "Pleased To Meet You II",
+        "translation": "Prazer em Conhecer II"
+      },
+      "ru": {
+        "original": "Pleased To Meet You II",
+        "translation": "Приятно познакомиться II"
+      }
+    },
+    "text": "Pleased To Meet You II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

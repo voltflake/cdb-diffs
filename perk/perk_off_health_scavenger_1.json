@@ -1,0 +1,93 @@
+{
+  "_id": "perk_off_health_scavenger_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+10 % Heilung von allen Quellen / -5 % Standardgesundheit"
+      },
+      "es": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "+10% curación adicional de cualquier origen / -5% salud base"
+      },
+      "fr": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Points de vie régénérés (toutes sources confondues) : +10 % / Points de vie de base : -5 %"
+      },
+      "pt": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "10% a mais de cura de todas as fontes / Pontos de vida padrão reduzidos em 5%"
+      },
+      "ru": {
+        "original": "10% extra healing from all sources / Default health reduced by 5%",
+        "translation": "Герой сможет восстанавливать (все источники) на 10% больше здоровья. / При этом общий запас здоровья снижается на 5%."
+      }
+    },
+    "text": "10% extra healing from all sources / Default health reduced by 5%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_health_scavenger",
+  "label": "health_scavenger",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Health Scavenger",
+        "translation": "Gesundheit!"
+      },
+      "es": {
+        "original": "Health Scavenger",
+        "translation": "Recursos de salud"
+      },
+      "fr": {
+        "original": "Health Scavenger",
+        "translation": "Rapace"
+      },
+      "pt": {
+        "original": "Health Scavenger",
+        "translation": "Viciado em Cura"
+      },
+      "ru": {
+        "original": "Health Scavenger",
+        "translation": "Стервятник"
+      }
+    },
+    "text": "Health Scavenger"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_health_scavenger_pos_1",
+        "effect_perk_health_scavenger_neg_1"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

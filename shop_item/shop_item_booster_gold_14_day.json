@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_booster_gold_14_day",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Get the best of your matches. Even better get twice as gold for 14 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Hol mit doppelt so vielen Goldbarren für 14 Tage lang das Meiste aus deinen Matchen heraus!\n\nBooster-Effekte verstärken sich nicht gegenseitig. Mehrere Booster verlängern die Zeit des Effekts."
+      },
+      "es": {
+        "original": "Get the best of your matches. Even better get twice as gold for 14 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Duplica todo el oro ganado durante 14 días a partir de la fecha de compra.\nLos efectos de los duplicadores no son acumulables. Al comprar varios duplicadores se extenderá su período de actividad."
+      },
+      "fr": {
+        "original": "Get the best of your matches. Even better get twice as gold for 14 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Profitez au max de vos parties et raflez deux fois plus de lingots d'or pendant 14 jours ! \n\nLes effets des boosters ne sont pas cumulables. L'achat de plusieurs boosters prolongera leur durée d'activité."
+      },
+      "pt": {
+        "original": "Get the best of your matches. Even better get twice as gold for 14 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Aproveite ao máximo suas partidas, ainda mais com o dobro de ouro por 14 dias! \n\nEfeitos de bônus não acumulam. A compra de vários bônus aumenta o tempo que ficam ativos."
+      },
+      "ru": {
+        "original": "Get the best of your matches. Even better get twice as gold for 14 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. ",
+        "translation": "Получай от игры максимум. А заодно в два раза больше золота в течение 14 дней! \n\nЭффекты нескольких увеличений не складываются. При покупке нескольких увеличений продлевается время их действия. "
+      }
+    },
+    "text": "Get the most out of your matches. Even better get twice as much Gold for 14 days! \n\nBooster effects do not stack.  Purchasing multiple boosters will extend the time they are active. "
+  },
+  "duration_hours": 336,
+  "featured_image": "shop_booster_14_gold",
+  "free_to_try": false,
+  "image": "shop_booster_14_gold",
+  "is_new": false,
+  "items": [
+    "booster_gold_doubler"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "14 Day Gold Boost",
+        "translation": "14 Tage Goldbarren-Boost "
+      },
+      "es": {
+        "original": "14 Day Gold Boost",
+        "translation": "Duplicador de oro - 14 días"
+      },
+      "fr": {
+        "original": "14 Day Gold Boost",
+        "translation": "Booster d'or (14 jours)"
+      },
+      "pt": {
+        "original": "14 Day Gold Boost",
+        "translation": "Bônus de Ouro de 14 Dias"
+      },
+      "ru": {
+        "original": "14 Day Gold Boost",
+        "translation": "Увеличение золота на 14 дн."
+      }
+    },
+    "text": "14 Day Gold Boost"
+  },
+  "price_real": 2632,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Kraftpaket</color> | Versorgung | Robustheit | Aufbau"
+      },
+      "es": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Fuerza</color> | Utilidad | Alcance | Construcción"
+      },
+      "fr": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Muscles</color> | Support | Résistance | Construction"
+      },
+      "pt": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Força</color> | Utilitários | Resistência | Construção"
+      },
+      "ru": {
+        "original": "<color=#cf9637>Brawn</color> | Utility | Resilience | Construction",
+        "translation": "<color=#cf9637>Голова</color> | Универсальность | Жизнестойкость | Строительство"
+      }
+    },
+    "text": ""
+  }
+}

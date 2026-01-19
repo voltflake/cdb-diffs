@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_abe_facewash_3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_abe_facewash_2",
+  "description": {
+    "data": {
+      "de": {
+        "original": "SnowThrower has 50% more ammo / SnowThrower does 15% less damage",
+        "translation": "+50 % Munition für die Schneeschleuder / -15 % Schneeschleuder-Schaden"
+      },
+      "es": {
+        "original": "SnowThrower has 50% more ammo / SnowThrower does 15% less damage",
+        "translation": "+50% municiones de Cañón de nieve / -15% daño de Cañón de nieve"
+      },
+      "fr": {
+        "original": "SnowThrower has 50% more ammo / SnowThrower does 15% less damage",
+        "translation": "NivoAtomiseur – Munitions : +50 % / NivoAtomiseur – Dégâts : -15 %"
+      },
+      "pt": {
+        "original": "SnowThrower has 50% more ammo / SnowThrower does 15% less damage",
+        "translation": "SnowThrower possui 50% mais munição / SnowThrower causa 15% menos danos"
+      },
+      "ru": {
+        "original": "SnowThrower has 50% more ammo / SnowThrower does 15% less damage",
+        "translation": "Боекомплект Снегоуборщика увеличится на 50% / Но он будет наносить врагу на 15% меньше урона"
+      }
+    },
+    "text": "Gain a 15% shield near snow and ice / Base health reduced by 6.5%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_abe_facewash",
+  "is_new": false,
+  "items": [
+    "perk_hero_abe_facewash_3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Facewash III",
+        "translation": "Gesichtspeeling III"
+      },
+      "es": {
+        "original": "Facewash III",
+        "translation": "Nevada intensa III"
+      },
+      "fr": {
+        "original": "Facewash III",
+        "translation": "Tempête de neige III"
+      },
+      "pt": {
+        "original": "Facewash III",
+        "translation": "Cara Limpa III"
+      },
+      "ru": {
+        "original": "Facewash III",
+        "translation": "Охладись III"
+      }
+    },
+    "text": "Facewash III"
+  },
+  "price_virtual": 11000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

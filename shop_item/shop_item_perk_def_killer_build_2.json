@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_def_killer_build_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_def_killer_build_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 16% build speed for 5 sec on killing an enemy Hero / Earn 12% less Bricks per kill",
+        "translation": "+16 % Bautempo für 5 Sek. nach Töten eines Gegners / -12 % Bausteine pro Kill"
+      },
+      "es": {
+        "original": "Gain 16% build speed for 5 sec on killing an enemy Hero / Earn 12% less Bricks per kill",
+        "translation": "+16% velocidad de construcción durante 5 segundos al matar a un enemigo / -12% cubos por cada víctima"
+      },
+      "fr": {
+        "original": "Gain 16% build speed for 5 sec on killing an enemy Hero / Earn 12% less Bricks per kill",
+        "translation": "Vitesse de construction (par victime) : +16 % pendant 5 sec. / Briques récupérées (par victime) : -12 %"
+      },
+      "pt": {
+        "original": "Gain 16% build speed for 5 sec on killing an enemy Hero / Earn 12% less Bricks per kill",
+        "translation": "Aumenta em 16% a velocidade de construção por 5 segundos ao matar um herói inimigo / Ganha 12% a menos de tijolos por abate"
+      },
+      "ru": {
+        "original": "Gain 16% build speed for 5 sec on killing an enemy Hero / Earn 12% less Bricks per kill",
+        "translation": "+16% к темпам строительства за убийство вражеского героя (5 секунд). / За каждое убийство будет даваться на 12% меньше кирпичей."
+      }
+    },
+    "text": "Gain 75% build speed for 12 sec on killing an enemy Hero / Earn 15% less Bricks per kill"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_killer_build",
+  "is_new": false,
+  "items": [
+    "perk_def_killer_build_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Build II",
+        "translation": "Killer Bautempo II"
+      },
+      "es": {
+        "original": "Killer Build II",
+        "translation": "Construcción mortal II"
+      },
+      "fr": {
+        "original": "Killer Build II",
+        "translation": "Construction éclair II"
+      },
+      "pt": {
+        "original": "Killer Build II",
+        "translation": "Construção Assassina II"
+      },
+      "ru": {
+        "original": "Killer Build II",
+        "translation": "Убойное строительство II"
+      }
+    },
+    "text": "Killer Build II"
+  },
+  "price_virtual": 2500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

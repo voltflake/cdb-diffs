@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_djinn_tenacity",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Earn bricks passively while losing / Build speed reduced by 15%",
+        "translation": "Earn bricks passively while losing / Build speed reduced by 15%"
+      },
+      "es": {
+        "original": "Earn bricks passively while losing / Build speed reduced by 15%",
+        "translation": "Earn bricks passively while losing / Build speed reduced by 15%"
+      },
+      "fr": {
+        "original": "Earn bricks passively while losing / Build speed reduced by 15%",
+        "translation": "Earn bricks passively while losing / Build speed reduced by 15%"
+      },
+      "pt": {
+        "original": "Earn bricks passively while losing / Build speed reduced by 15%",
+        "translation": "Earn bricks passively while losing / Build speed reduced by 15%"
+      },
+      "ru": {
+        "original": "Earn bricks passively while losing / Build speed reduced by 15%",
+        "translation": "Earn bricks passively while losing / Build speed reduced by 15%"
+      }
+    },
+    "text": "Earn bricks passively while losing / Build speed reduced by 15%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_djinn",
+  "icon": "shop_perk_off_fast_restock",
+  "label": "tenacity",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tenacity",
+        "translation": "Tenacity"
+      },
+      "es": {
+        "original": "Tenacity",
+        "translation": "Tenacity"
+      },
+      "fr": {
+        "original": "Tenacity",
+        "translation": "Tenacity"
+      },
+      "pt": {
+        "original": "Tenacity",
+        "translation": "Tenacity"
+      },
+      "ru": {
+        "original": "Tenacity",
+        "translation": "Tenacity"
+      }
+    },
+    "text": "Tenacity"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_tenacity_pos"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_tenacity_neg"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

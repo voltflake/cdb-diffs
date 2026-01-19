@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_sarge_specialization_bullet_digger_positive",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "mining_ammo_refill": 0.2
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

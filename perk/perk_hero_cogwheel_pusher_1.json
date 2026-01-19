@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_cogwheel_pusher_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Cannon knockback is 30% more powerful / Cannon has 10% less ammo",
+        "translation": "+30 % Trefferwucht durch Kanonen / -10 % Kanonenmunition"
+      },
+      "es": {
+        "original": "Cannon knockback is 30% more powerful / Cannon has 10% less ammo",
+        "translation": "+30% daño de Cañón / -10% municiones de Cañón"
+      },
+      "fr": {
+        "original": "Cannon knockback is 30% more powerful / Cannon has 10% less ammo",
+        "translation": "Canon – Effet de recul : +30 % / Canon – Munitions : -10 %"
+      },
+      "pt": {
+        "original": "Cannon knockback is 30% more powerful / Cannon has 10% less ammo",
+        "translation": "O efeito de arremesso do Canhão é 30% mais poderoso / O Canhão possui 10% a menos de munição"
+      },
+      "ru": {
+        "original": "Cannon knockback is 30% more powerful / Cannon has 10% less ammo",
+        "translation": "При стрельбе из пушки врага будет отбрасывать на 30% дальше. / Боекомплект будет на 10% меньше."
+      }
+    },
+    "text": "Cannon knockback is 30% more powerful / Cannon has 10% less ammo"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_cogwheel",
+  "icon": "shop_perk_hero_cogwheel_pusher",
+  "label": "pusher",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Pusher",
+        "translation": "Gute Reise!"
+      },
+      "es": {
+        "original": "Pusher",
+        "translation": "Sacudón"
+      },
+      "fr": {
+        "original": "Pusher",
+        "translation": "Canonnade"
+      },
+      "pt": {
+        "original": "Pusher",
+        "translation": "Pressão"
+      },
+      "ru": {
+        "original": "Pusher",
+        "translation": "Напролом"
+      }
+    },
+    "text": "Pusher"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_cogwheel_cannon_arm",
+      "replace_to": "gear_cogwheel_cannon_arm_pusher_1",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

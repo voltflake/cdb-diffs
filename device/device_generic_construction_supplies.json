@@ -1,0 +1,66 @@
+{
+  "_id": "device_generic_construction_supplies",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "es": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "fr": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "pt": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      },
+      "ru": {
+        "original": "Device Block. Increases build speed of nearby players",
+        "translation": "Device Block. Increases build speed of nearby players"
+      }
+    },
+    "text": "Device Block. Increases build speed of nearby players"
+  },
+  "device_levels": [
+    "unit_device_generic_construction_supplies"
+  ],
+  "full_block": true,
+  "ghost_radius": 6,
+  "group_key": "device_group_generic_construction_supplies",
+  "icon": "block_contrsupplies",
+  "inverse_direction": true,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Construction Supplies",
+        "translation": "Bauvorräte"
+      },
+      "es": {
+        "original": "Construction Supplies",
+        "translation": "Materiales de construcción"
+      },
+      "fr": {
+        "original": "Construction Supplies",
+        "translation": "Matériel de construction"
+      },
+      "pt": {
+        "original": "Construction Supplies",
+        "translation": "Materiais de Construção"
+      },
+      "ru": {
+        "original": "Construction Supplies",
+        "translation": "Строительные материалы"
+      }
+    },
+    "text": "Construction Supplies"
+  },
+  "scope": "public"
+}

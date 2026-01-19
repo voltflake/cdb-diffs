@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_djinn_magic_builder_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "All build times reduced by 35% / Bricks gained from kills reduced by 20%",
+        "translation": "-35 % auf alle Bauzeiten / -20 % Bausteine durch Kills"
+      },
+      "es": {
+        "original": "All build times reduced by 35% / Bricks gained from kills reduced by 20%",
+        "translation": "-35% tiempo de construcción / -20% cubos obtenidos al matar enemigos"
+      },
+      "fr": {
+        "original": "All build times reduced by 35% / Bricks gained from kills reduced by 20%",
+        "translation": "Temps de construction (tous) : - 35 % / Briques récupérées (par victime) : - 20 %"
+      },
+      "pt": {
+        "original": "All build times reduced by 35% / Bricks gained from kills reduced by 20%",
+        "translation": "Todos os tempos de construção reduzidos em 35% / Número de tijolos recebidos em abates reduzido em 20%"
+      },
+      "ru": {
+        "original": "All build times reduced by 35% / Bricks gained from kills reduced by 20%",
+        "translation": "Все постройки будут возводиться на 35% дольше. / Но за убийство врагов будет даваться на 20% меньше кирпичей."
+      }
+    },
+    "text": "All build times reduced by 35% / Bricks gained from kills reduced by 30%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_djinn",
+  "icon": "shop_perk_hero_djinn_magic_builder",
+  "label": "magic_builder",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Magic Builder",
+        "translation": "Rekordbauer"
+      },
+      "es": {
+        "original": "Magic Builder",
+        "translation": "Constructores mágicos"
+      },
+      "fr": {
+        "original": "Magic Builder",
+        "translation": "Construction mystique"
+      },
+      "pt": {
+        "original": "Magic Builder",
+        "translation": "Construção Mágica"
+      },
+      "ru": {
+        "original": "Magic Builder",
+        "translation": "Прирожденный строитель"
+      }
+    },
+    "text": "Magic Builder"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_magic_builder_pos_3"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_magic_builder_neg_3"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_magnus_adapatation_lightning_builder_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "build_cost_reduction": -0.15
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

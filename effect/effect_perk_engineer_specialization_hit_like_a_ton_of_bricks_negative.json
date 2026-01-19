@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_engineer_specialization_hit_like_a_ton_of_bricks_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "run_speed": -0.15,
+      "sprint_speed": -0.15
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

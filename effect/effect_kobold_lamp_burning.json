@@ -1,10 +1,15 @@
 {
   "_id": "effect_kobold_lamp_burning",
   "category": "effect",
-  "duration": 7.5,
+  "duration": 7,
   "effect": {
     "buffs": {
       "burning": 3
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
     },
     "type": "buff"
   },

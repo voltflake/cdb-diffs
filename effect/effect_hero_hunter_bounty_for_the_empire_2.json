@@ -1,0 +1,45 @@
+{
+  "_id": "effect_hero_hunter_bounty_for_the_empire_2",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "break_on_effect_fail": true,
+      "constant": [],
+      "instant": [
+        {
+          "affected_team": "friendly",
+          "ignore_caster_player": false,
+          "include_dead_players": true,
+          "resource": 175,
+          "supply": false,
+          "type": "resource_all"
+        },
+        {
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_dummy_hunter_bounty"
+          ],
+          "instant": [],
+          "targeting": {
+            "affected_team": "friendly",
+            "affected_units": [
+              "player"
+            ],
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "all_units_bunch"
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "on_kill"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

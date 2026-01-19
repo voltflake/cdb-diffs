@@ -1,6 +1,6 @@
 {
   "_id": "block_bear_trap_lvl02",
-  "base_cost": 40,
+  "base_cost": 50,
   "block_id": 861,
   "build_time": 0.4,
   "can_stay_in_air": false,
@@ -50,7 +50,7 @@
               "melee": true,
               "mining": false,
               "objective_damage": 0,
-              "player_damage": 50,
+              "player_damage": 35,
               "world_damage": 500
             },
             "targeting": {

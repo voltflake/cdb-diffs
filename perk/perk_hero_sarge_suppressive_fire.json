@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_sarge_suppressive_fire",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources",
+        "translation": "Changes active ability to Warmonger: For 115 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources"
+      },
+      "es": {
+        "original": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources",
+        "translation": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources"
+      },
+      "fr": {
+        "original": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources",
+        "translation": "Changes active ability to Warmonger: For 115 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources"
+      },
+      "pt": {
+        "original": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources",
+        "translation": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources"
+      },
+      "ru": {
+        "original": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources",
+        "translation": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources"
+      }
+    },
+    "text": "Changes active ability to Warmonger: For 15 seconds, 20% increased damage and 80% increased accuracy for you and nearby teammates / Take 10% more splash damage from all sources"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_sarge_stone",
+  "icon": "shop_perk_nerves_of_steel",
+  "label": "suppressive_fire",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Warmonger",
+        "translation": "Warmonger"
+      },
+      "es": {
+        "original": "Warmonger",
+        "translation": "Warmonger"
+      },
+      "fr": {
+        "original": "Warmonger",
+        "translation": "Warmonger"
+      },
+      "pt": {
+        "original": "Warmonger",
+        "translation": "Warmonger"
+      },
+      "ru": {
+        "original": "Warmonger",
+        "translation": "Warmonger"
+      }
+    },
+    "text": "Warmonger"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_sarge_suppressive_fire",
+      "type": "ability"
+    },
+    {
+      "constant": [
+        "effect_perk_suppressive_fire_neg"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

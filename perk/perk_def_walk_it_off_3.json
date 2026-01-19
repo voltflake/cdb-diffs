@@ -1,0 +1,93 @@
+{
+  "_id": "perk_def_walk_it_off_3",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Take 20% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "-20 % Schaden durch Explosionen und Flächenschaden / -5 % Bewegungstempo"
+      },
+      "es": {
+        "original": "Take 20% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "-20% daño por explosiones / -5% velocidad de desplazamiento"
+      },
+      "fr": {
+        "original": "Take 20% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "Dégâts subis (zone et explosions) : -20 % / Vitesse de déplacement : -5 %"
+      },
+      "pt": {
+        "original": "Take 20% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "Dano de estilhaço e explosões reduzido em 20% / Velocidade de movimento reduzida em 5%"
+      },
+      "ru": {
+        "original": "Take 20% less damage from splash damage and explosions / Movement speed is 5% slower",
+        "translation": "+20% к защите от взрывов и атак, причиняющих массовый урон. / Скорость передвижения снижается на 5%."
+      }
+    },
+    "text": "Take 20% less damage from splash damage and explosions / Movement speed is 15% slower"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_def_walk_it_off",
+  "label": "walk_it_off",
+  "level": 3,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Walk It Off",
+        "translation": "Und weiter geht's"
+      },
+      "es": {
+        "original": "Walk It Off",
+        "translation": "Salir airoso"
+      },
+      "fr": {
+        "original": "Walk It Off",
+        "translation": "Même pas mal"
+      },
+      "pt": {
+        "original": "Walk It Off",
+        "translation": "Fazendo o Quilo"
+      },
+      "ru": {
+        "original": "Walk It Off",
+        "translation": "Всё пройдет"
+      }
+    },
+    "text": "Walk It Off"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_walk_it_off_pos_3",
+        "effect_perk_walk_it_off_neg_3"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

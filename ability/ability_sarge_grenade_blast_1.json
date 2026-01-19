@@ -1,0 +1,51 @@
+{
+  "_id": "ability_sarge_grenade_blast_1",
+  "behavior": {
+    "application": {
+      "projectile_key": "projectile_sarge_stone_frag_grenade",
+      "speed": 15,
+      "type": "projectile"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "impact": "impact_explosion_grenade",
+      "instant": [
+        {
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 30,
+            "world_damage": 30
+          },
+          "radius": 4,
+          "type": "splash_damage",
+          "unit_const_effects": [],
+          "unit_inst_effects": []
+        },
+        {
+          "affect_caster": true,
+          "effect_range": 3.5,
+          "force": 2,
+          "linear_falloff": true,
+          "midair_force": 2,
+          "type": "knockback"
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 18,
+    "max_charges": 3
+  },
+  "icon": "",
+  "killscore_icon": "icon_killscore_grenade",
+  "prefab": "",
+  "scope": "public"
+}

@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_magnus_specialization_walk_this_way_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "weapon_reload": -0.5
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

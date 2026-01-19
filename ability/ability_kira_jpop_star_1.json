@@ -1,0 +1,28 @@
+{
+  "_id": "ability_kira_jpop_star_1",
+  "behavior": {
+    "application": {
+      "include_self_unit": true,
+      "type": "self"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_hero_kira_jpop_star_self_0",
+        "effect_hero_kira_jpop_star_aura_1"
+      ],
+      "instant": [],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 65,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "icon_killscore_grenade",
+  "prefab": "",
+  "scope": "public"
+}

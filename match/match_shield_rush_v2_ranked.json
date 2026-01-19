@@ -5,7 +5,7 @@
     "build_1_time": 300,
     "end_match_delay": 7,
     "type": "shield_rush_2",
-    "use_map_build_time": false,
+    "use_map_build_time": true,
     "use_map_starting_resources": false
   },
   "falling_blocks_logic": {
@@ -201,9 +201,9 @@
         "supply_unit_key": "unit_supply_resource"
       },
       {
-        "drop_point_label": "drop_point_blockbuster",
+        "drop_point_label": "drop_point_resource",
         "seconds": 150,
-        "supply_unit_key": "unit_supply_blockbuster_uber"
+        "supply_unit_key": "unit_supply_resource"
       },
       {
         "drop_point_label": "drop_point_blockbuster",

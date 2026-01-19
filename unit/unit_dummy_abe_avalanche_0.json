@@ -6,25 +6,15 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "hit_delay": 0.05,
-    "hit_delay_random": 0.005,
-    "hit_effect": {
-      "pattern": {
-        "block_key": "block_snow",
-        "type": "one"
-      },
-      "type": "blocks_spawn"
-    },
-    "init_delay": 1,
-    "radius": 5,
-    "type": "shower"
+    "type": "common"
   },
   "device_type": "none",
   "enabled_effects": [],
   "fall_hit_modifier": 0,
   "ground_only": true,
   "init_effects": [
-    "effect_device_immunity_jinx"
+    "effect_device_immunity_jinx",
+    "effect_hero_abe_avalanche_aura_0"
   ],
   "killscore_icon": "icon_killscore_skull",
   "labels": [

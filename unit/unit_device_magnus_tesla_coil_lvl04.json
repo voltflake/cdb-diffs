@@ -40,7 +40,7 @@
         "melee": false,
         "mining": false,
         "objective_damage": 0,
-        "player_damage": 17,
+        "player_damage": 20,
         "world_damage": 0
       },
       "targeting": {
@@ -93,7 +93,7 @@
   "init_effects": [
     "effect_device_immunity_bleed",
     "effect_device_tesla_coil_on_death",
-    "effect_device_buff_splash_damage_reduction"
+    "effect_device_buff_splash_damage_reduction_0"
   ],
   "killscore_icon": "icon_killscore_teslacoil",
   "labels": [

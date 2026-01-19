@@ -1,0 +1,93 @@
+{
+  "_id": "perk_off_nerves_of_steel_1",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Weapon accuracy increased by 10% / Ammunition regeneration decreased by 25%",
+        "translation": "+10 % Waffengenauigkeit / -25 % Munitionserneuerung"
+      },
+      "es": {
+        "original": "Weapon accuracy increased by 10% / Ammunition regeneration decreased by 25%",
+        "translation": "+10% precisión de armas / -25% regeneración de municiones"
+      },
+      "fr": {
+        "original": "Weapon accuracy increased by 10% / Ammunition regeneration decreased by 25%",
+        "translation": "Précision (toutes armes confondues) : +10 % / Régénération de munitions : -25 %"
+      },
+      "pt": {
+        "original": "Weapon accuracy increased by 10% / Ammunition regeneration decreased by 25%",
+        "translation": "Precisão de armas aumentada em 10% / Regeneração de munição reduzida em 25%"
+      },
+      "ru": {
+        "original": "Weapon accuracy increased by 10% / Ammunition regeneration decreased by 25%",
+        "translation": "+10% к точности оружия / -25% к скорости восполнения боеприпасов"
+      }
+    },
+    "text": "Weapon accuracy increased by 10% / Ammunition regeneration decreased by 20%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_nerves_of_steel",
+  "label": "nerves_of_steel",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nerves of Steel ",
+        "translation": "Nerven aus Stahl"
+      },
+      "es": {
+        "original": "Nerves of Steel ",
+        "translation": "Nervios de acero"
+      },
+      "fr": {
+        "original": "Nerves of Steel ",
+        "translation": "Nerfs d'acier"
+      },
+      "pt": {
+        "original": "Nerves of Steel ",
+        "translation": "Nervos de Aço"
+      },
+      "ru": {
+        "original": "Nerves of Steel ",
+        "translation": "Стальные нервы"
+      }
+    },
+    "text": "Nerves of Steel "
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_nerves_of_steel_pos_1",
+        "effect_perk_nerves_of_steel_neg_1"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "offensive"
+}

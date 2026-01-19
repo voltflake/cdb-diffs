@@ -1,0 +1,99 @@
+{
+  "_id": "perk_hero_hunter_for_the_empire_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "+75 % extra Bausteine durch Kopfgeld / +10 % auf alle Baukosten"
+      },
+      "es": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "+75% cubos adicionales de Cazarrecompensas / +10% costo de construcción"
+      },
+      "fr": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "Abondance de butin – Briques récupérées : +75 % / Coûts de construction (tous) : +10 %"
+      },
+      "pt": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "75% de tijolos a mais de Caçador de Recompensas / Aumento de 10% em todos os custos de construção"
+      },
+      "ru": {
+        "original": "75% extra Bricks from Bounty / 10% increase to all build costs",
+        "translation": "75% к количеству наживы ― кирпичей. / Стоимость строительства всех построек возрастет на 10%."
+      }
+    },
+    "text": "75% extra Bricks from Bounty / 10% increase to all build costs"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_hunter",
+  "icon": "shop_perk_hero_hunter_for_the_empire",
+  "label": "for_the_empire",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "For the Empire!",
+        "translation": "Für das Imperium!"
+      },
+      "es": {
+        "original": "For the Empire!",
+        "translation": "¡Por el nombre de la reina!"
+      },
+      "fr": {
+        "original": "For the Empire!",
+        "translation": "Pour l'empire !"
+      },
+      "pt": {
+        "original": "For the Empire!",
+        "translation": "Pelo Império!"
+      },
+      "ru": {
+        "original": "For the Empire!",
+        "translation": "За Родину!"
+      }
+    },
+    "text": "For the Empire!"
+  },
+  "perk_mods": [
+    {
+      "replace_effects": [
+        "effect_hero_hunter_bounty_for_the_empire_2"
+      ],
+      "type": "passive"
+    },
+    {
+      "constant": [
+        "effect_perk_for_the_empire_neg_2"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

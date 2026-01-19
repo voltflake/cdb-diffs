@@ -2,7 +2,6 @@
   "_id": "map_sc_mountain_express",
   "category": "map",
   "data": {
-    "blocks_data": "",
     "cameras": [],
     "color_palette": [
       {
@@ -24,7 +23,6 @@
         "r": 255
       }
     ],
-    "colors_data": "",
     "match": "shield_capture",
     "properties": {
       "audio_ambience": "map_ambience_mountain_express_v2",
@@ -239,7 +237,7 @@
           "z": 0
         },
         "team": "team1",
-        "unit_key": "unit_device_extra_world_damage"
+        "unit_key": null
       },
       {
         "position": {
@@ -253,7 +251,7 @@
           "z": 0
         },
         "team": "team2",
-        "unit_key": "unit_device_extra_world_damage"
+        "unit_key": null
       },
       {
         "position": {
@@ -267,7 +265,7 @@
           "z": 0
         },
         "team": "team2",
-        "unit_key": "unit_device_extra_world_damage"
+        "unit_key": null
       }
     ],
     "version": 131
@@ -297,8 +295,8 @@
     },
     "text": "Expedition grade. Two Cubes and a Base across varied terrain."
   },
-  "image": "",
-  "large_image": "",
+  "image": "https://i.gyazo.com/d288340ba7a688370984603547104d4b.png",
+  "large_image": "Gui/Maps/arena-mountain-express",
   "name": {
     "data": {
       "de": {
@@ -307,15 +305,15 @@
       },
       "es": {
         "original": "(SC) Mountain Express ",
-        "translation": "(SC) Mountain Express "
+        "translation": "(SC) Mountain Express"
       },
       "fr": {
         "original": "(SC) Mountain Express ",
-        "translation": "(SC) Mountain Express "
+        "translation": "(SC) Mountain Express"
       },
       "pt": {
         "original": "(SC) Mountain Express ",
-        "translation": "(SC) Mountain Express "
+        "translation": "(SC) Mountain Express"
       },
       "ru": {
         "original": "(SC) Mountain Express ",

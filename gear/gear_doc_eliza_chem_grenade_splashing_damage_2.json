@@ -1,0 +1,139 @@
+{
+  "_id": "gear_doc_eliza_chem_grenade_splashing_damage_2",
+  "ammo": [
+    {
+      "pool": {
+        "base_regen": 0.25,
+        "pool_size": 8
+      }
+    }
+  ],
+  "animation_tag": "AcidGrenade",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Löst eine ätzende Gaswolke aus. Sehr gut für die Gebietskontrolle. Mit Rechtsklick lässt du eine an deinem Standort fallen."
+      },
+      "es": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Emite una nube tóxica excelente para controlar áreas. Haz clic para lanzarlas lejos o clic derecho para lanzarlas cerca."
+      },
+      "fr": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Une grenade qui émet un nuage corrosif. Elle est très utile pour prendre le contrôle d'une zone. Utilisez la commande d'action secondaire pour la lâcher."
+      },
+      "pt": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Uma granada que emite uma nuvem de gás corrosivo. Excelente para controle de área. Use o tiro secundário para largá-la."
+      },
+      "ru": {
+        "original": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop.",
+        "translation": "Граната, выпускающая ядовитое облако. Превосходно подходит для нанесения урона по площади. Используй ПКМ, чтобы бросить гранату рядом с собой."
+      }
+    },
+    "text": "Grenade that emits a corrosive cloud. Excellent for area control. Alt-Fire to drop."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_eliza_W2",
+  "killscore_icon": "icon_killscore_acidgrenade",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Chem Grenade",
+        "translation": "Chemiegranate"
+      },
+      "es": {
+        "original": "Chem Grenade",
+        "translation": "Granada química"
+      },
+      "fr": {
+        "original": "Chem Grenade",
+        "translation": "Grenade chimique"
+      },
+      "pt": {
+        "original": "Chem Grenade",
+        "translation": "Granada Química"
+      },
+      "ru": {
+        "original": "Chem Grenade",
+        "translation": "Химическая граната"
+      }
+    },
+    "text": "Chem Grenade"
+  },
+  "pickup_time": 0.3,
+  "prefab": "acid_grenade",
+  "primary_fire_icon": "eliza_icon_w2_grenade",
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 0,
+      "preview_max_range": 0,
+      "show_in_ads": true,
+      "type": "hashed"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "bullet": {
+        "hold_interval": 0.5,
+        "max_speed": 25,
+        "min_speed": 15,
+        "projectile_key": "projectile_doc_eliza_chem_grenade_primary",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "impact": "impact_eliza_explosion_acid_grenade",
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_eliza_acid_cloud_splashing_damage_2"
+      },
+      "timing": {
+        "attack_time": 0.6,
+        "pre_attack_time": 0.4
+      },
+      "type": "throw"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "bullet": {
+        "min_speed": 1.5,
+        "projectile_key": "projectile_doc_eliza_chem_grenade_secondary",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "impact": "impact_eliza_explosion_acid_grenade",
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_eliza_acid_cloud_splashing_damage_2"
+      },
+      "timing": {
+        "attack_time": 0.45,
+        "pre_attack_time": 0.45
+      },
+      "type": "throw"
+    }
+  ]
+}

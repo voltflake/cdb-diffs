@@ -1,0 +1,71 @@
+{
+  "_id": "ability_ninja_vanish_perk_swift_crane",
+  "behavior": {
+    "application": {
+      "include_self_unit": true,
+      "type": "self"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": true,
+      "constant": [],
+      "impact": "impact_ninja_ability_vanish",
+      "instant": [
+        {
+          "type": "unit_spawn",
+          "unit_key": "unit_device_ninja_bomb"
+        },
+        {
+          "anchor": "ninja_nest",
+          "destroy_anchor": true,
+          "owned_anchor_only": true,
+          "type": "teleport"
+        },
+        {
+          "forcefield_amount": 0,
+          "objective_heal": 0,
+          "player_heal": 35,
+          "type": "heal",
+          "world_heal": 0
+        },
+        {
+          "amount": 16,
+          "type": "add_ammo"
+        },
+        {
+          "negative": true,
+          "positive": false,
+          "targeting": {
+            "affected_team": "friendly",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "purge"
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 50,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public",
+  "validate": {
+    "device_targeting": {
+      "affected_labels": [
+        "ninja_nest"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": true,
+      "ignore_caster": false
+    },
+    "min_count": 1,
+    "owned_only": true,
+    "type": "devices"
+  }
+}

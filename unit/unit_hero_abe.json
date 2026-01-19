@@ -6,7 +6,7 @@
   "can_rotate": false,
   "category": "unit",
   "data": {
-    "active_ability_key": "ability_abe_avalanche",
+    "active_ability_key": "ability_abe_avalanche_0",
     "aim_assist_ads_size": {
       "x": 2,
       "y": 2,
@@ -292,51 +292,92 @@
     "swim_sprint_speed": 3,
     "type": "player",
     "unlockables": {
-      "3": {
+      "1": {
         "description": {
-          "data": {},
-          "text": "Title: Stoic"
+          "data": {
+            "de": {
+              "original": "Title: Stoic & Gold Bars: 100",
+              "translation": "Titel: Stoiker & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Stoic & Gold Bars: 100",
+              "translation": "Título: Pie grande\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Title: Stoic & Gold Bars: 100",
+              "translation": "Titre : Stoïque, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Title: Stoic & Gold Bars: 100",
+              "translation": "Título: Estoico e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Title: Stoic & Gold Bars: 100",
+              "translation": "Звание: Стоик, бонус золота: 100"
+            }
+          },
+          "text": "Title: Stoic & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
           "badge_title_abe_stoic"
         ]
       },
-      "5": {
+      "2": {
         "description": {
-          "data": {},
-          "text": "Block Skin: Winter Camo Sandbag"
+          "data": {
+            "de": {
+              "original": "Badge: Balalaika & Gold Bars: 100",
+              "translation": "Abzeichen, Balalaika & 100 Goldbarren"
+            },
+            "es": {
+              "original": "Badge: Balalaika & Gold Bars: 100",
+              "translation": "Distinción: Balalaika\nBarras de oro: 100"
+            },
+            "fr": {
+              "original": "Badge: Balalaika & Gold Bars: 100",
+              "translation": "Insigne : Balalaïka, Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Badge: Balalaika & Gold Bars: 100",
+              "translation": "Distintivo: Balalaica e Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Badge: Balalaika & Gold Bars: 100",
+              "translation": "Значок: балалайка, бонус золота: 100"
+            }
+          },
+          "text": "Badge: Balalaika & Gold Bars: 100"
         },
         "device_scope": "all",
         "items": [
-          "device_block_sandbag_abe",
-          "badge_icon_abe_winter_camo_sandbag"
+          "badge_icon_abe_balalaika"
         ]
       },
-      "10": {
+      "3": {
         "description": {
-          "data": {},
-          "text": "Title: Chilled"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_abe_chilled"
-        ]
-      },
-      "15": {
-        "description": {
-          "data": {},
-          "text": "Block Skin: Nyet-256 Landmine"
-        },
-        "device_scope": "all",
-        "items": [
-          "device_generic_landmine_abe",
-          "badge_icon_abe_256landmine"
-        ]
-      },
-      "25": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Ice Ice Baby",
+              "translation": "Rahmen: Ice Ice Baby"
+            },
+            "es": {
+              "original": "Border: Ice Ice Baby",
+              "translation": "Borde: Cristales de nieve"
+            },
+            "fr": {
+              "original": "Border: Ice Ice Baby",
+              "translation": "Bordure : Gros flocons"
+            },
+            "pt": {
+              "original": "Border: Ice Ice Baby",
+              "translation": "Borda: Dia De Gelo, Bebê"
+            },
+            "ru": {
+              "original": "Border: Ice Ice Baby",
+              "translation": "Рамка: Ледяное чудо"
+            }
+          },
           "text": "Border: Ice Ice Baby"
         },
         "device_scope": "all",
@@ -344,9 +385,90 @@
           "badge_border_abe_1"
         ]
       },
-      "50": {
+      "4": {
         "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Gold Bars: 100",
+              "translation": "100 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de oro: 100"
+            },
+            "fr": {
+              "original": "Gold Bars: 100",
+              "translation": "Lingots d'or : 100"
+            },
+            "pt": {
+              "original": "Gold Bars: 100",
+              "translation": "Barras de Ouro: 100"
+            },
+            "ru": {
+              "original": "Gold Bars: 100",
+              "translation": "Бонус золота: 100"
+            }
+          },
+          "text": "Gold Bars: 100"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "5": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Chilled & Gold Bars: 200",
+              "translation": "Titel: Gechillt & 200 Goldbarren"
+            },
+            "es": {
+              "original": "Title: Chilled & Gold Bars: 200",
+              "translation": "Título: Bajo cero\nBarras de oro: 200"
+            },
+            "fr": {
+              "original": "Title: Chilled & Gold Bars: 200",
+              "translation": "Titre : Aglagla, Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Title: Chilled & Gold Bars: 200",
+              "translation": "Título: Resfriado e Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Title: Chilled & Gold Bars: 200",
+              "translation": "Звание: Невозмутимый, бонус золота: 200"
+            }
+          },
+          "text": "Title: Chilled & Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_abe_chilled"
+        ]
+      },
+      "6": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge: Snowman",
+              "translation": "Abzeichen: Schneemann"
+            },
+            "es": {
+              "original": "Badge: Snowman",
+              "translation": "Distinción: Muñeco de nieve"
+            },
+            "fr": {
+              "original": "Badge: Snowman",
+              "translation": "Insigne : Bonhomme de neige"
+            },
+            "pt": {
+              "original": "Badge: Snowman",
+              "translation": "Distintivo: Boneco de Neve"
+            },
+            "ru": {
+              "original": "Badge: Snowman",
+              "translation": "Значок: снеговик"
+            }
+          },
           "text": "Badge: Snowman"
         },
         "device_scope": "all",
@@ -354,39 +476,30 @@
           "badge_icon_abe_snowman"
         ]
       },
-      "75": {
+      "7": {
         "description": {
-          "data": {},
-          "text": "Title: Abominable"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_abe_abominable"
-        ]
-      },
-      "100": {
-        "description": {
-          "data": {},
-          "text": "Badge: Hero"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_icon_abe_100"
-        ]
-      },
-      "150": {
-        "description": {
-          "data": {},
-          "text": "Title: Letting It Snow"
-        },
-        "device_scope": "all",
-        "items": [
-          "badge_title_abe_letting_it_snow"
-        ]
-      },
-      "200": {
-        "description": {
-          "data": {},
+          "data": {
+            "de": {
+              "original": "Border: Snow Joke",
+              "translation": "Rahmen: Schneewitz"
+            },
+            "es": {
+              "original": "Border: Snow Joke",
+              "translation": "Borde: Bolas de nieve"
+            },
+            "fr": {
+              "original": "Border: Snow Joke",
+              "translation": "Bordure : Boules de neige"
+            },
+            "pt": {
+              "original": "Border: Snow Joke",
+              "translation": "Borda: Piada de Neve"
+            },
+            "ru": {
+              "original": "Border: Snow Joke",
+              "translation": "Рамка: Снежная забава"
+            }
+          },
           "text": "Border: Snow Joke"
         },
         "device_scope": "all",
@@ -394,24 +507,398 @@
           "badge_border_abe_2"
         ]
       },
-      "250": {
+      "8": {
         "description": {
-          "data": {},
-          "text": "Badge: Balalaika"
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Gold Bars: 200"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "9": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Title: Abominable",
+              "translation": "Titel: Schneesturm"
+            },
+            "es": {
+              "original": "Title: Abominable",
+              "translation": "Título: Abominable"
+            },
+            "fr": {
+              "original": "Title: Abominable",
+              "translation": "Titre : Abominable"
+            },
+            "pt": {
+              "original": "Title: Abominable",
+              "translation": "Título: Abominável"
+            },
+            "ru": {
+              "original": "Title: Abominable",
+              "translation": "Звание: Зверь"
+            }
+          },
+          "text": "Title: Abominable"
         },
         "device_scope": "all",
         "items": [
-          "badge_icon_abe_balalaika"
+          "badge_title_abe_abominable"
         ]
       },
-      "500": {
+      "10": {
         "description": {
-          "data": {},
-          "text": "Title: Iceman"
+          "data": {
+            "de": {
+              "original": "Block Skin: Winter Camo Sandbag, Badge, & Gold Bars: 1,000",
+              "translation": "Blockskin: Winter-Tarnsandsack, Abzeichen & 1.000 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: Winter Camo Sandbag, Badge, & Gold Bars: 1,000",
+              "translation": "Aspecto de bloque: Arena camuflada invernal\nDistinción\nBarras de oro: 1000"
+            },
+            "fr": {
+              "original": "Block Skin: Winter Camo Sandbag, Badge, & Gold Bars: 1,000",
+              "translation": "Apparence de bloc : Bloc de sable camouflé d'hiver, Insigne, Lingots d'or : 1 000"
+            },
+            "pt": {
+              "original": "Block Skin: Winter Camo Sandbag, Badge, & Gold Bars: 1,000",
+              "translation": "Visual de Bloco: Saco de Areia Camuflado de Inverno, Distintivo e Barras de Ouro: 1.000"
+            },
+            "ru": {
+              "original": "Block Skin: Winter Camo Sandbag, Badge, & Gold Bars: 1,000",
+              "translation": "Внешний вид блока: зимний камуфляжный мешок с песком, значок, бонус золота: 1000"
+            }
+          },
+          "text": "Block Skin: Winter Camo Sandbag, Badge, & Gold Bars: 1,000"
         },
         "device_scope": "all",
         "items": [
+          "device_block_sandbag_abe",
+          "badge_icon_abe_winter_camo_sandbag"
+        ]
+      },
+      "20": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "30": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "40": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "50": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Block Skin: NYET-256 Landmine, Badge, Title & Gold Bars: 500",
+              "translation": "Blockskin: NYET-256-Landmine, Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Block Skin: NYET-256 Landmine, Badge, Title & Gold Bars: 500",
+              "translation": "Aspecto de bloque: Mina terrestre NYET-256\nDistinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Block Skin: NYET-256 Landmine, Badge, Title & Gold Bars: 500",
+              "translation": "Apparence de bloc : Mine terrestre NYET-256, Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Block Skin: NYET-256 Landmine, Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo: Mina Terrestre NYET-256, Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Block Skin: NYET-256 Landmine, Badge, Title & Gold Bars: 500",
+              "translation": "Внешний вид блока: мина НЕТ-256, значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Block Skin: NYET-256 Landmine, Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_landmine_abe",
+          "badge_icon_abe_256landmine",
+          "badge_title_abe_letting_it_snow"
+        ]
+      },
+      "60": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "70": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "80": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "90": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 500",
+              "translation": "500 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de oro: 500"
+            },
+            "fr": {
+              "original": "Gold Bars: 500",
+              "translation": "Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Gold Bars: 500",
+              "translation": "Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Gold Bars: 500",
+              "translation": "Бонус золота: 500"
+            }
+          },
+          "text": "Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Abzeichen, Titel & 500 Goldbarren"
+            },
+            "es": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distinción\nTítulo\nBarras de oro: 500"
+            },
+            "fr": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Insigne, Titre, Lingots d'or : 500"
+            },
+            "pt": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Distintivo, Título e Barras de Ouro: 500"
+            },
+            "ru": {
+              "original": "Badge, Title & Gold Bars: 500",
+              "translation": "Значок, звание, бонус золота: 500"
+            }
+          },
+          "text": "Badge, Title & Gold Bars: 500"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_abe_100",
           "badge_title_abe_iceman"
+        ]
+      },
+      "125": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Gold Bounty Block"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "175": {
+        "description": {
+          "data": {},
+          "text": "Gold Bars: 1500"
+        },
+        "device_scope": "all",
+        "items": []
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Diamond Bounty Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_level_200_hero"
         ]
       }
     }

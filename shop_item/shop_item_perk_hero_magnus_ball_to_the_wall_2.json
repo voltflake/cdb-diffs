@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_magnus_ball_to_the_wall_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_magnus_ball_to_the_wall_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the ammo pool of Ball Lightning by 2 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "+2 Munitionsvorrat der Blitzball-Waffe / +0,5 Sekunden Nachladezeit der Blitzball-Waffe"
+      },
+      "es": {
+        "original": "Increases the ammo pool of Ball Lightning by 2 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "+2 reservas de municiones de Esfera luminosa / +0,5 segundos tiempo de recarga de Esfera luminosa"
+      },
+      "fr": {
+        "original": "Increases the ammo pool of Ball Lightning by 2 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "Foudre en boule – Munitions : +2 / Foudre en boule – Temps de rechargement : +0,5 sec."
+      },
+      "pt": {
+        "original": "Increases the ammo pool of Ball Lightning by 2 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "Aumenta o acervo de munição da arma Relâmpago Esférico em 2 / Aumenta o tempo de recarregamento da arma Relâmpago Esférico em 0,5 segundos"
+      },
+      "ru": {
+        "original": "Increases the ammo pool of Ball Lightning by 2 / Increases the reload time of the Ball Lightning weapon by 0.5 second",
+        "translation": "Увеличивает количество боеприпасов шаровой молнии на 2 / Увеличивает время ожидания повторной активации шаровой молнии на 0,5 сек."
+      }
+    },
+    "text": "Increases the ammo pool of Ball Lightning by 2 / Increases the reload time of the Ball Lightning weapon by 0.5 second"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_magnus_ball_to_the_wall",
+  "is_new": false,
+  "items": [
+    "perk_hero_magnus_ball_to_the_wall_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ball To The Wall II",
+        "translation": "Ballwall II"
+      },
+      "es": {
+        "original": "Ball To The Wall II",
+        "translation": "A su bola II"
+      },
+      "fr": {
+        "original": "Ball To The Wall II",
+        "translation": "Foudre ? Tonnerre ! II"
+      },
+      "pt": {
+        "original": "Ball To The Wall II",
+        "translation": "Rápido e Rasteiro II"
+      },
+      "ru": {
+        "original": "Ball To The Wall II",
+        "translation": "Об стенку шаром II"
+      }
+    },
+    "text": "Ball To The Wall II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

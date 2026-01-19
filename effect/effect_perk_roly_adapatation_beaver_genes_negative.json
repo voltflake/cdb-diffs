@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_roly_adapatation_beaver_genes_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "resource_bonus": -0.1
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

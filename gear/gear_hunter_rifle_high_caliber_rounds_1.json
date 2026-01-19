@@ -1,0 +1,180 @@
+{
+  "_id": "gear_hunter_rifle_high_caliber_rounds_1",
+  "ammo": [
+    {
+      "mag_size": 4,
+      "pool": {
+        "base_regen": 0.5,
+        "pool_size": 28
+      }
+    }
+  ],
+  "animation_tag": "Sniper",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 7.5,
+    "crouch_mod": -4,
+    "jump_mod": 15,
+    "max_bloom": 10,
+    "move_mod": 5,
+    "reset_delay": 0.25,
+    "reset_speed": 10
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Hochleistungsfähiges Gewehr für große Distanzen mit schnellen Projektilen. Besonders gut geeignet für Headshots!"
+      },
+      "es": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Rifle de grueso calibre y largo alcance. Haz clic derecho para apuntar con precisión."
+      },
+      "fr": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Un puissant fusil de longue portée. Il permet de tirer un projectile rapide. Visez pour essayer d'atteindre votre cible en pleine tête."
+      },
+      "pt": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Rifle de longo alcance de alta potência. Dispara um projétil de alta velocidade. Mire para dar magníficos tiros na cabeça."
+      },
+      "ru": {
+        "original": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots.",
+        "translation": "Мощное оружие большой дальности. Стреляет быстро летящими пулями. Прицеливайся, чтобы попадать точно в голову."
+      }
+    },
+    "text": "Long range high powered rifle. Fires a fast moving projectile. Aim for magnificent headshots."
+  },
+  "drop_time": 0.1,
+  "equip_effects": [],
+  "icon": "weaponicon_hunter_W1",
+  "killscore_icon": "icon_killscore_elephantgun",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nellie",
+        "translation": "Nellie"
+      },
+      "es": {
+        "original": "Nellie",
+        "translation": "Escopeta"
+      },
+      "fr": {
+        "original": "Nellie",
+        "translation": "Lucille"
+      },
+      "pt": {
+        "original": "Nellie",
+        "translation": "Nellie"
+      },
+      "ru": {
+        "original": "Nellie",
+        "translation": "Нелли"
+      }
+    },
+    "text": "Nellie"
+  },
+  "pickup_time": 0.9,
+  "prefab": "sniper_rifle",
+  "primary_fire_icon": "sirsmith_icon_W1_elephantgun",
+  "reload": {
+    "reload_time": 3,
+    "type": "full_clip"
+  },
+  "render_fov": 45,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 80,
+      "preview_max_range": 100,
+      "show_in_ads": true,
+      "type": "crosshair"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": false,
+      "auto_switch": true,
+      "bloom": 10,
+      "bullet": {
+        "min_speed": 500,
+        "projectile_key": "projectile_hunter_rifle_bullet",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_hero_hunter_high_caliber_spot_5"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1.5,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 40,
+              "world_damage": 40
+            },
+            "falloff": {
+              "max_damage_range": 80,
+              "max_range": 100,
+              "min_damage_range": 100,
+              "reduction_coeff": 0.7
+            },
+            "impact": "impact_bullet_common",
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": false,
+      "range": 100,
+      "recoil": {
+        "angle": 15,
+        "angle_variance": 25,
+        "clearance": 3,
+        "first_modifier": 1,
+        "horizontal_tolerance": 15,
+        "magnitude": 10,
+        "magnitude_variance": 2,
+        "persistent_recovery": true,
+        "recovery": 20,
+        "vertical_tolerance": 20
+      },
+      "timing": {
+        "attack_time": 1.15,
+        "pre_attack_time": 0.0001
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "camera_fov": 20,
+      "cone_of_fire": {
+        "angle": 0.5,
+        "crouch_mod": -0.5,
+        "jump_mod": 15,
+        "max_bloom": 10,
+        "move_mod": 5,
+        "reset_delay": 0,
+        "reset_speed": 15
+      },
+      "move_speed_mod": 0.5,
+      "scope": false,
+      "type": "aiming"
+    }
+  ]
+}

@@ -2,7 +2,6 @@
   "_id": "map_sr2_shiprekt",
   "category": "map",
   "data": {
-    "blocks_data": "",
     "cameras": [],
     "color_palette": [
       {
@@ -42,7 +41,6 @@
         "r": 247
       }
     ],
-    "colors_data": "",
     "match": "shield_rush_2",
     "properties": {
       "audio_ambience": "map_ambience_island_assault",
@@ -50,11 +48,11 @@
       "barrier_1_team_2": 102.5,
       "barrier_2_team_1": 0,
       "barrier_2_team_2": 196.5,
-      "kill_position": 0,
+      "kill_position": 0.5,
       "max_fall_height": 25,
       "min_fall_height": 5,
       "plane": "WaterPlane",
-      "plane_position": 3.2,
+      "plane_position": 3.5,
       "render": "DaytimeCold"
     },
     "schema": 4,
@@ -78,43 +76,15 @@
         "direction": "left",
         "label": "base",
         "position": {
-          "x": 169.5,
+          "x": 170.5,
           "y": 29,
-          "z": 64.5
+          "z": 63.5
         },
         "team": "team2"
       }
     ],
     "triggers": [],
     "units": [
-      {
-        "position": {
-          "x": 169,
-          "y": 15,
-          "z": 62
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
-        "unit_key": "unit_base_shield_rush"
-      },
-      {
-        "position": {
-          "x": 98,
-          "y": 8,
-          "z": 91
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "neutral",
-        "unit_key": "unit_special_drop_point"
-      },
       {
         "position": {
           "x": 67,
@@ -128,34 +98,6 @@
         },
         "team": "team1",
         "unit_key": "unit_shield_line_1_to_base"
-      },
-      {
-        "position": {
-          "x": 127,
-          "y": 13,
-          "z": 63
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
-        "unit_key": "unit_shield_line_1_to_base"
-      },
-      {
-        "position": {
-          "x": 98,
-          "y": 8,
-          "z": 37
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "neutral",
-        "unit_key": "unit_special_drop_point"
       },
       {
         "position": {
@@ -201,34 +143,6 @@
       },
       {
         "position": {
-          "x": 113.5,
-          "y": 10.5,
-          "z": 63.5
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
-        "unit_key": "unit_device_generic_ammo_resupply"
-      },
-      {
-        "position": {
-          "x": 113.5,
-          "y": 10.5,
-          "z": 64.5
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team2",
-        "unit_key": "unit_device_generic_heal_station"
-      },
-      {
-        "position": {
           "x": 23,
           "y": 15,
           "z": 62
@@ -271,9 +185,93 @@
       },
       {
         "position": {
-          "x": 108.5,
-          "y": 10.5,
-          "z": 74.5
+          "x": 60.5,
+          "y": 12.5,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 12.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 13,
+          "z": 72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 13,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 91
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 13,
+          "z": 63
         },
         "rotation": {
           "x": 0,
@@ -281,7 +279,49 @@
           "z": 0
         },
         "team": "team2",
-        "unit_key": "unit_device_generic_radar"
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 169,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
       },
       {
         "position": {
@@ -291,7 +331,7 @@
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
         "team": "team2",
@@ -299,30 +339,16 @@
       },
       {
         "position": {
-          "x": 60.5,
-          "y": 12.5,
-          "z": 83.5
+          "x": 108.5,
+          "y": 10.5,
+          "z": 74.5
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
-        "team": "team1",
-        "unit_key": "unit_device_generic_radar"
-      },
-      {
-        "position": {
-          "x": 60.5,
-          "y": 12.5,
-          "z": 44.5
-        },
-        "rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "team": "team1",
+        "team": "team2",
         "unit_key": "unit_device_generic_radar"
       },
       {
@@ -333,7 +359,7 @@
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
         "team": "team2",
@@ -347,74 +373,74 @@
         },
         "rotation": {
           "x": 0,
-          "y": 0,
+          "y": 1800,
           "z": 0
         },
         "team": "team2",
         "unit_key": "unit_device_generic_radar"
       }
     ],
-    "version": 183
+    "version": 0
   },
   "description": {
     "data": {
       "de": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Da sieht man ja vor lauter Schiffen den Ozean nicht mehr."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Da sieht man ja vor lauter Schiffen den Ozean nicht mehr."
       },
       "en": {
-        "original": "",
-        "translation": ""
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "The dankest ships around. One Cube and a Base."
       },
       "es": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Un lugar lleno de barcos sombríos."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Un lugar lleno de barcos sombr�os."
       },
       "fr": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Une armada de navires échoués."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Une armada de navires �chou�s."
       },
       "pt": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) Os navios mais maneiros das redondezas."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "Os navios mais maneiros das redondezas."
       },
       "ru": {
-        "original": "(DRAFT) The dankest ships around.",
-        "translation": "(DRAFT) The dankest ships around."
+        "original": "The dankest ships around. One Cube and a Base.",
+        "translation": "The dankest ships around. One Cube and a Base."
       }
     },
-    "text": "(DRAFT) The dankest ships around."
+    "text": "The dankest ships around. One Cube and a Base."
   },
-  "image": "https://www.blocknload.com/wp-content/uploads/2015/03/map_stronghold.jpg",
-  "large_image": "",
+  "image": "https://i.gyazo.com/7a60bbb3e4db4223705a96997595de14.png",
+  "large_image": "https://i.gyazo.com/53a09a966de23aa0819f47b137c5dca2.jpg",
   "name": {
     "data": {
       "de": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "en": {
-        "original": "",
-        "translation": ""
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "es": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "fr": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "pt": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       },
       "ru": {
-        "original": "(DRAFT) Shiprekt",
-        "translation": "(DRAFT) Shiprekt"
+        "original": "Shiprekt",
+        "translation": "Shiprekt"
       }
     },
-    "text": "(DRAFT) Shiprekt"
+    "text": "Shiprekt"
   },
   "scope": "public"
 }

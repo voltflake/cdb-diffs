@@ -95,7 +95,7 @@
         "auto_reload_on_empty_gun_fire": true,
         "auto_reload_on_empty_gun_switch": true,
         "low_ammo_bullets_count": 0,
-        "rate": 4,
+        "rate": 1,
         "reload_message_bullets_count": 0
       },
       "auto_switch": true,
@@ -186,13 +186,8 @@
         "type": "hitscan"
       },
       "hit_effect": {
-        "pattern": {
-          "block_key": "block_toxic_waste",
-          "fill_rate": 0.4,
-          "radius": 1.8,
-          "type": "sphere"
-        },
-        "type": "blocks_spawn"
+        "type": "unit_spawn",
+        "unit_key": "unit_dummy_roly_rocket_toxic_cloud"
       },
       "hit_on_out_of_range": true,
       "range": 0,

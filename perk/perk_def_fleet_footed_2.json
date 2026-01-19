@@ -1,0 +1,93 @@
+{
+  "_id": "perk_def_fleet_footed_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "10% faster movement speed / Maximum health lowered by 5%",
+        "translation": "+10 % Bewegungstempo / -5 % Maximalgesundheit"
+      },
+      "es": {
+        "original": "10% faster movement speed / Maximum health lowered by 5%",
+        "translation": "+10% velocidad de desplazamiento / -5% salud máxima"
+      },
+      "fr": {
+        "original": "10% faster movement speed / Maximum health lowered by 5%",
+        "translation": "Vitesse de déplacement : +10 % / Points de vie max. : -5 %"
+      },
+      "pt": {
+        "original": "10% faster movement speed / Maximum health lowered by 5%",
+        "translation": "Velocidade de movimento 10% mais rápida / Reduz 5% do máximo de pontos de vida"
+      },
+      "ru": {
+        "original": "10% faster movement speed / Maximum health lowered by 5%",
+        "translation": "+10% к скорости передвижения. / При этом теряется 5% Максимум здоровья."
+      }
+    },
+    "text": "10% faster movement speed / Maximum health lowered by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "",
+        "translation": ""
+      },
+      "es": {
+        "original": "",
+        "translation": ""
+      },
+      "fr": {
+        "original": "",
+        "translation": ""
+      },
+      "pt": {
+        "original": "",
+        "translation": ""
+      },
+      "ru": {
+        "original": "",
+        "translation": ""
+      }
+    },
+    "text": ""
+  },
+  "icon": "shop_perk_def_fleet_footed",
+  "label": "fleet_footed",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fleet Footed",
+        "translation": "Eilschritt"
+      },
+      "es": {
+        "original": "Fleet Footed",
+        "translation": "Pies veloces"
+      },
+      "fr": {
+        "original": "Fleet Footed",
+        "translation": "Pied léger"
+      },
+      "pt": {
+        "original": "Fleet Footed",
+        "translation": "Leveza nos Pés"
+      },
+      "ru": {
+        "original": "Fleet Footed",
+        "translation": "Скороход"
+      }
+    },
+    "text": "Fleet Footed"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_fleet_footed_pos_2",
+        "effect_perk_fleet_footed_neg_2"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

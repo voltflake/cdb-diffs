@@ -8,7 +8,7 @@
     {
       "pool": {
         "base_regen": 5,
-        "pool_size": 200
+        "pool_size": 150
       }
     }
   ],
@@ -71,7 +71,7 @@
   "pickup_time": 0.4,
   "prefab": "caulk_gun",
   "primary_fire_icon": "cyrus_icon_w2_repairtool",
-  "render_fov": 30,
+  "render_fov": 45,
   "reticles": [
     {
       "application": "both",
@@ -114,6 +114,12 @@
           },
           "type": "heal",
           "world_heal": 6
+        },
+        {
+          "heal_amount": 6,
+          "impact": "impact_engineer_caulk_gun_spray",
+          "range": 1,
+          "type": "heal_blocks"
         },
         {
           "break_on_effect_fail": false,
@@ -182,6 +188,11 @@
             "ignore_caster": false
           },
           "type": "bunch"
+        },
+        {
+          "heal_amount": 6,
+          "range": 1,
+          "type": "heal_blocks"
         }
       ],
       "range": 10,

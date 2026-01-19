@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_astro_adaptation_disco_moves_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "ammo_gain": -0.2
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

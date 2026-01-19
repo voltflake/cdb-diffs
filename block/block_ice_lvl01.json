@@ -1,6 +1,6 @@
 {
   "_id": "block_ice_lvl01",
-  "base_cost": 8,
+  "base_cost": 10,
   "block_id": 755,
   "can_stay_in_air": false,
   "can_swim": false,
@@ -25,9 +25,9 @@
   "passable_block_falling": false,
   "replaceable": false,
   "reward": {
-    "enemy_reward": 4,
+    "enemy_reward": 5,
     "mining": true,
-    "player_reward": 4
+    "player_reward": 5
   },
   "scope": "public",
   "self_light": 0,

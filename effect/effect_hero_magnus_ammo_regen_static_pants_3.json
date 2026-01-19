@@ -1,0 +1,15 @@
+{
+  "_id": "effect_hero_magnus_ammo_regen_static_pants_3",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "ammo_regen": 16
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/MagnusPassive",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/MagnusPassive",
+  "scope": "public"
+}

@@ -21,9 +21,9 @@
             "ignore_invincibility": false,
             "melee": false,
             "mining": false,
-            "objective_damage": 0,
-            "player_damage": 350,
-            "world_damage": 350
+            "objective_damage": 112.5,
+            "player_damage": 225,
+            "world_damage": 225
           },
           "radius": 3,
           "type": "splash_damage",

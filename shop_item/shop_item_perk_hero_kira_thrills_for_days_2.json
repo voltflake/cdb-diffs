@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_kira_thrills_for_days_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_kira_thrills_for_days_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo for all weapons increased by 15% / Thrill Kill duration decreased by 1.5 sec",
+        "translation": "+15 % Munition für alle Waffen / -1,5 Sek. Dauer von Thrill-Kill"
+      },
+      "es": {
+        "original": "Ammo for all weapons increased by 15% / Thrill Kill duration decreased by 1.5 sec",
+        "translation": "+15% municiones para todas las armas / -1,5 seg. duración de Emoción perversa"
+      },
+      "fr": {
+        "original": "Ammo for all weapons increased by 15% / Thrill Kill duration decreased by 1.5 sec",
+        "translation": "Munitions (toutes armes confondues) : +15 % / Instinct de tueuse – Durée : -1,5 sec."
+      },
+      "pt": {
+        "original": "Ammo for all weapons increased by 15% / Thrill Kill duration decreased by 1.5 sec",
+        "translation": "Munição para todas as armas aumentada em 15% / Duração de Emoção Assassina reduzida em 1,5 segundos"
+      },
+      "ru": {
+        "original": "Ammo for all weapons increased by 15% / Thrill Kill duration decreased by 1.5 sec",
+        "translation": "+15% к запасам боеприпасов для всего оружия / Кровавый угар будет длиться на 1,5 сек. меньше"
+      }
+    },
+    "text": "Ammo for all weapons increased by 15% / Thrill Kill duration decreased by 1 sec"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kira_thrills_for_days",
+  "is_new": false,
+  "items": [
+    "perk_hero_kira_thrills_for_days_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Thrills For Days II",
+        "translation": "Munitionsmagnet II"
+      },
+      "es": {
+        "original": "Thrills For Days II",
+        "translation": "Emociones duraderas II"
+      },
+      "fr": {
+        "original": "Thrills For Days II",
+        "translation": "Suis ton instinct II"
+      },
+      "pt": {
+        "original": "Thrills For Days II",
+        "translation": "São Tantas Emoções II"
+      },
+      "ru": {
+        "original": "Thrills For Days II",
+        "translation": "Долгий трепет II"
+      }
+    },
+    "text": "Thrills For Days II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

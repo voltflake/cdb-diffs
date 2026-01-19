@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_hero_djinn_magic_builder_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_hero_djinn_magic_builder_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "All build times reduced by 25% / Bricks gained from kills reduced by 15%",
+        "translation": "-25 % auf alle Bauzeiten / -15 % Bausteine durch Kills"
+      },
+      "es": {
+        "original": "All build times reduced by 25% / Bricks gained from kills reduced by 15%",
+        "translation": "-25% tiempo de construcción / -15% cubos obtenidos al matar enemigos"
+      },
+      "fr": {
+        "original": "All build times reduced by 25% / Bricks gained from kills reduced by 15%",
+        "translation": "Temps de construction (tous) : - 25 % / Briques récupérées (par victime) : - 15 %"
+      },
+      "pt": {
+        "original": "All build times reduced by 25% / Bricks gained from kills reduced by 15%",
+        "translation": "Todos os tempos de construção reduzidos em 25% / Número de tijolos recebidos em abates reduzido em 15%"
+      },
+      "ru": {
+        "original": "All build times reduced by 25% / Bricks gained from kills reduced by 15%",
+        "translation": "Все постройки будут возводиться на 25% дольше. / Но за убийство врагов будет даваться на 15% меньше кирпичей."
+      }
+    },
+    "text": "All build times reduced by 25% / Bricks gained from kills reduced by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_djinn_magic_builder",
+  "is_new": false,
+  "items": [
+    "perk_hero_djinn_magic_builder_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Magic Builder II",
+        "translation": "Rekordbauer II"
+      },
+      "es": {
+        "original": "Magic Builder II",
+        "translation": "Constructores mágicos II"
+      },
+      "fr": {
+        "original": "Magic Builder II",
+        "translation": "Construction mystique II"
+      },
+      "pt": {
+        "original": "Magic Builder II",
+        "translation": "Construção Mágica II"
+      },
+      "ru": {
+        "original": "Magic Builder II",
+        "translation": "Суперстроитель II"
+      }
+    },
+    "text": "Magic Builder II"
+  },
+  "price_virtual": 5000,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

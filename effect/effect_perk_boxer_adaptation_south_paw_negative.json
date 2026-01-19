@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_boxer_adaptation_south_paw_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "fall_damage_reduction": -0.4
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

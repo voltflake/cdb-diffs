@@ -17,15 +17,13 @@
             "ignore_invincibility": false,
             "melee": false,
             "mining": false,
-            "objective_damage": 0,
+            "objective_damage": 25,
             "player_damage": 100,
             "world_damage": 50
           },
           "impact": "impact_explosion_bomb_dynamite",
           "radius": 3,
-          "type": "splash_damage",
-          "unit_const_effects": [],
-          "unit_inst_effects": []
+          "type": "splash_damage"
         },
         {
           "affect_caster": true,

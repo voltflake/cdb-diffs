@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_abe_yuri_n_ice_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "+1 Flächenerweiterung der aktiven Fähigkeit 'Lawine' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Lawine'"
+      },
+      "es": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "+1 espacio radio de la destreza Avalancha / +5 segundos tiempo de recarga de la destreza Avalancha"
+      },
+      "fr": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Avalanche – Portée : +1 / Avalanche – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Avalanche de Yuri em 1 / Aumenta o tempo de espera da Habilidade Ativa Avalanche em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Yury Лавина на 1 / Повышает время перезарядки активной способности Лавина на 5 сек."
+      }
+    },
+    "text": "Increases the radius of Yury's Avalanche Active Ability by 1 / Increases Avalanche Active Ability cooldown by 5 seconds"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_abe_yuri_n_ice",
+  "is_new": false,
+  "items": [
+    "perk_hero_abe_yuri_n_ice_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Yury 'n Ice I"
+      },
+      "es": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Hielo y elogios I"
+      },
+      "fr": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Ice Ice Baby I"
+      },
+      "pt": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Quebrando o Gelo I"
+      },
+      "ru": {
+        "original": "Yuri 'n Ice I",
+        "translation": "Ледяная стена I"
+      }
+    },
+    "text": "Yuri 'n Ice I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

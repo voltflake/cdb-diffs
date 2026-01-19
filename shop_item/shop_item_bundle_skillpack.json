@@ -1,0 +1,87 @@
+{
+  "_id": "shop_item_bundle_skillpack",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Three Skill Heroes - Astarella, Kreepy the Klown and Kira-chan - bring mayhem to the battlefield with their own brand of crazy. Astarella dominates the skies with her Rocket Boost and remotely detonated Saucers, while Kreepy keeps 'em laughing with explosive Trick Bananas and rapid-fire boxing gloves. Our cuddly killer Kira brings dual-wielded SMGs and exploding kitty dolls to the party.\n\nAt more than 33% off the cost of buying them separately, this is a party you won't want to miss!",
+        "translation": "Astarella, Kreepy the Klown und Kira-chan bringen mit ihrer ganz eigenen Art von Verrücktheit ordentlich Chaos aufs Schlachtfeld. Astarella dominiert die Lüfte mit ihren Raketenboostern und fliegenden Untertassen, während Kreepy deine Gegner mit explosiven Scherzbananen und Boxhandschuhen zum Weinen bringt und unsere knuffige Killerin Kira immer mit zwei MPs und explodierenden Kätzchen zur Party kommt.\n\nDas Paket ist günstiger als ein Rabatt von 33 % auf individuelle Helden, also lass es dir nicht entgehen!"
+      },
+      "es": {
+        "original": "Three Skill Heroes - Astarella, Kreepy the Klown and Kira-chan - bring mayhem to the battlefield with their own brand of crazy. Astarella dominates the skies with her Rocket Boost and remotely detonated Saucers, while Kreepy keeps 'em laughing with explosive Trick Bananas and rapid-fire boxing gloves. Our cuddly killer Kira brings dual-wielded SMGs and exploding kitty dolls to the party.\n\nAt more than 33% off the cost of buying them separately, this is a party you won't want to miss!",
+        "translation": "¡Tres personajes de clase Destreza a menos del 33% que si los compraras por separado!\n\n¡Adquiere este paquete y podrás jugar con Astarella, Kreepy y Kira-chan cuando quieras!"
+      },
+      "fr": {
+        "original": "Three Skill Heroes - Astarella, Kreepy the Klown and Kira-chan - bring mayhem to the battlefield with their own brand of crazy. Astarella dominates the skies with her Rocket Boost and remotely detonated Saucers, while Kreepy keeps 'em laughing with explosive Trick Bananas and rapid-fire boxing gloves. Our cuddly killer Kira brings dual-wielded SMGs and exploding kitty dolls to the party.\n\nAt more than 33% off the cost of buying them separately, this is a party you won't want to miss!",
+        "translation": "Trois héros de la classe « Experts », Astarella, Kreepy the Klown et Kira-chan, sont prêts à semer chaos et dévastation sur le champ de bataille ! Grâce à son Bonus fusée et ses soucoupes activées à distance, Astarella domine le ciel, tandis que Kreepy se donne en spectacle à coups de peaux de banane explosives et de gants de boxe à cadence rapide. Quant à notre petite Kira, elle s'en donnera à cœur joie avec ses deux pistolets-mitrailleurs et ses chatons explosifs ! \n\nOffrez-vous ce pack avec une réduction de plus de 33 % pour mettre la main sur des héros déchaînés !"
+      },
+      "pt": {
+        "original": "Three Skill Heroes - Astarella, Kreepy the Klown and Kira-chan - bring mayhem to the battlefield with their own brand of crazy. Astarella dominates the skies with her Rocket Boost and remotely detonated Saucers, while Kreepy keeps 'em laughing with explosive Trick Bananas and rapid-fire boxing gloves. Our cuddly killer Kira brings dual-wielded SMGs and exploding kitty dolls to the party.\n\nAt more than 33% off the cost of buying them separately, this is a party you won't want to miss!",
+        "translation": "Três heróis de Habilidade - Astarella, Kreepy the Klown e Kira-chan - levam o caos ao campo de batalha com a loucura especial de cada um. Astarella domina os céus com sua propulsão foguete, enquanto Kreepy faz todo mundo rir com Bananas Traiçoeiras explosivas e luvas de boxe automáticas. Kira, nossa assassina fofinha, traz submetralhadoras duplas e gatinhos de brinquedo explosivos para a festa.\n\nCom mais de 33% de desconto em relação ao preço individual, esta é uma festa que você não vai querer perder!"
+      },
+      "ru": {
+        "original": "Three Skill Heroes - Astarella, Kreepy the Klown and Kira-chan - bring mayhem to the battlefield with their own brand of crazy. Astarella dominates the skies with her Rocket Boost and remotely detonated Saucers, while Kreepy keeps 'em laughing with explosive Trick Bananas and rapid-fire boxing gloves. Our cuddly killer Kira brings dual-wielded SMGs and exploding kitty dolls to the party.\n\nAt more than 33% off the cost of buying them separately, this is a party you won't want to miss!",
+        "translation": "Троица чокнутых героев «Умение» — Astarella, Kreepy the Klown и Kira-chan — устроят на поле боя тот еще беспорядок. Astarella комфортно чувствует себя в воздухе благодаря Реактивному ускорению, чего не скажешь о врагах, получающих от нее порцию тарелок в лицо; с Kreepy им тоже будет не до смеха: Безумные бананы больно взрываются, да и нокаут от его быстрых хуков будет обеспечен. А милашка-убийца Kira захватит на эту вечеринку парочку неразлучных пистолетов-пулеметов и ворох взрывающихся игрушечных котят.\n\nВсю эту компанию можно получить, сэкономив более 33%, что выгоднее, чем приобретать каждого из героев по отдельности."
+      }
+    },
+    "text": "Three Skill Heroes - Astarella, Kreepy the Klown and Kira-chan - bring mayhem to the battlefield with their own brand of crazy. Astarella dominates the skies with her Rocket Boost and remotely detonated Saucers, while Kreepy keeps 'em laughing with explosive Trick Bananas and rapid-fire boxing gloves. Our cuddly killer Kira brings dual-wielded SMGs and exploding kitty dolls to the party.\n\nAt more than 33% off the cost of buying them separately, this is a party you won't want to miss!"
+  },
+  "featured_image": "featured_skills_bundle",
+  "free_to_try": false,
+  "image": "featured_skills_bundle",
+  "is_new": false,
+  "items": [
+    "unit_hero_kira",
+    "unit_hero_astro",
+    "unit_hero_kreepy"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Skill Hero Pack",
+        "translation": "Profihelden-Paket"
+      },
+      "es": {
+        "original": "Skill Hero Pack",
+        "translation": "Personajes - Destreza"
+      },
+      "fr": {
+        "original": "Skill Hero Pack",
+        "translation": "Pack de héros (Experts)"
+      },
+      "pt": {
+        "original": "Skill Hero Pack",
+        "translation": "Pacote de Heróis (Habilidade)"
+      },
+      "ru": {
+        "original": "Skill Hero Pack",
+        "translation": "Набор героев «Умение»"
+      }
+    },
+    "text": "Skill Hero Pack"
+  },
+  "price_real": 2660,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "",
+        "translation": ""
+      },
+      "es": {
+        "original": "",
+        "translation": ""
+      },
+      "fr": {
+        "original": "",
+        "translation": ""
+      },
+      "pt": {
+        "original": "",
+        "translation": ""
+      }
+    },
+    "text": ""
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_eliza_beautiful_bubbles_2",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Globe Gun damage increased by 10% / Chem Grenade ammo decreased by 2",
+        "translation": "+10 % Säurekugelgewehr-Schaden / -2 Chemiegranaten-Munition"
+      },
+      "es": {
+        "original": "Globe Gun damage increased by 10% / Chem Grenade ammo decreased by 2",
+        "translation": "+10% daño de Lanzaesferas / -2 municiones de Granada química"
+      },
+      "fr": {
+        "original": "Globe Gun damage increased by 10% / Chem Grenade ammo decreased by 2",
+        "translation": "Fusil corrosif – Dégâts : +10 % / Grenade chimique – Munitions : -2"
+      },
+      "pt": {
+        "original": "Globe Gun damage increased by 10% / Chem Grenade ammo decreased by 2",
+        "translation": "Dano da Arma de Glóbulos aumentado em 10% / Munição da Granada Química reduzida em 2"
+      },
+      "ru": {
+        "original": "Globe Gun damage increased by 10% / Chem Grenade ammo decreased by 2",
+        "translation": "+10% к огневой мощи кислотной пушки. / 2 химические гранаты."
+      }
+    },
+    "text": "Globe Gun no longer deals team/self damage / Globe Gun clip size reduced by 2"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_doc_eliza",
+  "icon": "shop_perk_hero_eliza_beautiful_bubbles",
+  "label": "beautiful_bubbles",
+  "level": 2,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Beautiful Bubbles",
+        "translation": "Säureregen"
+      },
+      "es": {
+        "original": "Beautiful Bubbles",
+        "translation": "Burbujas hermosas"
+      },
+      "fr": {
+        "original": "Beautiful Bubbles",
+        "translation": "Jolies bulles"
+      },
+      "pt": {
+        "original": "Beautiful Bubbles",
+        "translation": "Glóbulos Fatais"
+      },
+      "ru": {
+        "original": "Beautiful Bubbles",
+        "translation": "Смотри, какие красивые пузырьки"
+      }
+    },
+    "text": "Beautiful Bubbles"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_doc_eliza_chem_grenade",
+      "replace_to": "gear_doc_eliza_chem_grenade_beautiful_bubbles_2",
+      "type": "gear"
+    },
+    {
+      "replace_from": "gear_doc_eliza_bubble_gun",
+      "replace_to": "gear_doc_eliza_bubble_gun_beautiful_bubbles_2",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

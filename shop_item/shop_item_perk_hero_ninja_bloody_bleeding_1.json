@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_ninja_bloody_bleeding_1",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1 / Ninja Star ammo decreased by 5%",
+        "translation": "+1 Blutschaden durch Katanas und Ninja-Sterne / -5 % Ninja-Stern-Munition"
+      },
+      "es": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1 / Ninja Star ammo decreased by 5%",
+        "translation": "+1 daño de Katana y Estrella ninja / -5% municiones de Estrella ninja"
+      },
+      "fr": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1 / Ninja Star ammo decreased by 5%",
+        "translation": "Katana, Shurikens – Dégâts de saignement : +1 / Shurikens – Munitions : -5 %"
+      },
+      "pt": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1 / Ninja Star ammo decreased by 5%",
+        "translation": "Dano de sangramento da Katana e de Estrelas Ninja aumentado em 1 / Munição para Estrelas Ninja reduzida em 5%"
+      },
+      "ru": {
+        "original": "Bleed damage from Katana and Ninja Stars increased by 1 / Ninja Star ammo decreased by 5%",
+        "translation": "Если атаковать врага катаной или сюрикеном, кровотечение будет причинять ему на 1 ед. больше урона. / Запасы сюрикенов уменьшатся на 5%."
+      }
+    },
+    "text": "Bleed damage from Katana and Ninja Stars increased by 1 per sec / Direct damage of Katana and Ninja Stars reduced by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_ninja_bloody_bleeding",
+  "is_new": false,
+  "items": [
+    "perk_hero_ninja_bloody_bleeding_1"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bloody Bleeding I",
+        "translation": "Bis aufs Blut I"
+      },
+      "es": {
+        "original": "Bloody Bleeding I",
+        "translation": "Herida sangrante I"
+      },
+      "fr": {
+        "original": "Bloody Bleeding I",
+        "translation": "Hémorragie I"
+      },
+      "pt": {
+        "original": "Bloody Bleeding I",
+        "translation": "Sangue Sangrento I"
+      },
+      "ru": {
+        "original": "Bloody Bleeding I",
+        "translation": "Кровопускание I"
+      }
+    },
+    "text": "Bloody Bleeding I"
+  },
+  "price_virtual": 1500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

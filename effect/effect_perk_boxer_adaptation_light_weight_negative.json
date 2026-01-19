@@ -1,0 +1,15 @@
+{
+  "_id": "effect_perk_boxer_adaptation_light_weight_negative",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_cap": -0.15
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

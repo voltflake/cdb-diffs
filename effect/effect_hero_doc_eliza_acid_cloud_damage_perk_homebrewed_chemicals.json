@@ -1,0 +1,45 @@
+{
+  "_id": "effect_hero_doc_eliza_acid_cloud_damage_perk_homebrewed_chemicals",
+  "category": "effect",
+  "effect": {
+    "interval": 0.33,
+    "interval_effects": [
+      {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 6,
+          "world_damage": 0
+        },
+        "impact": "impact_acid",
+        "type": "damage"
+      }
+    ],
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "interval"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_acidclouddamage",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "dot_organic"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public",
+  "scores": 15
+}

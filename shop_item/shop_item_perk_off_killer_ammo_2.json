@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_off_killer_ammo_2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "perk_off_killer_ammo_1",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 16% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 12%",
+        "translation": "+16 % Munition beim Töten eines Gegners / -12 % Munitionsvorrat für alle Waffen"
+      },
+      "es": {
+        "original": "Gain 16% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 12%",
+        "translation": "+16% municiones al matar enemigos / -12% reserva de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Gain 16% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 12%",
+        "translation": "Munitions récupérées (par victime) : +16 % / Munitions (toutes armes confondues) : -12 %"
+      },
+      "pt": {
+        "original": "Gain 16% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 12%",
+        "translation": "Ganha 16% de munição ao matar heróis inimigos / Acervo de munição para todas as armas reduzido em 12%"
+      },
+      "ru": {
+        "original": "Gain 16% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 12%",
+        "translation": "+16% к боеприпасам, полученных при убийстве вражеского героя. / Количество боеприпасов для всего оружия уменьшится на 12%."
+      }
+    },
+    "text": "Gain 30% Ammo on killing an enemy Hero / Ammo pool for all weapons reduced by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_killer_ammo",
+  "is_new": false,
+  "items": [
+    "perk_off_killer_ammo_2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Ammo II",
+        "translation": "Killermunition II"
+      },
+      "es": {
+        "original": "Killer Ammo II",
+        "translation": "Munición mortal II"
+      },
+      "fr": {
+        "original": "Killer Ammo II",
+        "translation": "Artillerie lourde II"
+      },
+      "pt": {
+        "original": "Killer Ammo II",
+        "translation": "Munição Assassina II"
+      },
+      "ru": {
+        "original": "Killer Ammo II",
+        "translation": "Убойные боеприпасы II"
+      }
+    },
+    "text": "Killer Ammo II"
+  },
+  "price_virtual": 2500,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

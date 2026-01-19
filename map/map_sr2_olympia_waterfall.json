@@ -1,0 +1,372 @@
+{
+  "_id": "map_sr2_olympia_waterfall",
+  "category": "map",
+  "data": {
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 168,
+        "r": 120
+      },
+      {
+        "a": 255,
+        "b": 252,
+        "g": 158,
+        "r": 215
+      },
+      {
+        "a": 255,
+        "b": 250,
+        "g": 224,
+        "r": 175
+      },
+      {
+        "a": 255,
+        "b": 197,
+        "g": 242,
+        "r": 250
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 136,
+        "r": 68
+      },
+      {
+        "a": 255,
+        "b": 207,
+        "g": 207,
+        "r": 207
+      },
+      {
+        "a": 255,
+        "b": 160,
+        "g": 160,
+        "r": 160
+      },
+      {
+        "a": 255,
+        "b": 87,
+        "g": 2,
+        "r": 81
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 175,
+        "g": 158,
+        "r": 194
+      },
+      {
+        "a": 255,
+        "b": 99,
+        "g": 250,
+        "r": 242
+      },
+      {
+        "a": 255,
+        "b": 5,
+        "g": 169,
+        "r": 87
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 128,
+        "g": 0,
+        "r": 64
+      },
+      {
+        "a": 255,
+        "b": 81,
+        "g": 81,
+        "r": 255
+      }
+    ],
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_stronghold",
+      "barrier_1_team_1": 133.5,
+      "barrier_1_team_2": 154.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 0.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 288,
+      "y": 48,
+      "z": 96
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 61.5,
+          "y": 20,
+          "z": 40.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 226.5,
+          "y": 20,
+          "z": 40.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 144,
+          "y": 18,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 11,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 114,
+          "y": 17,
+          "z": 67
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 29,
+          "y": 31,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 92,
+          "y": 24,
+          "z": 25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 15,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 12,
+          "z": 29.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 29,
+          "z": 59
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 28,
+          "z": 20
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 172,
+          "y": 17,
+          "z": 67
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 255,
+          "y": 31,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 194,
+          "y": 24,
+          "z": 25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      }
+    ],
+    "version": 0
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "No horse shows here, instead a battleground for Heroes. Two Cubes and a Base.",
+        "translation": "Ein Schlachtfeld für wahre Helden. Hier wird kein Fußball gespielt! Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "No horse shows here, instead a battleground for Heroes. Two Cubes and a Base.",
+        "translation": "Un campo de batalla digno de los dioses.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "No horse shows here, instead a battleground for Heroes. Two Cubes and a Base.",
+        "translation": "Un vrai champ de bataille pour héros. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "No horse shows here, instead a battleground for Heroes. Two Cubes and a Base.",
+        "translation": "Um lugar nada idílico, um campo de batalha para heróis. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "No horse shows here, instead a battleground for Heroes. Two Cubes and a Base.",
+        "translation": "Это не знаменитая выставка лошадей, это место, куда отправляются герои. Два куба и база."
+      }
+    },
+    "text": "No horse shows here, instead a battleground for Heroes. Two Cubes and a Base."
+  },
+  "image": "https://i.gyazo.com/e2edcacd3e51e64b83a515d25dd9890d.png",
+  "large_image": "https://i.gyazo.com/c4c9fc2db3a00e25b8e24b855aaf4caa.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Olympia Waterfall",
+        "translation": "Olympia Waterfall"
+      },
+      "es": {
+        "original": "Olympia Waterfall",
+        "translation": "Olympia Waterfall"
+      },
+      "fr": {
+        "original": "Olympia Waterfall",
+        "translation": "Olympia Waterfall"
+      },
+      "pt": {
+        "original": "Olympia Waterfall",
+        "translation": "Olympia Waterfall"
+      },
+      "ru": {
+        "original": "Olympia Waterfall",
+        "translation": "Olympia Waterfall"
+      }
+    },
+    "text": "Olympia Waterfall"
+  },
+  "scope": "public"
+}

@@ -10,13 +10,15 @@
       "constant": [
         "effect_antimatter_shield_reactive"
       ],
+      "impact": "impact_boxer_ability_cast",
       "instant": [
         {
-          "forcefield_amount": 0,
-          "objective_heal": 0,
-          "player_heal": 75,
-          "type": "heal",
-          "world_heal": 0
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_status_regen_health_2s"
+          ],
+          "instant": [],
+          "type": "caster_bunch"
         }
       ],
       "type": "bunch"
@@ -25,11 +27,11 @@
   },
   "category": "ability",
   "charges": {
-    "charge_cooldown": 30,
+    "charge_cooldown": 60,
     "max_charges": 1
   },
-  "icon": "",
-  "killscore_icon": "icon_killscore_graviton",
-  "prefab": "",
+  "icon": "activeability_icon_antimattershield",
+  "killscore_icon": "icon_killscore_sweetsciencepowersurge",
+  "prefab": "Prefabs/Effects/GenericBigShakeFlash",
   "scope": "public"
 }
