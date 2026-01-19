@@ -1,0 +1,20 @@
+{
+  "_id": "effect_objective_capture",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [],
+    "interval": 0,
+    "interval_effects": [],
+    "type": "self"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

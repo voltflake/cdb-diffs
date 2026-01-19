@@ -1,0 +1,147 @@
+{
+  "_id": "unit_device_engineer_turret_lvl04",
+  "allow_underwater": false,
+  "base_cost": 190,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 8,
+  "can_rotate": true,
+  "category": "unit",
+  "cost_inc_per_unit": 240,
+  "data": {
+    "attack_range": 20,
+    "attack_time": 0.15,
+    "azimuth_angle": 360,
+    "cone_of_fire": {
+      "angle": 6,
+      "crouch_mod": 0,
+      "jump_mod": 0,
+      "max_bloom": 10,
+      "move_mod": 0,
+      "reset_delay": 0.1,
+      "reset_speed": 9
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "instant": [
+        {
+          "crit_modifier": 1,
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 4,
+            "world_damage": 4.5
+          },
+          "falloff": {
+            "max_damage_range": 10,
+            "max_range": 20,
+            "min_damage_range": 15,
+            "reduction_coeff": 0.7
+          },
+          "impact": "impact_engineer_turret",
+          "type": "damage"
+        },
+        {
+          "break_on_effect_fail": false,
+          "constant": [],
+          "instant": [
+            {
+              "crit_modifier": 1,
+              "damage": {
+                "ignore_defences": false,
+                "ignore_invincibility": false,
+                "melee": false,
+                "mining": false,
+                "objective_damage": 0,
+                "player_damage": 0.25,
+                "world_damage": 0.25
+              },
+              "type": "damage"
+            }
+          ],
+          "type": "caster_bunch"
+        }
+      ],
+      "type": "bunch"
+    },
+    "pre_attack_time": 0,
+    "predict_target_movement": false,
+    "prediction_modifier": 1.25,
+    "requires_target": true,
+    "spinup_time": 0.75,
+    "type": "turret",
+    "zenith_angle": 90
+  },
+  "device_type": "hero",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 160,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": true,
+      "player_reward": 100
+    }
+  },
+  "icon_map_editor": "block_turret",
+  "init_effects": [
+    "effect_device_immunity_bleed"
+  ],
+  "killscore_icon": "icon_killscore_turret",
+  "labels": [
+    "repairable",
+    "engineer_turret"
+  ],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Turret",
+        "translation": "Gefechtsturm"
+      },
+      "es": {
+        "original": "Turret",
+        "translation": "Torreta"
+      },
+      "fr": {
+        "original": "Turret",
+        "translation": "Tourelle"
+      },
+      "pt": {
+        "original": "Turret",
+        "translation": "Torre de Tiro"
+      },
+      "ru": {
+        "original": "Turret",
+        "translation": "Турель"
+      }
+    },
+    "text": "Turret"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/Turret",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

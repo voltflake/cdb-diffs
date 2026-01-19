@@ -1,0 +1,260 @@
+{
+  "_id": "map_sr2_the_bridge",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 205,
+        "g": 148,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 151,
+        "g": 150,
+        "r": 151
+      },
+      {
+        "a": 255,
+        "b": 249,
+        "g": 198,
+        "r": 113
+      },
+      {
+        "a": 255,
+        "b": 130,
+        "g": 109,
+        "r": 245
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_the_bridge",
+      "barrier_1_team_1": 145.5,
+      "barrier_1_team_2": 110.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 4.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "AcidPlane",
+      "plane_position": 4.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 256,
+      "y": 122,
+      "z": 128
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 28.5,
+          "y": 32,
+          "z": 64.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 227.5,
+          "y": 32,
+          "z": 63.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 26,
+          "y": 42,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 184,
+          "y": 42,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 20,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 70,
+          "y": 42,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 152,
+          "y": 20,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 226,
+          "y": 42,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 156,
+          "y": 45,
+          "z": 89
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 45,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 28,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      }
+    ],
+    "version": 57
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Take it to the bridge! Two Cubes and a Base.",
+        "translation": "Über sieben Brücken musst du gehn! Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Take it to the bridge! Two Cubes and a Base.",
+        "translation": "¡No te tires del puente!\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Take it to the bridge! Two Cubes and a Base.",
+        "translation": "Tout le monde sur le pont ! Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Take it to the bridge! Two Cubes and a Base.",
+        "translation": "Aventure-se nas alturas e não olhe para baixo! Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Take it to the bridge! Two Cubes and a Base.",
+        "translation": "Доберись до моста! Два куба и база."
+      }
+    },
+    "text": "Take it to the bridge! Two Cubes and a Base."
+  },
+  "image": "",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "The Bridge",
+        "translation": "The Bridge"
+      },
+      "es": {
+        "original": "The Bridge",
+        "translation": "The Bridge"
+      },
+      "fr": {
+        "original": "The Bridge",
+        "translation": "The Bridge"
+      },
+      "pt": {
+        "original": "The Bridge",
+        "translation": "The Bridge"
+      },
+      "ru": {
+        "original": "The Bridge",
+        "translation": "The Bridge"
+      }
+    },
+    "text": "The Bridge"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_glutton_for_punishment",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Sticks and swords broke their bones!",
+        "translation": "Schwert und Stein brechen jedes Gebein!"
+      },
+      "es": {
+        "original": "Sticks and swords broke their bones!",
+        "translation": "¡Parece que te agrada ser víctima de ataques!"
+      },
+      "fr": {
+        "original": "Sticks and swords broke their bones!",
+        "translation": "Qui aime bien châtie bien !"
+      },
+      "pt": {
+        "original": "Sticks and swords broke their bones!",
+        "translation": "Um verdadeiro saco de pancadas!"
+      },
+      "ru": {
+        "original": "Sticks and swords broke their bones!",
+        "translation": "И горшком назову, и в печь посажу!"
+      }
+    },
+    "text": "Sticks and swords broke their bones!"
+  },
+  "icon": "medal_kamikaze",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Glutton for Punishment",
+        "translation": "Masochist"
+      },
+      "es": {
+        "original": "Glutton for Punishment",
+        "translation": "Masoquista"
+      },
+      "fr": {
+        "original": "Glutton for Punishment",
+        "translation": "Avide de châtiment"
+      },
+      "pt": {
+        "original": "Glutton for Punishment",
+        "translation": "Masoquista"
+      },
+      "ru": {
+        "original": "Glutton for Punishment",
+        "translation": "Большой проказник"
+      }
+    },
+    "text": "Glutton for Punishment"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damaged_by_hero": 1,
+    "killed_by_hero": 20
+  }
+}

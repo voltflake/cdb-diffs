@@ -1,0 +1,15 @@
+{
+  "_id": "impact_eliza_miracle_cure_source",
+  "affect_material": false,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/ElizaMiracleCureSource",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/ElizaMiracleCureSource",
+  "hit_sound": {
+    "container_name": "character_sfx_eliza",
+    "event_name": "miracle_source"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "none",
+  "positive": true,
+  "scope": "public"
+}

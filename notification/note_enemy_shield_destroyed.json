@@ -1,0 +1,58 @@
+{
+  "_id": "note_enemy_shield_destroyed",
+  "big_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> has destroyed enemy cube!",
+        "translation": "<PLAYER> hat den gegnerischen Generator zerstört!"
+      },
+      "es": {
+        "original": "<PLAYER> has destroyed enemy cube!",
+        "translation": "<PLAYER> destruyó el generador enemigo"
+      },
+      "fr": {
+        "original": "<PLAYER> has destroyed enemy cube!",
+        "translation": "<PLAYER> a détruit le cube ennemi !"
+      },
+      "pt": {
+        "original": "<PLAYER> has destroyed enemy cube!",
+        "translation": "<PLAYER> destruiu o cubo do inimigo!"
+      },
+      "ru": {
+        "original": "<PLAYER> has destroyed enemy cube!",
+        "translation": "<PLAYER>\nуничтожает куб противника!"
+      }
+    },
+    "text": "<PLAYER> has destroyed enemy cube!"
+  },
+  "category": "notification",
+  "minimap_notify_prefab": "Explosion",
+  "scope": "public",
+  "show_on_kill_scroll": true,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> has destroyed",
+        "translation": "<PLAYER> zerstörte"
+      },
+      "es": {
+        "original": "<PLAYER> has destroyed",
+        "translation": "<PLAYER> destruyó"
+      },
+      "fr": {
+        "original": "<PLAYER> has destroyed",
+        "translation": "<PLAYER> a détruit"
+      },
+      "pt": {
+        "original": "<PLAYER> has destroyed",
+        "translation": "<PLAYER> destruiu"
+      },
+      "ru": {
+        "original": "<PLAYER> has destroyed",
+        "translation": "<PLAYER> уничтожает"
+      }
+    },
+    "text": "<PLAYER> has destroyed"
+  },
+  "world_notify_icon": "activityscroll_shieldgen"
+}

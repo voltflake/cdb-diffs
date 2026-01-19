@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_kill_3_brains",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "kill_brains",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kill a Brains Role Hero",
+        "translation": "Töte einen Genie-Helden."
+      },
+      "es": {
+        "original": "Kill a Brains Role Hero",
+        "translation": "Mata a un personaje de clase Inteligencia"
+      },
+      "fr": {
+        "original": "Kill a Brains Role Hero",
+        "translation": "Tuer un héros de la classe « Cerveaux »."
+      },
+      "pt": {
+        "original": "Kill a Brains Role Hero",
+        "translation": "Matar um herói no papel de Mente"
+      },
+      "ru": {
+        "original": "Kill a Brains Role Hero",
+        "translation": "Убей героя «Голова»"
+      }
+    },
+    "text": "Kill a Brains Role Hero"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Defense Breacher",
+        "translation": "Verteidigungsbrecher"
+      },
+      "es": {
+        "original": "Defense Breacher",
+        "translation": "Defensa quebrantada"
+      },
+      "fr": {
+        "original": "Defense Breacher",
+        "translation": "Briseur de barrages"
+      },
+      "pt": {
+        "original": "Defense Breacher",
+        "translation": "Destruidor de Defesas"
+      },
+      "ru": {
+        "original": "Defense Breacher",
+        "translation": "Разрушитель"
+      }
+    },
+    "text": "Defense Breacher"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_kira_portal": 75
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

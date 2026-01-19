@@ -1,0 +1,33 @@
+{
+  "_id": "badge_title_engineer_foreman",
+  "badge_type": "title",
+  "category": "badge",
+  "icon": "progress_engineer_title2",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Foreman",
+        "translation": "Baumeister"
+      },
+      "es": {
+        "original": "Foreman",
+        "translation": "Capataz"
+      },
+      "fr": {
+        "original": "Foreman",
+        "translation": "Contremaître"
+      },
+      "pt": {
+        "original": "Foreman",
+        "translation": "Contramestre"
+      },
+      "ru": {
+        "original": "Foreman",
+        "translation": "Бригадир"
+      }
+    },
+    "text": "Foreman"
+  },
+  "scope": "public",
+  "visible_in_emblems": true
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_win_brains_3_duplicate",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "win_brains",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win 2 matches with Brains Role Heroes",
+        "translation": "Gewinne 2 Matche mit Genie-Helden."
+      },
+      "es": {
+        "original": "Win 2 matches with Brains Role Heroes",
+        "translation": "Gana 2 partidas con personajes de la clase Inteligencia"
+      },
+      "fr": {
+        "original": "Win 2 matches with Brains Role Heroes",
+        "translation": "Remporter 2 parties avec un héros de la classe « Cerveaux »."
+      },
+      "pt": {
+        "original": "Win 2 matches with Brains Role Heroes",
+        "translation": "Vencer 2 partidas com heróis no papel de Mente"
+      },
+      "ru": {
+        "original": "Win 2 matches with Brains Role Heroes",
+        "translation": "Выиграй 2 сражения героем «Голова»"
+      }
+    },
+    "text": "Win 2 matches with Brains Role Heroes"
+  },
+  "friend_challenge_allowed": false,
+  "label": "brains",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fortify - Multimatch",
+        "translation": "Verstärkung - Multimatch"
+      },
+      "es": {
+        "original": "Fortify - Multimatch",
+        "translation": "Hasta la victoria, con inteligencia"
+      },
+      "fr": {
+        "original": "Fortify - Multimatch",
+        "translation": "Roi des fortifs (multi)"
+      },
+      "pt": {
+        "original": "Fortify - Multimatch",
+        "translation": "Fortificar - Várias Partidas"
+      },
+      "ru": {
+        "original": "Fortify - Multimatch",
+        "translation": "К обороне! (несколько боев)"
+      }
+    },
+    "text": "Fortify - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_trondson_torpedo": 150
+  },
+  "scope": "public",
+  "total_value_required": 2
+}

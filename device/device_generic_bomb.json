@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_bomb",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Geräteblock. Explodiert nach einem Countdown. Zerstör es mit deinem Werkzeug, wenn du deine Meinung änderst."
+      },
+      "es": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Explota tras una cuenta regresiva. Si cambias de parecer, puedes destruirla con tu herramienta antes de la detonación."
+      },
+      "fr": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Dispositif. Explose après un certain temps. À détruire à coups d'outil avant détonation si vous changez d'avis."
+      },
+      "pt": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Bloco de dispositivo. Explode depois de uma contagem regressiva. Destrua-a com sua ferramenta antes de ser detonada se mudar de ideia."
+      },
+      "ru": {
+        "original": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind.",
+        "translation": "Устройство. Взрывается, когда срабатывает таймер. Можно уничтожить инструментом еще до взрыва, если передумаешь."
+      }
+    },
+    "text": "Device Block. Explodes after a countdown. Destroy with your tool before detonation if you change your mind."
+  },
+  "device_levels": [
+    "unit_device_generic_bomb_lvl01",
+    "unit_device_generic_bomb_lvl02",
+    "unit_device_generic_bomb_lvl03",
+    "unit_device_generic_bomb_lvl04",
+    "unit_device_generic_bomb_lvl05",
+    "unit_device_generic_bomb_lvl06",
+    "unit_device_generic_bomb_lvl07",
+    "unit_device_generic_bomb_lvl08",
+    "unit_device_generic_bomb_lvl09",
+    "unit_device_generic_bomb_lvl10"
+  ],
+  "full_block": false,
+  "ghost_radius": 3,
+  "group_key": "device_group_generic_bomb",
+  "icon": "block_bomb",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Dynamite",
+        "translation": "Dynamit"
+      },
+      "es": {
+        "original": "Dynamite",
+        "translation": "Dinamita"
+      },
+      "fr": {
+        "original": "Dynamite",
+        "translation": "Dynamite"
+      },
+      "pt": {
+        "original": "Dynamite",
+        "translation": "Dinamite"
+      },
+      "ru": {
+        "original": "Dynamite",
+        "translation": "Динамит"
+      }
+    },
+    "text": "Dynamite"
+  },
+  "scope": "public"
+}

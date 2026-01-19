@@ -1,0 +1,26 @@
+{
+  "_id": "shop_item_perk_off_rapid_reset",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {},
+    "text": "Getting a kill with your active ability within 5 s reduces its cooldown by 50 % / Building costs increase by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_ninja_sneaky_trapper",
+  "is_new": false,
+  "items": [
+    "perk_off_rapid_reset"
+  ],
+  "name": {
+    "data": {},
+    "text": "Rapid Reset"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {},
+    "text": "Offensive"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "_id": "gear_abe_ice_axe",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "'Borrowed' from an unfortunate mountaineer, Yury's Ice Axe is for digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Seine Eisaxt zum Graben, Bauen und Zerstören hat sich Yury von einem unglücklichen Bergsteiger 'ausgeliehen'. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "'Borrowed' from an unfortunate mountaineer, Yury's Ice Axe is for digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "'Borrowed' from an unfortunate mountaineer, Yury's Ice Axe is for digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Emprunté à un alpiniste malheureux, le piolet de Yury vous permet de creuser, construire et attaquer les objectifs. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "'Borrowed' from an unfortunate mountaineer, Yury's Ice Axe is for digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "\"Emprestado\" de um alpinista azarado, o Machado de Gelo de Yury pode ser usado para escavar, construir e destruir objetivos. Aperte <BINDING_CAST1> para cavar e <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "'Borrowed' from an unfortunate mountaineer, Yury's Ice Axe is for digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Yury «одолжил» этот ледоруб у одного не очень везучего альпиниста и с его помощью может копать, строить и разрушать любые объекты. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "'Borrowed' from an unfortunate mountaineer, Yury's Ice Axe is for digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_abe_tool",
+  "killscore_icon": "icon_killscore_snowaxe",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ice Axe",
+        "translation": "Eisaxt"
+      },
+      "es": {
+        "original": "Ice Axe",
+        "translation": "Piqueta"
+      },
+      "fr": {
+        "original": "Ice Axe",
+        "translation": "Piolet"
+      },
+      "pt": {
+        "original": "Ice Axe",
+        "translation": "Machado de Gelo"
+      },
+      "ru": {
+        "original": "Ice Axe",
+        "translation": "Ледяной топор"
+      }
+    },
+    "text": "Ice Axe"
+  },
+  "pickup_time": 0.3,
+  "prefab": "tool",
+  "primary_fire_icon": "abe_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_abe_ice_axe",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.15,
+        "pre_attack_time": 0.15
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

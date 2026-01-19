@@ -1,0 +1,32 @@
+{
+  "_id": "projectile_doc_eliza_bubble_gun_grenade",
+  "behaviour": {
+    "collide_with": "both",
+    "gravity": 10,
+    "hit_on_timeout": true,
+    "timeout": 1,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 6,
+    "name": "AttachmentNode_GlobeLauncher",
+    "offset": {
+      "x": 0,
+      "y": 0.249,
+      "z": 0.5
+    }
+  },
+  "prefab": "Prefabs/Projectiles/GlobeGrenade",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 4,
+    "name": "AttachmentNode_GlobeLauncher",
+    "offset": {
+      "x": -0.289,
+      "y": -1.61,
+      "z": 0
+    }
+  }
+}

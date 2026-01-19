@@ -1,0 +1,124 @@
+{
+  "_id": "gear_trondson_vibro_shovel",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "A complex tool for cutting through rocks with ease that also works for building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Ein komplexes Werkzeug zum Graben, Bauen und Zerstören. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "A complex tool for cutting through rocks with ease that also works for building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "A complex tool for cutting through rocks with ease that also works for building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Un outil complexe, idéal pour détruire facilement les blocs, en construire et attaquer les objectifs. L'action principale (<BINDING_CAST1>) vous permet de creuser, l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "A complex tool for cutting through rocks with ease that also works for building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Uma ferramenta complexa para cortar rochas com facilidade que também funciona para construir e destruir objetivos. <BINDING_CAST1> para escavar, <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "A complex tool for cutting through rocks with ease that also works for building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Сложный инструмент, способный с легкостью пробивать камень, а также строить и разрушать любые объекты. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "A complex tool for cutting through rocks with ease that also works for building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_trondson_tool",
+  "killscore_icon": "icon_killscore_trondson_tool",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Vibro-Shovel",
+        "translation": "Vibroschaufel"
+      },
+      "es": {
+        "original": "Vibro-Shovel",
+        "translation": "Pala vibradora"
+      },
+      "fr": {
+        "original": "Vibro-Shovel",
+        "translation": "Vibro-pelle"
+      },
+      "pt": {
+        "original": "Vibro-Shovel",
+        "translation": "Pá Vibratória"
+      },
+      "ru": {
+        "original": "Vibro-Shovel",
+        "translation": "Вибролопата"
+      }
+    },
+    "text": "Vibro-Shovel"
+  },
+  "pickup_time": 0.3,
+  "prefab": "vibro_shovel",
+  "primary_fire_icon": "trondson_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_trondson_vibro_shovel_hit",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.15,
+        "pre_attack_time": 0.15
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

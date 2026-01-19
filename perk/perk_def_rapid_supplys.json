@@ -1,0 +1,184 @@
+{
+  "_id": "perk_def_rapid_supplys",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Health and Ammo staions build 40% faster / Health and Ammo cost 30% more",
+        "translation": "Gesundheits- und Munitionsstationen werden 40 % schneller gebaut / Gesundheit und Munition kosten 30 % mehr"
+      },
+      "es": {
+        "original": "Health and Ammo staions build 40% faster / Health and Ammo cost 30% more",
+        "translation": "Las estaciones de salud y munición se construyen un 40 % más rápido / La salud y la munición cuestan un 30 % más"
+      },
+      "fr": {
+        "original": "Health and Ammo staions build 40% faster / Health and Ammo cost 30% more",
+        "translation": "Les stations de soins et de munitions se construisent 40 % plus vite / Les soins et les munitions coûtent 30 % de plus"
+      },
+      "pt": {
+        "original": "Health and Ammo staions build 40% faster / Health and Ammo cost 30% more",
+        "translation": "As estações de vida e munição são construídas 40 % mais rápido / Vida e munição custam 30 % a mais"
+      },
+      "ru": {
+        "original": "Health and Ammo staions build 40% faster / Health and Ammo cost 30% more",
+        "translation": "Станции здоровья и боеприпасов строятся на 40 % быстрее / Здоровье и боеприпасы стоят на 30 % дороже"
+      }
+    },
+    "text": "Health and Ammo staions build 40% faster / Health and Ammo cost 30% more"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_hero_magnus_lightning_builder",
+  "label": "",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Build",
+        "translation": "Killerbautempo"
+      },
+      "es": {
+        "original": "Killer Build",
+        "translation": "Construcción mortal"
+      },
+      "fr": {
+        "original": "Killer Build",
+        "translation": "Construction éclair"
+      },
+      "pt": {
+        "original": "Killer Build",
+        "translation": "Construção Assassina"
+      },
+      "ru": {
+        "original": "Killer Build",
+        "translation": "Безумный строитель"
+      }
+    },
+    "text": "Rapid Supplys"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [
+        "device_generic_heal_station"
+      ],
+      "replace_to": "device_generic_heal_station_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_heal_station_eliza"
+      ],
+      "replace_to": "device_generic_heal_station_eliza_rapid_suuplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_heal_station_trondson"
+      ],
+      "replace_to": "device_generic_heal_station_trondson_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_heal_station_firstaid"
+      ],
+      "replace_to": "device_generic_heal_station_firstaid_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_heal_station_djinn"
+      ],
+      "replace_to": "device_generic_heal_station_djinn_rapid_supply",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply"
+      ],
+      "replace_to": "device_generic_ammo_resupply_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply_djinn"
+      ],
+      "replace_to": "device_generic_ammo_resupply_djinn_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply_engineer"
+      ],
+      "replace_to": "device_generic_ammo_resupply_engineer_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply_djinn_ghost"
+      ],
+      "replace_to": "device_generic_ammo_resupply_djinn_ghost_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_heal_station_djinns_bounty"
+      ],
+      "replace_to": "device_generic_heal_station_djinns_bounty_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply_djinn_ghost_djinns_bounty"
+      ],
+      "replace_to": "device_generic_ammo_resupply_djinn_ghost_djinns_bounty_rapid_supply",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply_djinn_djinns_bounty"
+      ],
+      "replace_to": "device_generic_ammo_resupply_djinn_djinns_bounty_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply_engineer_djinns_bounty"
+      ],
+      "replace_to": "device_generic_ammo_resupply_engineer_djinns_bounty_rapid_supplys",
+      "type": "device"
+    },
+    {
+      "replace_from": [
+        "device_generic_ammo_resupply_djinns_bounty"
+      ],
+      "replace_to": "device_generic_ammo_resupply_djinns_bounty_rapid_supplys",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

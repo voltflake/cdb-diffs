@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_mole_machine",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_mine_blocks": 1000
+  },
+  "scope": "public",
+  "steam_tag": "achievement_mole_machine"
+}

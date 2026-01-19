@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_kill_3_brawns",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "kill_brawn",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kill a Brawn Role Hero",
+        "translation": "Töte einen Kraftpaket-Helden."
+      },
+      "es": {
+        "original": "Kill a Brawn Role Hero",
+        "translation": "Mata a un personaje de clase Fuerza"
+      },
+      "fr": {
+        "original": "Kill a Brawn Role Hero",
+        "translation": "Tuer un héros de la classe « Muscles »."
+      },
+      "pt": {
+        "original": "Kill a Brawn Role Hero",
+        "translation": "Matar um herói no papel de Força"
+      },
+      "ru": {
+        "original": "Kill a Brawn Role Hero",
+        "translation": "Убей героя «Сила»"
+      }
+    },
+    "text": "Kill a Brawn Role Hero"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "They Shall Not Pass",
+        "translation": "Sie können nicht vorbei!"
+      },
+      "es": {
+        "original": "They Shall Not Pass",
+        "translation": "No pasarán"
+      },
+      "fr": {
+        "original": "They Shall Not Pass",
+        "translation": "Ils ne passeront pas"
+      },
+      "pt": {
+        "original": "They Shall Not Pass",
+        "translation": "Eles Não Passarão"
+      },
+      "ru": {
+        "original": "They Shall Not Pass",
+        "translation": "Врешь — не пройдешь"
+      }
+    },
+    "text": "They Shall Not Pass"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_magnus_tesla_coil": 75
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

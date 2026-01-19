@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_bounce_hunter",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  With style and panache.",
+        "translation": "Geräteblock. Katapultiert darauf tretende Helden mit Stil und Elan hoch in die Luft."
+      },
+      "es": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  With style and panache.",
+        "translation": "Lanza por el aire a quienes lo pisan. Ideal para combinarlo con el bloque acelerador."
+      },
+      "fr": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  With style and panache.",
+        "translation": "Dispositif. Envoie les héros qui y posent le pied dans les airs. Avec style et panache, cela va sans dire."
+      },
+      "pt": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  With style and panache.",
+        "translation": "Bloco de dispositivo. Lança qualquer herói que pise na plataforma a grandes alturas. Com estilo e elegância."
+      },
+      "ru": {
+        "original": "Device Block. Launches any hero stepping onto the block high into the air.  With style and panache.",
+        "translation": "Устройство. Подбрасывает любого ступившего на него героя высоко в воздух. Стильно и оригинально."
+      }
+    },
+    "text": "Device Block. Launches any hero stepping onto the block high into the air.  With style and panache."
+  },
+  "device_levels": [
+    "block_bounce_hunter_lvl01",
+    "block_bounce_hunter_lvl02",
+    "block_bounce_hunter_lvl03",
+    "block_bounce_hunter_lvl04",
+    "block_bounce_hunter_lvl05",
+    "block_bounce_hunter_lvl06",
+    "block_bounce_hunter_lvl07",
+    "block_bounce_hunter_lvl08",
+    "block_bounce_hunter_lvl09",
+    "block_bounce_hunter_lvl10"
+  ],
+  "full_block": false,
+  "group_key": "device_group_block_bounce",
+  "icon": "block_bounce_hunter",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Baroque Bounce Pad",
+        "translation": "Barock-Sprungblock"
+      },
+      "es": {
+        "original": "Baroque Bounce Pad",
+        "translation": "Resorte antiguo"
+      },
+      "fr": {
+        "original": "Baroque Bounce Pad",
+        "translation": "Bloc à ressort baroque"
+      },
+      "pt": {
+        "original": "Baroque Bounce Pad",
+        "translation": "Pula-pula barroco"
+      },
+      "ru": {
+        "original": "Baroque Bounce Pad",
+        "translation": "Старинный батут"
+      }
+    },
+    "text": "Baroque Bounce Pad"
+  },
+  "scope": "public"
+}

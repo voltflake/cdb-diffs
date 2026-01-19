@@ -1,0 +1,308 @@
+{
+  "_id": "map_sr2_island_ruins_mid_edit",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 40,
+        "g": 172,
+        "r": 234
+      },
+      {
+        "a": 255,
+        "b": 204,
+        "g": 183,
+        "r": 157
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_island_assault",
+      "barrier_1_team_1": 94.5,
+      "barrier_1_team_2": 133.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 3.5,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 228,
+      "y": 46,
+      "z": 88
+    },
+    "spawn_points": [
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 47.5,
+          "y": 8,
+          "z": 14.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 180.5,
+          "y": 8,
+          "z": 14.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 114,
+          "y": 13,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 114,
+          "y": 14,
+          "z": 21
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 114,
+          "y": 21,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 114,
+          "y": 14,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 114,
+          "y": 14,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 114,
+          "y": 17,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 49,
+          "y": 11,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 82,
+          "y": 8,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 8,
+          "y": 23,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 177,
+          "y": 11,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 8,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 216,
+          "y": 23,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      }
+    ],
+    "version": 3
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Destroy or rebuild the ruins whilst defending your Base. Two Cubes and a Base.",
+        "translation": "Zerstört die Ruinen oder baut sie wieder auf, während ihr eure Basis verteidigt. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Destroy or rebuild the ruins whilst defending your Base. Two Cubes and a Base.",
+        "translation": "Explora las ruinas de la isla.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Destroy or rebuild the ruins whilst defending your Base. Two Cubes and a Base.",
+        "translation": "Détruisez ou reconstruisez les ruines tout en défendant votre base. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Destroy or rebuild the ruins whilst defending your Base. Two Cubes and a Base.",
+        "translation": "Destrua ou reconstrua as ruinas enquanto defende sua Base. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Destroy or rebuild the ruins whilst defending your Base. Two Cubes and a Base.",
+        "translation": "Уничтожь руины или отстрой их заново, защищая базу. Два куба и база."
+      }
+    },
+    "text": "Destroy or rebuild the ruins whilst defending your Base. Two Cubes and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-island-ruins-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-island-ruins-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Island Ruins",
+        "translation": "Island Ruins"
+      },
+      "es": {
+        "original": "Island Ruins",
+        "translation": "Island Ruins"
+      },
+      "fr": {
+        "original": "Island Ruins",
+        "translation": "Island Ruins"
+      },
+      "pt": {
+        "original": "Island Ruins",
+        "translation": "Island Ruins"
+      },
+      "ru": {
+        "original": "Island Ruins",
+        "translation": "Island Ruins"
+      }
+    },
+    "text": "Island Ruins Mid Edit"
+  },
+  "scope": "public"
+}

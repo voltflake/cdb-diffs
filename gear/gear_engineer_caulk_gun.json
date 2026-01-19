@@ -1,0 +1,191 @@
+{
+  "_id": "gear_engineer_caulk_gun",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "ammo": [
+    {
+      "pool": {
+        "base_regen": 5,
+        "pool_size": 200
+      }
+    }
+  ],
+  "animation_tag": "CaulkGun",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Amazing tool that fixes blocks and slows your enemies. Alt-Fire to repair faster at the cost of more ammo. Repairing your own turrets buffs their damage output.",
+        "translation": "Repariert Blöcke und verlangsamt Gegner. Mit Rechtsklick repariert sie für mehr Munition schneller. Beim Reparieren deiner Gefechtstürme wird deren Schadensausteilung erhöht."
+      },
+      "es": {
+        "original": "Amazing tool that fixes blocks and slows your enemies. Alt-Fire to repair faster at the cost of more ammo. Repairing your own turrets buffs their damage output.",
+        "translation": "Repara bloques y ralentiza enemigos. Haz clic derecho para reparar más rápidamente a cambio de más municiones. Al reparar tus propias torretas, aumentarás su potencia."
+      },
+      "fr": {
+        "original": "Amazing tool that fixes blocks and slows your enemies. Alt-Fire to repair faster at the cost of more ammo. Repairing your own turrets buffs their damage output.",
+        "translation": "Un merveilleux outil qui répare les blocs et ralentit les ennemis. L'action secondaire permet de réparer plus rapidement en consommant plus de munitions. Augmentez les dégâts de vos tourelles en les réparant avec votre pistolet à colle."
+      },
+      "pt": {
+        "original": "Amazing tool that fixes blocks and slows your enemies. Alt-Fire to repair faster at the cost of more ammo. Repairing your own turrets buffs their damage output.",
+        "translation": "Uma ferramenta fenomenal que conserta blocos e desacelera inimigos. Use o tiro secundário para reparar mais rapidamente com maior custo de munição. Reparar suas próprias torres de tiro aumenta o dano causado por elas."
+      },
+      "ru": {
+        "original": "Amazing tool that fixes blocks and slows your enemies. Alt-Fire to repair faster at the cost of more ammo. Repairing your own turrets buffs their damage output.",
+        "translation": "Потрясающий инструмент, позволяющий чинить блоки и замедлять врагов. Нажатие ПКМ позволяет чинить быстрее за счет большего расхода боеприпасов. Во время починки собственных турелей их урон повышается."
+      }
+    },
+    "text": "Amazing tool that fixes blocks and slows your enemies. Alt-Fire to repair faster at the cost of more ammo. Repairing your own turrets buffs their damage output."
+  },
+  "drop_time": 0.1,
+  "equip_effects": [],
+  "icon": "weaponicon_engineer_W1",
+  "killscore_icon": "icon_killscore_drill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Caulk Gun",
+        "translation": "Fugenpistole"
+      },
+      "es": {
+        "original": "Caulk Gun",
+        "translation": "Pistola selladora"
+      },
+      "fr": {
+        "original": "Caulk Gun",
+        "translation": "Pistolet à colle"
+      },
+      "pt": {
+        "original": "Caulk Gun",
+        "translation": "Arma de Vedação"
+      },
+      "ru": {
+        "original": "Caulk Gun",
+        "translation": "Суперклей-пушка"
+      }
+    },
+    "text": "Caulk Gun"
+  },
+  "pickup_time": 0.4,
+  "prefab": "caulk_gun",
+  "primary_fire_icon": "cyrus_icon_w2_repairtool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "both",
+      "preview_damage_range": 0,
+      "preview_max_range": 0,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "constant_effects": [
+        "effect_hero_engineer_turret_buff"
+      ],
+      "interval": 0.3,
+      "interval_effects": [
+        {
+          "forcefield_amount": 0,
+          "impact": "impact_engineer_caulk_gun_spray",
+          "objective_heal": 0,
+          "player_heal": 0,
+          "targeting": {
+            "affected_labels": [
+              "repairable"
+            ],
+            "affected_team": "friendly",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "heal",
+          "world_heal": 6
+        },
+        {
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_hero_engineer_caulk_slow"
+          ],
+          "instant": [],
+          "targeting": {
+            "affected_team": "opponent",
+            "affected_units": [
+              "player"
+            ],
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "bunch"
+        }
+      ],
+      "range": 6,
+      "type": "channel"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 3,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "constant_effects": [
+        "effect_hero_engineer_turret_buff"
+      ],
+      "interval": 0.15,
+      "interval_effects": [
+        {
+          "forcefield_amount": 0,
+          "impact": "impact_engineer_caulk_gun_spray",
+          "objective_heal": 0,
+          "player_heal": 0,
+          "targeting": {
+            "affected_labels": [
+              "repairable"
+            ],
+            "affected_team": "friendly",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "heal",
+          "world_heal": 6
+        },
+        {
+          "break_on_effect_fail": false,
+          "constant": [
+            "effect_hero_engineer_caulk_slow"
+          ],
+          "instant": [],
+          "targeting": {
+            "affected_team": "opponent",
+            "affected_units": [
+              "player"
+            ],
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "bunch"
+        }
+      ],
+      "range": 10,
+      "type": "channel"
+    }
+  ]
+}

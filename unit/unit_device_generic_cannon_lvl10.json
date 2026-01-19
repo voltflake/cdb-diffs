@@ -1,0 +1,112 @@
+{
+  "_id": "unit_device_generic_cannon_lvl10",
+  "allow_underwater": false,
+  "base_cost": 375,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 4.5,
+  "can_rotate": true,
+  "category": "unit",
+  "cost_inc_per_unit": 200,
+  "data": {
+    "attack_range": 15,
+    "attack_time": 1.5,
+    "azimuth_angle": 0,
+    "cone_of_fire": {
+      "angle": 0,
+      "crouch_mod": 0,
+      "jump_mod": 0,
+      "max_bloom": 0,
+      "move_mod": 0,
+      "reset_delay": 0,
+      "reset_speed": 0
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "impact": "impact_cannon_bullet",
+      "instant": [
+        {
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 30,
+            "world_damage": 5
+          },
+          "radius": 3,
+          "targeting": {
+            "affected_team": "both",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "splash_damage",
+          "unit_const_effects": [],
+          "unit_inst_effects": []
+        }
+      ],
+      "targeting": {
+        "affected_team": "both",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "bunch"
+    },
+    "pre_attack_time": 0,
+    "predict_target_movement": false,
+    "prediction_modifier": 0,
+    "projectile_key": "projectile_device_cannon",
+    "projectile_speed": 15,
+    "requires_target": false,
+    "spinup_time": 0,
+    "type": "turret",
+    "zenith_angle": 0
+  },
+  "device_type": "device",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 450,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "enemy_reward": 200,
+      "mining": true,
+      "player_reward": 200
+    }
+  },
+  "icon_map_editor": "block_cannon",
+  "init_effects": [],
+  "killscore_icon": "icon_killscore_cannon",
+  "labels": [
+    "repairable"
+  ],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {},
+    "text": "Cannon"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/Cannon",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

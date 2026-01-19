@@ -1,0 +1,18 @@
+{
+  "_id": "effect_hero_doc_eliza_acid_cloud",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_hero_doc_eliza_acid_cloud_damage"
+    ],
+    "interval": 0.33,
+    "interval_effects": [],
+    "outer_radius": 5,
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

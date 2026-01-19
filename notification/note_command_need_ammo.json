@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_need_ammo",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> needs ammunition",
+        "translation": "<PLAYER> braucht Munition"
+      },
+      "es": {
+        "original": "<PLAYER> needs ammunition",
+        "translation": "<PLAYER> pide municiones"
+      },
+      "fr": {
+        "original": "<PLAYER> needs ammunition",
+        "translation": "<PLAYER> a besoin de munitions"
+      },
+      "pt": {
+        "original": "<PLAYER> needs ammunition",
+        "translation": "<PLAYER> precisa de munição"
+      },
+      "ru": {
+        "original": "<PLAYER> needs ammunition",
+        "translation": "<PLAYER>: Нужны патроны"
+      }
+    },
+    "text": "<PLAYER> needs ammunition"
+  },
+  "world_notify_icon": "wsi_help"
+}

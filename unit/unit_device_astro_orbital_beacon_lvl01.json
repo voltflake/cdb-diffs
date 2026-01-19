@@ -1,0 +1,61 @@
+{
+  "_id": "unit_device_astro_orbital_beacon_lvl01",
+  "allow_underwater": false,
+  "base_cost": 1000,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 1.5,
+  "can_rotate": false,
+  "category": "unit",
+  "cost_inc_per_unit": 250,
+  "data": {
+    "fall_timer_reset_height_limit": 2.8,
+    "timeout": 9,
+    "trigger_effect": {
+      "type": "unit_spawn",
+      "unit_key": "unit_dummy_astro_orbital_skybeam_lvl01"
+    },
+    "trigger_on_block_destroyed": true,
+    "trigger_on_damage": false,
+    "type": "bomb"
+  },
+  "device_type": "hero",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 350,
+      "melee_only": false,
+      "mining_only": true,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": true,
+      "player_reward": 500
+    }
+  },
+  "init_effects": [],
+  "killscore_icon": "icon_killscore_orbitalstrike",
+  "labels": [
+    "destroy_on_match_end"
+  ],
+  "level": 1,
+  "material": "material_orbital_beacon",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/AstroOrbitalBeacon",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

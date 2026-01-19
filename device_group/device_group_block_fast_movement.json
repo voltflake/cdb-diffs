@@ -1,0 +1,21 @@
+{
+  "_id": "device_group_block_fast_movement",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_block_fast_movement",
+    "device_block_fast_movement_ninja"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_block_fast_movement",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "distance": "{special.distance}",
+    "enemy_reward": "{reward.enemy_reward}",
+    "toughness": "{health.toughness}"
+  }
+}

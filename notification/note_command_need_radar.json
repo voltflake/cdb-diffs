@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_need_radar",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> needs a Radar",
+        "translation": "<PLAYER> braucht ein Radar"
+      },
+      "es": {
+        "original": "<PLAYER> needs a Radar",
+        "translation": "<PLAYER> pide radares"
+      },
+      "fr": {
+        "original": "<PLAYER> needs a Radar",
+        "translation": "<PLAYER> a besoin d'un radar"
+      },
+      "pt": {
+        "original": "<PLAYER> needs a Radar",
+        "translation": "<PLAYER> precisa de um radar"
+      },
+      "ru": {
+        "original": "<PLAYER> needs a Radar",
+        "translation": "<PLAYER>: Нужен радар"
+      }
+    },
+    "text": "<PLAYER> needs a Radar"
+  },
+  "world_notify_icon": "wsi_help"
+}

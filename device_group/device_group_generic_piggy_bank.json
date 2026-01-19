@@ -1,0 +1,19 @@
+{
+  "_id": "device_group_generic_piggy_bank",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_piggy_bank"
+  ],
+  "gold_prices": [],
+  "is_upgradable": false,
+  "rubble_key": "rubble_generic_piggy_bank",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "cost_inc_per_unit": "{cost_inc_per_unit}",
+    "resource_per_interval": "{data.resource_per_interval}"
+  }
+}

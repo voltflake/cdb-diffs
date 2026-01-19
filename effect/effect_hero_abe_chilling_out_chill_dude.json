@@ -1,0 +1,22 @@
+{
+  "_id": "effect_hero_abe_chilling_out_chill_dude",
+  "category": "effect",
+  "effect": {
+    "blocks": [
+      "block_snow",
+      "block_ice",
+      "block_ice_lvl01",
+      "block_ice_ice_ice_baby"
+    ],
+    "effects": [
+      "effect_hero_abe_chilling_out_buff_chill_dude"
+    ],
+    "radius": 3.5,
+    "type": "on_nearby_block"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

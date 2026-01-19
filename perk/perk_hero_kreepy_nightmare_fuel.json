@@ -1,0 +1,93 @@
+{
+  "_id": "perk_hero_kreepy_nightmare_fuel",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15 % Bewegungstempo / -10 % Gesundheit"
+      },
+      "es": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15% velocidad de desplazamiento / -10% salud"
+      },
+      "fr": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "Vitesse de déplacement : +15 % / Points de vie : -10 %"
+      },
+      "pt": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "Velocidade de movimento aumentada em 15% / Pontos de vida reduzidos em 10%"
+      },
+      "ru": {
+        "original": "Movement speed increased by 15% / Health decreased by 10%",
+        "translation": "+15% к скорости передвижения. / При этом теряется 10% здоровья."
+      }
+    },
+    "text": "Movement speed increased by 15% / Health decreased by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kreepy",
+  "icon": "shop_perk_hero_kreepy_nightmare_fuel",
+  "label": "nightmare_fuel",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nightmare Fuel",
+        "translation": "Albtraumstoff"
+      },
+      "es": {
+        "original": "Nightmare Fuel",
+        "translation": "Pesadillas"
+      },
+      "fr": {
+        "original": "Nightmare Fuel",
+        "translation": "Hallucination"
+      },
+      "pt": {
+        "original": "Nightmare Fuel",
+        "translation": "Combustível dos Pesadelos"
+      },
+      "ru": {
+        "original": "Nightmare Fuel",
+        "translation": "Поддай жару"
+      }
+    },
+    "text": "Nightmare Fuel"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_nightmare_fuel"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

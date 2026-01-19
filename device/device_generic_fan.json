@@ -1,0 +1,66 @@
+{
+  "_id": "device_generic_fan",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. ",
+        "translation": "Geräteblock."
+      },
+      "es": {
+        "original": "Device Block. ",
+        "translation": "Dispositivo."
+      },
+      "fr": {
+        "original": "Device Block. ",
+        "translation": "Dispositif."
+      },
+      "pt": {
+        "original": "Device Block. ",
+        "translation": "Bloco de dispositivo."
+      },
+      "ru": {
+        "original": "Device Block. ",
+        "translation": "Устройство. "
+      }
+    },
+    "text": "Device Block. "
+  },
+  "device_levels": [
+    "unit_device_generic_fan_lvl01"
+  ],
+  "full_block": true,
+  "ghost_radius": 20,
+  "group_key": "device_group_generic_fan",
+  "icon": "fan_block",
+  "inverse_direction": true,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fan Block",
+        "translation": "Ventilatorblock"
+      },
+      "es": {
+        "original": "Fan Block",
+        "translation": "Ventilador"
+      },
+      "fr": {
+        "original": "Fan Block",
+        "translation": "Ventilateur"
+      },
+      "pt": {
+        "original": "Fan Block",
+        "translation": "Bloco de Ventilador"
+      },
+      "ru": {
+        "original": "Fan Block",
+        "translation": "Фанатский блок"
+      }
+    },
+    "text": "Fan Block"
+  },
+  "scope": "public"
+}

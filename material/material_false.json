@@ -1,0 +1,22 @@
+{
+  "_id": "material_false",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_dirt",
+  "block_falling_impact_sound": "Play_false_block_impact",
+  "category": "material",
+  "create_sound": {
+    "container_name": "blocks_false",
+    "event_name": "place"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_dirt",
+  "destroy_sound": {
+    "container_name": "blocks_false",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Dirt",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_dirt",
+  "impact_sound": {
+    "container_name": "blocks_false",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_match_build_5_radars",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "device": "device_generic_radar",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_radar_cogwheel",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_radar_engineer",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Platzier 3 Radare in einem Match."
+      },
+      "es": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Coloca 3 radares en una partida"
+      },
+      "fr": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Placer 3 radars en une partie."
+      },
+      "pt": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Construir 3 blocos de radar em uma única partida"
+      },
+      "ru": {
+        "original": "Build 3 Radar Blocks in a single match",
+        "translation": "Установи 3 радара в одном сражении"
+      }
+    },
+    "text": "Build 3 Radar Blocks in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Telecom Network",
+        "translation": "Gut vernetzt"
+      },
+      "es": {
+        "original": "Telecom Network",
+        "translation": "Red de telecomunicaciones"
+      },
+      "fr": {
+        "original": "Telecom Network",
+        "translation": "Réseaux de télécom"
+      },
+      "pt": {
+        "original": "Telecom Network",
+        "translation": "Rede de Telecomunicações"
+      },
+      "ru": {
+        "original": "Telecom Network",
+        "translation": "Да будет связь"
+      }
+    },
+    "text": "Telecom Network"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_radar": 100
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

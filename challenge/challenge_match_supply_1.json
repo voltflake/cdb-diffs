@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_supply_1",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "supply_collected",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Collect a Supply Drop",
+        "translation": "Sammle eine Nachschubkiste."
+      },
+      "es": {
+        "original": "Collect a Supply Drop",
+        "translation": "Junta 1 provisión"
+      },
+      "fr": {
+        "original": "Collect a Supply Drop",
+        "translation": "Récupérer une caisse de matériel."
+      },
+      "pt": {
+        "original": "Collect a Supply Drop",
+        "translation": "Coletar um suprimento de paraquedas"
+      },
+      "ru": {
+        "original": "Collect a Supply Drop",
+        "translation": "Найди ящик с припасами"
+      }
+    },
+    "text": "Collect a Supply Drop"
+  },
+  "friend_challenge_allowed": false,
+  "label": "supply",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Restocking",
+        "translation": "Vorräte"
+      },
+      "es": {
+        "original": "Restocking",
+        "translation": "Reabastecimiento"
+      },
+      "fr": {
+        "original": "Restocking",
+        "translation": "La cigale et la fourmi"
+      },
+      "pt": {
+        "original": "Restocking",
+        "translation": "Estocagem"
+      },
+      "ru": {
+        "original": "Restocking",
+        "translation": "Пора пополнить запасы"
+      }
+    },
+    "text": "Restocking"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_bounce": 100
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

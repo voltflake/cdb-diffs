@@ -1,0 +1,31 @@
+{
+  "_id": "note_enemy_shield_under_attack",
+  "category": "notification",
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "Enemy cube is under attack!",
+        "translation": "Der Generator der Gegner wird angegriffen!"
+      },
+      "es": {
+        "original": "Enemy cube is under attack!",
+        "translation": "¡Están atacando el generador enemigo!"
+      },
+      "fr": {
+        "original": "Enemy cube is under attack!",
+        "translation": "Le cube ennemi se fait attaquer !"
+      },
+      "pt": {
+        "original": "Enemy cube is under attack!",
+        "translation": "O cubo inimigo está sendo atacado!"
+      },
+      "ru": {
+        "original": "Enemy cube is under attack!",
+        "translation": "Куб противника атакован!"
+      }
+    },
+    "text": "Enemy cube is under attack!"
+  }
+}

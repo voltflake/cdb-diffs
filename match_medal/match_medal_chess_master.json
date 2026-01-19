@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_chess_master",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Mine to the face, checkmate!",
+        "translation": "Mine ins Gesicht und Schachmatt!"
+      },
+      "es": {
+        "original": "Mine to the face, checkmate!",
+        "translation": "¡Jaque mate!"
+      },
+      "fr": {
+        "original": "Mine to the face, checkmate!",
+        "translation": "Une mine en pleine tête, échec et mat !"
+      },
+      "pt": {
+        "original": "Mine to the face, checkmate!",
+        "translation": "Cheque-mate!"
+      },
+      "ru": {
+        "original": "Mine to the face, checkmate!",
+        "translation": "Получи шах и мат!"
+      }
+    },
+    "text": "Mine to the face, checkmate!"
+  },
+  "icon": "medal_chessmaster",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Chess Master",
+        "translation": "Schachmeister"
+      },
+      "es": {
+        "original": "Chess Master",
+        "translation": "Ajedrecista"
+      },
+      "fr": {
+        "original": "Chess Master",
+        "translation": "Maître des blocs"
+      },
+      "pt": {
+        "original": "Chess Master",
+        "translation": "Mestre do Xadrez"
+      },
+      "ru": {
+        "original": "Chess Master",
+        "translation": "Гроссмейстер"
+      }
+    },
+    "text": "Chess Master"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damage_player_by_block": 1,
+    "kill_player_by_block": 20
+  }
+}

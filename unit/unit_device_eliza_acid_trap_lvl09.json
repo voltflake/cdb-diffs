@@ -1,0 +1,78 @@
+{
+  "_id": "unit_device_eliza_acid_trap_lvl09",
+  "allow_underwater": false,
+  "base_cost": 170,
+  "block_binding": "destroy",
+  "block_movement": false,
+  "build_time": 1.7,
+  "can_rotate": true,
+  "category": "unit",
+  "data": {
+    "beep_radius": 4,
+    "hit_on_timeout": false,
+    "trigger_effect": {
+      "impact": "impact_eliza_explosion_acid_grenade",
+      "type": "unit_spawn",
+      "unit_key": "unit_dummy_eliza_acid_cloud"
+    },
+    "trigger_radius": 2.4,
+    "type": "landmine"
+  },
+  "device_type": "hero",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": false,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 1,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "icon_map_editor": "block_acidtrap",
+  "init_effects": [],
+  "killscore_icon": "icon_weapon_mine",
+  "labels": [],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Miasma Mine",
+        "translation": "Miasma-Mine"
+      },
+      "es": {
+        "original": "Miasma Mine",
+        "translation": "Mina de miasma"
+      },
+      "fr": {
+        "original": "Miasma Mine",
+        "translation": "Mine toxique"
+      },
+      "pt": {
+        "original": "Miasma Mine",
+        "translation": "Mina de Miasma"
+      },
+      "ru": {
+        "original": "Miasma Mine",
+        "translation": "Газовая мина"
+      }
+    },
+    "text": "Miasma Mine"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/AcidTrap",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

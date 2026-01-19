@@ -1,0 +1,84 @@
+{
+  "_id": "challenge_match_build_5_ammo",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "device": "device_generic_ammo_resupply",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_engineer",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_djinn",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_djinn_ghost",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Platzier 3 Munitionskisten in einem Match."
+      },
+      "es": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Coloca 3 cajas de municiones en una partida"
+      },
+      "fr": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Placer 3 caisses de munitions en une partie."
+      },
+      "pt": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Construir 3 caixotes de munição em uma única partida"
+      },
+      "ru": {
+        "original": "Build 3 Ammo Crates in a single match",
+        "translation": "Сооруди 3 ящика с боеприпасами в одном сражении"
+      }
+    },
+    "text": "Build 3 Ammo Crates in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Amore For Ammo",
+        "translation": "Mehr Munition!"
+      },
+      "es": {
+        "original": "Amore For Ammo",
+        "translation": "Munidos de muchas municiones"
+      },
+      "fr": {
+        "original": "Amore For Ammo",
+        "translation": "Des munitions ou rien"
+      },
+      "pt": {
+        "original": "Amore For Ammo",
+        "translation": "Amor por Munição"
+      },
+      "ru": {
+        "original": "Amore For Ammo",
+        "translation": "Любовь к оружию"
+      }
+    },
+    "text": "Amore For Ammo"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_ammo_resupply": 100
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

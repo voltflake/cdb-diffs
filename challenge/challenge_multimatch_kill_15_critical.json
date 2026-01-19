@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_kill_15_critical",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "kill_player_critical_by_hero",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Kill 15 enemies with a headshot",
+        "translation": "[Draft] Töte 15 Gegner durch Headshots."
+      },
+      "es": {
+        "original": "[Draft] Kill 15 enemies with a headshot",
+        "translation": "[DRAFT] Mata a 15 enemigos mediante disparos a la cabeza"
+      },
+      "fr": {
+        "original": "[Draft] Kill 15 enemies with a headshot",
+        "translation": "[Draft] Faire 15 victimes d'un tir en pleine tête."
+      },
+      "pt": {
+        "original": "[Draft] Kill 15 enemies with a headshot",
+        "translation": "[Draft] Matar 15 jogadores inimigos com um tiro na cabeça"
+      },
+      "ru": {
+        "original": "[Draft] Kill 15 enemies with a headshot",
+        "translation": "[Draft] Убей 15 вражеских героев, попадая в голову"
+      }
+    },
+    "text": "[Draft] Kill 15 enemies with a headshot"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] Headshots"
+      },
+      "es": {
+        "original": "[Draft] Headshots",
+        "translation": "[DRAFT] Por una cabeza"
+      },
+      "fr": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] En pleine tête"
+      },
+      "pt": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] Tiros na Cabeça"
+      },
+      "ru": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] Прямо в голову"
+      }
+    },
+    "text": "[Draft] Headshots"
+  },
+  "random_weight": 80,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_brick": 200
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

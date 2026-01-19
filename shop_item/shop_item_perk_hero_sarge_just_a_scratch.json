@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_sarge_just_a_scratch",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 25%",
+        "translation": "Aufladung bis 65 % der max. Gesundheit durch Wahre Hartnäckigkeit / -25 % Heilung durch andere Heilressourcen"
+      },
+      "es": {
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 25%",
+        "translation": "65% de regeneración de salud máxima mediante Pleno coraje / -25% efectos curativos de otros orígenes"
+      },
+      "fr": {
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 25%",
+        "translation": "Second souffle – Points de vie de base récupérés : 65 % / Effets de soins – Autres sources : - 25 %"
+      },
+      "pt": {
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 25%",
+        "translation": "Coragem Pura regenera para 65% do máximo de pontos de vida / Efeitos de cura de outras fontes reduzidos em 25%"
+      },
+      "ru": {
+        "original": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 25%",
+        "translation": "Способность «Настоящий мужик» восстанавливает до 65% максимального уровня здоровья. / При этом эффективность остального лечения снижается на 25%"
+      }
+    },
+    "text": "True Grit regenerates to 65% of maximum health / Healing effects from other sources reduced by 25%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_sarge_just_a_scratch",
+  "is_new": false,
+  "items": [
+    "perk_hero_sarge_just_a_scratch"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Just A Scratch III",
+        "translation": "Nur ein Kratzer III"
+      },
+      "es": {
+        "original": "Just A Scratch III",
+        "translation": "Apenas un rasguño III"
+      },
+      "fr": {
+        "original": "Just A Scratch III",
+        "translation": "Juste une égratignure III"
+      },
+      "pt": {
+        "original": "Just A Scratch III",
+        "translation": "Só um Arranhãozinho III"
+      },
+      "ru": {
+        "original": "Just A Scratch III",
+        "translation": "Просто царапина III"
+      }
+    },
+    "text": "Just A Scratch"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

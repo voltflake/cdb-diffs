@@ -1,0 +1,49 @@
+{
+  "_id": "hero_class_brawn",
+  "available_devices": [
+    "device_block_crate",
+    "device_block_brick",
+    "device_block_antigravity",
+    "device_block_foam",
+    "device_block_thorn_bush",
+    "device_block_glue",
+    "device_block_sandbag",
+    "device_generic_bomb",
+    "device_generic_large_bomb",
+    "device_generic_nuke_bomb",
+    "device_generic_cannon",
+    "device_generic_landmine",
+    "device_generic_respawn_point",
+    "device_generic_radar"
+  ],
+  "category": "hero_class",
+  "heroes_height": 1.6,
+  "icon": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Brawn",
+        "translation": "Kraftpaket"
+      },
+      "es": {
+        "original": "Brawn",
+        "translation": "Fuerza"
+      },
+      "fr": {
+        "original": "Brawn",
+        "translation": "Muscles"
+      },
+      "pt": {
+        "original": "Brawn",
+        "translation": "Força"
+      },
+      "ru": {
+        "original": "Brawn",
+        "translation": "Сила"
+      }
+    },
+    "text": "Brawn"
+  },
+  "scope": "public",
+  "type": "brawn"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "skin_engineer_s4",
+  "bundle": "character_engineer",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_engineer"
+  },
+  "fps_bundle": "fps_engineer_s4",
+  "fps_prefab": "Prefabs/Player/EngineerPlayerS4",
+  "hero_key": "unit_hero_engineer",
+  "icon_portrait": "portrait_engineerS4",
+  "icon_portrait_profile": "shop_tony_s4",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "tony_learning"
+  },
+  "lockin_music": {
+    "container_name": "",
+    "event_name": "tony_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Santa Tony",
+        "translation": "Santa Tony"
+      },
+      "es": {
+        "original": "Santa Tony",
+        "translation": "Santa Tony"
+      },
+      "fr": {
+        "original": "Santa Tony",
+        "translation": "Tony de Noël"
+      },
+      "pt": {
+        "original": "Santa Tony",
+        "translation": "Tony Papai Noel"
+      },
+      "ru": {
+        "original": "Santa Tony",
+        "translation": "Санта Tony"
+      }
+    },
+    "text": "Santa Tony"
+  },
+  "prefab": "Prefabs/Units/EngineerS4",
+  "scope": "public"
+}

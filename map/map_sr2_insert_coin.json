@@ -1,0 +1,250 @@
+{
+  "_id": "map_sr2_insert_coin",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 150,
+        "g": 150,
+        "r": 150
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 128,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_valentines",
+      "barrier_1_team_1": 77.5,
+      "barrier_1_team_2": 90.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 3,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 3,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 168,
+      "y": 82,
+      "z": 92
+    },
+    "spawn_points": [
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 145.5,
+          "y": 34,
+          "z": 46.5
+        },
+        "team": "team2"
+      },
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 22.5,
+          "y": 34,
+          "z": 46.5
+        },
+        "team": "team1"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 12,
+          "y": 58,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 152,
+          "y": 58,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 53,
+          "y": 38,
+          "z": 45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 113,
+          "y": 38,
+          "z": 45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 65,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 65,
+          "z": 70
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 52,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      }
+    ],
+    "version": 85
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Respawn to continue. One Cube and a Base.",
+        "translation": "Respawn und weiter geht's! Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Respawn to continue. One Cube and a Base.",
+        "translation": "¡No te quedes sin fichas!\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Respawn to continue. One Cube and a Base.",
+        "translation": "On réapparaît, et on repart ! Un cube et une base."
+      },
+      "pt": {
+        "original": "Respawn to continue. One Cube and a Base.",
+        "translation": "Ressurgir para continuar. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Respawn to continue. One Cube and a Base.",
+        "translation": "Начни бой с чистого листа. Один куб и база."
+      }
+    },
+    "text": "Respawn to continue. One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/07/arena-insert-coin.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Insert Coin",
+        "translation": "Insert Coin"
+      },
+      "es": {
+        "original": "Insert Coin",
+        "translation": "Insert Coin"
+      },
+      "fr": {
+        "original": "Insert Coin",
+        "translation": "Insert Coin"
+      },
+      "pt": {
+        "original": "Insert Coin",
+        "translation": "Insert Coin"
+      },
+      "ru": {
+        "original": "Insert Coin",
+        "translation": "Insert Coin"
+      }
+    },
+    "text": "Insert Coin"
+  },
+  "scope": "public"
+}

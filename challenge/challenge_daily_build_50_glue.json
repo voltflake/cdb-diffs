@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_daily_build_50_glue",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "device": "device_block_glue",
+      "type": "device_built"
+    },
+    {
+      "device": "device_block_glue_alien",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Build 50 Glue Blocks before the timer runs out",
+        "translation": "[Draft] Platzier 50 Klebstoffblöcke vor Ablauf der Zeit."
+      },
+      "es": {
+        "original": "[Draft] Build 50 Glue Blocks before the timer runs out",
+        "translation": "[DRAFT] Coloca 50 bloques de pegamento antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "[Draft] Build 50 Glue Blocks before the timer runs out",
+        "translation": "[Draft] Placer 50 blocs adhésifs avant la fin du chrono."
+      },
+      "pt": {
+        "original": "[Draft] Build 50 Glue Blocks before the timer runs out",
+        "translation": "[Draft] Construir 50 blocos de cola antes do tempo acabar"
+      },
+      "ru": {
+        "original": "[Draft] Build 50 Glue Blocks before the timer runs out",
+        "translation": "[Draft] Прикрепи 50 липучек за отведенное время"
+      }
+    },
+    "text": "[Draft] Build 50 Glue Blocks before the timer runs out"
+  },
+  "friend_challenge_allowed": true,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Ganz schön klebrig"
+      },
+      "es": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[DRAFT] Asuntos pegajosos"
+      },
+      "fr": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Faites chauffer la colle !"
+      },
+      "pt": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Pés Grudentos"
+      },
+      "ru": {
+        "original": "[Draft] Sticky Feet",
+        "translation": "[Draft] Ноги липнут к полу"
+      }
+    },
+    "text": "[Draft] Sticky Feet"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_glue": 400
+  },
+  "scope": "public",
+  "total_value_required": 50
+}

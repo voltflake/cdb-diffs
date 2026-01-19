@@ -1,0 +1,71 @@
+{
+  "_id": "block_flatgrass",
+  "block_id": 45,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": true,
+  "has_team": false,
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": true,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "icon": "block_flatgrass",
+    "material": "material_lowgrass",
+    "materials": [
+      "BlockGrassNoShadow"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Meadow",
+          "translation": "Wiese"
+        },
+        "es": {
+          "original": "Meadow",
+          "translation": "Flores"
+        },
+        "fr": {
+          "original": "Meadow",
+          "translation": "Prairie"
+        },
+        "pt": {
+          "original": "Meadow",
+          "translation": "Campina"
+        },
+        "ru": {
+          "original": "Meadow",
+          "translation": "Луг"
+        }
+      },
+      "text": "Meadow"
+    },
+    "texture_indices": [
+      [
+        3,
+        4,
+        6,
+        9
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "type": "flatgrass"
+  }
+}

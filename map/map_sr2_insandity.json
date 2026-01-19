@@ -1,0 +1,390 @@
+{
+  "_id": "map_sr2_insandity",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 196,
+        "r": 236
+      },
+      {
+        "a": 255,
+        "b": 64,
+        "g": 132,
+        "r": 205
+      },
+      {
+        "a": 255,
+        "b": 150,
+        "g": 150,
+        "r": 150
+      },
+      {
+        "a": 255,
+        "b": 183,
+        "g": 183,
+        "r": 183
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_mountain_express",
+      "barrier_1_team_1": 70.5,
+      "barrier_1_team_2": 101.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 169.5,
+      "kill_position": 1.8,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 1.7,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 172,
+      "y": 64,
+      "z": 50
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 4.5,
+          "y": 17,
+          "z": 25.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 167.5,
+          "y": 17,
+          "z": 24.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 86,
+          "y": 35,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 86,
+          "y": 35,
+          "z": 7
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 150,
+          "y": 22,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 86,
+          "y": 41,
+          "z": 25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 17,
+          "y": 21,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 53.5,
+          "y": 18.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 16.5,
+          "y": 24.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 54.5,
+          "y": 25.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 54.5,
+          "y": 25.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 22.5,
+          "z": 30.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 29.5,
+          "y": 22.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 142.5,
+          "y": 22.5,
+          "z": 30.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 142.5,
+          "y": 22.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 117.5,
+          "y": 25.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 117.5,
+          "y": 25.5,
+          "z": 21.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 2700
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 155.5,
+          "y": 24.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 18.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      }
+    ],
+    "version": 89
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Tunnel through or climb over the sand mountain. One Base.",
+        "translation": "Grabt euch hindurch oder klettert über den Sandberg. Eine Basis."
+      },
+      "es": {
+        "original": "Tunnel through or climb over the sand mountain. One Base.",
+        "translation": "Cava un túnel o escala la montaña.\nUn núcleo."
+      },
+      "fr": {
+        "original": "Tunnel through or climb over the sand mountain. One Base.",
+        "translation": "Franchissez cette montagne de sable en creusant des tunnels ou en l'escaladant. Une base."
+      },
+      "pt": {
+        "original": "Tunnel through or climb over the sand mountain. One Base.",
+        "translation": "Cave um túnel ou escale a montanha de areia. Uma Base."
+      },
+      "ru": {
+        "original": "Tunnel through or climb over the sand mountain. One Base.",
+        "translation": "Песчаная дюна. Можно воевать как на поверхности, так и в туннелях. Одна база."
+      }
+    },
+    "text": "Tunnel through or climb over the sand mountain. One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-insandity-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-insandity-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Insandity",
+        "translation": "Insandity"
+      },
+      "es": {
+        "original": "Insandity",
+        "translation": "Insandity"
+      },
+      "fr": {
+        "original": "Insandity",
+        "translation": "Insandity"
+      },
+      "pt": {
+        "original": "Insandity",
+        "translation": "Insandity"
+      },
+      "ru": {
+        "original": "Insandity",
+        "translation": "Insandity"
+      }
+    },
+    "text": "Insandity"
+  },
+  "scope": "public"
+}

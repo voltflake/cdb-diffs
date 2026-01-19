@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_damage_1500_critical",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "damage_player_critical_by_hero",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Deal 300 damage to enemy Heroes with headshots over any number of matches",
+        "translation": "Richte in egal wie vielen Matchen 300 Schadenspunkte bei Gegnern durch Headshots an."
+      },
+      "es": {
+        "original": "Deal 300 damage to enemy Heroes with headshots over any number of matches",
+        "translation": "Causa 300 puntos de daño mediante disparos a la cabeza en una o más partidas"
+      },
+      "fr": {
+        "original": "Deal 300 damage to enemy Heroes with headshots over any number of matches",
+        "translation": "Infliger 300 points de dégâts aux héros ennemis par tirs en pleine tête (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Deal 300 damage to enemy Heroes with headshots over any number of matches",
+        "translation": "Causar 300 de dano em heróis inimigos com tiros na cabeça num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Deal 300 damage to enemy Heroes with headshots over any number of matches",
+        "translation": "Нанеси 300 ед. урона вражеским героям за любое число матчей. Стреляй только в голову."
+      }
+    },
+    "text": "Deal 300 damage to enemy Heroes with headshots over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "damage",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tin Head - Multimatch",
+        "translation": "Blechkopf - Multimatch"
+      },
+      "es": {
+        "original": "Tin Head - Multimatch",
+        "translation": "Cabeza de metal"
+      },
+      "fr": {
+        "original": "Tin Head - Multimatch",
+        "translation": "Du plomb dans la tête (multi)"
+      },
+      "pt": {
+        "original": "Tin Head - Multimatch",
+        "translation": "Cabeça de Lata - Várias Partidas"
+      },
+      "ru": {
+        "original": "Tin Head - Multimatch",
+        "translation": "Целься в голову (несколько боев)"
+      }
+    },
+    "text": "Tin Head - Multimatch"
+  },
+  "random_weight": 80,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_hunter_tiki": 150
+  },
+  "scope": "public",
+  "total_value_required": 300
+}

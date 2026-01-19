@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_hero_lvl_djinn_your_wish_is_their_command",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_djinn": 100
+  },
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_djinn_your_wish_is_their_command"
+}

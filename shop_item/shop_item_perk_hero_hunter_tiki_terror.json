@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_hunter_tiki_terror",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "+50 % Reichweite von Tiki-Köpfen / +20 % Baukosten bei Tiki-Köpfen"
+      },
+      "es": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "+50% alcance de Cabeza tiki / +20% costo de Cabeza tiki"
+      },
+      "fr": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "Totem tiki – Portée : + 50 % / Totem tiki – Coût de construction : + 20 %"
+      },
+      "pt": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "Alcance da Cabeça Tiki aumentado em 50% / Custo de construção da Cabeça Tiki aumentado em 20%"
+      },
+      "ru": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "+50% к дальности поражения стреляющей головы. / Стоимость изготовления головы возрастет на 20%."
+      }
+    },
+    "text": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_hunter_tiki_terror",
+  "is_new": false,
+  "items": [
+    "perk_hero_hunter_tiki_terror"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tiki Terror III",
+        "translation": "Tiki-Terror III"
+      },
+      "es": {
+        "original": "Tiki Terror III",
+        "translation": "Terror tiki III"
+      },
+      "fr": {
+        "original": "Tiki Terror III",
+        "translation": "Terreur tiki III"
+      },
+      "pt": {
+        "original": "Tiki Terror III",
+        "translation": "Terror Tiki III"
+      },
+      "ru": {
+        "original": "Tiki Terror III",
+        "translation": "Тики террор III"
+      }
+    },
+    "text": "Tiki Terror III"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

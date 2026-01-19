@@ -1,0 +1,35 @@
+{
+  "_id": "note_teammate_going_offensive",
+  "category": "notification",
+  "minimap_notify_prefab": "Offensive",
+  "player_notify_sound": "command_going_offensive",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> is going offensive.",
+        "translation": "<PLAYER> geht in die Offensive."
+      },
+      "es": {
+        "original": "<PLAYER> is going offensive.",
+        "translation": "<PLAYER> va a atacar"
+      },
+      "fr": {
+        "original": "<PLAYER> is going offensive.",
+        "translation": "<PLAYER> passe en mode offensif."
+      },
+      "pt": {
+        "original": "<PLAYER> is going offensive.",
+        "translation": "<PLAYER> está na ofensiva."
+      },
+      "ru": {
+        "original": "<PLAYER> is going offensive.",
+        "translation": "<PLAYER>\nидет в наступление."
+      }
+    },
+    "text": "<PLAYER> is going offensive."
+  },
+  "world_notify_icon": "wsi_offensive"
+}

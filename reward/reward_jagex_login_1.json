@@ -1,0 +1,60 @@
+{
+  "_id": "reward_jagex_login_1",
+  "category": "reward",
+  "condition_icon": "reward_login_platinum",
+  "condition_text": {
+    "data": {
+      "de": {
+        "original": "Give us an email address and validate and we'll give you {MONEY} Platinum Bars you can spend on new skins or heroes!",
+        "translation": "Gib eine E-Mail-Adresse an und bestätige diese, um {MONEY} Platinbarren für neue Skins und Helden zu bekommen!"
+      },
+      "es": {
+        "original": "Give us an email address and validate and we'll give you {MONEY} Platinum Bars you can spend on new skins or heroes!",
+        "translation": "¡Ingresa tu dirección de correo electrónico y al validarla recibirás {MONEY} barras de platino de regalo!"
+      },
+      "fr": {
+        "original": "Give us an email address and validate and we'll give you {MONEY} Platinum Bars you can spend on new skins or heroes!",
+        "translation": "Entrez votre adresse électronique et validez-la pour recevoir {MONEY} lingots de platine à utiliser pour débloquer des apparences ou des héros !"
+      },
+      "pt": {
+        "original": "Give us an email address and validate and we'll give you {MONEY} Platinum Bars you can spend on new skins or heroes!",
+        "translation": "Insira um endereço de e-mail e confirme-o para receber {MONEY} barras de platina, que podem ser gastas em novos visuais ou heróis!"
+      },
+      "ru": {
+        "original": "Give us an email address and validate and we'll give you {MONEY} Platinum Bars you can spend on new skins or heroes!",
+        "translation": "Дай нам свой адрес электронной почты, подтверди его, и мы дадим тебе {MONEY} платиновых слитков на покупку скинов и героев!"
+      }
+    },
+    "text": "Give us an email address and validate and we'll give you {MONEY} Platinum Bars you can spend on new skins or heroes!"
+  },
+  "items": [],
+  "message": {
+    "data": {
+      "de": {
+        "original": "Thanks for validating your email address! 330 Platinum Bars have been added to your balance!",
+        "translation": "Du hast deine E-Mail-Adresse bestätigt. 330 Platinbarren wurden deinem Konto hinzugefügt!"
+      },
+      "es": {
+        "original": "Thanks for validating your email address! 330 Platinum Bars have been added to your balance!",
+        "translation": "¡Gracias por validar tu dirección de correo electrónico!\nSe añadieron 330 barras de platino a tu cuenta."
+      },
+      "fr": {
+        "original": "Thanks for validating your email address! 330 Platinum Bars have been added to your balance!",
+        "translation": "Merci d'avoir validé votre adresse électronique. 330 lingots de platine ont été ajoutés à votre solde !"
+      },
+      "pt": {
+        "original": "Thanks for validating your email address! 330 Platinum Bars have been added to your balance!",
+        "translation": "Obrigado por validar seu e-mail. 330 barras de platina foram adicionadas ao seu saldo!"
+      },
+      "ru": {
+        "original": "Thanks for validating your email address! 330 Platinum Bars have been added to your balance!",
+        "translation": "Спасибо за подтверждение адреса электронной почты. Твои запасы платины пополнились 330 слитками!"
+      }
+    },
+    "text": "Thanks for validating your email address! 330 Platinum Bars have been added to your balance!"
+  },
+  "money": {
+    "real": 330
+  },
+  "scope": "public"
+}

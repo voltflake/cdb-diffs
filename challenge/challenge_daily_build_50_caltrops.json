@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_daily_build_50_caltrops",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "device": "device_generic_caltrops",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_caltrops_astro",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_caltrops_kreepy",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Build 50 Caltrops Blocks before the timer runs out",
+        "translation": "[Draft] Platzier 50 Krähenfüße vor Ablauf der Zeit."
+      },
+      "es": {
+        "original": "[Draft] Build 50 Caltrops Blocks before the timer runs out",
+        "translation": "[DRAFT] Coloca 50 abrojos antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "[Draft] Build 50 Caltrops Blocks before the timer runs out",
+        "translation": "[Draft] Placer 50 chausse-trapes avant la fin du chrono."
+      },
+      "pt": {
+        "original": "[Draft] Build 50 Caltrops Blocks before the timer runs out",
+        "translation": "[Draft] Construir 50 blocos de estrepes antes do tempo acabar"
+      },
+      "ru": {
+        "original": "[Draft] Build 50 Caltrops Blocks before the timer runs out",
+        "translation": "[Draft] Сооруди 50 ловушек с шипами за отведенное время"
+      }
+    },
+    "text": "[Draft] Build 50 Caltrops Blocks before the timer runs out"
+  },
+  "friend_challenge_allowed": true,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Pass auf, wo du hintrittst!"
+      },
+      "es": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[DRAFT] Cuidado donde pisas"
+      },
+      "fr": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Regardez où vous mettez les pieds !"
+      },
+      "pt": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Olhe onde Pisa"
+      },
+      "ru": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Смотри под ноги"
+      }
+    },
+    "text": "[Draft] Watch Your Steps"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_caltrops": 400
+  },
+  "scope": "public",
+  "total_value_required": 50
+}

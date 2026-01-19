@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_kira_thrills_for_days",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 2 sec",
+        "translation": "+20 % Munition für alle Waffen / -2 Sek. Dauer von Thrill-Kill"
+      },
+      "es": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 2 sec",
+        "translation": "+20% municiones para todas las armas / -2 seg. duración de Emoción perversa"
+      },
+      "fr": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 2 sec",
+        "translation": "Munitions (toutes armes confondues) : +20 % / Instinct de tueuse – Durée : -2 sec."
+      },
+      "pt": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 2 sec",
+        "translation": "Munição para todas as armas aumentada em 20% / Duração de Emoção Assassina reduzida em 2 segundos"
+      },
+      "ru": {
+        "original": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 2 sec",
+        "translation": "+20% к запасам боеприпасов для всего оружия / Кровавый угар будет длиться на 2 сек. меньше"
+      }
+    },
+    "text": "Ammo for all weapons increased by 20% / Thrill Kill duration decreased by 1.5 sec"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kira_thrills_for_days",
+  "is_new": false,
+  "items": [
+    "perk_hero_kira_thrills_for_days"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Thrills For Days III",
+        "translation": "Munitionsmagnet III"
+      },
+      "es": {
+        "original": "Thrills For Days III",
+        "translation": "Emociones duraderas III"
+      },
+      "fr": {
+        "original": "Thrills For Days III",
+        "translation": "Suis ton instinct III"
+      },
+      "pt": {
+        "original": "Thrills For Days III",
+        "translation": "São Tantas Emoções III"
+      },
+      "ru": {
+        "original": "Thrills For Days III",
+        "translation": "Долгий трепет III"
+      }
+    },
+    "text": "Thrills For Days"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

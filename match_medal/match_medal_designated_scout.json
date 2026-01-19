@@ -1,0 +1,59 @@
+{
+  "_id": "match_medal_designated_scout",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You can't get hit if you don't stay still!",
+        "translation": "Nur wer stillsteht, wird getroffen!"
+      },
+      "es": {
+        "original": "You can't get hit if you don't stay still!",
+        "translation": "¡Nadie podrá golpearte si no paras de moverte!"
+      },
+      "fr": {
+        "original": "You can't get hit if you don't stay still!",
+        "translation": "Les cibles mouvantes sont dures à atteindre !"
+      },
+      "pt": {
+        "original": "You can't get hit if you don't stay still!",
+        "translation": "Ninguém te pega se você não fica parado!"
+      },
+      "ru": {
+        "original": "You can't get hit if you don't stay still!",
+        "translation": "Если не стоишь на месте, то и попасть в тебя не могут!"
+      }
+    },
+    "text": "You can't get hit if you don't stay still!"
+  },
+  "icon": "medal_fieldleader",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Designated Scout",
+        "translation": "Späher"
+      },
+      "es": {
+        "original": "Designated Scout",
+        "translation": "Explorador"
+      },
+      "fr": {
+        "original": "Designated Scout",
+        "translation": "Éclaireur éclairé"
+      },
+      "pt": {
+        "original": "Designated Scout",
+        "translation": "Explorador Qualificado"
+      },
+      "ru": {
+        "original": "Designated Scout",
+        "translation": "Разведчик"
+      }
+    },
+    "text": "Designated Scout"
+  },
+  "scope": "public",
+  "server_counters": {
+    "travel_distance": 1
+  }
+}

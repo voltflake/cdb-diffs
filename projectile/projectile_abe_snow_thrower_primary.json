@@ -1,0 +1,13 @@
+{
+  "_id": "projectile_abe_snow_thrower_primary",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": false,
+    "timeout": 0.15,
+    "trigger_radius": 0.5,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/EmptyRocket",
+  "scope": "public"
+}

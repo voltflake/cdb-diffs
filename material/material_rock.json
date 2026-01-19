@@ -1,0 +1,18 @@
+{
+  "_id": "material_rock",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_rock",
+  "block_falling_impact_sound": "Play_rock_impact",
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_rock",
+  "destroy_sound": {
+    "container_name": "blocks_rock",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Rock",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_rock",
+  "impact_sound": {
+    "container_name": "blocks_rock",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

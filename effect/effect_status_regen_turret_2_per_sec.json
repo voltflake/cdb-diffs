@@ -1,0 +1,17 @@
+{
+  "_id": "effect_status_regen_turret_2_per_sec",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_regen": 2
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "heal"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

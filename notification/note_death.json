@@ -1,0 +1,31 @@
+{
+  "_id": "note_death",
+  "category": "notification",
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> killed you",
+        "translation": "<PLAYER> hat dich getötet!"
+      },
+      "es": {
+        "original": "<PLAYER> killed you",
+        "translation": "<PLAYER> te mató"
+      },
+      "fr": {
+        "original": "<PLAYER> killed you",
+        "translation": "<PLAYER> a mis fin à vos jours !"
+      },
+      "pt": {
+        "original": "<PLAYER> killed you",
+        "translation": "<PLAYER> matou você"
+      },
+      "ru": {
+        "original": "<PLAYER> killed you",
+        "translation": "<PLAYER> убивает тебя"
+      }
+    },
+    "text": "<PLAYER> killed you"
+  }
+}

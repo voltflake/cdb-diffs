@@ -1,0 +1,300 @@
+{
+  "_id": "map_sr2_arcade_04",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 130
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 127,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 128,
+        "g": 128,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 81
+      },
+      {
+        "a": 255,
+        "b": 225,
+        "g": 225,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 166,
+        "g": 166,
+        "r": 0
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_elf_city",
+      "barrier_1_team_1": 85.5,
+      "barrier_1_team_2": 114.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 2.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 5.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 200,
+      "y": 50,
+      "z": 142
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 41.5,
+          "y": 16,
+          "z": 71.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 158.5,
+          "y": 16,
+          "z": 70.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 21,
+          "y": 27,
+          "z": 69
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 40,
+          "z": 71
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 71,
+          "y": 29,
+          "z": 104
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 24,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 35,
+          "z": 96.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 35,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 24,
+          "z": 109
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 27,
+          "z": 109
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 27,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 175,
+          "y": 27,
+          "z": 69
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 29,
+          "z": 36
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      }
+    ],
+    "version": 93
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Draft - One Base.",
+        "translation": "Draft - Eine Basis."
+      },
+      "es": {
+        "original": "Draft - One Base.",
+        "translation": "Draft - Un núcleo."
+      },
+      "fr": {
+        "original": "Draft - One Base.",
+        "translation": "Draft - Une base."
+      },
+      "pt": {
+        "original": "Draft - One Base.",
+        "translation": "Draft - Uma Base."
+      },
+      "ru": {
+        "original": "Draft - One Base.",
+        "translation": "Draft - One Base."
+      }
+    },
+    "text": "Draft - One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/05/arena-crate-escape.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Draft - High $core",
+        "translation": "Draft - High $core"
+      },
+      "es": {
+        "original": "Draft - High $core",
+        "translation": "Draft - High $core"
+      },
+      "fr": {
+        "original": "Draft - High $core",
+        "translation": "Draft - High $core"
+      },
+      "pt": {
+        "original": "Draft - High $core",
+        "translation": "Draft - High $core"
+      },
+      "ru": {
+        "original": "Draft - High $core",
+        "translation": "Draft - High $core"
+      }
+    },
+    "text": "Draft - High $core"
+  },
+  "scope": "public"
+}

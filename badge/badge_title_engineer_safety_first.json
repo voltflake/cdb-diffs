@@ -1,0 +1,33 @@
+{
+  "_id": "badge_title_engineer_safety_first",
+  "badge_type": "title",
+  "category": "badge",
+  "icon": "progress_engineer_title1",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Safety First",
+        "translation": "Sicherheitsfreund"
+      },
+      "es": {
+        "original": "Safety First",
+        "translation": "Obrero ejemplar"
+      },
+      "fr": {
+        "original": "Safety First",
+        "translation": "Sécurité maximale"
+      },
+      "pt": {
+        "original": "Safety First",
+        "translation": "Segurança em 1° Lugar"
+      },
+      "ru": {
+        "original": "Safety First",
+        "translation": "Безопасность превыше всего"
+      }
+    },
+    "text": "Safety First"
+  },
+  "scope": "public",
+  "visible_in_emblems": true
+}

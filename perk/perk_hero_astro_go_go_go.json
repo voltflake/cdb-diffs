@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_astro_go_go_go",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increase active ability charges to 2 / Default health reduced by 10%",
+        "translation": "Erhöht die Aufladungen der aktiven Fähigkeit auf 2 / Standardgesundheit um 10 % reduziert"
+      },
+      "es": {
+        "original": "Increase active ability charges to 2 / Default health reduced by 10%",
+        "translation": "Aumenta las cargas de la habilidad activa a 2 / La salud base se reduce en un 10 %"
+      },
+      "fr": {
+        "original": "Increase active ability charges to 2 / Default health reduced by 10%",
+        "translation": "Augmente les charges de la capacité active à 2 / Santé de base réduite de 10 %"
+      },
+      "pt": {
+        "original": "Increase active ability charges to 2 / Default health reduced by 10%",
+        "translation": "Aumenta as cargas da habilidade ativa para 2 / Vida base reduzida em 10 %"
+      },
+      "ru": {
+        "original": "Increase active ability charges to 2 / Default health reduced by 10%",
+        "translation": "Увеличивает количество зарядов активной способности до 2 / Базовое здоровье снижено на 10 %"
+      }
+    },
+    "text": "Increase active ability charges to 2 / Default health reduced by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_astro",
+  "icon": "shop_perk_hero_astro_go_go_go",
+  "label": "go_go_go",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Go Go Go!",
+        "translation": "Los, los, los!"
+      },
+      "es": {
+        "original": "Go Go Go!",
+        "translation": "No te detengas"
+      },
+      "fr": {
+        "original": "Go Go Go!",
+        "translation": "Vitesse supraluminique"
+      },
+      "pt": {
+        "original": "Go Go Go!",
+        "translation": "Abre o Gás"
+      },
+      "ru": {
+        "original": "Go Go Go!",
+        "translation": "Вперед и только вперед!"
+      }
+    },
+    "text": "Go Go Go!"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_astro_boost_go_go_go",
+      "type": "ability"
+    },
+    {
+      "constant": [
+        "effect_perk_go_go_go"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

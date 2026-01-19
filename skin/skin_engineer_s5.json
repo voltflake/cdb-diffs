@@ -1,0 +1,49 @@
+{
+  "_id": "skin_engineer_s5",
+  "bundle": "character_engineer",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_engineer"
+  },
+  "fps_bundle": "fps_engineer_s5",
+  "fps_prefab": "Prefabs/Player/EngineerPlayerS5",
+  "hero_key": "unit_hero_engineer",
+  "icon_portrait": "portrait_engineerS5",
+  "icon_portrait_profile": "shop_tony_s5",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "tony_learning"
+  },
+  "lockin_music": {
+    "container_name": "",
+    "event_name": "tony_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Digital Camo Tony",
+        "translation": "Digitaltarn Tony"
+      },
+      "es": {
+        "original": "Digital Camo Tony",
+        "translation": "Camuflaje digital"
+      },
+      "fr": {
+        "original": "Digital Camo Tony",
+        "translation": "Camouflage digital"
+      },
+      "pt": {
+        "original": "Digital Camo Tony",
+        "translation": "Tony Camuflagem Digital"
+      },
+      "ru": {
+        "original": "Digital Camo Tony",
+        "translation": "Tony в виртуальном камуфляже"
+      }
+    },
+    "text": "Digital Camo Tony"
+  },
+  "prefab": "Prefabs/Units/EngineerS5",
+  "scope": "public"
+}

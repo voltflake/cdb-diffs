@@ -1,0 +1,31 @@
+{
+  "_id": "projectile_sarge_m60_bullet",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": false,
+    "timeout": 0.2,
+    "trigger_radius": 0.02,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 30,
+    "name": "ProjectileStart_M60",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "prefab": "Prefabs/Projectiles/BulletTrail",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 30,
+    "name": "ProjectileStart_M60",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  }
+}

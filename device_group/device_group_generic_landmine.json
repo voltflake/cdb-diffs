@@ -1,0 +1,21 @@
+{
+  "_id": "device_group_generic_landmine",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_landmine",
+    "device_generic_landmine_abe",
+    "device_generic_landmine_cogwheel"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_landmine",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "blast_radius": "{data.trigger_effect.instant[0].radius}",
+    "build_time": "{build_time}",
+    "splash_damage": "{data.trigger_effect.instant[0].damage.player_damage}"
+  }
+}

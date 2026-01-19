@@ -1,0 +1,59 @@
+{
+  "_id": "match_medal_sitting_duck",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ran but could not hide!",
+        "translation": "Verstecken ist sinnlos!"
+      },
+      "es": {
+        "original": "Ran but could not hide!",
+        "translation": "¡Pudiste correr, pero no esconderte!"
+      },
+      "fr": {
+        "original": "Ran but could not hide!",
+        "translation": "Vous avez eu beau courir, impossible de vous cacher."
+      },
+      "pt": {
+        "original": "Ran but could not hide!",
+        "translation": "Pode correr, mas não pode se esconder!"
+      },
+      "ru": {
+        "original": "Ran but could not hide!",
+        "translation": "Бежать — получилось, спрятаться — нет!"
+      }
+    },
+    "text": "Ran but could not hide!"
+  },
+  "icon": "medal_kamikaze",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Sitting Duck",
+        "translation": "Im Visier"
+      },
+      "es": {
+        "original": "Sitting Duck",
+        "translation": "Siempre en la mira"
+      },
+      "fr": {
+        "original": "Sitting Duck",
+        "translation": "Proie facile"
+      },
+      "pt": {
+        "original": "Sitting Duck",
+        "translation": "Alvo Fácil"
+      },
+      "ru": {
+        "original": "Sitting Duck",
+        "translation": "Легкая добыча"
+      }
+    },
+    "text": "Sitting Duck"
+  },
+  "scope": "public",
+  "server_counters": {
+    "spotted_time": 1
+  }
+}

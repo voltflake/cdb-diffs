@@ -1,0 +1,51 @@
+{
+  "_id": "hero_class_skills",
+  "available_devices": [
+    "device_block_crate",
+    "device_block_brick",
+    "device_block_antigravity",
+    "device_block_foam",
+    "device_block_thorn_bush",
+    "device_block_glue",
+    "device_block_sandbag",
+    "device_block_false",
+    "device_block_fast_movement",
+    "device_block_bounce",
+    "device_generic_bomb",
+    "device_generic_large_bomb",
+    "device_generic_nuke_bomb",
+    "device_generic_cannon",
+    "device_generic_caltrops",
+    "device_generic_bear_trap"
+  ],
+  "category": "hero_class",
+  "heroes_height": 1.5,
+  "icon": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Skill",
+        "translation": "Profi"
+      },
+      "es": {
+        "original": "Skill",
+        "translation": "Destreza"
+      },
+      "fr": {
+        "original": "Skill",
+        "translation": "Experts"
+      },
+      "pt": {
+        "original": "Skill",
+        "translation": "Habilidade"
+      },
+      "ru": {
+        "original": "Skill",
+        "translation": "Умение"
+      }
+    },
+    "text": "Skill"
+  },
+  "scope": "public",
+  "type": "skills"
+}

@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_hero_lvl_kira_shooting_star",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_kira": 50
+  },
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_kira_shooting_star"
+}

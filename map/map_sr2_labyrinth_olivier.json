@@ -1,0 +1,333 @@
+{
+  "_id": "map_sr2_labyrinth_olivier",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "",
+      "barrier_1_team_1": 69.5,
+      "barrier_1_team_2": 130.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 200.5,
+      "kill_position": 0,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "AcidPlane",
+      "plane_position": 0,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 200,
+      "y": 100,
+      "z": 100
+    },
+    "spawn_points": [
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 10.5,
+          "y": 31,
+          "z": 86.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 189.5,
+          "y": 31,
+          "z": 13.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 45,
+          "y": 8,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 23,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 17,
+          "y": 17,
+          "z": 13
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 72,
+          "y": 6,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 71,
+          "y": 6,
+          "z": 69
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 86,
+          "y": 6,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 6,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 86,
+          "y": 6,
+          "z": 60
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 153,
+          "y": 8,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 191,
+          "y": 23,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 181,
+          "y": 17,
+          "z": 85
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 6,
+          "z": 76
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 128,
+          "y": 6,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 113,
+          "y": 6,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 103,
+          "y": 6,
+          "z": 24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 113,
+          "y": 6,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      }
+    ],
+    "version": 22
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "es": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "fr": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "pt": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "ru": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      }
+    },
+    "text": "Draft - Labyrinth Oliver"
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/05/arena-crate-escape.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "es": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "fr": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "pt": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      },
+      "ru": {
+        "original": "Draft - Labyrinth Oliver",
+        "translation": "Draft - Labyrinth Oliver"
+      }
+    },
+    "text": "Draft - Labyrinth Oliver"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,15 @@
+{
+  "_id": "projectile_sarge_stone_frag_grenade",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "random_torque": false,
+    "stop_on_collision": false,
+    "timeout": 3,
+    "trigger_radius": 0.1,
+    "type": "grenade"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/SargeAbilityGrenade",
+  "scope": "public"
+}

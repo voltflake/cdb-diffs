@@ -1,0 +1,108 @@
+{
+  "_id": "block_thorn_bush",
+  "base_cost": 50,
+  "block_id": 940,
+  "build_time": 0,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": false,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 20,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 3
+  },
+  "inside_screen_effect": "water",
+  "killscore_icon": "icon_killscore_poison_bush",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "ally",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 25
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "special": {
+    "interval": 1,
+    "interval_effect": {
+      "effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_poison"
+        ],
+        "instant": [],
+        "type": "bunch"
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "trigger_team": "opponent",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "can_be_passed_by_shot": true,
+    "collider": "none",
+    "face_align": true,
+    "icon": "block_thorn_bush",
+    "material": "material_thornbush",
+    "name": {
+      "data": {
+        "de": {
+          "original": "Poison Bush",
+          "translation": "Giftbusch"
+        },
+        "es": {
+          "original": "Poison Bush",
+          "translation": "Arbustos venenosos"
+        },
+        "fr": {
+          "original": "Poison Bush",
+          "translation": "Buisson vénéneux"
+        },
+        "pt": {
+          "original": "Poison Bush",
+          "translation": "Arbusto Venenoso"
+        },
+        "ru": {
+          "original": "Poison Bush",
+          "translation": "Ядовитый куст"
+        }
+      },
+      "text": "Poison Bush"
+    },
+    "prefabs": [
+      {
+        "icon": "",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {},
+          "text": ""
+        },
+        "prefab": "Prefabs/Blocks/PoisonThornBush"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "projectile_trondson_sonic_staff_projectile",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": false,
+    "timeout": 0.2,
+    "trigger_radius": 0.02,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 50,
+    "name": "CameraRoot",
+    "offset": {
+      "x": 0.2,
+      "y": -0.3,
+      "z": 0.5
+    }
+  },
+  "prefab": "Prefabs/Projectiles/TrondsonSonicStaffProjectile",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 50,
+    "name": "AttachmentNode_LeftHand",
+    "offset": {
+      "x": -1.5,
+      "y": 0,
+      "z": 0
+    }
+  }
+}

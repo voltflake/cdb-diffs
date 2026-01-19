@@ -1,0 +1,49 @@
+{
+  "_id": "skin_magnus_s2",
+  "bundle": "character_magnus",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_magnus_s2",
+  "fps_prefab": "Prefabs/Player/MagnusPlayerS2",
+  "hero_key": "unit_hero_magnus",
+  "icon_portrait": "portrait_magnusS2",
+  "icon_portrait_profile": "shop_magnus_s2",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "es": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "fr": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "pt": {
+        "original": "Vander Punk",
+        "translation": "Vander Punk"
+      },
+      "ru": {
+        "original": "Vander Punk",
+        "translation": "Панк Vander"
+      }
+    },
+    "text": "Vander Punk"
+  },
+  "prefab": "Prefabs/Units/MagnusS2",
+  "scope": "public"
+}

@@ -1,0 +1,87 @@
+{
+  "_id": "unit_device_tutorial_aim",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": true,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 20,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "tutorial_checkpoint"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_tutorial_granite_island"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_tutorial_granite_island"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": true,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_wood",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Practice Target",
+        "translation": "Übungsziel"
+      },
+      "es": {
+        "original": "Practice Target",
+        "translation": "Blanco de práctica"
+      },
+      "fr": {
+        "original": "Practice Target",
+        "translation": "Cible d'entraînement"
+      },
+      "pt": {
+        "original": "Practice Target",
+        "translation": "Alvo de Prática"
+      },
+      "ru": {
+        "original": "Practice Target",
+        "translation": "Учебная цель"
+      }
+    },
+    "text": "Practice Target"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/TutorialAim",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

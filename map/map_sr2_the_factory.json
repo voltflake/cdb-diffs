@@ -1,0 +1,248 @@
+{
+  "_id": "map_sr2_the_factory",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_factory",
+      "barrier_1_team_1": 125.5,
+      "barrier_1_team_2": 132.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.4,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 0.3,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 258,
+      "y": 42,
+      "z": 56
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 20,
+          "z": 28.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 249.5,
+          "y": 20,
+          "z": 28.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 225,
+          "y": 18,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 29,
+          "y": 18,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 16,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 16,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 129,
+          "y": 26,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 16,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 88,
+          "y": 14,
+          "z": 17
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 168,
+          "y": 14,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 180,
+          "y": 16,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      }
+    ],
+    "version": 54
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Startet in dieser Arena eine industrielle Revolution. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "La cuna de la revolución industrial.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "La révolution industrielle est en marche ! Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Dê início a uma revolução industrial nesta arena. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Start an industrial revolution in this arena. Two Cubes and a Base.",
+        "translation": "Устройте в этой области промышленную революцию! Два куба и база."
+      }
+    },
+    "text": "Start an industrial revolution in this arena. Two Cubes and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-fun-factory-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-fun-factory-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "es": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "fr": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "pt": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      },
+      "ru": {
+        "original": "Fun Factory",
+        "translation": "Fun Factory"
+      }
+    },
+    "text": "Fun Factory"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_match_spend_10000_duplicate",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "blocks_built_resource",
+      "type": "score"
+    },
+    {
+      "score": "devices_built_resource",
+      "type": "score"
+    },
+    {
+      "score": "hero_blocks_built_resource",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Spend 4,000 Bricks in one match",
+        "translation": "Verwende 4.000 Bausteine in einem Match."
+      },
+      "es": {
+        "original": "Spend 4,000 Bricks in one match",
+        "translation": "Gasta 4000 cubos en una partida"
+      },
+      "fr": {
+        "original": "Spend 4,000 Bricks in one match",
+        "translation": "Dépenser 4 000 briques en une partie."
+      },
+      "pt": {
+        "original": "Spend 4,000 Bricks in one match",
+        "translation": "Gastar 4.000 tijolos em uma partida"
+      },
+      "ru": {
+        "original": "Spend 4,000 Bricks in one match",
+        "translation": "Используй 4 000 кирпичей в одном матче"
+      }
+    },
+    "text": "Spend 4,000 Bricks in one match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "spend",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Big Spender",
+        "translation": "Big Spender"
+      },
+      "es": {
+        "original": "Big Spender",
+        "translation": "Derroche de recursos"
+      },
+      "fr": {
+        "original": "Big Spender",
+        "translation": "La folie des grandeurs"
+      },
+      "pt": {
+        "original": "Big Spender",
+        "translation": "Gastador"
+      },
+      "ru": {
+        "original": "Big Spender",
+        "translation": "Сладкая жизнь"
+      }
+    },
+    "text": "Big Spender"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_foam": 100
+  },
+  "scope": "public",
+  "total_value_required": 4000
+}

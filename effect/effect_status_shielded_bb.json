@@ -1,0 +1,31 @@
+{
+  "_id": "effect_status_shielded_bb",
+  "category": "effect",
+  "duration": 90,
+  "effect": {
+    "buffs": {
+      "shield": 1
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "scope": "public"
+}

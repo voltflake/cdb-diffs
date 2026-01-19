@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_destroy_devices",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "devices_destroyed",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Zerstör in egal wie vielen Matchen 9 gegnerische Geräteblöcke."
+      },
+      "es": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Destruye 9 dispositivos enemigos en una o más partidas"
+      },
+      "fr": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Détruire 9 dispositifs ennemis (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Destruir 9 blocos de dispositivos inimigos num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Destroy 9 enemy Device Blocks over any number of matches",
+        "translation": "Уничтожь 9 вражеских устройств за любое число матчей"
+      }
+    },
+    "text": "Destroy 9 enemy Device Blocks over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "destroy",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Luddite - Multimatch",
+        "translation": "Technikfeind - Multimatch"
+      },
+      "es": {
+        "original": "Luddite - Multimatch",
+        "translation": "Viva el ludismo"
+      },
+      "fr": {
+        "original": "Luddite - Multimatch",
+        "translation": "Technophobe (multi)"
+      },
+      "pt": {
+        "original": "Luddite - Multimatch",
+        "translation": "Ludita - Várias Partidas"
+      },
+      "ru": {
+        "original": "Luddite - Multimatch",
+        "translation": "Ретроград (несколько боев)"
+      }
+    },
+    "text": "Luddite - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_nuke_bomb": 200
+  },
+  "scope": "public",
+  "total_value_required": 9
+}

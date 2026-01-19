@@ -1,0 +1,226 @@
+{
+  "_id": "map_sr2_monkey_house",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 196,
+        "g": 196,
+        "r": 196
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "barrier_1_team_1": 54.5,
+      "barrier_1_team_2": 81.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 1.6,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "",
+      "plane_position": 2,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 136,
+      "y": 64,
+      "z": 84
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 11.5,
+          "y": 9,
+          "z": 41.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 124.5,
+          "y": 9,
+          "z": 42.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 9,
+          "y": 14,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 123,
+          "y": 14,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 28,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 29,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 28,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 46,
+          "y": 26,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 88,
+          "y": 26,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      }
+    ],
+    "version": 14
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT) "
+      },
+      "es": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "fr": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "pt": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      },
+      "ru": {
+        "original": "(DRAFT) ",
+        "translation": "(DRAFT)"
+      }
+    },
+    "text": "(DRAFT) "
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/02/valentine.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "es": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "fr": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "pt": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      },
+      "ru": {
+        "original": "(DRAFT) Monkey House",
+        "translation": "(DRAFT) Monkey House"
+      }
+    },
+    "text": "(DRAFT) Monkey House"
+  },
+  "scope": "public"
+}

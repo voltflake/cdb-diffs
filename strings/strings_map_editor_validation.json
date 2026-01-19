@@ -1,0 +1,857 @@
+{
+  "_id": "strings_map_editor_validation",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "map_editor_validation_excess_limit_spawn_points": {
+      "data": {
+        "de": {
+          "original": "The maximum amount of <color=#d39935ff>10</color> Spawn Points has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die maximale Anzahl von <color=#d39935ff>10</color> Spawnplätzen wurde übertroffen.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The maximum amount of <color=#d39935ff>10</color> Spawn Points has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "No puede haber más de <color=#d39935ff>10</color> puntos de reaparición en el mapa.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The maximum amount of <color=#d39935ff>10</color> Spawn Points has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le nombre max. de <color=#d39935ff>10</color> points d'apparition a été dépassé. \n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The maximum amount of <color=#d39935ff>10</color> Spawn Points has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O número máximo de <color=#d39935ff>10</color> Pontos de Ressurgimento foi ultrapassado.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The maximum amount of <color=#d39935ff>10</color> Spawn Points has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Превышен лимит на количество точек возрождения:\n\n<color=#d39935ff>10</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The maximum amount of <color=#d39935ff>10</color> Spawn Points has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_excess_limit_units": {
+      "data": {
+        "de": {
+          "original": "The maximum amount of <color=#d39935ff>100</color> units (Devices, Special objects, Bases, and Cubes) has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die maximale Anzahl von <color=#d39935ff>100</color> Einheiten (Geräte, Spezialobjekte, Basen und Generatoren) wurde übertroffen.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The maximum amount of <color=#d39935ff>100</color> units (Devices, Special objects, Bases, and Cubes) has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "No puede haber más de <color=#d39935ff>100</color> unidades en el mapa (dispositivos, objetos especiales, generadores y núcleos).\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The maximum amount of <color=#d39935ff>100</color> units (Devices, Special objects, Bases, and Cubes) has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le nombre max. de <color=#d39935ff>100</color> éléments (dispositifs, objets spéciaux, bases et cubes) a été dépassé. \n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The maximum amount of <color=#d39935ff>100</color> units (Devices, Special objects, Bases, and Cubes) has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O número máximo de <color=#d39935ff>100</color> unidades (dispositivos, objetos especiais, bases e cubos) foi ultrapassado.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The maximum amount of <color=#d39935ff>100</color> units (Devices, Special objects, Bases, and Cubes) has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Превышен лимит на количество предметов (устройств, особых объектов, баз и кубов): <color=#d39935ff>100</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The maximum amount of <color=#d39935ff>100</color> units (Devices, Special objects, Bases, and Cubes) has been exceeded. \n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_extra_unit_base": {
+      "data": {
+        "de": {
+          "original": "The following team has more than one Base in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Das folgende Team hat mehr als eine Basis auf deiner Karte:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The following team has more than one Base in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El <color=#d39935ff>{team}</color> tiene más de un núcleo.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The following team has more than one Base in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "L'équipe suivante a plus d'une base sur la carte :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The following team has more than one Base in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A seguinte equipe tem mais de uma Base no mapa:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The following team has more than one Base in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды больше одной базы:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The following team has more than one Base in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_extra_unit_line_1": {
+      "data": {
+        "de": {
+          "original": "The following team has more than one Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Das folgende Team hat mehr als einen Generator 1 auf deiner Karte:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The following team has more than one Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El <color=#d39935ff>{team}</color> tiene más de un generador 1.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The following team has more than one Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "L'équipe suivante a plus d'un cube 1 sur la carte :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The following team has more than one Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A seguinte equipe tem mais de um Cubo 1 no mapa:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The following team has more than one Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды больше одного куба типа куб 1:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The following team has more than one Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_extra_unit_line_2": {
+      "data": {
+        "de": {
+          "original": "The following team has more than one Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Das folgende Team hat mehr als einen Generator 2 auf deiner Karte:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The following team has more than one Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El <color=#d39935ff>{team}</color> tiene más de un generador 2.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The following team has more than one Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "L'équipe suivante a plus d'un cube 2 sur la carte :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The following team has more than one Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A seguinte equipe tem mais de um Cubo 2 no mapa:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The following team has more than one Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды больше одного куба типа куб 2:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The following team has more than one Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_extra_unit_line_3": {
+      "data": {
+        "de": {
+          "original": "The following team has more than one Cube 3 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Das folgende Team hat mehr als einen Generator 3 auf deiner Karte:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The following team has more than one Cube 3 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El <color=#d39935ff>{team}</color> tiene más de un generador 3.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The following team has more than one Cube 3 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "L'équipe suivante a plus d'un cube 3 sur la carte :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The following team has more than one Cube 3 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A seguinte equipe tem mais de um Cubo 3 no mapa:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The following team has more than one Cube 3 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды больше одного куба типа куб 3:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The following team has more than one Cube 3 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_inverse_barriers": {
+      "data": {
+        "de": {
+          "original": "The Shield Barriers for the teams are both positioned at the same location.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Barrieren für beide Teams befinden sich am selben Ort.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The Shield Barriers for the teams are both positioned at the same location.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Las barreras de protección de ambos equipos están en la misma posición.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The Shield Barriers for the teams are both positioned at the same location.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Les barrières des deux équipes sont positionnées au même endroit.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The Shield Barriers for the teams are both positioned at the same location.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "As Barreiras de Escudo das duas equipes estão posicionadas no mesmo lugar.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The Shield Barriers for the teams are both positioned at the same location.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Силовые барьеры обеих команд расположены в одном месте.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The Shield Barriers for the teams are both positioned at the same location.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_item_outside_map_box": {
+      "data": {
+        "de": {
+          "original": "An object has been placed outside the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ein Objekt wurde bei den folgenden Koordinaten außerhalb des Baubereichs deiner Karte platziert:\n\n<color=#d39935ff>{position}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "An object has been placed outside the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Hay un objeto fuera de la zona de construcción del mapa en la posición <color=#d39935ff>{position}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "An object has been placed outside the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Un objet a été placé hors de la zone constructible aux coordonnées suivantes :\n\n<color=#d39935ff>{position}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "An object has been placed outside the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um objeto foi colocado fora da área de construção nas seguintes coordenadas:\n\n<color=#d39935ff>{position}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "An object has been placed outside the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Объект размещен за пределами зоны застройки. Координаты:\n\n<color=#d39935ff>{position}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "An object has been placed outside the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_line_3_exist": {
+      "data": {
+        "de": {
+          "original": "Cube 3 for the following team needs removing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Generator 3 für das folgende Team muss entfernt werden:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "Cube 3 for the following team needs removing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Se debe quitar el generador 3 del <color=#d39935ff>{team}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "Cube 3 for the following team needs removing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le cube 3 n'a pas été ajouté pour l'équipe suivante :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "Cube 3 for the following team needs removing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O Cubo 3 da seguinte equipe precisa ser removido:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "Cube 3 for the following team needs removing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Нужно убрать куб 3, который принадлежит этой команде:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "Cube 3 for the following team needs removing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_missed_base": {
+      "data": {
+        "de": {
+          "original": "Each team must have an equal amount of objectives for the mode. A Base or Cube for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Für den Modus muss jedes Team gleich viele Angrifsziele haben. Eine Basis oder ein Generator für das folgende Team fehlt:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "Each team must have an equal amount of objectives for the mode. A Base or Cube for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ambos equipos deben tener igual cantidad de objetivos. Falta un generador o un núcleo para el <color=#d39935ff>{team}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "Each team must have an equal amount of objectives for the mode. A Base or Cube for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Chaque équipe doit avoir le même nombre d'objectifs. Il manque une base ou un cube pour l'équipe suivante :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "Each team must have an equal amount of objectives for the mode. A Base or Cube for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ambas as equipes precisam ter um número igual de objetivos para o modo. Uma Base ou Cubo da seguinte equipe está faltando:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "Each team must have an equal amount of objectives for the mode. A Base or Cube for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "В этом режиме у всех команд должно быть равное количество задач. У этой команды нет куба или базы:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "Each team must have an equal amount of objectives for the mode. A Base or Cube for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_missed_line_1": {
+      "data": {
+        "de": {
+          "original": "Cube 1 for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Generator 1 für das folgende Team fehlt:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "Cube 1 for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Falta el generador 1 para el <color=#d39935ff>{team}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "Cube 1 for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le cube 1 n'a pas été ajouté pour l'équipe suivante :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "Cube 1 for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O Cubo 1 da seguinte equipe está faltando:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "Cube 1 for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды нет куба 1:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "Cube 1 for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_missed_spawn": {
+      "data": {
+        "de": {
+          "original": "A Spawn Point for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ein Spawnplatz für das folgende Team fehlt:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "A Spawn Point for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Falta un punto de reaparición para el <color=#d39935ff>{team}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "A Spawn Point for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Un point d'apparition est manquant pour l'équipe suivante :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "A Spawn Point for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um Ponto de Ressurgimento da seguinte equipe está faltando:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "A Spawn Point for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды нет точки возрождения:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "A Spawn Point for the following team is missing:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_not_availeble_unit": {
+      "data": {
+        "de": {
+          "original": "The following object needs removing, as it is no longer available or invalid:\n\n<color=#d39935ff>{card}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Das folgende Objekt muss entfernt werden, da es nicht länger verfügbar oder zulässig ist:\n\n<color=#d39935ff>{card}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The following object needs removing, as it is no longer available or invalid:\n\n<color=#d39935ff>{card}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Debe quitarse el siguiente objeto ya que no está disponible o es inválido:\n<color=#d39935ff>{card}</color>\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The following object needs removing, as it is no longer available or invalid:\n\n<color=#d39935ff>{card}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "L'objet suivant doit être supprimé car il n'est plus disponible ou n'est plus valide :\n\n<color=#d39935ff>{card}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The following object needs removing, as it is no longer available or invalid:\n\n<color=#d39935ff>{card}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O seguinte objeto precisa ser removido, pois não está mais disponível ou é inválido:\n\n<color=#d39935ff>{card}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The following object needs removing, as it is no longer available or invalid:\n\n<color=#d39935ff>{card}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Этот объект нужно убрать, так как он уже недоступен или больше не может использоваться:\n\n<color=#d39935ff>{card}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The following object needs removing, as it is no longer available or invalid:\n\n<color=#d39935ff>{card}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_spawn_above_kill_plane": {
+      "data": {
+        "de": {
+          "original": "A Spawn Point for the following team is below the kill plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ein Spawnplatz für das folgende Team liegt unterhalb der Killebene:\n\n<color=#d39935ff>{team}</color> bei <color=#d39935ff>{position}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "A Spawn Point for the following team is below the kill plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Uno de los puntos de reaparición del <color=#d39935ff>{team}</color> está debajo del plano al matar.\nSu posición es <color=#d39935ff>{position}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "A Spawn Point for the following team is below the kill plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Un point d'apparition de l'équipe suivante se trouve sous le niveau de la zone mortelle :\n\n<color=#d39935ff>{team}</color> à <color=#d39935ff>{position}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "A Spawn Point for the following team is below the kill plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um Ponto de Ressurgimento da seguinte equipe está sob o plano de morte:\n\n<color=#d39935ff>{team}</color> em <color=#d39935ff>{position}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "A Spawn Point for the following team is below the kill plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Точка возрождения этой команды находится ниже области уничтожения:\n\n<color=#d39935ff>{team}</color> координаты <color=#d39935ff>{position}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "A Spawn Point for the following team is below the kill plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_spawn_above_visual_plane": {
+      "data": {
+        "de": {
+          "original": "A Spawn Point for the following team is below the liquid plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ein Spawnplatz für das folgende Team liegt unterhalb der flüssigen Ebene:\n\n<color=#d39935ff>{team}</color> bei <color=#d39935ff>{position}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "A Spawn Point for the following team is below the liquid plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Uno de los puntos de reaparición del equipo <color=#d39935ff>{team}</color> está debajo del plano líquido.\nSu posición es <color=#d39935ff>{position}</color>\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "A Spawn Point for the following team is below the liquid plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Un point d'apparition de l'équipe suivante se trouve sous le niveau de la zone liquide :\n\n<color=#d39935ff>{team}</color> à <color=#d39935ff>{position}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "A Spawn Point for the following team is below the liquid plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um Ponto de Ressurgimento da seguinte equipe está sob o plano líquido:\n\n<color=#d39935ff>{team}</color> em <color=#d39935ff>{position}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "A Spawn Point for the following team is below the liquid plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Точка возрождения этой команды находится ниже водного пространства:\n\n<color=#d39935ff>{team}</color> координаты <color=#d39935ff>{position}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "A Spawn Point for the following team is below the liquid plane:\n\n<color=#d39935ff>{team}</color> at <color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_spawn_point_missed_lock_block": {
+      "data": {
+        "de": {
+          "original": "A Spawn Point is missing a No Build Zone! block at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Einem Spawnplatz fehlt ein 'Keine Bauzone'-Block bei den folgenden Koordinaten:\n\n<color=#d39935ff>{position}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "A Spawn Point is missing a No Build Zone! block at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Falta un punto de reaparición y un bloque de prohibido construir en la posición <color=#d39935ff>{position}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "A Spawn Point is missing a No Build Zone! block at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Il manque une zone non constructible autour d'un point d'apparition aux coordonnées suivantes :\n\n<color=#d39935ff>{position}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "A Spawn Point is missing a No Build Zone! block at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um Ponto de Ressurgimento não tem uma Zona de Construção Proibida nas seguintes coordenadas:\n\n<color=#d39935ff>{position}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "A Spawn Point is missing a No Build Zone! block at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "В точке возрождения нет блока типа «строительство запрещено». Координаты:\n\n<color=#d39935ff>{position}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "A Spawn Point is missing a No Build Zone! block at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_unit_intersect_block": {
+      "data": {
+        "de": {
+          "original": "The Base, Cube or another unit is being intersected by a block or the perimeter of the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Basis oder ein Generator wird bei den folgenden Koordinaten von einem Block oder den Grenzen des Baubereichs deiner Karte durchkreuzt:\n\n<color=#d39935ff>{position}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The Base, Cube or another unit is being intersected by a block or the perimeter of the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El núcleo, un generador u otra unidad interfiere con otro bloque o con el perímetro de la zona de construcción del mapa en la posición <color=#d39935ff>{position}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The Base, Cube or another unit is being intersected by a block or the perimeter of the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "La base, le cube ou un autre élément sont coupés par un bloc ou le périmètre de la zone constructible aux coordonnées suivantes :\n\n<color=#d39935ff>{position}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The Base, Cube or another unit is being intersected by a block or the perimeter of the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A Base, Cubo ou outra unidade está sendo cortada por um bloco ou pelo perímetro da área de construção do mapa nas seguintes coordenadas:\n\n<color=#d39935ff>{position}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The Base, Cube or another unit is being intersected by a block or the perimeter of the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "База, куб или предмет находится в той же точке, что и блок или граница зоны застройки. Координаты:\n\n<color=#d39935ff>{position}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The Base, Cube or another unit is being intersected by a block or the perimeter of the buildable area of your map at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_unit_intersect_unit": {
+      "data": {
+        "de": {
+          "original": "The Base or Cube is being intersected by a unit at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Basis oder ein Generator wird bei den folgenden Koordinaten von einer Einheit durchkreuzt:\n\n<color=#d39935ff>{position}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The Base or Cube is being intersected by a unit at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El núcleo o un generador interfiere con otra unidad en la posición <color=#d39935ff>{position}</color>.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The Base or Cube is being intersected by a unit at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "La base ou le cube sont coupés par un élément de jeu aux coordonnées suivantes :\n\n<color=#d39935ff>{position}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The Base or Cube is being intersected by a unit at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A Base ou um Cubo está sendo cortado por uma unidade nas seguintes coordenadas:\n\n<color=#d39935ff>{position}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The Base or Cube is being intersected by a unit at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "База или куб находится в той же точке, что и предмет. Координаты:\n\n<color=#d39935ff>{position}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The Base or Cube is being intersected by a unit at the following co-ordinates:\n\n<color=#d39935ff>{position}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_unsaved_changes": {
+      "data": {
+        "de": {
+          "original": "You have unsaved changes.\n\nYou must save your map before you are able to play it.",
+          "translation": "Du hast nicht gespeicherte Veränderungen.\n\nDu musst deine Karte speichern, bevor du auf ihr spielen kannst."
+        },
+        "es": {
+          "original": "You have unsaved changes.\n\nYou must save your map before you are able to play it.",
+          "translation": "No guardaste los cambios.\nDebes guardar el mapa antes de poder jugarlo."
+        },
+        "fr": {
+          "original": "You have unsaved changes.\n\nYou must save your map before you are able to play it.",
+          "translation": "Certains changements n'ont pas été sauvegardés.\n\nVous devez sauvegarder votre carte avant de pouvoir la tester."
+        },
+        "pt": {
+          "original": "You have unsaved changes.\n\nYou must save your map before you are able to play it.",
+          "translation": "Há alterações não salvas.\n\nÉ necessário salvar o mapa antes de jogá-lo."
+        },
+        "ru": {
+          "original": "You have unsaved changes.\n\nYou must save your map before you are able to play it.",
+          "translation": "Изменения не сохранены.\n\nЕсли этого не сделать, ты не сможешь играть на карте."
+        }
+      },
+      "text": "You have unsaved changes.\n\nYou must save your map before you are able to play it."
+    },
+    "map_editor_validation_wrong_barrier": {
+      "data": {
+        "de": {
+          "original": "The Shield Barrier for the following team is positioned on the wrong half of the map.\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Barriere für das folgende Team ist auf der falschen Seite der Karte:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The Shield Barrier for the following team is positioned on the wrong half of the map.\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "La barrera de protección del <color=#d39935ff>{team}</color> está ubicada en la mitad errónea del mapa.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The Shield Barrier for the following team is positioned on the wrong half of the map.\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "La barrière de l'équipe suivante est positionnée sur la mauvaise moitié de la carte :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The Shield Barrier for the following team is positioned on the wrong half of the map.\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A Barreira de Escudo da seguinte equipe está posicionada no lado errado do mapa:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The Shield Barrier for the following team is positioned on the wrong half of the map.\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Силовой барьер этой команды расположен не на той половине карты.\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The Shield Barrier for the following team is positioned on the wrong half of the map.\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_binary_block": {
+      "data": {
+        "de": {
+          "original": "The map file has unknown block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Die Kartendatei hat unbekannte Blockdaten und ist nicht länger zulässig.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has unknown block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "El archivo tiene información desconocida de bloque y ya no es válido.\n\nNo podrás volver a jugarlo o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has unknown block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Le fichier de la carte comporte des données de blocs inconnues et n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has unknown block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "O arquivo do mapa contém dados de bloco desconhecidos e não é mais válido.\n\nNão será mais possível jogar ou publicar o mapa."
+        },
+        "ru": {
+          "original": "The map file has unknown block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "В файле карты обнаружены неизвестные данные о блоках, и ее больше нельзя использовать.\n\nНа карте больше нельзя будет играть. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has unknown block data and is no longer valid.\n\nYou will no longer be able to play or publish your map."
+    },
+    "map_editor_validation_wrong_binary_blocks_size": {
+      "data": {
+        "de": {
+          "original": "The map file has corrupt block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Die Kartendatei hat fehlerhafte Blockdaten und ist nicht länger zulässig.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has corrupt block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "El archivo tiene información corrupta de bloque y ya no es válido.\n\nNo podrás volver a jugarlo o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has corrupt block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Le fichier de la carte comporte des données de blocs corrompues et n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has corrupt block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "O arquivo do mapa contém dados de bloco corrompidos e não é mais válido.\n\nNão será mais possível jogar ou publicar o mapa."
+        },
+        "ru": {
+          "original": "The map file has corrupt block data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Данные о блоках в файле карты повреждены, и ее больше нельзя использовать.\n\nНа карте больше нельзя будет играть. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has corrupt block data and is no longer valid.\n\nYou will no longer be able to play or publish your map."
+    },
+    "map_editor_validation_wrong_binary_colors_size": {
+      "data": {
+        "de": {
+          "original": "The map file has corrupt color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Die Kartendatei hat fehlerhafte Farbdaten und ist nicht länger zulässig.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has corrupt color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "El archivo tiene información corrupta de color y ya no es válido.\n\nNo podrás volver a jugarlo o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has corrupt color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Le fichier de la carte comporte des données de couleurs corrompues et n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has corrupt color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "O arquivo do mapa contém dados de cor corrompidos e não é mais válido.\n\nNão será mais possível jogar ou publicar o mapa."
+        },
+        "ru": {
+          "original": "The map file has corrupt color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Данные о цветовой гамме в файле карты повреждены, и ее больше нельзя использовать.\n\nНа карте больше нельзя будет играть. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has corrupt color data and is no longer valid.\n\nYou will no longer be able to play or publish your map."
+    },
+    "map_editor_validation_wrong_block_color_index": {
+      "data": {
+        "de": {
+          "original": "The map file has unknown color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Die Kartendatei hat unbekannte Farbdaten und ist nicht länger zulässig.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has unknown color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "El archivo tiene información desconocida de color y ya no es válido.\n\nNo podrás volver a jugarlo o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has unknown color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "Le fichier de la carte comporte des données de couleurs inconnues et n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has unknown color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "O arquivo do mapa contém dados de cor desconhecidos e não é mais válido.\n\nNão será mais possível jogar ou publicar o mapa."
+        },
+        "ru": {
+          "original": "The map file has unknown color data and is no longer valid.\n\nYou will no longer be able to play or publish your map.",
+          "translation": "В файле карты обнаружены неизвестные поврежденные данные, и ее больше нельзя использовать.\n\nНа карте больше нельзя будет играть. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has unknown color data and is no longer valid.\n\nYou will no longer be able to play or publish your map."
+    },
+    "map_editor_validation_wrong_block_damage": {
+      "data": {
+        "de": {
+          "original": "A block within your map has an invalid amount of damage.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ein Block auf deiner Karte hat eine ungültige Schadenmenge.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "A block within your map has an invalid amount of damage.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Uno de los bloques del mapa tiene una cantidad de daño no válida.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "A block within your map has an invalid amount of damage.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "L'un des blocs de votre carte a subi une quantité non valide de dégâts.\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "A block within your map has an invalid amount of damage.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um bloco dentro do mapa tem uma quantidade inválida de dano.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "A block within your map has an invalid amount of damage.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Неверно рассчитано количество повреждений для блока.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "A block within your map has an invalid amount of damage.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_line_1": {
+      "data": {
+        "de": {
+          "original": "The following team has the wrong type of Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Das folgende Team hat die falsche Art von Generator 1 auf deiner Karte:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The following team has the wrong type of Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El <color=#d39935ff>{team}</color> tiene un tipo de generador 1 erróneo.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The following team has the wrong type of Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le mauvais type de cube 1 a été ajouté pour l'équipe suivante :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The following team has the wrong type of Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A seguinte equipe tem o tipo errado de Cubo 1 no mapa:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The following team has the wrong type of Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды обнаружен куб 1 некорректного типа:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The following team has the wrong type of Cube 1 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_line_2": {
+      "data": {
+        "de": {
+          "original": "The following team has the wrong type of Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Das folgende Team hat die falsche Art von Generator 2 auf deiner Karte:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The following team has the wrong type of Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El <color=#d39935ff>{team}</color> tiene un tipo de generador 2 erróneo.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The following team has the wrong type of Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le mauvais type de cube 2 a été ajouté pour l'équipe suivante :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The following team has the wrong type of Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "A seguinte equipe tem o tipo errado de Cubo 2 no mapa:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The following team has the wrong type of Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "У этой команды обнаружен куб 2 некорректного типа:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The following team has the wrong type of Cube 2 in the map:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_map_blocks_count": {
+      "data": {
+        "de": {
+          "original": "The map file has been altered and the total block count is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Kartendatei wurde geändert und die Gesamtanzahl der Blöcke ist nicht länger zulässig.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has been altered and the total block count is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El archivo fue modificado y la cantidad total de bloques ya no es válida.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has been altered and the total block count is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le fichier de la carte a été modifié et le nombre total de blocs n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has been altered and the total block count is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O arquivo do mapa foi alterado e a contagem total de blocos não é mais válida.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The map file has been altered and the total block count is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "В файл карты внесены изменения, и общее количество блоков больше не учитывается.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has been altered and the total block count is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_map_schema": {
+      "data": {
+        "de": {
+          "original": "The map file has been altered and the schema is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Kartendatei wurde geändert und das Schema trifft nicht länger zu.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has been altered and the schema is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El archivo fue modificado y ya no es válido.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has been altered and the schema is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le fichier de la carte a été modifié et le schéma n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has been altered and the schema is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O arquivo do mapa foi alterado e o esquema não é mais válido.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The map file has been altered and the schema is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "В файл карты внесены изменения, и ее больше нельзя использовать.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has been altered and the schema is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_map_type": {
+      "data": {
+        "de": {
+          "original": "The map file has been altered and is no longer valid for Casual mode.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Kartendatei wurde geändert und ist nicht länger zulässig für Freundschaftsmatche.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has been altered and is no longer valid for Casual mode.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El archivo fue modificado y ya no es válido para el modo casual.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has been altered and is no longer valid for Casual mode.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le fichier de la carte a été modifié et n'est plus valide pour le mode Partie libre.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has been altered and is no longer valid for Casual mode.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O arquivo do mapa foi alterado e não é mais válido para o modo Casual.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The map file has been altered and is no longer valid for Casual mode.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "В файл карты внесены изменения, и ее больше нельзя использовать в дружеском режиме.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has been altered and is no longer valid for Casual mode.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_max_map_size": {
+      "data": {
+        "de": {
+          "original": "The map file has been altered and the maximum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Kartendatei wurde geändert und die maximale Kartengröße ist nicht länger zulässig.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has been altered and the maximum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El archivo fue modificado y el tamaño máximo del mapa ya no es válido.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has been altered and the maximum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le fichier de la carte a été modifié et la taille max. de la carte n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has been altered and the maximum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O arquivo do mapa foi alterado e o tamanho máximo do mapa não é mais válido.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The map file has been altered and the maximum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "В файл карты внесены изменения, и ее максимальный размер больше не учитывается.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has been altered and the maximum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_min_map_size": {
+      "data": {
+        "de": {
+          "original": "The map file has been altered and the minimum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Die Kartendatei wurde geändert und die minimale Kartengröße trifft nicht länger zu.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "The map file has been altered and the minimum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El archivo fue modificado y el tamaño mínimo del mapa ya no es válido.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "The map file has been altered and the minimum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Le fichier de la carte a été modifié et la taille min. de la carte n'est plus valide.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "The map file has been altered and the minimum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "O arquivo do mapa foi alterado e o tamanho mínimo do mapa não é mais válido.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "The map file has been altered and the minimum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "В файл карты внесены изменения, и ее минимальный размер больше не учитывается.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "The map file has been altered and the minimum map size is no longer valid.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_spawn_position": {
+      "data": {
+        "de": {
+          "original": "A Spawn Point for the following team is on the wrong side of the Shield Barrier:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ein Spawnplatz für das folgende Team ist auf der falschen Seite der Barriere:\n\n<color=#d39935ff>{team}</color>\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "A Spawn Point for the following team is on the wrong side of the Shield Barrier:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "El punto de reaparición del <color=#d39935ff>{team}</color> está ubicado en la zona errónea de la barrera de protección.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "A Spawn Point for the following team is on the wrong side of the Shield Barrier:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Un point d'apparition se trouve du mauvais côté de la barrière pour l'équipe suivante :\n\n<color=#d39935ff>{team}</color>\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "A Spawn Point for the following team is on the wrong side of the Shield Barrier:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um Ponto de Ressurgimento da seguinte equipe está no lado errado da Barreira de Escudo:\n\n<color=#d39935ff>{team}</color>\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "A Spawn Point for the following team is on the wrong side of the Shield Barrier:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Точка возрождения расположена не на той стороне Силового барьера для следующей команды:\n\n<color=#d39935ff>{team}</color>\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "A Spawn Point for the following team is on the wrong side of the Shield Barrier:\n\n<color=#d39935ff>{team}</color>\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    },
+    "map_editor_validation_wrong_spawn_team": {
+      "data": {
+        "de": {
+          "original": "A Spawn Point in the map is Neutral and is not assigned to Team 1 or Team A.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Ein Spawnplatz auf der Karte ist neutral und wurde weder Team 1 noch Team A zugeteilt.\n\nDu musst das Problem mit deiner Karte beheben, bevor du auf ihr spielen oder sie veröffentlichen kannst."
+        },
+        "es": {
+          "original": "A Spawn Point in the map is Neutral and is not assigned to Team 1 or Team A.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Uno de los puntos de reaparición es neutral y no fue asignado a ningún equipo.\nDebes corregir este problema antes de poder jugar el mapa o publicarlo."
+        },
+        "fr": {
+          "original": "A Spawn Point in the map is Neutral and is not assigned to Team 1 or Team A.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Un point d'apparition est neutre et n'est assigné à aucune équipe.\n\nVous devez régler ce problème avant de pouvoir tester ou publier votre carte."
+        },
+        "pt": {
+          "original": "A Spawn Point in the map is Neutral and is not assigned to Team 1 or Team A.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Um Ponto de Ressurgimento do mapa é neutro e não está designado para nenhuma das equipes.\n\nÉ necessário corrigir este problema no mapa antes de poder jogá-lo ou publicá-lo."
+        },
+        "ru": {
+          "original": "A Spawn Point in the map is Neutral and is not assigned to Team 1 or Team A.\n\nYou will need to fix this problem with your map before you are able to play or publish it.",
+          "translation": "Точка возрождения не принадлежит ни одной команде.\n\nНа карте нельзя будет играть, пока проблема не будет решена. Публикация карты также будет невозможна."
+        }
+      },
+      "text": "A Spawn Point in the map is Neutral and is not assigned to Team 1 or Team A.\n\nYou will need to fix this problem with your map before you are able to play or publish it."
+    }
+  }
+}

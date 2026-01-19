@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_player_lvl_3_4_5",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_player_lvl": 50
+  },
+  "scope": "public",
+  "steam_tag": "achievement_player_lvl_3_4_5"
+}

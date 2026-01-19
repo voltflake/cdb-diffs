@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_heal_station_eliza",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Eliza's own special remedy. This healing block fixes bullet wounds, plasma burns and shattered egos.",
+        "translation": "Geräteblock. Elizas Spezial-Heilmittel. Es heilt Schusswunden, Plasmaverbrennungen und angekratzte Egos."
+      },
+      "es": {
+        "original": "Device Block. Eliza's own special remedy. This healing block fixes bullet wounds, plasma burns and shattered egos.",
+        "translation": "Cura heridas de bala, quemaduras de plasma y egos desproporcionados."
+      },
+      "fr": {
+        "original": "Device Block. Eliza's own special remedy. This healing block fixes bullet wounds, plasma burns and shattered egos.",
+        "translation": "Dispositif. Le remède spécial d'Eliza. Ce bloc soigne les blessures par balle, les brûlures de plasma, et les problèmes d'amour-propre."
+      },
+      "pt": {
+        "original": "Device Block. Eliza's own special remedy. This healing block fixes bullet wounds, plasma burns and shattered egos.",
+        "translation": "Bloco de dispositivo. O medicamento especial de Eliza. Este bloco de cura repara lesões de bala, queimaduras de plasma e egos feridos."
+      },
+      "ru": {
+        "original": "Device Block. Eliza's own special remedy. This healing block fixes bullet wounds, plasma burns and shattered egos.",
+        "translation": "Устройство. Особое средство Eliza. Этот блок излечивает пулевые раны, плазменные ожоги и пошатнувшееся самолюбие."
+      }
+    },
+    "text": "Device Block. Eliza's own special remedy. This healing block fixes bullet wounds, plasma burns and shattered egos."
+  },
+  "device_levels": [
+    "unit_device_generic_heal_station_eliza_lvl01",
+    "unit_device_generic_heal_station_eliza_lvl02",
+    "unit_device_generic_heal_station_eliza_lvl03",
+    "unit_device_generic_heal_station_eliza_lvl04",
+    "unit_device_generic_heal_station_eliza_lvl05",
+    "unit_device_generic_heal_station_eliza_lvl06",
+    "unit_device_generic_heal_station_eliza_lvl07",
+    "unit_device_generic_heal_station_eliza_lvl08",
+    "unit_device_generic_heal_station_eliza_lvl09",
+    "unit_device_generic_heal_station_eliza_lvl10"
+  ],
+  "full_block": true,
+  "ghost_radius": 3,
+  "group_key": "device_group_generic_heal_station",
+  "icon": "block_heal_eliza",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Eliza's Heal Station",
+        "translation": "Elizas Heilstation"
+      },
+      "es": {
+        "original": "Eliza's Heal Station",
+        "translation": "Bloque curativo de Eliza"
+      },
+      "fr": {
+        "original": "Eliza's Heal Station",
+        "translation": "Station de soins d'Eliza"
+      },
+      "pt": {
+        "original": "Eliza's Heal Station",
+        "translation": "Estação de Cura de Eliza"
+      },
+      "ru": {
+        "original": "Eliza's Heal Station",
+        "translation": "Лечебный блок Eliza"
+      }
+    },
+    "text": "Eliza's Heal Station"
+  },
+  "scope": "public"
+}

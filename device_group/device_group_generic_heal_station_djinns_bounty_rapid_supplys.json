@@ -1,0 +1,45 @@
+{
+  "_id": "device_group_generic_heal_station_djinns_bounty_rapid_supplys",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_heal_station_djinns_bounty_rapid_supplys",
+    "device_generic_heal_station_trondson_djinns_bounty_rapid_supplys",
+    "device_generic_heal_station_firstaid_djinns_bounty_rapid_supplys",
+    "device_generic_heal_station_eliza_djinns_bounty_rapid_supplys",
+    "device_generic_heal_station_djinn_djinns_bounty_rapid_supplys"
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "is_upgradable": false,
+  "rubble_key": "rubble_generic_heal_station",
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "heal_radius": "{enabled_effects[0]->effect.outer_radius}",
+    "max_health": "{health.health.max_health}",
+    "worse_opponent_loot_item_heal": "{loot.loot_item.opponent_item.loot_unit_key->data.take_effect.constant[0]->duration}"
+  }
+}

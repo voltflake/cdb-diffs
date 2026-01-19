@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_heal_station",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Geräteblock. Heilt verbündete Helden in der Umgebung. Platzier sie in heiß umkämpften Gebieten. Wirksamkeit medizinisch nachgewiesen."
+      },
+      "es": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Cura a los aliados cercanos. Ideal para áreas de gran conflicto."
+      },
+      "fr": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Dispositif. Soigne tous les alliés aux alentours. À placer près de zones de combat intense. Effet miraculeux médicalement prouvé."
+      },
+      "pt": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Bloco de dispositivo. Cura qualquer herói aliado que esteja próximo a ela. Posicione-a em áreas de combate intenso. De eficácia clinicamente comprovada."
+      },
+      "ru": {
+        "original": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome.",
+        "translation": "Устройство. Излечивает находящегося рядом союзника. Стоит размещать в опасных местах. Медициной доказано, что этот блок работает великолепно."
+      }
+    },
+    "text": "Device Block. Heals any allied hero standing nearby.  Place near areas of heavy fighting.  Medically proven to be awesome."
+  },
+  "device_levels": [
+    "unit_device_generic_heal_station_lvl01",
+    "unit_device_generic_heal_station_lvl02",
+    "unit_device_generic_heal_station_lvl03",
+    "unit_device_generic_heal_station_lvl04",
+    "unit_device_generic_heal_station_lvl05",
+    "unit_device_generic_heal_station_lvl06",
+    "unit_device_generic_heal_station_lvl07",
+    "unit_device_generic_heal_station_lvl08",
+    "unit_device_generic_heal_station_lvl09",
+    "unit_device_generic_heal_station_lvl10"
+  ],
+  "full_block": true,
+  "ghost_radius": 3,
+  "group_key": "device_group_generic_heal_station",
+  "icon": "block_heal",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Heal Station",
+        "translation": "Heilstation"
+      },
+      "es": {
+        "original": "Heal Station",
+        "translation": "Bloque curativo"
+      },
+      "fr": {
+        "original": "Heal Station",
+        "translation": "Station de soins"
+      },
+      "pt": {
+        "original": "Heal Station",
+        "translation": "Estação de Cura"
+      },
+      "ru": {
+        "original": "Heal Station",
+        "translation": "Лечебный блок"
+      }
+    },
+    "text": "Heal Station"
+  },
+  "scope": "public"
+}

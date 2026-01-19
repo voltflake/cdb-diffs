@@ -1,0 +1,282 @@
+{
+  "_id": "map_sr2_heroes_causeway",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 151,
+        "g": 151,
+        "r": 151
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "barrier_1_team_1": 76.5,
+      "barrier_1_team_2": 89.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 165.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 0.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 166,
+      "y": 38,
+      "z": 116
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 26.5,
+          "y": 9,
+          "z": 57.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 139.5,
+          "y": 9,
+          "z": 57.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 24,
+          "y": 14,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 20,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 14,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 21,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 20,
+          "z": 71.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 20,
+          "z": 45
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 21,
+          "z": 90
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 24,
+          "z": 90
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 25,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 138,
+          "y": 14,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 14,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      }
+    ],
+    "version": 23
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Kämpft euch über den Damm oder nutzt die Türme. Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Cruza el viaducto o sube a las torres.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Affrontez-vous sur la chaussée ou partez à l'assaut des tours. Un cube et une base."
+      },
+      "pt": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Trave uma emocionante batalha neste clássico cenário. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Сражайтесь на насыпи или пробивайся к башням. Один куб и база."
+      }
+    },
+    "text": "Fight over the causeway or branch out to the towers. One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-the-causeway-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-the-causeway-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "The Causeway",
+        "translation": "The Causeway"
+      },
+      "es": {
+        "original": "The Causeway",
+        "translation": "The Causeway"
+      },
+      "fr": {
+        "original": "The Causeway",
+        "translation": "The Causeway"
+      },
+      "pt": {
+        "original": "The Causeway",
+        "translation": "The Causeway"
+      },
+      "ru": {
+        "original": "The Causeway",
+        "translation": "The Causeway"
+      }
+    },
+    "text": "The Causeway"
+  },
+  "scope": "public"
+}

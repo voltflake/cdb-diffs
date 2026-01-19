@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_magnet_of_misfortune",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Who needs enemies?",
+        "translation": "Keine Gegner nötig!"
+      },
+      "es": {
+        "original": "Who needs enemies?",
+        "translation": "Con amigos así, ¿quién necesita enemigos?"
+      },
+      "fr": {
+        "original": "Who needs enemies?",
+        "translation": "Avec vous, pas besoin d'ennemis !"
+      },
+      "pt": {
+        "original": "Who needs enemies?",
+        "translation": "Quem precisa de inimigos?"
+      },
+      "ru": {
+        "original": "Who needs enemies?",
+        "translation": "Кому нужны враги?"
+      }
+    },
+    "text": "Who needs enemies?"
+  },
+  "icon": "medal_kamikaze",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Magnet of Misfortune",
+        "translation": "Pechvogel"
+      },
+      "es": {
+        "original": "Magnet of Misfortune",
+        "translation": "Atracción fatal"
+      },
+      "fr": {
+        "original": "Magnet of Misfortune",
+        "translation": "La guigne"
+      },
+      "pt": {
+        "original": "Magnet of Misfortune",
+        "translation": "Atração Fatal"
+      },
+      "ru": {
+        "original": "Magnet of Misfortune",
+        "translation": "Хронический неудачник"
+      }
+    },
+    "text": "Magnet of Misfortune"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damaged_by_friendly_player": 1,
+    "fall_hit_damage": 1
+  }
+}

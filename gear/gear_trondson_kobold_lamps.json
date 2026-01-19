@@ -1,0 +1,184 @@
+{
+  "_id": "gear_trondson_kobold_lamps",
+  "ammo": [
+    {
+      "pool": {
+        "base_regen": 0.3,
+        "pool_size": 6
+      }
+    }
+  ],
+  "animation_tag": "",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -0.5,
+    "jump_mod": 12,
+    "max_bloom": 12,
+    "move_mod": 6,
+    "reset_delay": 0.2,
+    "reset_speed": 2
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Enchanted lamps fueled by earth spirits. While originally designed as an excavation tool they also make effective weapons. <BINDING_CAST1> throws a lamp that explodes on landing, <BINDING_CAST2> converts all Blocks around the point it lands into stone Blocks.",
+        "translation": "Von Erdgeistern mit Energie versorgte magische Lampen. Effektiv als Werkzeug und Waffe. Wirf eine Lampe, die beim Aufschlag explodiert (<BINDING_CAST1>), oder setz sie ein, um alle Blöcke um die Aufschlagstelle in Steinblöcke zu verwandeln (<BINDING_CAST2>)."
+      },
+      "es": {
+        "original": "Enchanted lamps fueled by earth spirits. While originally designed as an excavation tool they also make effective weapons. <BINDING_CAST1> throws a lamp that explodes on landing, <BINDING_CAST2> converts all Blocks around the point it lands into stone Blocks.",
+        "translation": "<BINDING_CAST1> para lanzar un farol que explota al impactar. <BINDING_CAST2> para lanzar un farol que convierte todos los bloques de la zona donde impacta en bloques de piedra."
+      },
+      "fr": {
+        "original": "Enchanted lamps fueled by earth spirits. While originally designed as an excavation tool they also make effective weapons. <BINDING_CAST1> throws a lamp that explodes on landing, <BINDING_CAST2> converts all Blocks around the point it lands into stone Blocks.",
+        "translation": "Des lampes enchantées par des esprits terrestres. Ces outils de terrassement constituent aussi des armes très efficaces. L'action principale (<BINDING_CAST1>) projette une lampe qui explose à l'impact, et l'action secondaire (<BINDING_CAST2>) transforme tous les blocs autour de son point d'impact en blocs de pierre."
+      },
+      "pt": {
+        "original": "Enchanted lamps fueled by earth spirits. While originally designed as an excavation tool they also make effective weapons. <BINDING_CAST1> throws a lamp that explodes on landing, <BINDING_CAST2> converts all Blocks around the point it lands into stone Blocks.",
+        "translation": "Lâmpadas encantadas alimentadas por espíritos da terra. Apesar de serem feitas para escavar, também são armas eficazes. <BINDING_CAST1> lança uma lâmpada que explode com o impacto, <BINDING_CAST2> converte todos os blocos ao redor do local onde ela cai em blocos de pedra."
+      },
+      "ru": {
+        "original": "Enchanted lamps fueled by earth spirits. While originally designed as an excavation tool they also make effective weapons. <BINDING_CAST1> throws a lamp that explodes on landing, <BINDING_CAST2> converts all Blocks around the point it lands into stone Blocks.",
+        "translation": "Волшебные светильники, содержат силу духов земли. Предназначенные для проведения раскопок, эти инструменты также могут служить эффективным оружием. <BINDING_CAST1> — бросок светильника со взрывом при ударе, <BINDING_CAST2> — все блоки вокруг точки попадания превращаются в камни."
+      }
+    },
+    "text": "Enchanted lamps fueled by earth spirits. While originally designed as an excavation tool they also make effective weapons. <BINDING_CAST1> throws a lamp that explodes on landing, <BINDING_CAST2> converts all Blocks around the point it lands into stone Blocks."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_trondson_W2",
+  "killscore_icon": "icon_killscore_trondson_lamp",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kobold Lamps",
+        "translation": "Kobold-Lampen"
+      },
+      "es": {
+        "original": "Kobold Lamps",
+        "translation": "Faroles kobold"
+      },
+      "fr": {
+        "original": "Kobold Lamps",
+        "translation": "Lampes Kobold"
+      },
+      "pt": {
+        "original": "Kobold Lamps",
+        "translation": "Lâmpadas de Kobold"
+      },
+      "ru": {
+        "original": "Kobold Lamps",
+        "translation": "Кобольдовые фонари"
+      }
+    },
+    "text": "Kobold Lamps"
+  },
+  "pickup_time": 0.8,
+  "prefab": "kobold_lamps",
+  "primary_fire_icon": "trondson_icon_W2_kobold_lamps",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 70,
+      "preview_max_range": 70,
+      "show_in_ads": false,
+      "type": "broken_circle"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "bullet": {
+        "hold_interval": 0.5,
+        "max_speed": 25,
+        "min_speed": 15,
+        "projectile_key": "projectile_trondson_kobold_lamps_primary",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 27,
+          "world_damage": 25
+        },
+        "impact": "impact_trondson_kobold_lamps_explosion",
+        "radius": 3,
+        "type": "splash_damage",
+        "unit_const_effects": [],
+        "unit_inst_effects": []
+      },
+      "timing": {
+        "attack_time": 0.5,
+        "pre_attack_time": 0.3
+      },
+      "type": "throw"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "bullet": {
+        "hold_interval": 0.5,
+        "max_speed": 25,
+        "min_speed": 15,
+        "projectile_key": "projectile_trondson_kobold_lamps_secondary",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "impact": "impact_trondson_kobold_lamps_explosion",
+        "instant": [
+          {
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 5,
+              "world_damage": 0
+            },
+            "radius": 3,
+            "type": "splash_damage",
+            "unit_const_effects": [],
+            "unit_inst_effects": []
+          },
+          {
+            "range": 3,
+            "replace_with": "block_stone",
+            "type": "replace_blocks"
+          }
+        ],
+        "type": "bunch"
+      },
+      "timing": {
+        "attack_time": 0.5,
+        "pre_attack_time": 0.3
+      },
+      "type": "throw"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_brick_trondson",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. As durable as a regular Brick Block, but exposure to damp has left moss growing in the cracks. ",
+        "translation": "Baublock. Hält genauso lange wie ein Grundbaustein, ist durch die Witterung nur mit Moos überwachsen."
+      },
+      "es": {
+        "original": "Building Block. As durable as a regular Brick Block, but exposure to damp has left moss growing in the cracks. ",
+        "translation": "Tan duradero como el bloque de ladrillos normal pero la exposición a la humedad hizo crecer musgo en sus grietas."
+      },
+      "fr": {
+        "original": "Building Block. As durable as a regular Brick Block, but exposure to damp has left moss growing in the cracks. ",
+        "translation": "Bloc de construction. Ces briques sont aussi solides que les briques normales, mais à cause de l'humidité, de la mousse a poussé dans les fissures."
+      },
+      "pt": {
+        "original": "Building Block. As durable as a regular Brick Block, but exposure to damp has left moss growing in the cracks. ",
+        "translation": "Bloco de construção. Tão resistente quanto um Bloco de Tijolo, mas a humidade gerou musgos nas rachaduras."
+      },
+      "ru": {
+        "original": "Building Block. As durable as a regular Brick Block, but exposure to damp has left moss growing in the cracks. ",
+        "translation": "Строительный блок. Столь же прочный, как и обычный кирпич, но замшелый из-за влажности. "
+      }
+    },
+    "text": "Building Block. As durable as a regular Brick Block, but exposure to damp has left moss growing in the cracks. "
+  },
+  "device_levels": [
+    "block_brick_trondson_lvl01",
+    "block_brick_trondson_lvl02",
+    "block_brick_trondson_lvl03",
+    "block_brick_trondson_lvl04",
+    "block_brick_trondson_lvl05",
+    "block_brick_trondson_lvl06",
+    "block_brick_trondson_lvl07",
+    "block_brick_trondson_lvl08",
+    "block_brick_trondson_lvl09",
+    "block_brick_trondson_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_brick",
+  "icon": "block_brick_trondson",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Mossy Brick",
+        "translation": "Moosbausteine"
+      },
+      "es": {
+        "original": "Mossy Brick",
+        "translation": "Ladrillo con musgo"
+      },
+      "fr": {
+        "original": "Mossy Brick",
+        "translation": "Briques moussues"
+      },
+      "pt": {
+        "original": "Mossy Brick",
+        "translation": "Tijolo com Musgo"
+      },
+      "ru": {
+        "original": "Mossy Brick",
+        "translation": "Мшалый кирпич"
+      }
+    },
+    "text": "Mossy Brick"
+  },
+  "scope": "public"
+}

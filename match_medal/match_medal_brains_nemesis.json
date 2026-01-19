@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_brains_nemesis",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You beat the nerds!",
+        "translation": "Du bist besser als die Streber!"
+      },
+      "es": {
+        "original": "You beat the nerds!",
+        "translation": "¡Le ganaste a los nerds!"
+      },
+      "fr": {
+        "original": "You beat the nerds!",
+        "translation": "Vous avez vaincu les intellos !"
+      },
+      "pt": {
+        "original": "You beat the nerds!",
+        "translation": "Você detonou os nerds!"
+      },
+      "ru": {
+        "original": "You beat the nerds!",
+        "translation": "Одержана победа над ботаниками!"
+      }
+    },
+    "text": "You beat the nerds!"
+  },
+  "icon": "medal_brain",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Brains Nemesis",
+        "translation": "Genie-Nemesis"
+      },
+      "es": {
+        "original": "Brains Nemesis",
+        "translation": "Némesis de los inteligentes"
+      },
+      "fr": {
+        "original": "Brains Nemesis",
+        "translation": "Fléau des cerveaux"
+      },
+      "pt": {
+        "original": "Brains Nemesis",
+        "translation": "Nêmesis Intelectual"
+      },
+      "ru": {
+        "original": "Brains Nemesis",
+        "translation": "Возмездие умным"
+      }
+    },
+    "text": "Brains Nemesis"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damage_brains": 1,
+    "kill_brains": 20
+  }
+}

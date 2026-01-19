@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_league_tier_rising_star",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_player_league_tier": 1
+  },
+  "scope": "public",
+  "steam_tag": "achievement_league_tier_rising_star"
+}

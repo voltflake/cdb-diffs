@@ -1,0 +1,31 @@
+{
+  "_id": "note_kill",
+  "category": "notification",
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "You've killed <PLAYER>!",
+        "translation": "Du hast <PLAYER> getötet!"
+      },
+      "es": {
+        "original": "You've killed <PLAYER>!",
+        "translation": "Mataste a <PLAYER>"
+      },
+      "fr": {
+        "original": "You've killed <PLAYER>!",
+        "translation": "Vous avez tué <PLAYER> !"
+      },
+      "pt": {
+        "original": "You've killed <PLAYER>!",
+        "translation": "Você matou <PLAYER>!"
+      },
+      "ru": {
+        "original": "You've killed <PLAYER>!",
+        "translation": "<PLAYER>\nпогибает от твоих рук!"
+      }
+    },
+    "text": "You've killed <PLAYER>!"
+  }
+}

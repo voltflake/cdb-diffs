@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_win_brains_1_duplicate",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "win_brains",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win a match with a Brains Role Hero",
+        "translation": "Gewinn ein Match mit einem Genie-Helden."
+      },
+      "es": {
+        "original": "Win a match with a Brains Role Hero",
+        "translation": "Gana una partida con un personaje de la clase Inteligencia"
+      },
+      "fr": {
+        "original": "Win a match with a Brains Role Hero",
+        "translation": "Remporter une partie avec un héros de la classe « Cerveaux »."
+      },
+      "pt": {
+        "original": "Win a match with a Brains Role Hero",
+        "translation": "Vencer uma partida com um herói no papel de Mente"
+      },
+      "ru": {
+        "original": "Win a match with a Brains Role Hero",
+        "translation": "Выиграй сражение героем «Голова»"
+      }
+    },
+    "text": "Win a match with a Brains Role Hero"
+  },
+  "friend_challenge_allowed": false,
+  "label": "brains",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fortify",
+        "translation": "Verstärkung"
+      },
+      "es": {
+        "original": "Fortify",
+        "translation": "Hasta la victoria, con inteligencia"
+      },
+      "fr": {
+        "original": "Fortify",
+        "translation": "Roi des fortifs"
+      },
+      "pt": {
+        "original": "Fortify",
+        "translation": "Fortificar"
+      },
+      "ru": {
+        "original": "Fortify",
+        "translation": "К обороне!"
+      }
+    },
+    "text": "Fortify"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_trondson_torpedo": 75
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

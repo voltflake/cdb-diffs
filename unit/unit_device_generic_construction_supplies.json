@@ -1,0 +1,74 @@
+{
+  "_id": "unit_device_generic_construction_supplies",
+  "allow_underwater": false,
+  "base_cost": 500,
+  "block_binding": "destroy",
+  "block_movement": false,
+  "build_time": 4,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 160,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "icon_map_editor": "killscroll_turret_icon",
+  "init_effects": [
+    "effect_device_construction_supply_aura"
+  ],
+  "killscore_icon": "killscroll_turret_icon",
+  "labels": [
+    "repairable"
+  ],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Construction Supplies",
+        "translation": "Bauvorräte"
+      },
+      "es": {
+        "original": "Construction Supplies",
+        "translation": "Materiales de construcción"
+      },
+      "fr": {
+        "original": "Construction Supplies",
+        "translation": "Matériel de construction"
+      },
+      "pt": {
+        "original": "Construction Supplies",
+        "translation": "Materiais de Construção"
+      },
+      "ru": {
+        "original": "Construction Supplies",
+        "translation": "Строительные материалы"
+      }
+    },
+    "text": "Construction Supplies"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/ConstructionSupplies",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

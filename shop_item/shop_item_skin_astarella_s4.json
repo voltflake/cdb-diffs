@@ -1,0 +1,91 @@
+{
+  "_id": "shop_item_skin_astarella_s4",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "unit_hero_astro",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Hol deine Leuchtstäbe raus, denn in diesem elektrisierten Ensemble ist Astarella immer bereit für eine Blockparty!"
+      },
+      "es": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Donde haya una fiesta electrónica, allí estará Astarella para bailar toda la noche hasta que la echen de la discoteca."
+      },
+      "fr": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Sortez vos bâtons fluo : Astarella est prête à faire la fête !"
+      },
+      "pt": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Saquem seus bastões fluorescentes - Astarella está pronta para uma rave nesta roupa elétrica!"
+      },
+      "ru": {
+        "original": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!",
+        "translation": "Доставайте светящиеся палочки: Astarella готова исполнить свой электрический номер на бис."
+      }
+    },
+    "text": "Get out your glowsticks - Astarella's ready to rave in this electric ensemble!"
+  },
+  "featured_image": "shop_astarella_s4_featured",
+  "free_to_try": false,
+  "image": "shop_astarella_s4",
+  "is_new": false,
+  "items": [
+    "skin_astro_s4"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Electricella",
+        "translation": "Electricella"
+      },
+      "es": {
+        "original": "Electricella",
+        "translation": "Electricella"
+      },
+      "fr": {
+        "original": "Electricella",
+        "translation": "Électricella"
+      },
+      "pt": {
+        "original": "Electricella",
+        "translation": "Eletricella"
+      },
+      "ru": {
+        "original": "Electricella",
+        "translation": "Электричелла"
+      }
+    },
+    "text": "Electricella"
+  },
+  "price_virtual": 0,
+  "release_date": "2014-12-20T12:00:00",
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    },
+    "text": "Excellent Skin"
+  }
+}

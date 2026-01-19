@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_daily_objective_10000",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "damage_base",
+      "type": "score"
+    },
+    {
+      "score": "damage_shield",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Deal as much damage to Objectives (Cubes and Bases) as you can before the timer runs out (Goal: 5,000)",
+        "translation": "Richte vor Ablauf der Zeit so viel Schaden bei Angriffszielen (Generatoren und Basen) an, wie du kannst (Ziel: 5.000)."
+      },
+      "es": {
+        "original": "Deal as much damage to Objectives (Cubes and Bases) as you can before the timer runs out (Goal: 5,000)",
+        "translation": "Causa 5000 puntos de daño a generadores o núcleos antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Deal as much damage to Objectives (Cubes and Bases) as you can before the timer runs out (Goal: 5,000)",
+        "translation": "Infliger le plus de dégâts aux objectifs (cubes et bases) avant la fin du chrono (objectif : 5 000 points de dégâts)."
+      },
+      "pt": {
+        "original": "Deal as much damage to Objectives (Cubes and Bases) as you can before the timer runs out (Goal: 5,000)",
+        "translation": "Causar o máximo de dano que puder em objetivos (cubos e bases) antes do tempo acabar (Objetivo: 5.000)"
+      },
+      "ru": {
+        "original": "Deal as much damage to Objectives (Cubes and Bases) as you can before the timer runs out (Goal: 5,000)",
+        "translation": "Нанеси объектам (кубы и базы) макс. кол-во повреждений (мин. 5000 ед.) за отведенное время."
+      }
+    },
+    "text": "Deal as much damage to Objectives (Cubes and Bases) as you can before the timer runs out (Goal: 5,000)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "objective",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Whack That Base - Daily",
+        "translation": "Ran an die Basis! - Täglich"
+      },
+      "es": {
+        "original": "Whack That Base - Daily",
+        "translation": "Destrucción nuclear"
+      },
+      "fr": {
+        "original": "Whack That Base - Daily",
+        "translation": "Bulldozer (quotidien)"
+      },
+      "pt": {
+        "original": "Whack That Base - Daily",
+        "translation": "Bate na Base - Diário"
+      },
+      "ru": {
+        "original": "Whack That Base - Daily",
+        "translation": "Сровняй базу с землей (24 часа)"
+      }
+    },
+    "text": "Whack That Base - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_sarge_bomb": 300
+  },
+  "scope": "public",
+  "total_value_required": 5000
+}

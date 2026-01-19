@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_cogwheel_pusher",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Cannon knockback is 50% more powerful / Cannon has 10% less ammo",
+        "translation": "+50 % Trefferwucht durch Kanonen / -10 % Kanonenmunition"
+      },
+      "es": {
+        "original": "Cannon knockback is 50% more powerful / Cannon has 10% less ammo",
+        "translation": "+50% daño de Cañón / -10% municiones de Cañón"
+      },
+      "fr": {
+        "original": "Cannon knockback is 50% more powerful / Cannon has 10% less ammo",
+        "translation": "Canon – Effet de recul : +50 % / Canon – Munitions : -10 %"
+      },
+      "pt": {
+        "original": "Cannon knockback is 50% more powerful / Cannon has 10% less ammo",
+        "translation": "O efeito de arremesso do Canhão é 50% mais poderoso / O Canhão possui 10% a menos de munição"
+      },
+      "ru": {
+        "original": "Cannon knockback is 50% more powerful / Cannon has 10% less ammo",
+        "translation": "При стрельбе из пушки врага будет отбрасывать на 50% дальше. / Боекомплект будет на 10% меньше."
+      }
+    },
+    "text": "Cannon knockback is 50% more powerful / Cannon has 10% less ammo"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_cogwheel_pusher",
+  "is_new": false,
+  "items": [
+    "perk_hero_cogwheel_pusher"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Pusher III",
+        "translation": "Gute Reise! III"
+      },
+      "es": {
+        "original": "Pusher III",
+        "translation": "Sacudón III"
+      },
+      "fr": {
+        "original": "Pusher III",
+        "translation": "Canonnade III"
+      },
+      "pt": {
+        "original": "Pusher III",
+        "translation": "Pressão III"
+      },
+      "ru": {
+        "original": "Pusher III",
+        "translation": "Пинок III"
+      }
+    },
+    "text": "Pusher"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

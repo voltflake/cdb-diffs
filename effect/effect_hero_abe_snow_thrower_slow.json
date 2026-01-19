@@ -1,0 +1,37 @@
+{
+  "_id": "effect_hero_abe_snow_thrower_slow",
+  "category": "effect",
+  "duration": 2,
+  "effect": {
+    "buffs": {
+      "dash_distance": -0.2,
+      "dash_time": 0.2,
+      "jump_height": -0.4,
+      "run_speed": -0.4,
+      "sprint_speed": -0.4,
+      "swim_speed": -0.4
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_slow",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "soft_control"
+  ],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/AbeSnowthrowerSlowDebuff",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/AbeSnowthrowerSlowDebuff",
+  "scope": "public",
+  "scores": 15
+}

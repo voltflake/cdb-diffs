@@ -1,0 +1,24 @@
+{
+  "_id": "effect_perk_killer_shield_onkill",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_perk_killer_shield_50",
+        "effect_perk_killer_shield_40",
+        "effect_perk_killer_shield_30",
+        "effect_perk_killer_shield_20",
+        "effect_perk_killer_shield_10"
+      ],
+      "instant": [],
+      "type": "bunch"
+    },
+    "type": "on_kill"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

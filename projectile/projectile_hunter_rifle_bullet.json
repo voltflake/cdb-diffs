@@ -1,0 +1,31 @@
+{
+  "_id": "projectile_hunter_rifle_bullet",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "timeout": 0.25,
+    "trigger_radius": 0,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 4,
+    "name": "AttachmentNode_SniperRifle",
+    "offset": {
+      "x": 0,
+      "y": 0.769,
+      "z": 0.113
+    }
+  },
+  "prefab": "Prefabs/Projectiles/LongshotRifleBullet",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 20,
+    "name": "AttachmentNode_SniperRifle",
+    "offset": {
+      "x": 0,
+      "y": 1.77,
+      "z": 0.12
+    }
+  }
+}

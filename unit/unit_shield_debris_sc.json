@@ -1,0 +1,63 @@
+{
+  "_id": "unit_shield_debris_sc",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": true,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "init_effects": [
+    "effect_device_immunity_jinx",
+    "effect_device_immunity_bleed"
+  ],
+  "killscore_icon": "",
+  "labels": [
+    "shield_generator_destroyed"
+  ],
+  "level": 1,
+  "material": "material_shield_gen",
+  "minimap_type": "shield_generator",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Cube Generator Debris",
+        "translation": "Generator-Trümmer"
+      },
+      "es": {
+        "original": "Cube Generator Debris",
+        "translation": "Restos del generador"
+      },
+      "fr": {
+        "original": "Cube Generator Debris",
+        "translation": "Débris de cube générateur"
+      },
+      "pt": {
+        "original": "Cube Generator Debris",
+        "translation": "Restos de Gerador Cúbico"
+      },
+      "ru": {
+        "original": "Cube Generator Debris",
+        "translation": "Обломки куба-генератора"
+      }
+    },
+    "text": "Cube Generator Debris"
+  },
+  "pivot_type": "zero",
+  "prefab": "Prefabs/Objects/FlatCubeDebris",
+  "scope": "public",
+  "size": {
+    "x": 7,
+    "y": 1,
+    "z": 7
+  },
+  "treat_hits_as_owner_hits": false
+}

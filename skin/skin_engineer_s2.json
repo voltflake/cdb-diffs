@@ -1,0 +1,49 @@
+{
+  "_id": "skin_engineer_s2",
+  "bundle": "character_engineer",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_engineer"
+  },
+  "fps_bundle": "fps_engineer_s2",
+  "fps_prefab": "Prefabs/Player/EngineerPlayerS2",
+  "hero_key": "unit_hero_engineer",
+  "icon_portrait": "portrait_engineer_italianworker",
+  "icon_portrait_profile": "shop_tony_s2",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "tony_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "tony_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Weekend Tony",
+        "translation": "Wochenend-Tony"
+      },
+      "es": {
+        "original": "Weekend Tony",
+        "translation": "Tony de fin de semana"
+      },
+      "fr": {
+        "original": "Weekend Tony",
+        "translation": "Tony en week-end"
+      },
+      "pt": {
+        "original": "Weekend Tony",
+        "translation": "Tony Dominical"
+      },
+      "ru": {
+        "original": "Weekend Tony",
+        "translation": "Воскресный Tony"
+      }
+    },
+    "text": "Weekend Tony"
+  },
+  "prefab": "Prefabs/Units/EngineerS2",
+  "scope": "public"
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_sandbag_sarge",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. Just as durable as the normal sandbag but camouflaged for jungle warfare.",
+        "translation": "Baublock. Hält genauso lange wie ein normaler Sandsack, ist jedoch für die Dschungelkriegsführung getarnt."
+      },
+      "es": {
+        "original": "Building Block. Just as durable as the normal sandbag but camouflaged for jungle warfare.",
+        "translation": "Tan duradero como el bloque de arena normal pero camuflado para escenarios selváticos."
+      },
+      "fr": {
+        "original": "Building Block. Just as durable as the normal sandbag but camouflaged for jungle warfare.",
+        "translation": "Bloc de construction. Aussi résistant que le bloc de sable ordinaire, mais presque invisible dans la jungle."
+      },
+      "pt": {
+        "original": "Building Block. Just as durable as the normal sandbag but camouflaged for jungle warfare.",
+        "translation": "Bloco de construção. Tão resistente quanto o saco de areia normal, mas camuflado para batalhas na selva."
+      },
+      "ru": {
+        "original": "Building Block. Just as durable as the normal sandbag but camouflaged for jungle warfare.",
+        "translation": "Блок. Такой же прочный, как и обычный мешок с песком, но с камуфляжной раскраской под джунгли."
+      }
+    },
+    "text": "Building Block. Just as durable as the normal sandbag but camouflaged for jungle warfare."
+  },
+  "device_levels": [
+    "block_sandbag_sarge_lvl01",
+    "block_sandbag_sarge_lvl02",
+    "block_sandbag_sarge_lvl03",
+    "block_sandbag_sarge_lvl04",
+    "block_sandbag_sarge_lvl05",
+    "block_sandbag_sarge_lvl06",
+    "block_sandbag_sarge_lvl07",
+    "block_sandbag_sarge_lvl08",
+    "block_sandbag_sarge_lvl09",
+    "block_sandbag_sarge_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_sandbag",
+  "icon": "block_sandbag_seargent",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Camo Sandbag",
+        "translation": "Tarnsandsack"
+      },
+      "es": {
+        "original": "Camo Sandbag",
+        "translation": "Arena camuflada"
+      },
+      "fr": {
+        "original": "Camo Sandbag",
+        "translation": "Bloc de sable camouflé"
+      },
+      "pt": {
+        "original": "Camo Sandbag",
+        "translation": "Saco de Areia Camuflado"
+      },
+      "ru": {
+        "original": "Camo Sandbag",
+        "translation": "Камуфляжный мешок с песком"
+      }
+    },
+    "text": "Camo Sandbag"
+  },
+  "scope": "public"
+}

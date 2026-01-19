@@ -1,0 +1,10 @@
+{
+  "_id": "material_glue",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_mud",
+  "block_falling_impact_sound": "Play_mud_impact",
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_mud",
+  "footstep_surface_name": "Glue",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_mud",
+  "scope": "public"
+}

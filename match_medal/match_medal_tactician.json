@@ -1,0 +1,57 @@
+{
+  "_id": "match_medal_tactician",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You make music with buffs and debuffs!",
+        "translation": "Gemeinsam sind wir stark!"
+      },
+      "es": {
+        "original": "You make music with buffs and debuffs!",
+        "translation": "¡Haces música con todo lo que aportas!"
+      },
+      "fr": {
+        "original": "You make music with buffs and debuffs!",
+        "translation": "Vous composez une mélodie d'effets négatifs et positifs !"
+      },
+      "pt": {
+        "original": "You make music with buffs and debuffs!",
+        "translation": "Ninguém entende de tática como você!"
+      },
+      "ru": {
+        "original": "You make music with buffs and debuffs!",
+        "translation": "Усиления, ослабления... Для тебя это просто музыка!"
+      }
+    },
+    "text": "You make music with buffs and debuffs!"
+  },
+  "icon": "medal_fieldleader",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tactician",
+        "translation": "Taktiker"
+      },
+      "es": {
+        "original": "Tactician",
+        "translation": "Táctica práctica"
+      },
+      "fr": {
+        "original": "Tactician",
+        "translation": "Fin stratège"
+      },
+      "pt": {
+        "original": "Tactician",
+        "translation": "Estrategista"
+      },
+      "ru": {
+        "original": "Tactician",
+        "translation": "Непревзойденный стратег"
+      }
+    },
+    "text": "Tactician"
+  },
+  "scope": "public",
+  "server_counters": {}
+}

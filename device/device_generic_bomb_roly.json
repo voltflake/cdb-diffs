@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_bomb_roly",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Straight outta the junkyard, this explosive device is just as powerful as normal Dynamite.",
+        "translation": "Geräteblock. Direkt vom Schrottplatz kommend ist dieses Dynamit nichtsdestotrotz genauso wirksam wie die herkömmliche Variante."
+      },
+      "es": {
+        "original": "Device Block. Straight outta the junkyard, this explosive device is just as powerful as normal Dynamite.",
+        "translation": "De iguales características que la dinamita normal, pese a su aspecto diferente."
+      },
+      "fr": {
+        "original": "Device Block. Straight outta the junkyard, this explosive device is just as powerful as normal Dynamite.",
+        "translation": "Dispositif. Tout droit sorti de la décharge, ce dispositif explosif est aussi puissant que la dynamite ordinaire."
+      },
+      "pt": {
+        "original": "Device Block. Straight outta the junkyard, this explosive device is just as powerful as normal Dynamite.",
+        "translation": "Bloco de dispositivo. Vindo direto do ferro-velho, este dispositivo explosivo é tão poderoso quanto o dinamite normal."
+      },
+      "ru": {
+        "original": "Device Block. Straight outta the junkyard, this explosive device is just as powerful as normal Dynamite.",
+        "translation": "Устройство. Это взрывное устройство прямо со свалки является таким же мощным, как обычный динамит."
+      }
+    },
+    "text": "Device Block. Straight outta the junkyard, this explosive device is just as powerful as normal Dynamite."
+  },
+  "device_levels": [
+    "unit_device_generic_bomb_roly_lvl01",
+    "unit_device_generic_bomb_roly_lvl02",
+    "unit_device_generic_bomb_roly_lvl03",
+    "unit_device_generic_bomb_roly_lvl04",
+    "unit_device_generic_bomb_roly_lvl05",
+    "unit_device_generic_bomb_roly_lvl06",
+    "unit_device_generic_bomb_roly_lvl07",
+    "unit_device_generic_bomb_roly_lvl08",
+    "unit_device_generic_bomb_roly_lvl09",
+    "unit_device_generic_bomb_roly_lvl10"
+  ],
+  "full_block": false,
+  "ghost_radius": 3,
+  "group_key": "device_group_generic_bomb",
+  "icon": "block_bomb_roly",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Scrap Dynamite",
+        "translation": "Altstoff-Dynamit"
+      },
+      "es": {
+        "original": "Scrap Dynamite",
+        "translation": "Electrodinamita"
+      },
+      "fr": {
+        "original": "Scrap Dynamite",
+        "translation": "Dynamite de récup'"
+      },
+      "pt": {
+        "original": "Scrap Dynamite",
+        "translation": "Dinamite de Sucata"
+      },
+      "ru": {
+        "original": "Scrap Dynamite",
+        "translation": "Утильный динамит"
+      }
+    },
+    "text": "Scrap Dynamite"
+  },
+  "scope": "public"
+}

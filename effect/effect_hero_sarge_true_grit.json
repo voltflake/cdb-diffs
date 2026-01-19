@@ -1,0 +1,16 @@
+{
+  "_id": "effect_hero_sarge_true_grit",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_hero_sarge_regen_health"
+    ],
+    "health_threshold": 0.5,
+    "type": "on_low_health"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

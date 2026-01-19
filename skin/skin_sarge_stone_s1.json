@@ -1,0 +1,49 @@
+{
+  "_id": "skin_sarge_stone_s1",
+  "bundle": "character_sergeant",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_sergeant_s1",
+  "fps_prefab": "Prefabs/Player/SergeantPlayerS1",
+  "hero_key": "unit_hero_sarge_stone",
+  "icon_portrait": "portrait_sergeant_freedomfighter",
+  "icon_portrait_profile": "shop_sarge",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "'Sarge' Stone",
+        "translation": "'Sarge' Stone"
+      },
+      "es": {
+        "original": "'Sarge' Stone",
+        "translation": "Sarge Stone"
+      },
+      "fr": {
+        "original": "'Sarge' Stone",
+        "translation": "'Sarge' Stone"
+      },
+      "pt": {
+        "original": "'Sarge' Stone",
+        "translation": "\"Sarge\" Stone"
+      },
+      "ru": {
+        "original": "'Sarge' Stone",
+        "translation": "'Sarge' Stone"
+      }
+    },
+    "text": "'Sarge' Stone"
+  },
+  "prefab": "Prefabs/Units/SergeantS1",
+  "scope": "public"
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "unit_device_generic_ammo_resupply_djinn_lvl08",
+  "allow_underwater": false,
+  "base_cost": 180,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 2.5,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "device",
+  "enabled_effects": [
+    "effect_device_ammo_resupply_aura_lvl05"
+  ],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 140,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "enemy_reward": 75,
+      "mining": true,
+      "player_reward": 100
+    }
+  },
+  "icon_map_editor": "block_ammo_djinn",
+  "indicator": {
+    "display_range": 20,
+    "icon": "wsi_ammoblock"
+  },
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "repairable",
+    "ammmo_supply"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_ammokit"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_ammokit"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": true,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_metal",
+  "minimap_type": "ammo_supply",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Ifrits goldene Munitionskiste"
+      },
+      "es": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Caja de municiones dorada"
+      },
+      "fr": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Caisse de munitions dorée de l'ifrit"
+      },
+      "pt": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Caixote de Munição Dourado de Ifrit"
+      },
+      "ru": {
+        "original": "Ifrit's Golden Ammo Crate",
+        "translation": "Золотой ящик ифрита с боеприпасами"
+      }
+    },
+    "text": "Ifrit's Golden Ammo Crate"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/AmmoBoxDjinn",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

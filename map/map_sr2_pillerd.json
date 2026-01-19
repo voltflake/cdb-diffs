@@ -1,0 +1,438 @@
+{
+  "_id": "map_sr2_pillerd",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 131,
+        "g": 235,
+        "r": 250
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "barrier_1_team_1": 63.5,
+      "barrier_1_team_2": 104.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 168.5,
+      "kill_position": 1.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 1.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 168,
+      "y": 34,
+      "z": 56
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 13.5,
+          "y": 18,
+          "z": 28.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 154.5,
+          "y": 18,
+          "z": 27.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 22,
+          "y": 15,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 18,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 17.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 17.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 53.5,
+          "y": 17.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 53.5,
+          "y": 17.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 48.5,
+          "y": 20.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 48.5,
+          "y": 20.5,
+          "z": 10.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 17.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 16,
+          "z": 5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 16,
+          "z": 51
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 18,
+          "z": 44
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 18,
+          "z": 12
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 27,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 84,
+          "y": 27,
+          "z": 20.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 142,
+          "y": 15,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 149.5,
+          "y": 17.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 149.5,
+          "y": 17.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 114.5,
+          "y": 17.5,
+          "z": 27.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 114.5,
+          "y": 17.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 119.5,
+          "y": 20.5,
+          "z": 10.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 119.5,
+          "y": 20.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 139.5,
+          "y": 17.5,
+          "z": 23.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      }
+    ],
+    "version": 109
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Staggered columns punctuate the landscape, duck and cover to the objective. One Base.",
+        "translation": "Diese Landschaft ist voller Säulen. Nutzt sie als Deckung und arbeitet euch zum Ziel vor. Eine Basis."
+      },
+      "es": {
+        "original": "Staggered columns punctuate the landscape, duck and cover to the objective. One Base.",
+        "translation": "Las columnas acentúan el paisaje.\nUn núcleo."
+      },
+      "fr": {
+        "original": "Staggered columns punctuate the landscape, duck and cover to the objective. One Base.",
+        "translation": "D'immenses colonnes éparpillées recouvrent le terrain. Déplacez-vous à couvert pour atteindre l'objectif ! Une base."
+      },
+      "pt": {
+        "original": "Staggered columns punctuate the landscape, duck and cover to the objective. One Base.",
+        "translation": "Colunas tortas entrecortam a paisagem. Use-as como cobertura para chegar ao objetivo. Uma Base."
+      },
+      "ru": {
+        "original": "Staggered columns punctuate the landscape, duck and cover to the objective. One Base.",
+        "translation": "Поле боя — это исписанный лист бумаги, а колонны — знаки препинания на нем. Они — вокруг цели, закрывают ее. Одна база."
+      }
+    },
+    "text": "Staggered columns punctuate the landscape, duck and cover to the objective. One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2016/04/arena-pillerd-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2016/04/arena-pillerd-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Pillerd",
+        "translation": "Pillerd"
+      },
+      "es": {
+        "original": "Pillerd",
+        "translation": "Pillerd"
+      },
+      "fr": {
+        "original": "Pillerd",
+        "translation": "Pillerd"
+      },
+      "pt": {
+        "original": "Pillerd",
+        "translation": "Pillerd"
+      },
+      "ru": {
+        "original": "Pillerd",
+        "translation": "Pillerd"
+      }
+    },
+    "text": "Pillerd"
+  },
+  "scope": "public"
+}

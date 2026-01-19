@@ -1,0 +1,35 @@
+{
+  "_id": "note_teammate_follow_me",
+  "category": "notification",
+  "minimap_notify_prefab": "FollowMe",
+  "player_notify_sound": "command_follow_me",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> asks you to follow them.",
+        "translation": "<PLAYER>: Mir nach!"
+      },
+      "es": {
+        "original": "<PLAYER> asks you to follow them.",
+        "translation": "<PLAYER> te pide que vayas allí"
+      },
+      "fr": {
+        "original": "<PLAYER> asks you to follow them.",
+        "translation": "<PLAYER> vous demande de l'accompagner."
+      },
+      "pt": {
+        "original": "<PLAYER> asks you to follow them.",
+        "translation": "<PLAYER> pede para você seguir."
+      },
+      "ru": {
+        "original": "<PLAYER> asks you to follow them.",
+        "translation": "<PLAYER>\nпросит следовать за ним."
+      }
+    },
+    "text": "<PLAYER> asks you to follow them."
+  },
+  "world_notify_icon": "wsi_followme"
+}

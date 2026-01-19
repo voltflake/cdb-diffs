@@ -1,0 +1,501 @@
+{
+  "_id": "unit_hero_kira",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_kira_jpop_star",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_skills",
+    "crouch_speed": 1.5,
+    "default_devices": [
+      "device_block_brick",
+      "device_block_glue",
+      "device_generic_bear_trap",
+      "device_block_bounce",
+      "device_block_fast_movement"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_kira_mobile_phone",
+      "gear_kira_uzi",
+      "gear_kira_katty_launcher"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Turns any firefight into a music video, granting Kira unlimited ammo for her weapons for a short duration. Nearby allies also gain a boost to reload speed while the effect lasts.",
+              "translation": "Verwandelt jeden Kampf in ein Musikvideo und Kira erhält für kurze Zeit unbegrenzte Munitionsvorräte. Nahe Verbündete können in dieser Zeit schneller nachladen."
+            },
+            "es": {
+              "original": "Turns any firefight into a music video, granting Kira unlimited ammo for her weapons for a short duration. Nearby allies also gain a boost to reload speed while the effect lasts.",
+              "translation": "Kira convierte las peleas en videoclips musicales y recibe munición ilimitada por un breve período. Los aliados cercanos recargan sus armas más rápido mientras dura el efecto."
+            },
+            "fr": {
+              "original": "Turns any firefight into a music video, granting Kira unlimited ammo for her weapons for a short duration. Nearby allies also gain a boost to reload speed while the effect lasts.",
+              "translation": "Transforme les combats en clip vidéo, et confère à Kira des munitions illimitées pendant un court laps de temps. Confère également un effet de rechargement plus rapide à ses alliés à proximité."
+            },
+            "pt": {
+              "original": "Turns any firefight into a music video, granting Kira unlimited ammo for her weapons for a short duration. Nearby allies also gain a boost to reload speed while the effect lasts.",
+              "translation": "Transforma qualquer troca de tiros em clipe de música e proporciona a Kira munição ilimitada para suas armas por um curto período. Os aliados próximos também recebem um aumento na velocidade de recarregamento de suas armas enquanto o efeito durar."
+            },
+            "ru": {
+              "original": "Turns any firefight into a music video, granting Kira unlimited ammo for her weapons for a short duration. Nearby allies also gain a boost to reload speed while the effect lasts.",
+              "translation": "Если Kira нужно сделать передышку и ненадолго получить неиссякаемый боекомплект, она превращает бой в музыкальный видеоклип. Если в это время рядом будут ее товарищи, они смогут быстро перезарядить оружие."
+            }
+          },
+          "text": "Turns any firefight into a music video, granting Kira unlimited ammo for her weapons for a short duration. Nearby allies also gain a boost to reload speed while the effect lasts."
+        },
+        "icon": "activeability_icon_kira",
+        "name": {
+          "data": {
+            "de": {
+              "original": "J-POP Star",
+              "translation": "J-POP-Star"
+            },
+            "es": {
+              "original": "J-POP Star",
+              "translation": "Estrella pop"
+            },
+            "fr": {
+              "original": "J-POP Star",
+              "translation": "Star de la J-pop"
+            },
+            "pt": {
+              "original": "J-POP Star",
+              "translation": "Estrela J-POP"
+            },
+            "ru": {
+              "original": "J-POP Star",
+              "translation": "Звезда японской поп-музыки"
+            }
+          },
+          "text": "J-POP Star"
+        }
+      },
+      "construction": 0.6,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Schwierigkeit: Mittel"
+          },
+          "es": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Nivel: Intermedio"
+          },
+          "fr": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Difficulté : intermédiaire"
+          },
+          "pt": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Dificuldade: Intermediária"
+          },
+          "ru": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Сложность: любитель"
+          }
+        },
+        "text": "Difficulty: Intermediate"
+      },
+      "difficulty": "medium",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Mobility | Utility | Slayer",
+            "translation": "Mobilität | Versorgung | Berserker"
+          },
+          "es": {
+            "original": "Mobility | Utility | Slayer",
+            "translation": "Movilidad | Utilidad | Exterminio"
+          },
+          "fr": {
+            "original": "Mobility | Utility | Slayer",
+            "translation": "Mobilité | Support | Dégâts"
+          },
+          "pt": {
+            "original": "Mobility | Utility | Slayer",
+            "translation": "Mobilidade | Utilitários | Extermínio"
+          },
+          "ru": {
+            "original": "Mobility | Utility | Slayer",
+            "translation": "Мобильность | Универсальность | Убийца"
+          }
+        },
+        "text": "Mobility | Utility | Slayer"
+      },
+      "icon_portrait": "portrait_kiraS1",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_kira_sk1",
+      "icon_portrait_profile": "shop_kira",
+      "learning_video": "hero_kira.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "A deceptively cute and deadly Yakuza enforcer, Kira-chan cares equally about killing her targets and looking adorable while doing so.",
+            "translation": "Eine trügerisch niedliche, tödliche Vollstreckerin der Yakuza. Kira-chan macht ihren ahnungslosen Gegnern blitzschnell den Garaus."
+          },
+          "es": {
+            "original": "A deceptively cute and deadly Yakuza enforcer, Kira-chan cares equally about killing her targets and looking adorable while doing so.",
+            "translation": "Nunca creerías que alguien tan bonita y delicada podría ser miembro de la temible yakuza... Y es que ella nunca quiere perder su atractivo, ¡incluso cuando mata a sus enemigos!"
+          },
+          "fr": {
+            "original": "A deceptively cute and deadly Yakuza enforcer, Kira-chan cares equally about killing her targets and looking adorable while doing so.",
+            "translation": "Yakuza impitoyable au charme trompeur, Kira-chan n'a qu'un seul objectif : tuer ses cibles tout en gardant son look kawaii."
+          },
+          "pt": {
+            "original": "A deceptively cute and deadly Yakuza enforcer, Kira-chan cares equally about killing her targets and looking adorable while doing so.",
+            "translation": "Não se deixe enganar pela aparência fofa desta agente da Yakuza; Kira-chan é altamente fatal e foca tanto em matar seus inimigos quanto em fazê-lo da forma mais graciosa possível."
+          },
+          "ru": {
+            "original": "A deceptively cute and deadly Yakuza enforcer, Kira-chan cares equally about killing her targets and looking adorable while doing so.",
+            "translation": "Красота бывает смертельно обманчива, и Kira-chan, — жестокая убийца из клана якудзы, — яркий тому пример. Она не просто убивает своих жертв, она делает это красиво."
+          }
+        },
+        "text": "A deceptively cute and deadly Yakuza enforcer, Kira-chan cares equally about killing her targets and looking adorable while doing so."
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "J-Pop Assassin",
+            "translation": "J-Pop-Assassine"
+          },
+          "es": {
+            "original": "J-Pop Assassin",
+            "translation": "Cantante adorable"
+          },
+          "fr": {
+            "original": "J-Pop Assassin",
+            "translation": "Assassin kawaii"
+          },
+          "pt": {
+            "original": "J-Pop Assassin",
+            "translation": "Assassina J-Pop"
+          },
+          "ru": {
+            "original": "J-Pop Assassin",
+            "translation": "Ассасин (звезда японской поп-музыки)"
+          }
+        },
+        "text": "J-Pop Assassin"
+      },
+      "mobility": 0.6,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Kira-chan thrives on defeating opponents, regenerating health and becoming resistant to damage for a short time whenever she kills an enemy Hero.",
+              "translation": "Kira-chan geht im Kampf richtig auf. Wann immer sie einen Gegner tötet, regeneriert sie Gesundheit und wird für kurze Zeit immun gegenüber Schaden."
+            },
+            "es": {
+              "original": "Kira-chan thrives on defeating opponents, regenerating health and becoming resistant to damage for a short time whenever she kills an enemy Hero.",
+              "translation": "Kira-Chan regenera su salud y se vuelve resistente al daño por un breve período cada vez que mata a un rival."
+            },
+            "fr": {
+              "original": "Kira-chan thrives on defeating opponents, regenerating health and becoming resistant to damage for a short time whenever she kills an enemy Hero.",
+              "translation": "Kira-chan est une tueuse née. Elle récupère des points de vie et résiste aux dégâts pendant un court laps de temps dès qu'elle tue un ennemi."
+            },
+            "pt": {
+              "original": "Kira-chan thrives on defeating opponents, regenerating health and becoming resistant to damage for a short time whenever she kills an enemy Hero.",
+              "translation": "Kira-chan sabe bem como derrotar seus oponentes, regenerando pontos e vida e se tornando resistente a danos por um curto período sempre que mata um herói inimigo."
+            },
+            "ru": {
+              "original": "Kira-chan thrives on defeating opponents, regenerating health and becoming resistant to damage for a short time whenever she kills an enemy Hero.",
+              "translation": "Чем больше врагов убьет Kira-chan, тем лучше для нее. Стоит ей убить вражеского героя, как ее раны тут же начнут заживать. Кроме того, она ненадолго становится бессмертной."
+            }
+          },
+          "text": "Kira-chan thrives on defeating opponents, regenerating health and becoming resistant to damage for a short time whenever she kills an enemy Hero."
+        },
+        "icon": "passive_kira_killthrill",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Thrill Kill",
+              "translation": "Thrill-Kill"
+            },
+            "es": {
+              "original": "Thrill Kill",
+              "translation": "Emoción perversa"
+            },
+            "fr": {
+              "original": "Thrill Kill",
+              "translation": "Instinct de tueuse"
+            },
+            "pt": {
+              "original": "Thrill Kill",
+              "translation": "Emoção Assassina"
+            },
+            "ru": {
+              "original": "Thrill Kill",
+              "translation": "Кровавый угар"
+            }
+          },
+          "text": "Thrill Kill"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.5
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_kira_on_kill"
+    ],
+    "run_speed": 4.5,
+    "skins": [
+      "skin_kira_s1",
+      "skin_kira_s2",
+      "skin_kira_s3",
+      "skin_kira_s4"
+    ],
+    "special_devices": [
+      "device_kira_portal"
+    ],
+    "sprint_speed": 8,
+    "swim_speed": 2.5,
+    "swim_sprint_speed": 4,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Diva"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kira_diva"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Pink Camo Sandbag"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_sandbag_kira",
+          "badge_icon_kira_pink_camo_sandbag"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Kawaii"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kira_kawaii"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Pink Bounce Pad"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_bounce_kira",
+          "badge_icon_kira_pink_bounce_pad"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Kitties!"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_kira_1"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Kitty Doll"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kira_kitty_doll"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Otaku"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kira_otaku"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kira_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Pop Idol"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kira_pop_idol"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Pretty!"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_kira_2"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Microphone"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kira_microphone"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Shooting Star"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kira_shooting_star"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "portrait_kiraS1",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kira-chan",
+        "translation": "Kira-chan"
+      },
+      "es": {
+        "original": "Kira-chan",
+        "translation": "Kira-Chan"
+      },
+      "fr": {
+        "original": "Kira-chan",
+        "translation": "Kira-chan"
+      },
+      "pt": {
+        "original": "Kira-chan",
+        "translation": "Kira-chan"
+      },
+      "ru": {
+        "original": "Kira-chan",
+        "translation": "Kira-chan"
+      }
+    },
+    "text": "Kira-chan"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

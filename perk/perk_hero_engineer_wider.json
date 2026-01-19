@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_engineer_wider",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 6 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+6 Radiuserweiterung von Tonys aktiver Fähigkeit 'Besser, schneller, härter!' / +5 Sekunden Aufladezeit der aktiven Fähigkeit"
+      },
+      "es": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 6 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "+6 espacios radio de la destreza Construcción rápida / +5 segundos tiempo de recarga de la destreza activa"
+      },
+      "fr": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 6 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Construction express – Portée : +6 / Construction express – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 6 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a área afetada pela habilidade ativa Veloz e Furioso de Tony em 6 / Aumenta o tempo de espera da Habilidade Ativa em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 6 / Increases Active Ability cooldown by 5 seconds",
+        "translation": "Повышает радиус действия активной способности Tony Быстрее, выше, сильнее на 6 / Повышает время перезарядки активной способности на 5 сек."
+      }
+    },
+    "text": "Increases the radius of Tony's Better, Faster, Stronger Active Ability by 6 / Increases Active Ability cooldown by 15 seconds"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_engineer",
+  "icon": "shop_perk_hero_engineer_wider",
+  "label": "wider",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Wider",
+        "translation": "Weiter"
+      },
+      "es": {
+        "original": "Wider",
+        "translation": "Labores extendidas"
+      },
+      "fr": {
+        "original": "Wider",
+        "translation": "Et que ça saute"
+      },
+      "pt": {
+        "original": "Wider",
+        "translation": "Amplitude"
+      },
+      "ru": {
+        "original": "Wider",
+        "translation": "Шире"
+      }
+    },
+    "text": "Wider"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_engineer_bfs_wider",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

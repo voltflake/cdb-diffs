@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_radar_engineer",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Geräteblock. Cogwheel baut sie sich mit ein paar extra Bolzen zusammen, aber sie funktionieren genauso gut wie die normalen Radare."
+      },
+      "es": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "De iguales características que los radares, pese a su aspecto diferente."
+      },
+      "fr": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Dispositif. Cogwheel l'a fabriqué avec quelques boulons, mais il fonctionne aussi bien que n'importe quel autre radar."
+      },
+      "pt": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Bloco de dispositivo. Cogwheel monta estes radares com alguns rebites extras, mas eles funcionam tão bem quanto os normais."
+      },
+      "ru": {
+        "original": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars.",
+        "translation": "Устройство. Cogwheel делает такие с использованием еще нескольких болтов, но работают они так же, как и обычные радары."
+      }
+    },
+    "text": "Device Block. Cogwheel slaps these together with just a few extra bolts, but they work just as well as the normal Radars."
+  },
+  "device_levels": [
+    "unit_device_generic_radar_engineer_lvl01",
+    "unit_device_generic_radar_engineer_lvl02",
+    "unit_device_generic_radar_engineer_lvl03",
+    "unit_device_generic_radar_engineer_lvl04",
+    "unit_device_generic_radar_engineer_lvl05",
+    "unit_device_generic_radar_engineer_lvl06",
+    "unit_device_generic_radar_engineer_lvl07",
+    "unit_device_generic_radar_engineer_lvl08",
+    "unit_device_generic_radar_engineer_lvl09",
+    "unit_device_generic_radar_engineer_lvl10"
+  ],
+  "full_block": true,
+  "ghost_radius": 8,
+  "group_key": "device_group_generic_radar",
+  "icon": "block_radar_engineer",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bolt Radar",
+        "translation": "Bolzenradar"
+      },
+      "es": {
+        "original": "Bolt Radar",
+        "translation": "Radar plástico"
+      },
+      "fr": {
+        "original": "Bolt Radar",
+        "translation": "Radar à boulons"
+      },
+      "pt": {
+        "original": "Bolt Radar",
+        "translation": "Radar Rebitado"
+      },
+      "ru": {
+        "original": "Bolt Radar",
+        "translation": "Винтовой радар"
+      }
+    },
+    "text": "Bolt Radar"
+  },
+  "scope": "public"
+}

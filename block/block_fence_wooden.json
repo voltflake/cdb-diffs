@@ -1,0 +1,82 @@
+{
+  "_id": "block_fence_wooden",
+  "block_id": 40,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 4
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_wood",
+    "prefabs": [
+      {
+        "icon": "block_fence_wooden",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Barrier Wooden",
+              "translation": "Holzbarriere"
+            },
+            "es": {
+              "original": "Barrier Wooden",
+              "translation": "Valla de madera"
+            },
+            "fr": {
+              "original": "Barrier Wooden",
+              "translation": "Barrière en bois"
+            },
+            "pt": {
+              "original": "Barrier Wooden",
+              "translation": "Barreira de Madeira"
+            },
+            "ru": {
+              "original": "Barrier Wooden",
+              "translation": "Деревянный барьер"
+            }
+          },
+          "text": "Barrier Wooden"
+        },
+        "prefab": "Prefabs/Blocks/FenceWooden"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

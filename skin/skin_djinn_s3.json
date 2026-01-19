@@ -1,0 +1,49 @@
+{
+  "_id": "skin_djinn_s3",
+  "bundle": "character_djinn",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_farah"
+  },
+  "fps_bundle": "fps_djinn_s3",
+  "fps_prefab": "Prefabs/Player/DjinnPlayerS3",
+  "hero_key": "unit_hero_djinn",
+  "icon_portrait": "portrait_djinnS3",
+  "icon_portrait_profile": "shop_genie_s3",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "farah_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "farah_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nightmare Genie",
+        "translation": "Albtraumgenie"
+      },
+      "es": {
+        "original": "Nightmare Genie",
+        "translation": "Genie fantasma"
+      },
+      "fr": {
+        "original": "Nightmare Genie",
+        "translation": "Mauvais génie"
+      },
+      "pt": {
+        "original": "Nightmare Genie",
+        "translation": "Gênio dos Pesadelos"
+      },
+      "ru": {
+        "original": "Nightmare Genie",
+        "translation": "Genie кошмаров"
+      }
+    },
+    "text": "Nightmare Genie"
+  },
+  "prefab": "Prefabs/Units/DjinnS3",
+  "scope": "public"
+}

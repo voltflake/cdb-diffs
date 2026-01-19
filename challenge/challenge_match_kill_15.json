@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_kill_15",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "kills",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Kill 15 enemy Heroes in one match",
+        "translation": "[Draft] Töte 15 Gegner in einem Match."
+      },
+      "es": {
+        "original": "[Draft] Kill 15 enemy Heroes in one match",
+        "translation": "[DRAFT] Mata a 15 enemigos en una partida"
+      },
+      "fr": {
+        "original": "[Draft] Kill 15 enemy Heroes in one match",
+        "translation": "[Draft] Faire 15 victimes en une partie."
+      },
+      "pt": {
+        "original": "[Draft] Kill 15 enemy Heroes in one match",
+        "translation": "[Draft] Matar 15 jogadores inimigos em uma partida"
+      },
+      "ru": {
+        "original": "[Draft] Kill 15 enemy Heroes in one match",
+        "translation": "[Draft] Убей 15 вражеских героев в одном сражении"
+      }
+    },
+    "text": "[Draft] Kill 15 enemy Heroes in one match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Kill Match",
+        "translation": "[Draft] Match-Kills"
+      },
+      "es": {
+        "original": "[Draft] Kill Match",
+        "translation": "[DRAFT] Aniquilación en partida simple"
+      },
+      "fr": {
+        "original": "[Draft] Kill Match",
+        "translation": "[Draft] Nombre de victimes (par partie)"
+      },
+      "pt": {
+        "original": "[Draft] Kill Match",
+        "translation": "[Draft] Partida Mortal"
+      },
+      "ru": {
+        "original": "[Draft] Kill Match",
+        "translation": "[Draft] Жажда крови"
+      }
+    },
+    "text": "[Draft] Kill Match"
+  },
+  "random_weight": 75,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_brick": 100
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "device_group_generic_fire_trap",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_fire_trap",
+    "device_generic_fire_trap_djinn"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_fire_trap",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "burning_duration": "{data.trigger_effect.constant[0]->duration}",
+    "fire_debris_damage": "{data.trigger_effect.instant[1].pattern.block_key->special.interval_effect.effect.damage.player_damage}",
+    "fire_debris_radius": "{data.trigger_effect.instant[1].pattern.radius}",
+    "splash_damage": "{data.trigger_effect.instant[0].damage.player_damage}"
+  }
+}

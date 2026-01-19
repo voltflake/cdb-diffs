@@ -1,0 +1,84 @@
+{
+  "_id": "block_force_gate_eliza_lvl03",
+  "base_cost": 25,
+  "block_id": 712,
+  "build_time": 0.7,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 70,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 2
+  },
+  "inside_screen_effect": "water",
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "ally",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 25,
+    "mining": true,
+    "player_reward": 25
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "can_be_passed_by_shot": true,
+    "collider": "none",
+    "decal_indices": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "icon": "block_force_gate_eliza",
+    "material": "material_forcegate",
+    "materials": [
+      "BlockForcegate",
+      "BlockGradient"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Bubble Force Gate",
+          "translation": "Luftblasenkraftfeld"
+        },
+        "es": {
+          "original": "Bubble Force Gate",
+          "translation": "Campo de fuerza burbuja"
+        },
+        "fr": {
+          "original": "Bubble Force Gate",
+          "translation": "Champ de force bullaire"
+        },
+        "pt": {
+          "original": "Bubble Force Gate",
+          "translation": "Barreira de Força de Bolhas"
+        },
+        "ru": {
+          "original": "Bubble Force Gate",
+          "translation": "Пузырчатое силовое поле"
+        }
+      },
+      "text": "Bubble Force Gate"
+    },
+    "texture_indices": [],
+    "type": "gate"
+  }
+}

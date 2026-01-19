@@ -1,0 +1,111 @@
+{
+  "_id": "unit_device_generic_fan_lvl01",
+  "allow_underwater": false,
+  "base_cost": 1,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 0.2,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "attack_range": 5,
+    "attack_time": 0.01,
+    "azimuth_angle": 15,
+    "cone_of_fire": {
+      "angle": 6,
+      "crouch_mod": 0,
+      "jump_mod": 0,
+      "max_bloom": 10,
+      "move_mod": 0,
+      "reset_delay": 0.01,
+      "reset_speed": 0.01
+    },
+    "hit_effect": {
+      "affect_caster": true,
+      "effect_range": 5,
+      "force": 6,
+      "linear_falloff": true,
+      "midair_force": 1,
+      "targeting": {
+        "affected_team": "both",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "knockback"
+    },
+    "pre_attack_time": 0,
+    "predict_target_movement": false,
+    "prediction_modifier": 1.25,
+    "requires_target": true,
+    "spinup_time": 0.01,
+    "type": "turret",
+    "zenith_angle": 30
+  },
+  "device_type": "device",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 50,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": true,
+      "player_reward": 100
+    }
+  },
+  "icon_map_editor": "fan_block",
+  "init_effects": [
+    "effect_device_immunity_bleed"
+  ],
+  "killscore_icon": "",
+  "labels": [
+    "repairable"
+  ],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fan",
+        "translation": "Ventilator"
+      },
+      "es": {
+        "original": "Fan",
+        "translation": "Ventilador"
+      },
+      "fr": {
+        "original": "Fan",
+        "translation": "Ventilateur"
+      },
+      "pt": {
+        "original": "Fan",
+        "translation": "Ventilador"
+      },
+      "ru": {
+        "original": "Fan",
+        "translation": "Фанат"
+      }
+    },
+    "text": "Fan"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/Fan",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

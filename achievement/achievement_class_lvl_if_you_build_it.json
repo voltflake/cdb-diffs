@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_class_lvl_if_you_build_it",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_class_lvl_hero_class_brains": 10
+  },
+  "scope": "public",
+  "steam_tag": "achievement_class_lvl_if_you_build_it"
+}

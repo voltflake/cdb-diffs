@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_lightning_builder",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "build_cost_reduction": -0.15,
+      "build_speed": 0.3
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

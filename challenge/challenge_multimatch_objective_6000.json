@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_multimatch_objective_6000",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "damage_base",
+      "type": "score"
+    },
+    {
+      "score": "damage_shield",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Deal 3,000 damage to Objectives (Cubes and Bases) over any number of matches",
+        "translation": "Richte in egal wie vielen Matchen 3.000 Schadenspunkte bei Angriffszielen an (Generatoren und Basen)."
+      },
+      "es": {
+        "original": "Deal 3,000 damage to Objectives (Cubes and Bases) over any number of matches",
+        "translation": "Causa 3000 puntos de daño a generadores o núcleos en una o más partidas"
+      },
+      "fr": {
+        "original": "Deal 3,000 damage to Objectives (Cubes and Bases) over any number of matches",
+        "translation": "Infliger 3 000 points de dégâts aux objectifs (cubes et bases) (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Deal 3,000 damage to Objectives (Cubes and Bases) over any number of matches",
+        "translation": "Causar 3.000 de dano em objetivos (cubos e bases) num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Deal 3,000 damage to Objectives (Cubes and Bases) over any number of matches",
+        "translation": "Нанеси 3000 ед. урона целям (кубы и базы) за любое число матчей"
+      }
+    },
+    "text": "Deal 3,000 damage to Objectives (Cubes and Bases) over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "objective",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Whack That Base - Multimatch",
+        "translation": "Ran an die Basis! - Multimatch"
+      },
+      "es": {
+        "original": "Whack That Base - Multimatch",
+        "translation": "Destrucción nuclear"
+      },
+      "fr": {
+        "original": "Whack That Base - Multimatch",
+        "translation": "Bulldozer (multi)"
+      },
+      "pt": {
+        "original": "Whack That Base - Multimatch",
+        "translation": "Bate na Base - Várias Partidas"
+      },
+      "ru": {
+        "original": "Whack That Base - Multimatch",
+        "translation": "Сровняй базу с землей (несколько боев)"
+      }
+    },
+    "text": "Whack That Base - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_sarge_bomb": 150
+  },
+  "scope": "public",
+  "total_value_required": 3000
+}

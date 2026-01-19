@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_off_killer_shield",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "+20 % Schildkraft für 5 Sek. nach Töten eines Gegners / -14 % auf Heileffekte"
+      },
+      "es": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "+20% protección durante 5 segundos al matar a un enemigo / -14% efectos curativos"
+      },
+      "fr": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "Bouclier (par victime) : +20 % pendant 5 sec. / Effets de soins : -14 %"
+      },
+      "pt": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "Ganha 20% de proteção por 5 segundos ao matar um herói inimigo / Efeitos de cura reduzidos em 14%"
+      },
+      "ru": {
+        "original": "Gain 20% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 14%",
+        "translation": "+20% к крепости щита за убийство вражеского героя. / При этом эффективность лечения снижается на 14%"
+      }
+    },
+    "text": "Gain 50% Shield for 5 sec on killing an enemy Hero / Healing effects reduced by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_off_killer_shield",
+  "is_new": false,
+  "items": [
+    "perk_off_killer_shield"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Shield III",
+        "translation": "Killerschild III"
+      },
+      "es": {
+        "original": "Killer Shield III",
+        "translation": "Escudo mortal III"
+      },
+      "fr": {
+        "original": "Killer Shield III",
+        "translation": "Bouclier indestructible III"
+      },
+      "pt": {
+        "original": "Killer Shield III",
+        "translation": "Escudo Assassino III"
+      },
+      "ru": {
+        "original": "Killer Shield III",
+        "translation": "Убойный щит III"
+      }
+    },
+    "text": "Killer Shield III"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Offensive",
+        "translation": "Offensive"
+      },
+      "es": {
+        "original": "Offensive",
+        "translation": "De ataque"
+      },
+      "fr": {
+        "original": "Offensive",
+        "translation": "Offensif"
+      },
+      "pt": {
+        "original": "Offensive",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Offensive",
+        "translation": "Атака"
+      }
+    },
+    "text": "Offensive"
+  }
+}

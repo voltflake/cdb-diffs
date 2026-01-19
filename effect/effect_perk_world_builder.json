@@ -1,0 +1,18 @@
+{
+  "_id": "effect_perk_world_builder",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "build_cost_reduction": 0.2,
+      "run_speed": -0.075,
+      "sprint_speed": -0.075,
+      "swim_speed": -0.075
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

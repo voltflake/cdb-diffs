@@ -1,0 +1,31 @@
+{
+  "_id": "projectile_cogwheel_gatling_bullet",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": false,
+    "timeout": 0.266,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 20,
+    "name": "AttachmentNode_GattlingGun",
+    "offset": {
+      "x": 0,
+      "y": -0.5,
+      "z": 0.04
+    }
+  },
+  "prefab": "Prefabs/Projectiles/BulletTrail",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 20,
+    "name": "AttachmentNode_GattlingGun",
+    "offset": {
+      "x": 0,
+      "y": -1.115,
+      "z": 0
+    }
+  }
+}

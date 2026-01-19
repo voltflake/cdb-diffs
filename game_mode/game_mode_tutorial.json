@@ -1,0 +1,29 @@
+{
+  "_id": "game_mode_tutorial",
+  "affected_by_leaver_rating": false,
+  "affects_achievements": false,
+  "affects_challenges": false,
+  "affects_leaver_rating": false,
+  "allow_demo_players": true,
+  "category": "game_mode",
+  "exit_match_behaviour": "free",
+  "lobby_mode": {
+    "prestart_time": 3,
+    "reconnect_selection_time": 60,
+    "selection_time": 60,
+    "type": "free_pick"
+  },
+  "loss_crate_weighted_reward": [],
+  "match_mode": "match_tutorial",
+  "max_players_in_squad": 1,
+  "min_players_in_squad": 1,
+  "name": "TUTORIAL",
+  "players_per_team": 1,
+  "ranking": "none",
+  "reward_logic": {
+    "bonuses": {}
+  },
+  "scope": "public",
+  "selection_maps_count": 1,
+  "win_crate_weighted_reward": []
+}

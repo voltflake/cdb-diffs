@@ -1,0 +1,90 @@
+{
+  "_id": "block_force_field",
+  "block_id": 44,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Sie werden für die Ausgänge von Spawnräumen verwendet.\nBelastbarkeit: Unzerstörbar"
+      },
+      "es": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Se usa para las salidas de los sectores de reaparición.\nDurabilidad: indestructible."
+      },
+      "fr": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Placé à la sortie des salles contenant des points d'apparition.\nRésistance : indestructible."
+      },
+      "pt": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Usado para as saídas das Salas de Ressurgimento.\nDurabilidade: Indestrutível"
+      },
+      "ru": {
+        "original": "Used for the exits of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Используется для обустройства выходов из комнат возрождения.\nСтепень прочности: неразрушимый"
+      }
+    },
+    "text": "Used for the exits of Spawn Rooms.\nDurability: Indestructible"
+  },
+  "destructible": false,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": true,
+  "inside_screen_effect": "water",
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "ally",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "decal_indices": [
+      16
+    ],
+    "icon": "block_force_field",
+    "material": "material_forcegate",
+    "materials": [
+      "BlockForcegate",
+      "BlockGradient"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Force Field",
+          "translation": "Kraftfeld"
+        },
+        "es": {
+          "original": "Force Field",
+          "translation": "Campo de fuerza"
+        },
+        "fr": {
+          "original": "Force Field",
+          "translation": "Champ de force"
+        },
+        "pt": {
+          "original": "Force Field",
+          "translation": "Campo de Força"
+        },
+        "ru": {
+          "original": "Force Field",
+          "translation": "Силовое поле"
+        }
+      },
+      "text": "Force Field"
+    },
+    "texture_indices": [],
+    "type": "gate"
+  }
+}

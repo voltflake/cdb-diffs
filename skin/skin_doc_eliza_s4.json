@@ -1,0 +1,49 @@
+{
+  "_id": "skin_doc_eliza_s4",
+  "bundle": "character_eliza",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_eliza"
+  },
+  "fps_bundle": "fps_eliza_s4",
+  "fps_prefab": "Prefabs/Player/ElizaPlayerS4",
+  "hero_key": "unit_hero_doc_eliza",
+  "icon_portrait": "portrait_elizaS4",
+  "icon_portrait_profile": "shop_eliza_s4",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "eliza_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "eliza_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Doc Elizastein",
+        "translation": "Doc Elizastein"
+      },
+      "es": {
+        "original": "Doc Elizastein",
+        "translation": "Elizastein"
+      },
+      "fr": {
+        "original": "Doc Elizastein",
+        "translation": "Doc Elizastein"
+      },
+      "pt": {
+        "original": "Doc Elizastein",
+        "translation": "Doc Elizastein"
+      },
+      "ru": {
+        "original": "Doc Elizastein",
+        "translation": "Доктор Eliza'штейн"
+      }
+    },
+    "text": "Doc Elizastein"
+  },
+  "prefab": "Prefabs/Units/ElizaS4",
+  "scope": "public"
+}

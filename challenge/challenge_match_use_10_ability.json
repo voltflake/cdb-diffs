@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_use_10_ability",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "ability_used",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Benutz deine aktive Fähigkeit 3 Mal in einem Match."
+      },
+      "es": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Usa tu destreza activa 3 veces en una partida"
+      },
+      "fr": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Utiliser une capacité active 3 fois en une partie."
+      },
+      "pt": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Usar sua habilidade ativa 3 vezes em uma única partida"
+      },
+      "ru": {
+        "original": "Use your Active Ability 3 times in a single match",
+        "translation": "Задействуй свою активную способность 3 раза в одном сражении"
+      }
+    },
+    "text": "Use your Active Ability 3 times in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "ability",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Stay Active",
+        "translation": "Bleib aktiv!"
+      },
+      "es": {
+        "original": "Stay Active",
+        "translation": "No te desactives"
+      },
+      "fr": {
+        "original": "Stay Active",
+        "translation": "L'activité, c'est le pied"
+      },
+      "pt": {
+        "original": "Stay Active",
+        "translation": "Atividade É Tudo"
+      },
+      "ru": {
+        "original": "Stay Active",
+        "translation": "Не дай себе засохнуть"
+      }
+    },
+    "text": "Stay Active"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_djinn_lamp": 75
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

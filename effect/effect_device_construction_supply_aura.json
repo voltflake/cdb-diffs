@@ -1,0 +1,23 @@
+{
+  "_id": "effect_device_construction_supply_aura",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_status_build_speed_buff"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "outer_radius": 6,
+    "type": "aura"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_buildspeed",
+    "icon_form_type": "square",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

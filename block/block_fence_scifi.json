@@ -1,0 +1,190 @@
+{
+  "_id": "block_fence_scifi",
+  "block_id": 36,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 10
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_stone",
+    "prefabs": [
+      {
+        "icon": "block_fence_scifi",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Metal (Column Base)",
+              "translation": "Metallzaun (Säulenbasis)"
+            },
+            "es": {
+              "original": "Fence Metal (Column Base)",
+              "translation": "Valla metálica (base de columna)"
+            },
+            "fr": {
+              "original": "Fence Metal (Column Base)",
+              "translation": "Base de colonne (pour muret)"
+            },
+            "pt": {
+              "original": "Fence Metal (Column Base)",
+              "translation": "Metal de Cerca (Base de Coluna)"
+            },
+            "ru": {
+              "original": "Fence Metal (Column Base)",
+              "translation": "Металлический забор (низ колонны)"
+            }
+          },
+          "text": "Fence Metal (Column Base)"
+        },
+        "prefab": "Prefabs/Blocks/FenceScifiColumnBottom"
+      },
+      {
+        "icon": "block_fence_scifi_1",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Metal (Column Top)",
+              "translation": "Metallzaun (Säulenende)"
+            },
+            "es": {
+              "original": "Fence Metal (Column Top)",
+              "translation": "Valla metálica (parte superior de columna)"
+            },
+            "fr": {
+              "original": "Fence Metal (Column Top)",
+              "translation": "Haut de colonne (pour muret)"
+            },
+            "pt": {
+              "original": "Fence Metal (Column Top)",
+              "translation": "Metal de Cerca (Topo de Coluna)"
+            },
+            "ru": {
+              "original": "Fence Metal (Column Top)",
+              "translation": "Металлический забор (верх колонны)"
+            }
+          },
+          "text": "Fence Metal (Column Top)"
+        },
+        "prefab": "Prefabs/Blocks/FenceScifiColumnTop"
+      },
+      {
+        "icon": "block_fence_scifi_2",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Metal (Wall Base)",
+              "translation": "Metallzaun (Mauerbasis)"
+            },
+            "es": {
+              "original": "Fence Metal (Wall Base)",
+              "translation": "Valla metálica (base de muro)"
+            },
+            "fr": {
+              "original": "Fence Metal (Wall Base)",
+              "translation": "Muret"
+            },
+            "pt": {
+              "original": "Fence Metal (Wall Base)",
+              "translation": "Metal de Cerca (Base de Parede)"
+            },
+            "ru": {
+              "original": "Fence Metal (Wall Base)",
+              "translation": "Металлический забор (низ стены)"
+            }
+          },
+          "text": "Fence Metal (Wall Base)"
+        },
+        "prefab": "Prefabs/Blocks/FenceScifiWallBottom"
+      },
+      {
+        "icon": "block_fence_scifi_3",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": false,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Metal (Wall Top)",
+              "translation": "Metallzaun (Mauerende)"
+            },
+            "es": {
+              "original": "Fence Metal (Wall Top)",
+              "translation": "Valla metálica (parte superior de muro)"
+            },
+            "fr": {
+              "original": "Fence Metal (Wall Top)",
+              "translation": "Grille métallique (pour muret)"
+            },
+            "pt": {
+              "original": "Fence Metal (Wall Top)",
+              "translation": "Metal de Cerca (Topo de Parede)"
+            },
+            "ru": {
+              "original": "Fence Metal (Wall Top)",
+              "translation": "Металлический забор (верх стены)"
+            }
+          },
+          "text": "Fence Metal (Wall Top)"
+        },
+        "prefab": "Prefabs/Blocks/FenceScifiWallTop"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

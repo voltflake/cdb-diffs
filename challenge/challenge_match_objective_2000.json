@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_match_objective_2000",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "damage_base",
+      "type": "score"
+    },
+    {
+      "score": "damage_shield",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Richte in einem Match 1.000 Schadenspunkte bei Angriffszielen an (Generatoren und Basen)."
+      },
+      "es": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Causa 1000 puntos de daño a generadores o núcleos en una partida"
+      },
+      "fr": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Infliger 1 000 points de dégâts aux objectifs (cubes et bases) en une partie."
+      },
+      "pt": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Causar 1.000 de dano em objetivos (cubos e bases) em uma partida"
+      },
+      "ru": {
+        "original": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match",
+        "translation": "Нанеси 1000 ед. урона объектам (кубы и базы) в одном сражении"
+      }
+    },
+    "text": "Deal 1,000 damage to Objectives (Cubes and Bases) in one match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "objective",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Whack That Base",
+        "translation": "Ran an die Basis!"
+      },
+      "es": {
+        "original": "Whack That Base",
+        "translation": "Destrucción nuclear"
+      },
+      "fr": {
+        "original": "Whack That Base",
+        "translation": "Bulldozer"
+      },
+      "pt": {
+        "original": "Whack That Base",
+        "translation": "Bate na Base"
+      },
+      "ru": {
+        "original": "Whack That Base",
+        "translation": "Сровняй базу с землей"
+      }
+    },
+    "text": "Whack That Base"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_sarge_bomb": 75
+  },
+  "scope": "public",
+  "total_value_required": 1000
+}

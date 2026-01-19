@@ -1,0 +1,30 @@
+{
+  "_id": "effect_earthquake",
+  "category": "effect",
+  "duration": 10,
+  "effect": {
+    "buffs": {
+      "sway": 10
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_dizzy",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/GenericDizzy",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericDizzy",
+  "scope": "public",
+  "scores": 15
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "note_allied_shield_under_attack",
+  "category": "notification",
+  "minimap_notify_prefab": "Ping",
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "Our cube is under attack!",
+        "translation": "Unser Generator wird angegriffen!"
+      },
+      "es": {
+        "original": "Our cube is under attack!",
+        "translation": "¡Están atacando nuestro generador!"
+      },
+      "fr": {
+        "original": "Our cube is under attack!",
+        "translation": "Notre cube est attaqué !"
+      },
+      "pt": {
+        "original": "Our cube is under attack!",
+        "translation": "Nosso cubo está sendo atacado!"
+      },
+      "ru": {
+        "original": "Our cube is under attack!",
+        "translation": "Наш куб атакован!"
+      }
+    },
+    "text": "Our cube is under attack!"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "effect_hero_engineer_ability_shield",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "shield": 0.1
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "scope": "public"
+}

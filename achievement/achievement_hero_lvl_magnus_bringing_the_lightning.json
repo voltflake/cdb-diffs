@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_hero_lvl_magnus_bringing_the_lightning",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_magnus": 50
+  },
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_magnus_bringing_the_lightning"
+}

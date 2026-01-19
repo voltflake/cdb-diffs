@@ -1,0 +1,438 @@
+{
+  "_id": "map_sr2_frog_spawn",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 27,
+        "g": 188,
+        "r": 228
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      },
+      {
+        "a": 255,
+        "b": 128,
+        "g": 128,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 33,
+        "g": 33,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 26,
+        "g": 26,
+        "r": 26
+      },
+      {
+        "a": 255,
+        "b": 42,
+        "g": 42,
+        "r": 42
+      },
+      {
+        "a": 255,
+        "b": 55,
+        "g": 55,
+        "r": 55
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 10,
+        "g": 188,
+        "r": 95
+      },
+      {
+        "a": 255,
+        "b": 17,
+        "g": 168,
+        "r": 24
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 128,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 26,
+        "g": 142,
+        "r": 230
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_island_assault",
+      "barrier_1_team_1": 80.5,
+      "barrier_1_team_2": 123.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 2.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 8.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 204,
+      "y": 64,
+      "z": 68
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 23.5,
+          "y": 27,
+          "z": 33.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 180.5,
+          "y": 27,
+          "z": 34.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 43,
+          "y": 20,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 22.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 900
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 23.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 23.5,
+          "z": 5.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 17,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 16,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 16,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 15,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 15,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 14,
+          "z": 5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 14,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 55.5,
+          "y": 22.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 157,
+          "y": 20,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 148.5,
+          "y": 22.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 2700
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 148.5,
+          "y": 23.5,
+          "z": 5.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 148.5,
+          "y": 23.5,
+          "z": 62.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 148.5,
+          "y": 22.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      }
+    ],
+    "version": 62
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Avoid getting squashed by attacks as you cross the road. One Base.",
+        "translation": "Passt auf, dass ihr nicht von Angriffen plattgemacht werdet, wenn ihr über die Straße geht. Eine Basis."
+      },
+      "es": {
+        "original": "Avoid getting squashed by attacks as you cross the road. One Base.",
+        "translation": "¡Ten cuidado al cruzar la carretera!\nUn núcleo."
+      },
+      "fr": {
+        "original": "Avoid getting squashed by attacks as you cross the road. One Base.",
+        "translation": "Ne vous faites pas écraser en traversant la route ! Une base."
+      },
+      "pt": {
+        "original": "Avoid getting squashed by attacks as you cross the road. One Base.",
+        "translation": "Evite ser esmagado por ataques ao atravessar a rua. Uma Base."
+      },
+      "ru": {
+        "original": "Avoid getting squashed by attacks as you cross the road. One Base.",
+        "translation": "Когда переходишь дорогу, смотри по сторонам: враг не дремлет. Одна база."
+      }
+    },
+    "text": "Avoid getting squashed by attacks as you cross the road. One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/07/arena-frog-spawn.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Frog Spawn",
+        "translation": "Frog Spawn"
+      },
+      "es": {
+        "original": "Frog Spawn",
+        "translation": "Frog Spawn"
+      },
+      "fr": {
+        "original": "Frog Spawn",
+        "translation": "Frog Spawn"
+      },
+      "pt": {
+        "original": "Frog Spawn",
+        "translation": "Frog Spawn"
+      },
+      "ru": {
+        "original": "Frog Spawn",
+        "translation": "Frog Spawn"
+      }
+    },
+    "text": "Frog Spawn"
+  },
+  "scope": "public"
+}

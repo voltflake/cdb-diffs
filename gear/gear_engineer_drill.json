@@ -1,0 +1,123 @@
+{
+  "_id": "gear_engineer_drill",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "JackHammer",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Essential for breaking up hard materials. Use it to build, dig or take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Unerlässlich beim Aufbrechen von harten Materialien. Nutz ihn zum Bauen, Graben oder Zerstören. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "Essential for breaking up hard materials. Use it to build, dig or take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "Essential for breaking up hard materials. Use it to build, dig or take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Un outil essentiel à la destruction de matériaux solides. Utilisez-la pour construire, creuser et attaquer les objectifs. Son action principale (<BINDING_CAST1>) consiste à creuser, son action secondaire (<BINDING_CAST2>), à construire."
+      },
+      "pt": {
+        "original": "Essential for breaking up hard materials. Use it to build, dig or take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Essencial para fragmentar materiais mais resistentes. Use-a para destruir blocos e destruir objetivos. <BINDING_CAST1> para cavar, <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "Essential for breaking up hard materials. Use it to build, dig or take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Хорошо справляется с твердыми материалами. Используется для раскопок, а также строительства и разрушения объектов. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "Essential for breaking up hard materials. Use it to build, dig or take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.1,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_engineer_dig",
+  "killscore_icon": "icon_killscore_drill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Drill",
+        "translation": "Bohrer"
+      },
+      "es": {
+        "original": "Drill",
+        "translation": "Taladro"
+      },
+      "fr": {
+        "original": "Drill",
+        "translation": "Perceuse"
+      },
+      "pt": {
+        "original": "Drill",
+        "translation": "Furadeira"
+      },
+      "ru": {
+        "original": "Drill",
+        "translation": "Дрель"
+      }
+    },
+    "text": "Drill"
+  },
+  "pickup_time": 0.4,
+  "prefab": "jack_hammer",
+  "primary_fire_icon": "cyrus_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_melee_common",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.3
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "skin_roly_s4",
+  "bundle": "character_roly",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_roly_s4",
+  "fps_prefab": "Prefabs/Player/RolyPolyPlayerS4",
+  "hero_key": "unit_hero_roly",
+  "icon_portrait": "portrait_roly_polyS4",
+  "icon_portrait_profile": "shop_roly_s4",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Dive Dive"
+      },
+      "es": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Nautilus"
+      },
+      "fr": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly tout terrain"
+      },
+      "pt": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Nada Nada"
+      },
+      "ru": {
+        "original": "Roly Poly Dive Dive",
+        "translation": "Roly Poly Dive Dive"
+      }
+    },
+    "text": "Roly Poly Dive Dive"
+  },
+  "prefab": "Prefabs/Units/RolyPolyS4",
+  "scope": "public"
+}

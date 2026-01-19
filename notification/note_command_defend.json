@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_defend",
+  "category": "notification",
+  "minimap_notify_prefab": "Defensive",
+  "player_notify_sound": "command_going_defensive",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> wants to defend",
+        "translation": "<PLAYER> möchte verteidigen"
+      },
+      "es": {
+        "original": "<PLAYER> wants to defend",
+        "translation": "<PLAYER> va a defender"
+      },
+      "fr": {
+        "original": "<PLAYER> wants to defend",
+        "translation": "<PLAYER> veut défendre"
+      },
+      "pt": {
+        "original": "<PLAYER> wants to defend",
+        "translation": "<PLAYER> quer defender"
+      },
+      "ru": {
+        "original": "<PLAYER> wants to defend",
+        "translation": "<PLAYER> хочет защищаться"
+      }
+    },
+    "text": "<PLAYER> wants to defend"
+  },
+  "world_notify_icon": "wsi_defensive"
+}

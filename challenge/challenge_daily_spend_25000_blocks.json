@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_spend_25000_blocks",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "blocks_built_resource",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Spend as many Bricks on Building Blocks as you can before the timer runs out (Goal: 2,500)",
+        "translation": "Verwende vor Ablauf der Zeit so viele Bausteine auf Baublöcke, wie du schaffst (Ziel: 2.500)."
+      },
+      "es": {
+        "original": "Spend as many Bricks on Building Blocks as you can before the timer runs out (Goal: 2,500)",
+        "translation": "Usa 2500 cubos para colocar bloques de construcción antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Spend as many Bricks on Building Blocks as you can before the timer runs out (Goal: 2,500)",
+        "translation": "Dépenser le plus de briques pour placer des blocs de construction avant la fin du chrono (objectif : 2 500 briques)."
+      },
+      "pt": {
+        "original": "Spend as many Bricks on Building Blocks as you can before the timer runs out (Goal: 2,500)",
+        "translation": "Gastar o máximo de tijolos em blocos de construção que conseguir antes do tempo acabar (Objetivo: 2.500)"
+      },
+      "ru": {
+        "original": "Spend as many Bricks on Building Blocks as you can before the timer runs out (Goal: 2,500)",
+        "translation": "Потрать максимум кирпичей (минимум 2500) на строительные блоки за отведенное время"
+      }
+    },
+    "text": "Spend as many Bricks on Building Blocks as you can before the timer runs out (Goal: 2,500)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "spend",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bricklayer - Daily",
+        "translation": "Bausteinfan - Täglich"
+      },
+      "es": {
+        "original": "Bricklayer - Daily",
+        "translation": "Constructor excelso"
+      },
+      "fr": {
+        "original": "Bricklayer - Daily",
+        "translation": "Maçon (quotidien)"
+      },
+      "pt": {
+        "original": "Bricklayer - Daily",
+        "translation": "Pedreiro - Diário"
+      },
+      "ru": {
+        "original": "Bricklayer - Daily",
+        "translation": "Кирпичных дел мастер (24 часа)"
+      }
+    },
+    "text": "Bricklayer - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_sandbag": 400
+  },
+  "scope": "public",
+  "total_value_required": 2500
+}

@@ -1,0 +1,82 @@
+{
+  "_id": "block_magic_mud",
+  "block_id": 34,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": true,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 10,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 5
+  },
+  "killscore_icon": "icon_killscore_skull",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": false,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "speed_modifier": 0.3,
+    "type": "slow"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_dirt",
+    "prefabs": [
+      {
+        "icon": "block_toxic_waste",
+        "is_back": false,
+        "is_bottom": false,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Magic Mud",
+              "translation": "Magischer Schlamm"
+            },
+            "es": {
+              "original": "Magic Mud",
+              "translation": "Lodo mágico"
+            },
+            "fr": {
+              "original": "Magic Mud",
+              "translation": "Boue magique"
+            },
+            "pt": {
+              "original": "Magic Mud",
+              "translation": "Lama Mágica"
+            },
+            "ru": {
+              "original": "Magic Mud",
+              "translation": "Волшебная грязь"
+            }
+          },
+          "text": "Magic Mud"
+        },
+        "prefab": "Prefabs/Blocks/ToxicWaste"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

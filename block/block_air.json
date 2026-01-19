@@ -1,0 +1,55 @@
+{
+  "_id": "block_air",
+  "block_id": 0,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": true,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "icon": "block_air",
+    "name": {
+      "data": {
+        "de": {
+          "original": "Air",
+          "translation": "Luft"
+        },
+        "es": {
+          "original": "Air",
+          "translation": "Aire"
+        },
+        "fr": {
+          "original": "Air",
+          "translation": "Air"
+        },
+        "pt": {
+          "original": "Air",
+          "translation": "Ar"
+        },
+        "ru": {
+          "original": "Air",
+          "translation": "Воздух"
+        }
+      },
+      "text": "Air"
+    },
+    "type": "none"
+  }
+}

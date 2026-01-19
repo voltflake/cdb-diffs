@@ -1,0 +1,94 @@
+{
+  "_id": "block_snow",
+  "block_id": 60,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 10,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 1
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "special": {
+    "type": "external"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_snow",
+    "material": "material_snow",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Snow",
+          "translation": "Schnee"
+        },
+        "es": {
+          "original": "Snow",
+          "translation": "Nieve"
+        },
+        "fr": {
+          "original": "Snow",
+          "translation": "Neige"
+        },
+        "pt": {
+          "original": "Snow",
+          "translation": "Neve"
+        },
+        "ru": {
+          "original": "Snow",
+          "translation": "Снег"
+        }
+      },
+      "text": "Snow"
+    },
+    "texture_indices": [
+      [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ]
+    ],
+    "type": "slope"
+  }
+}

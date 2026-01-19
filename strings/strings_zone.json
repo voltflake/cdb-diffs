@@ -1,0 +1,2707 @@
+{
+  "_id": "strings_zone",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "afk_movement_kick": {
+      "data": {
+        "de": {
+          "original": "Player {player} has been removed from the match due to remaining AFK for too long. Shorthanded bonus is now active.",
+          "translation": "{player} war zu lange AFK und wurde aus dem Match geworfen. Der Bonus für Teams in Unterzahl ist jetzt aktiv."
+        },
+        "es": {
+          "original": "Player {player} has been removed from the match due to remaining AFK for too long. Shorthanded bonus is now active.",
+          "translation": "{player} fue expulsado de la partida por haberse ausentado demasiado tiempo. Se activó la bonificación por escasez de jugadores."
+        },
+        "fr": {
+          "original": "Player {player} has been removed from the match due to remaining AFK for too long. Shorthanded bonus is now active.",
+          "translation": "Le joueur {player} s'est fait exclure de la partie pour cause d'inactivité excessive. Le bonus d'équipe incomplète est maintenant actif."
+        },
+        "pt": {
+          "original": "Player {player} has been removed from the match due to remaining AFK for too long. Shorthanded bonus is now active.",
+          "translation": "O jogador {player} foi removido da partida por ficar inativo por muito tempo. O bônus de desfalque está ativo agora."
+        },
+        "ru": {
+          "original": "Player {player} has been removed from the match due to remaining AFK for too long. Shorthanded bonus is now active.",
+          "translation": "Игрок {player} исключен из игры, потому что слишком надолго отошел от компьютера. Активирован бонус меньшинства."
+        }
+      },
+      "text": "Player {player} has been removed from the match due to remaining AFK for too long. Shorthanded bonus is now active."
+    },
+    "afk_movement_warning": {
+      "data": {
+        "de": {
+          "original": "You have been AFK for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Du warst zu lange AFK. Wenn du nicht weiterspielst, wirst du aus dem Match geworfen."
+        },
+        "es": {
+          "original": "You have been AFK for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Te ausentaste demasiado tiempo. Si no vuelves a jugar, te expulsaremos de la partida."
+        },
+        "fr": {
+          "original": "You have been AFK for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Votre période d'inactivité est excessive. Si vous ne recommencez pas à jouer, vous vous ferez exclure de la partie."
+        },
+        "pt": {
+          "original": "You have been AFK for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Você ficou longe do teclado por tempo demais. Se não voltar a jogar, será removido da partida."
+        },
+        "ru": {
+          "original": "You have been AFK for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Тебя не было у компьютера слишком долго. Если не возобновишь игру, то тебя исключат из матча."
+        }
+      },
+      "text": "You have been AFK for too long. If you don't resume playing you will be removed from the match."
+    },
+    "block_info_empty": {
+      "data": {
+        "de": {
+          "original": "Select Your Block",
+          "translation": "Wähl deinen Block"
+        },
+        "es": {
+          "original": "Select Your Block",
+          "translation": "Elige un bloque"
+        },
+        "fr": {
+          "original": "Select Your Block",
+          "translation": "Sélectionnez un bloc"
+        },
+        "pt": {
+          "original": "Select Your Block",
+          "translation": "Selecione seu Bloco"
+        },
+        "ru": {
+          "original": "Select Your Block",
+          "translation": "Выбери блок"
+        }
+      },
+      "text": "Select Your Block"
+    },
+    "commands_menu_note_mouse_click": {
+      "data": {
+        "de": {
+          "original": "Click on an option to send the ping.",
+          "translation": "Klick auf eine Option, um die Nachricht zu senden."
+        },
+        "es": {
+          "original": "Click on an option to send the ping.",
+          "translation": "Haz clic en una opción para enviar un mensaje rápido"
+        },
+        "fr": {
+          "original": "Click on an option to send the ping.",
+          "translation": "Cliquez sur une option pour envoyer un message d'équipe."
+        },
+        "pt": {
+          "original": "Click on an option to send the ping.",
+          "translation": "Clique numa opção para enviar o ping."
+        },
+        "ru": {
+          "original": "Click on an option to send the ping.",
+          "translation": "Выбери команду из списка."
+        }
+      },
+      "text": "Click on an option to send the ping."
+    },
+    "commands_menu_note_toggle_key": {
+      "data": {
+        "de": {
+          "original": "Press <HOTKEY> to close the ping list.",
+          "translation": "Drück <HOTKEY> zum Schließen der Nachrichtenliste."
+        },
+        "es": {
+          "original": "Press <HOTKEY> to close the ping list.",
+          "translation": "Oprime <HOTKEY> para cerrar la lista de mensajes rápidos"
+        },
+        "fr": {
+          "original": "Press <HOTKEY> to close the ping list.",
+          "translation": "Appuyez sur la touche <HOTKEY> pour fermer la liste des messages d'équipe."
+        },
+        "pt": {
+          "original": "Press <HOTKEY> to close the ping list.",
+          "translation": "Pressione <HOTKEY> para fechar a lista de ping."
+        },
+        "ru": {
+          "original": "Press <HOTKEY> to close the ping list.",
+          "translation": "Нажми <HOTKEY>, чтобы закрыть список команд."
+        }
+      },
+      "text": "Press <HOTKEY> to close the ping list."
+    },
+    "experience_next_level": {
+      "data": {
+        "de": {
+          "original": "XP to next level",
+          "translation": "EP zur nächsten Stufe"
+        },
+        "es": {
+          "original": "XP to next level",
+          "translation": "PE al siguiente nivel"
+        },
+        "fr": {
+          "original": "XP to next level",
+          "translation": "XP jusqu'au prochain niveau :"
+        },
+        "pt": {
+          "original": "XP to next level",
+          "translation": "EXP para o próximo nível:"
+        },
+        "ru": {
+          "original": "XP to next level",
+          "translation": "Опыт до след. уровня:"
+        }
+      },
+      "text": "XP to next level"
+    },
+    "experience_short": {
+      "data": {
+        "de": {
+          "original": "XP",
+          "translation": "EP"
+        },
+        "es": {
+          "original": "XP",
+          "translation": "PE"
+        },
+        "fr": {
+          "original": "XP",
+          "translation": "XP"
+        },
+        "pt": {
+          "original": "XP",
+          "translation": "EXP"
+        },
+        "ru": {
+          "original": "XP",
+          "translation": "ОПЫТ"
+        }
+      },
+      "text": "XP"
+    },
+    "hero_tips_block": {
+      "data": {
+        "de": {
+          "original": "<BINDING_DEVICEINFO> Block Hints",
+          "translation": "<BINDING_DEVICEINFO> Blockhinweise"
+        },
+        "es": {
+          "original": "<BINDING_DEVICEINFO> Block Hints",
+          "translation": "<BINDING_DEVICEINFO> Información de los bloques"
+        },
+        "fr": {
+          "original": "<BINDING_DEVICEINFO> Block Hints",
+          "translation": "<BINDING_DEVICEINFO> Conseils – Blocs"
+        },
+        "pt": {
+          "original": "<BINDING_DEVICEINFO> Block Hints",
+          "translation": "<BINDING_DEVICEINFO> Dicas de Blocos"
+        },
+        "ru": {
+          "original": "<BINDING_DEVICEINFO> Block Hints",
+          "translation": "«<BINDING_DEVICEINFO>» Подсказки о блоке"
+        }
+      },
+      "text": "<BINDING_DEVICEINFO> Block Hints"
+    },
+    "hero_tips_header": {
+      "data": {
+        "de": {
+          "original": "TIPS AND TRICKS",
+          "translation": "TIPPS UND TRICKS"
+        },
+        "es": {
+          "original": "TIPS AND TRICKS",
+          "translation": "AYUDA"
+        },
+        "fr": {
+          "original": "TIPS AND TRICKS",
+          "translation": "CONSEILS ET ASTUCES"
+        },
+        "pt": {
+          "original": "TIPS AND TRICKS",
+          "translation": "DICAS E TRUQUES"
+        },
+        "ru": {
+          "original": "TIPS AND TRICKS",
+          "translation": "ПОЛЕЗНЫЕ СОВЕТЫ"
+        }
+      },
+      "text": "TIPS AND TRICKS"
+    },
+    "hero_tips_hero": {
+      "data": {
+        "de": {
+          "original": "<BINDING_HEROINFO> Hero Info",
+          "translation": "<BINDING_HEROINFO> Heldeninfos"
+        },
+        "es": {
+          "original": "<BINDING_HEROINFO> Hero Info",
+          "translation": "<BINDING_HEROINFO> Información del personaje"
+        },
+        "fr": {
+          "original": "<BINDING_HEROINFO> Hero Info",
+          "translation": "<BINDING_HEROINFO> Détails – Héros"
+        },
+        "pt": {
+          "original": "<BINDING_HEROINFO> Hero Info",
+          "translation": "<BINDING_HEROINFO> Dados do Herói"
+        },
+        "ru": {
+          "original": "<BINDING_HEROINFO> Hero Info",
+          "translation": "«<BINDING_HEROINFO>» Сведения о герое"
+        }
+      },
+      "text": "<BINDING_HEROINFO> Hero Info"
+    },
+    "hero_tips_notify": {
+      "data": {
+        "de": {
+          "original": "Press <BINDING_HeroTipsNextPage> to see next page of tips. Press <BINDING_HeroTipsTogglePanel> to minimise or maximise this panel.",
+          "translation": "Drück <BINDING_HeroTipsNextPage>, um die nächste Seite mit Tipps zu sehen. Drück <BINDING_HeroTipsTogglePanel>, um diese Anzeige zu minimieren oder zu maximieren."
+        },
+        "es": {
+          "original": "Press <BINDING_HeroTipsNextPage> to see next page of tips. Press <BINDING_HeroTipsTogglePanel> to minimise or maximise this panel.",
+          "translation": "Oprime <BINDING_HEROTIPSNEXTPAGE> para ver más sugerencias\nOprime <BINDING_HEROTIPSTOGGLEPANEL> para ocultar este panel"
+        },
+        "fr": {
+          "original": "Press <BINDING_HeroTipsNextPage> to see next page of tips. Press <BINDING_HeroTipsTogglePanel> to minimise or maximise this panel.",
+          "translation": "Appuyez sur <BINDING_HeroTipsNextPage> pour afficher la page suivante d'astuces. Appuyez sur <BINDING_HeroTipsTogglePanel> pour réduire ou agrandir l'interface."
+        },
+        "pt": {
+          "original": "Press <BINDING_HeroTipsNextPage> to see next page of tips. Press <BINDING_HeroTipsTogglePanel> to minimise or maximise this panel.",
+          "translation": "Pressione <BINDING_HeroTipsNextPage> para ver a próxima página de dicas. Pressione <BINDING_HeroTipsTogglePanel> para minimizar ou maximizar este painel."
+        },
+        "ru": {
+          "original": "Press <BINDING_HeroTipsNextPage> to see next page of tips. Press <BINDING_HeroTipsTogglePanel> to minimise or maximise this panel.",
+          "translation": "Жми <BINDING_HeroTipsNextPage>, чтобы открыть следующую страницу с советами. Если хочешь свернуть или развернуть панель, нажми <BINDING_HeroTipsTogglePanel>."
+        }
+      },
+      "text": "Press <BINDING_HeroTipsNextPage> to see next page of tips. Press <BINDING_HeroTipsTogglePanel> to minimise or maximise this panel."
+    },
+    "hero_tips_toggle": {
+      "data": {
+        "de": {
+          "original": "<BINDING_HeroTipsTogglePanel> Toggle Hero Tips",
+          "translation": "<BINDING_HeroTipsTogglePanel> Helden-Tipps an/aus"
+        },
+        "es": {
+          "original": "<BINDING_HeroTipsTogglePanel> Toggle Hero Tips",
+          "translation": "<BINDING_HEROTIPSTOGGLEPANEL> Sugerencias"
+        },
+        "fr": {
+          "original": "<BINDING_HeroTipsTogglePanel> Toggle Hero Tips",
+          "translation": "<BINDING_HeroTipsTogglePanel> Conseils – Héros"
+        },
+        "pt": {
+          "original": "<BINDING_HeroTipsTogglePanel> Toggle Hero Tips",
+          "translation": "<BINDING_HeroTipsTogglePanel> Ativar/Desativar Dicas de Heróis"
+        },
+        "ru": {
+          "original": "<BINDING_HeroTipsTogglePanel> Toggle Hero Tips",
+          "translation": "«<BINDING_HeroTipsTogglePanel>» Выдача советов герою"
+        }
+      },
+      "text": "<BINDING_HeroTipsTogglePanel> Toggle Hero Tips"
+    },
+    "hud_blockbuster_timer": {
+      "data": {
+        "de": {
+          "original": "Boost Drop in:",
+          "translation": "Boost-Nachschub in:"
+        },
+        "es": {
+          "original": "Boost Drop in:",
+          "translation": "Caerán provisiones en"
+        },
+        "fr": {
+          "original": "Boost Drop in:",
+          "translation": "Largage de bonus dans :"
+        },
+        "pt": {
+          "original": "Boost Drop in:",
+          "translation": "Suprimentos de auxílio em:"
+        },
+        "ru": {
+          "original": "Boost Drop in:",
+          "translation": "Сброс усилений через:"
+        }
+      },
+      "text": "Boost Drop in:"
+    },
+    "hud_destroying_the_shield": {
+      "data": {
+        "de": {
+          "original": "Destroying the shield",
+          "translation": "Schild wird zerstört"
+        },
+        "es": {
+          "original": "Destroying the shield",
+          "translation": "Destruyendo el escudo"
+        },
+        "fr": {
+          "original": "Destroying the shield",
+          "translation": "Destruction du bouclier"
+        },
+        "pt": {
+          "original": "Destroying the shield",
+          "translation": "Destruindo o escudo"
+        },
+        "ru": {
+          "original": "Destroying the shield",
+          "translation": "Уничтожение щита"
+        }
+      },
+      "text": "Destroying the shield"
+    },
+    "hud_kill_cam": {
+      "data": {
+        "de": {
+          "original": "KILL CAM",
+          "translation": "KILLCAM"
+        },
+        "es": {
+          "original": "KILL CAM",
+          "translation": "VISTA DE LA VÍCTIMA"
+        },
+        "fr": {
+          "original": "KILL CAM",
+          "translation": "RALENTI"
+        },
+        "pt": {
+          "original": "KILL CAM",
+          "translation": "KILLCAM"
+        },
+        "ru": {
+          "original": "KILL CAM",
+          "translation": "ОБЗОР ПРИ СМЕРТИ ПЕРСОНАЖА"
+        }
+      },
+      "text": "KILL CAM"
+    },
+    "hud_no_build_zone": {
+      "data": {
+        "de": {
+          "original": "NO BUILD ZONE!",
+          "translation": "KEINE BAUZONE!"
+        },
+        "es": {
+          "original": "NO BUILD ZONE!",
+          "translation": "NO SE PUEDE CONSTRUIR AQUÍ"
+        },
+        "fr": {
+          "original": "NO BUILD ZONE!",
+          "translation": "AUCUNE ZONE DE CONSTRUCTION !"
+        },
+        "pt": {
+          "original": "NO BUILD ZONE!",
+          "translation": "ZONA DE CONSTRUÇÃO PROIBIDA!"
+        },
+        "ru": {
+          "original": "NO BUILD ZONE!",
+          "translation": "ЗДЕСЬ НЕЛЬЗЯ СТРОИТЬ!"
+        }
+      },
+      "text": "NO BUILD ZONE!"
+    },
+    "hud_player_alert_distance": {
+      "data": {
+        "de": {
+          "original": "distance",
+          "translation": "Entfernung"
+        },
+        "es": {
+          "original": "distance",
+          "translation": "distancia"
+        },
+        "fr": {
+          "original": "distance",
+          "translation": "distance"
+        },
+        "pt": {
+          "original": "distance",
+          "translation": "distância"
+        },
+        "ru": {
+          "original": "distance",
+          "translation": "расстояние"
+        }
+      },
+      "text": "distance"
+    },
+    "hud_supply_timer": {
+      "data": {
+        "de": {
+          "original": "Supply Drop in:",
+          "translation": "Nachschub in:"
+        },
+        "es": {
+          "original": "Supply Drop in:",
+          "translation": "Caerán provisiones en"
+        },
+        "fr": {
+          "original": "Supply Drop in:",
+          "translation": "Largage de matériel dans :"
+        },
+        "pt": {
+          "original": "Supply Drop in:",
+          "translation": "Suprimentos de paraquedas em:"
+        },
+        "ru": {
+          "original": "Supply Drop in:",
+          "translation": "Сброс ресурсов через:"
+        }
+      },
+      "text": "Supply Drop in:"
+    },
+    "match_finish_click_to_continue": {
+      "data": {
+        "de": {
+          "original": "CLICK TO CONTINUE",
+          "translation": "KLICK ZUM FORTFAHREN"
+        },
+        "es": {
+          "original": "CLICK TO CONTINUE",
+          "translation": "HAZ CLIC PARA CONTINUAR"
+        },
+        "fr": {
+          "original": "CLICK TO CONTINUE",
+          "translation": "CLIQUEZ POUR CONTINUER"
+        },
+        "pt": {
+          "original": "CLICK TO CONTINUE",
+          "translation": "CLIQUE PARA CONTINUAR"
+        },
+        "ru": {
+          "original": "CLICK TO CONTINUE",
+          "translation": "НАЖМИ ДЛЯ ПРОДОЛЖЕНИЯ"
+        }
+      },
+      "text": "CLICK TO CONTINUE"
+    },
+    "match_finish_press_eny_button": {
+      "data": {
+        "de": {
+          "original": "Hit any button to continue",
+          "translation": "Drück irgendeine Taste zum Fortfahren."
+        },
+        "es": {
+          "original": "Hit any button to continue",
+          "translation": "Oprime cualquier botón para continuar"
+        },
+        "fr": {
+          "original": "Hit any button to continue",
+          "translation": "Appuyez sur une touche pour continuer."
+        },
+        "pt": {
+          "original": "Hit any button to continue",
+          "translation": "Pressione qualquer botão para continuar"
+        },
+        "ru": {
+          "original": "Hit any button to continue",
+          "translation": "Нажми любую кнопку для продолжения"
+        }
+      },
+      "text": "Hit any button to continue"
+    },
+    "no_xp_gained": {
+      "data": {
+        "de": {
+          "original": "No XP gained in this mode. Try playing Casual or Time Assault.",
+          "translation": "In diesem Modus erhältst du keine EP. Für EP musst du Freundschaftsmatche oder Zeitangriff spielen."
+        },
+        "es": {
+          "original": "No XP gained in this mode. Try playing Casual or Time Assault.",
+          "translation": "No ganas experiencia en este modo.\nVuelve a intentarlo en otro modo."
+        },
+        "fr": {
+          "original": "No XP gained in this mode. Try playing Casual or Time Assault.",
+          "translation": "Il n'y a aucun gain d'XP dans ce mode. Essayez les parties libres ou le contre-la-montre."
+        },
+        "pt": {
+          "original": "No XP gained in this mode. Try playing Casual or Time Assault.",
+          "translation": "Nenhuma EXP é ganha neste modo. Tente jogar no modo Casual ou Assalto Contrarrelógio."
+        },
+        "ru": {
+          "original": "No XP gained in this mode. Try playing Casual or Time Assault.",
+          "translation": "В этом режиме опыт не дается. Попробуй поиграть в классическом матче или блиц-игре."
+        }
+      },
+      "text": "No XP gained in this mode. Try playing Casual or Time Assault."
+    },
+    "quick_chat_func_enemy_spotted": {
+      "data": {
+        "de": {
+          "original": "Enemy spotted",
+          "translation": "Gegner gesichtet"
+        },
+        "es": {
+          "original": "Enemy spotted",
+          "translation": "Enemigo detectado"
+        },
+        "fr": {
+          "original": "Enemy spotted",
+          "translation": " Ennemi repéré"
+        },
+        "pt": {
+          "original": "Enemy spotted",
+          "translation": "Inimigo detectado"
+        },
+        "ru": {
+          "original": "Enemy spotted",
+          "translation": "Обнаружен враг"
+        }
+      },
+      "text": "Enemy spotted"
+    },
+    "quick_chat_func_follow_me": {
+      "data": {
+        "de": {
+          "original": "Follow me",
+          "translation": "Mir nach!"
+        },
+        "es": {
+          "original": "Follow me",
+          "translation": "Síganme"
+        },
+        "fr": {
+          "original": "Follow me",
+          "translation": " Suivez-moi !"
+        },
+        "pt": {
+          "original": "Follow me",
+          "translation": "Siga-me"
+        },
+        "ru": {
+          "original": "Follow me",
+          "translation": "За мной"
+        }
+      },
+      "text": "Follow me"
+    },
+    "quick_chat_func_going_defensive": {
+      "data": {
+        "de": {
+          "original": "I'm going defensive",
+          "translation": "Ich geh in die Defensive."
+        },
+        "es": {
+          "original": "I'm going defensive",
+          "translation": "Voy a defender"
+        },
+        "fr": {
+          "original": "I'm going defensive",
+          "translation": " Je passe en mode défensif !"
+        },
+        "pt": {
+          "original": "I'm going defensive",
+          "translation": "Estou na defensiva"
+        },
+        "ru": {
+          "original": "I'm going defensive",
+          "translation": "Я обороняюсь"
+        }
+      },
+      "text": "I'm going defensive"
+    },
+    "quick_chat_func_going_offensive": {
+      "data": {
+        "de": {
+          "original": "I'm going offensive",
+          "translation": "Ich geh in die Offensive."
+        },
+        "es": {
+          "original": "I'm going offensive",
+          "translation": "Voy a atacar"
+        },
+        "fr": {
+          "original": "I'm going offensive",
+          "translation": " Je passe en mode offensif !"
+        },
+        "pt": {
+          "original": "I'm going offensive",
+          "translation": "Estou na ofensiva"
+        },
+        "ru": {
+          "original": "I'm going offensive",
+          "translation": "Я иду в наступление"
+        }
+      },
+      "text": "I'm going offensive"
+    },
+    "report_panel_additional_message_placeholder": {
+      "data": {
+        "de": {
+          "original": "Add up to 150 characters description if required.",
+          "translation": "Falls nötig, kannst du eine Beschreibung von maximal 150 Zeichen verfassen."
+        },
+        "es": {
+          "original": "Add up to 150 characters description if required.",
+          "translation": "Describe el motivo de la denuncia en un máximo de 150 caracteres."
+        },
+        "fr": {
+          "original": "Add up to 150 characters description if required.",
+          "translation": "Vous pouvez saisir une description (150 caractères max.) si nécessaire."
+        },
+        "pt": {
+          "original": "Add up to 150 characters description if required.",
+          "translation": "Escreva uma descrição de até 150 caracteres, se necessário."
+        },
+        "ru": {
+          "original": "Add up to 150 characters description if required.",
+          "translation": "Если нужно, добавь описание, занимающее не более 150 знаков."
+        }
+      },
+      "text": "Add up to 150 characters description if required."
+    },
+    "report_panel_submit": {
+      "data": {
+        "de": {
+          "original": "Submit",
+          "translation": "Absenden"
+        },
+        "es": {
+          "original": "Submit",
+          "translation": "Enviar"
+        },
+        "fr": {
+          "original": "Submit",
+          "translation": "Envoyer"
+        },
+        "pt": {
+          "original": "Submit",
+          "translation": "Enviar"
+        },
+        "ru": {
+          "original": "Submit",
+          "translation": "Отправить"
+        }
+      },
+      "text": "Submit"
+    },
+    "report_panel_title": {
+      "data": {
+        "de": {
+          "original": "Report this player?",
+          "translation": "Diesen Spieler melden?"
+        },
+        "es": {
+          "original": "Report this player?",
+          "translation": "¿Denunciar jugador?"
+        },
+        "fr": {
+          "original": "Report this player?",
+          "translation": "Signaler ce joueur ?"
+        },
+        "pt": {
+          "original": "Report this player?",
+          "translation": "Reportar este jogador?"
+        },
+        "ru": {
+          "original": "Report this player?",
+          "translation": "Пожаловаться на игрока?"
+        }
+      },
+      "text": "Report this player?"
+    },
+    "result_screen_exit_match": {
+      "data": {
+        "de": {
+          "original": "Exit to Main Menu",
+          "translation": "Zum Hauptmenü"
+        },
+        "es": {
+          "original": "Exit to Main Menu",
+          "translation": "Ir al menú principal"
+        },
+        "fr": {
+          "original": "Exit to Main Menu",
+          "translation": "Retour au menu principal"
+        },
+        "pt": {
+          "original": "Exit to Main Menu",
+          "translation": "Menu Principal"
+        },
+        "ru": {
+          "original": "Exit to Main Menu",
+          "translation": "В главное меню"
+        }
+      },
+      "text": "Exit to Main Menu"
+    },
+    "result_screen_exit_match_and_leave_squad": {
+      "data": {
+        "de": {
+          "original": "Leave the squad and exit to Main Menu",
+          "translation": "Team verlassen und zum Hauptmenü"
+        },
+        "es": {
+          "original": "Leave the squad and exit to Main Menu",
+          "translation": "Abandonar el equipo y salir al menú principal"
+        },
+        "fr": {
+          "original": "Leave the squad and exit to Main Menu",
+          "translation": "Quitter équipe et revenir au menu principal"
+        },
+        "pt": {
+          "original": "Leave the squad and exit to Main Menu",
+          "translation": "Sair do esquadrão e voltar para o Menu Principal"
+        },
+        "ru": {
+          "original": "Leave the squad and exit to Main Menu",
+          "translation": "Покинуть отряд и выйти в главное меню"
+        }
+      },
+      "text": "Leave the squad and exit to Main Menu"
+    },
+    "result_screen_exit_match_as_squad": {
+      "data": {
+        "de": {
+          "original": "Take Squad back to Main Menu",
+          "translation": "Mit Team zurück zum Hauptmenü"
+        },
+        "es": {
+          "original": "Take Squad back to Main Menu",
+          "translation": "Regresar el equipo al menú principal"
+        },
+        "fr": {
+          "original": "Take Squad back to Main Menu",
+          "translation": "Retour de l'équipe au menu principal"
+        },
+        "pt": {
+          "original": "Take Squad back to Main Menu",
+          "translation": "Levar Esquadrão de volta para o Menu Principal"
+        },
+        "ru": {
+          "original": "Take Squad back to Main Menu",
+          "translation": "Вернуть отряд в главное меню"
+        }
+      },
+      "text": "Take Squad back to Main Menu"
+    },
+    "result_screen_exit_match_to_custom_creation": {
+      "data": {
+        "de": {
+          "original": "Take Teams Back to Lobby",
+          "translation": "Teams zurück zur Lobby bringen"
+        },
+        "es": {
+          "original": "Take Teams Back to Lobby",
+          "translation": "Ir al vestíbulo"
+        },
+        "fr": {
+          "original": "Take Teams Back to Lobby",
+          "translation": "Faire revenir les équipes à l'accueil"
+        },
+        "pt": {
+          "original": "Take Teams Back to Lobby",
+          "translation": "Levar Equipes para o Lobby"
+        },
+        "ru": {
+          "original": "Take Teams Back to Lobby",
+          "translation": "Вернуть команды назад в фойе"
+        }
+      },
+      "text": "Take Teams Back to Lobby"
+    },
+    "result_screen_header": {
+      "data": {
+        "de": {
+          "original": "RESULTS",
+          "translation": "ERGEBNISSE"
+        },
+        "es": {
+          "original": "RESULTS",
+          "translation": "RESULTADOS"
+        },
+        "fr": {
+          "original": "RESULTS",
+          "translation": "RÉSULTATS"
+        },
+        "pt": {
+          "original": "RESULTS",
+          "translation": "RESULTADOS"
+        },
+        "ru": {
+          "original": "RESULTS",
+          "translation": "РЕЗУЛЬТАТЫ"
+        }
+      },
+      "text": "RESULTS"
+    },
+    "result_screen_header_defeat": {
+      "data": {
+        "de": {
+          "original": "DEFEAT",
+          "translation": "NIEDERLAGE"
+        },
+        "es": {
+          "original": "DEFEAT",
+          "translation": "PERDISTE"
+        },
+        "fr": {
+          "original": "DEFEAT",
+          "translation": "DÉFAITE"
+        },
+        "pt": {
+          "original": "DEFEAT",
+          "translation": "DERROTA"
+        },
+        "ru": {
+          "original": "DEFEAT",
+          "translation": "ПОРАЖЕНИЕ"
+        }
+      },
+      "text": "DEFEAT"
+    },
+    "result_screen_header_victory": {
+      "data": {
+        "de": {
+          "original": "VICTORY",
+          "translation": "SIEG"
+        },
+        "es": {
+          "original": "VICTORY",
+          "translation": "GANASTE"
+        },
+        "fr": {
+          "original": "VICTORY",
+          "translation": "VICTOIRE"
+        },
+        "pt": {
+          "original": "VICTORY",
+          "translation": "VITÓRIA"
+        },
+        "ru": {
+          "original": "VICTORY",
+          "translation": "ПОБЕДА"
+        }
+      },
+      "text": "VICTORY"
+    },
+    "result_screen_player_in_queue": {
+      "data": {
+        "de": {
+          "original": "In Queue",
+          "translation": "In Warteschleife"
+        },
+        "es": {
+          "original": "In Queue",
+          "translation": "En la lista de espera"
+        },
+        "fr": {
+          "original": "In Queue",
+          "translation": "Dans la file"
+        },
+        "pt": {
+          "original": "In Queue",
+          "translation": "Na Fila"
+        },
+        "ru": {
+          "original": "In Queue",
+          "translation": "В очереди"
+        }
+      },
+      "text": "In Queue"
+    },
+    "result_screen_player_in_squad": {
+      "data": {
+        "de": {
+          "original": "In Squad",
+          "translation": "Im Team"
+        },
+        "es": {
+          "original": "In Squad",
+          "translation": "En tu equipo"
+        },
+        "fr": {
+          "original": "In Squad",
+          "translation": "DANS L'ÉQUIPE"
+        },
+        "pt": {
+          "original": "In Squad",
+          "translation": "No Esquadrão"
+        },
+        "ru": {
+          "original": "In Squad",
+          "translation": "В отряде"
+        }
+      },
+      "text": "In Squad"
+    },
+    "result_screen_requeue_as_squad": {
+      "data": {
+        "de": {
+          "original": "Requeue Solo / as Hero Squad",
+          "translation": "Alleine/mit Heldenteam weiter"
+        },
+        "es": {
+          "original": "Requeue Solo / as Hero Squad",
+          "translation": "Volver a la lista de espera en solitario"
+        },
+        "fr": {
+          "original": "Requeue Solo / as Hero Squad",
+          "translation": "Rejoindre la file en solo/en équipe de héros"
+        },
+        "pt": {
+          "original": "Requeue Solo / as Hero Squad",
+          "translation": "Voltar para Fila Sozinho / em Esquadrão de Heróis"
+        },
+        "ru": {
+          "original": "Requeue Solo / as Hero Squad",
+          "translation": "Вернуться в очередь в одиночку / в отряде героев"
+        }
+      },
+      "text": "Requeue Solo / as Hero Squad"
+    },
+    "result_screen_requeue_as_team": {
+      "data": {
+        "de": {
+          "original": "Requeue as Team",
+          "translation": "Als Team weiterspielen"
+        },
+        "es": {
+          "original": "Requeue as Team",
+          "translation": "Volver a la lista de espera como equipo"
+        },
+        "fr": {
+          "original": "Requeue as Team",
+          "translation": "Rejoindre la file en équipe"
+        },
+        "pt": {
+          "original": "Requeue as Team",
+          "translation": "Voltar para fila em Equipe"
+        },
+        "ru": {
+          "original": "Requeue as Team",
+          "translation": "Вернутся в очередь командой"
+        }
+      },
+      "text": "Requeue as Team"
+    },
+    "result_screen_squad_leave_popup": {
+      "data": {
+        "de": {
+          "original": "It will remove you from the squad.",
+          "translation": "Hierdurch wirst du aus dem Team entfernt."
+        },
+        "es": {
+          "original": "It will remove you from the squad.",
+          "translation": "Saldrás del equipo."
+        },
+        "fr": {
+          "original": "It will remove you from the squad.",
+          "translation": "Vous ne ferez plus partie de l'équipe."
+        },
+        "pt": {
+          "original": "It will remove you from the squad.",
+          "translation": "Isso vai remover você do esquadrão."
+        },
+        "ru": {
+          "original": "It will remove you from the squad.",
+          "translation": "Ты покинешь отряд."
+        }
+      },
+      "text": "It will remove you from the squad."
+    },
+    "result_screen_stats_built": {
+      "data": {
+        "de": {
+          "original": "Built",
+          "translation": "Gebaut"
+        },
+        "es": {
+          "original": "Built",
+          "translation": "Construidos"
+        },
+        "fr": {
+          "original": "Built",
+          "translation": "Const."
+        },
+        "pt": {
+          "original": "Built",
+          "translation": "Constr."
+        },
+        "ru": {
+          "original": "Built",
+          "translation": "Построено"
+        }
+      },
+      "text": "Built"
+    },
+    "result_screen_stats_dest": {
+      "data": {
+        "de": {
+          "original": "Dest",
+          "translation": "Zers"
+        },
+        "es": {
+          "original": "Dest",
+          "translation": "Destruidos"
+        },
+        "fr": {
+          "original": "Dest",
+          "translation": "Détr."
+        },
+        "pt": {
+          "original": "Dest",
+          "translation": "Destr."
+        },
+        "ru": {
+          "original": "Dest",
+          "translation": "Разрушение"
+        }
+      },
+      "text": "Dest"
+    },
+    "result_screen_stats_earned": {
+      "data": {
+        "de": {
+          "original": "Earned",
+          "translation": "Verdient"
+        },
+        "es": {
+          "original": "Earned",
+          "translation": "Ganados"
+        },
+        "fr": {
+          "original": "Earned",
+          "translation": "Gagn."
+        },
+        "pt": {
+          "original": "Earned",
+          "translation": "Receb."
+        },
+        "ru": {
+          "original": "Earned",
+          "translation": "Заработано"
+        }
+      },
+      "text": "Earned"
+    },
+    "result_screen_stats_obj": {
+      "data": {
+        "de": {
+          "original": "Obj",
+          "translation": "Ziele"
+        },
+        "es": {
+          "original": "Obj",
+          "translation": "Objetos"
+        },
+        "fr": {
+          "original": "Obj",
+          "translation": "Obj."
+        },
+        "pt": {
+          "original": "Obj",
+          "translation": "Objet."
+        },
+        "ru": {
+          "original": "Obj",
+          "translation": "Цели"
+        }
+      },
+      "text": "Obj"
+    },
+    "result_screen_stats_sum": {
+      "data": {
+        "de": {
+          "original": "Sum",
+          "translation": "Summe"
+        },
+        "es": {
+          "original": "Sum",
+          "translation": "Total"
+        },
+        "fr": {
+          "original": "Sum",
+          "translation": "Total"
+        },
+        "pt": {
+          "original": "Sum",
+          "translation": "Total"
+        },
+        "ru": {
+          "original": "Sum",
+          "translation": "Сумма"
+        }
+      },
+      "text": "Sum"
+    },
+    "result_screen_tab_stats": {
+      "data": {
+        "de": {
+          "original": "STATS",
+          "translation": "STATISTIK"
+        },
+        "es": {
+          "original": "STATS",
+          "translation": "ESTADÍSTICAS"
+        },
+        "fr": {
+          "original": "STATS",
+          "translation": "STATS"
+        },
+        "pt": {
+          "original": "STATS",
+          "translation": "ESTATÍSTICAS"
+        },
+        "ru": {
+          "original": "STATS",
+          "translation": "СТАТИСТИКА"
+        }
+      },
+      "text": "STATS"
+    },
+    "result_screen_tab_titles": {
+      "data": {
+        "de": {
+          "original": "TITLES",
+          "translation": "TITEL"
+        },
+        "es": {
+          "original": "TITLES",
+          "translation": "TÍTULOS"
+        },
+        "fr": {
+          "original": "TITLES",
+          "translation": "TITRES"
+        },
+        "pt": {
+          "original": "TITLES",
+          "translation": "TÍTULOS"
+        },
+        "ru": {
+          "original": "TITLES",
+          "translation": "ЗВАНИЯ"
+        }
+      },
+      "text": "TITLES"
+    },
+    "result_screen_time_left": {
+      "data": {
+        "de": {
+          "original": "TIME LEFT",
+          "translation": "ÜBRIGE ZEIT"
+        },
+        "es": {
+          "original": "TIME LEFT",
+          "translation": "TIEMPO RESTANTE"
+        },
+        "fr": {
+          "original": "TIME LEFT",
+          "translation": "TEMPS RESTANT"
+        },
+        "pt": {
+          "original": "TIME LEFT",
+          "translation": "TEMPO RESTANTE"
+        },
+        "ru": {
+          "original": "TIME LEFT",
+          "translation": "ОСТАЛОСЬ ВРЕМЕНИ"
+        }
+      },
+      "text": "TIME LEFT"
+    },
+    "result_scrreen_player_exit_from_match": {
+      "data": {
+        "de": {
+          "original": "left match",
+          "translation": "hat das Match verlassen."
+        },
+        "es": {
+          "original": "left match",
+          "translation": "abandonó la partida"
+        },
+        "fr": {
+          "original": "left match",
+          "translation": "a quitté la partie"
+        },
+        "pt": {
+          "original": "left match",
+          "translation": "saiu da partida"
+        },
+        "ru": {
+          "original": "left match",
+          "translation": "покинул игру"
+        }
+      },
+      "text": "left match"
+    },
+    "reward_badge": {
+      "data": {
+        "de": {
+          "original": "NEW BADGE",
+          "translation": "NEUES ABZEICHEN"
+        },
+        "es": {
+          "original": "NEW BADGE",
+          "translation": "NUEVA MEDALLA"
+        },
+        "fr": {
+          "original": "NEW BADGE",
+          "translation": "NOUVEL INSIGNE"
+        },
+        "pt": {
+          "original": "NEW BADGE",
+          "translation": "NOVO DISTINTIVO"
+        },
+        "ru": {
+          "original": "NEW BADGE",
+          "translation": "НОВЫЙ ЗНАЧОК"
+        }
+      },
+      "text": "NEW BADGE"
+    },
+    "reward_block_skin": {
+      "data": {
+        "de": {
+          "original": "NEW BLOCK SKIN",
+          "translation": "NEUER BLOCKSKIN"
+        },
+        "es": {
+          "original": "NEW BLOCK SKIN",
+          "translation": "NUEVA ASPECTO DE BLOQUE"
+        },
+        "fr": {
+          "original": "NEW BLOCK SKIN",
+          "translation": "NOUVELLE APPARENCE DE BLOC"
+        },
+        "pt": {
+          "original": "NEW BLOCK SKIN",
+          "translation": "NOVO VISUAL DE BLOCO"
+        },
+        "ru": {
+          "original": "NEW BLOCK SKIN",
+          "translation": "НОВЫЙ ВНЕШНИЙ ВИД БЛОКА"
+        }
+      },
+      "text": "NEW BLOCK SKIN"
+    },
+    "reward_bonus_backfilling": {
+      "data": {
+        "de": {
+          "original": "Backfilling Bonus",
+          "translation": "Auffüllbonus"
+        },
+        "es": {
+          "original": "Backfilling Bonus",
+          "translation": "Bonificación por completar equipo"
+        },
+        "fr": {
+          "original": "Backfilling Bonus",
+          "translation": "Bonus de coup de main"
+        },
+        "pt": {
+          "original": "Backfilling Bonus",
+          "translation": "Bônus de Preenchimento"
+        },
+        "ru": {
+          "original": "Backfilling Bonus",
+          "translation": "Бонус за замену выбывшего игрока"
+        }
+      },
+      "text": "Backfilling Bonus"
+    },
+    "reward_bonus_daily_win": {
+      "data": {
+        "de": {
+          "original": "First Win of the Day Bonus!",
+          "translation": "1.-Tagessieg-Bonus!"
+        },
+        "es": {
+          "original": "First Win of the Day Bonus!",
+          "translation": "Premio por primer triunfo del día"
+        },
+        "fr": {
+          "original": "First Win of the Day Bonus!",
+          "translation": "Bonus de 1e victoire du jour !"
+        },
+        "pt": {
+          "original": "First Win of the Day Bonus!",
+          "translation": "Bônus de 1ª Vitória do Dia!"
+        },
+        "ru": {
+          "original": "First Win of the Day Bonus!",
+          "translation": "1-ый Ежедневный Бонус за Победу"
+        }
+      },
+      "text": "First Win of the Day Bonus!"
+    },
+    "reward_bonus_noob": {
+      "data": {
+        "de": {
+          "original": "Noob Bonus",
+          "translation": "Noob-Bonus"
+        },
+        "es": {
+          "original": "Noob Bonus",
+          "translation": "Bonificación por novato"
+        },
+        "fr": {
+          "original": "Noob Bonus",
+          "translation": "Bonus du noob"
+        },
+        "pt": {
+          "original": "Noob Bonus",
+          "translation": "Bônus de Novato"
+        },
+        "ru": {
+          "original": "Noob Bonus",
+          "translation": "Бонус за отсутствие мастерства"
+        }
+      },
+      "text": "Noob Bonus"
+    },
+    "reward_bonus_shorthand": {
+      "data": {
+        "de": {
+          "original": "Shorthand Bonus",
+          "translation": "Unterbesetzungsbonus"
+        },
+        "es": {
+          "original": "Shorthand Bonus",
+          "translation": "Bonificación por escasez de jugadores"
+        },
+        "fr": {
+          "original": "Shorthand Bonus",
+          "translation": "Bonus de coup de main"
+        },
+        "pt": {
+          "original": "Shorthand Bonus",
+          "translation": "Bônus de Desfalque"
+        },
+        "ru": {
+          "original": "Shorthand Bonus",
+          "translation": "Бонус меньшинства"
+        }
+      },
+      "text": "Shorthand Bonus"
+    },
+    "reward_bonus_victory": {
+      "data": {
+        "de": {
+          "original": "Victory Bonus",
+          "translation": "Siegbonus"
+        },
+        "es": {
+          "original": "Victory Bonus",
+          "translation": "Bonificación por victoria"
+        },
+        "fr": {
+          "original": "Victory Bonus",
+          "translation": "Bonus de victoire"
+        },
+        "pt": {
+          "original": "Victory Bonus",
+          "translation": "Bônus de Vitória"
+        },
+        "ru": {
+          "original": "Victory Bonus",
+          "translation": "Бонус за победу"
+        }
+      },
+      "text": "Victory Bonus"
+    },
+    "reward_border": {
+      "data": {
+        "de": {
+          "original": "NEW BORDER",
+          "translation": "NEUER RAHMEN"
+        },
+        "es": {
+          "original": "NEW BORDER",
+          "translation": "NUEVO BORDE"
+        },
+        "fr": {
+          "original": "NEW BORDER",
+          "translation": "NOUVELLE BORDURE"
+        },
+        "pt": {
+          "original": "NEW BORDER",
+          "translation": "NOVA BORDA"
+        },
+        "ru": {
+          "original": "NEW BORDER",
+          "translation": "НОВАЯ РАМКА"
+        }
+      },
+      "text": "NEW BORDER"
+    },
+    "reward_screen_abandonment_reduction": {
+      "data": {
+        "de": {
+          "original": "-50% match abandonment reduction",
+          "translation": "-50 % Matchverlassabzug"
+        },
+        "es": {
+          "original": "-50% match abandonment reduction",
+          "translation": "-50% de sanción por abandono de partidas"
+        },
+        "fr": {
+          "original": "-50% match abandonment reduction",
+          "translation": "Pénalité d'abandon de parties : -50 %"
+        },
+        "pt": {
+          "original": "-50% match abandonment reduction",
+          "translation": "Redução de 50% por abandono de partida"
+        },
+        "ru": {
+          "original": "-50% match abandonment reduction",
+          "translation": "Получение на 50% меньше за отмену матчей"
+        }
+      },
+      "text": "-50% match abandonment reduction"
+    },
+    "reward_screen_bounty_block_unlocked": {
+      "data": {
+        "de": {
+          "original": "BOUNTY BLOCK UNLOCKED",
+          "translation": "BEUTE-BLOCK FREIGESCHALTET"
+        },
+        "es": {
+          "original": "BOUNTY BLOCK UNLOCKED",
+          "translation": "REGABLOQUE DESBLOQUEADO"
+        },
+        "fr": {
+          "original": "BOUNTY BLOCK UNLOCKED",
+          "translation": "BLOC DE BUTIN DÉBLOQUÉ"
+        },
+        "pt": {
+          "original": "BOUNTY BLOCK UNLOCKED",
+          "translation": "BLOCO PREMIADO DESBLOQUEADO"
+        },
+        "ru": {
+          "original": "BOUNTY BLOCK UNLOCKED",
+          "translation": "БЛОКИ НАЖИВЫ ОТКРЫТЫ"
+        }
+      },
+      "text": "BOUNTY BLOCK UNLOCKED"
+    },
+    "reward_screen_challenge_completed": {
+      "data": {
+        "de": {
+          "original": "\"<CHALLENGE_NAME>\"\nCOMPLETED",
+          "translation": "„<CHALLENGE_NAME>“\nABGESCHLOSSEN"
+        },
+        "es": {
+          "original": "\"<CHALLENGE_NAME>\"\nCOMPLETED",
+          "translation": "Desafío completado:\n<CHALLENGE_NAME>"
+        },
+        "fr": {
+          "original": "\"<CHALLENGE_NAME>\"\nCOMPLETED",
+          "translation": "\"<CHALLENGE_NAME>\"\nACCOMPLI"
+        },
+        "pt": {
+          "original": "\"<CHALLENGE_NAME>\"\nCOMPLETED",
+          "translation": "\"<CHALLENGE_NAME>\"\nCONCLUÍDO"
+        },
+        "ru": {
+          "original": "\"<CHALLENGE_NAME>\"\nCOMPLETED",
+          "translation": "ЗАДАНИЕ «<CHALLENGE_NAME>»\nВЫПОЛНЕНО"
+        }
+      },
+      "text": "\"<CHALLENGE_NAME>\"\nCOMPLETED"
+    },
+    "reward_screen_division_down": {
+      "data": {
+        "de": {
+          "original": "Move down to Division",
+          "translation": "Abgestiegen zur Liga"
+        },
+        "es": {
+          "original": "Move down to Division",
+          "translation": "Descendiste al grado"
+        },
+        "fr": {
+          "original": "Move down to Division",
+          "translation": "Division inférieure"
+        },
+        "pt": {
+          "original": "Move down to Division",
+          "translation": "Rebaixado à Divisão"
+        },
+        "ru": {
+          "original": "Move down to Division",
+          "translation": "Понижен в Дивизию"
+        }
+      },
+      "text": "Move down to Division"
+    },
+    "reward_screen_division_up": {
+      "data": {
+        "de": {
+          "original": "Move up to Division",
+          "translation": "Aufgestiegen zur Liga"
+        },
+        "es": {
+          "original": "Move up to Division",
+          "translation": "Ascendiste al grado"
+        },
+        "fr": {
+          "original": "Move up to Division",
+          "translation": "Division supérieure"
+        },
+        "pt": {
+          "original": "Move up to Division",
+          "translation": "Promovido à Divisão"
+        },
+        "ru": {
+          "original": "Move up to Division",
+          "translation": "Продвижение в Дивизию"
+        }
+      },
+      "text": "Move up to Division"
+    },
+    "reward_screen_first_time": {
+      "data": {
+        "de": {
+          "original": "Congratulations on completing your first match! Bonus XP and Player Score rewarded!",
+          "translation": "Glückwunsch zu deinem ersten Match! Du hast Bonus-EP und Punkte erhalten!"
+        },
+        "es": {
+          "original": "Congratulations on completing your first match! Bonus XP and Player Score rewarded!",
+          "translation": "¡Felicitaciones por tu primera partida!\nRecibes PE y puntos de jugador."
+        },
+        "fr": {
+          "original": "Congratulations on completing your first match! Bonus XP and Player Score rewarded!",
+          "translation": "Félicitations, vous avez terminé votre première partie ! En récompense, vous gagnez de l'XP et un score bonus !"
+        },
+        "pt": {
+          "original": "Congratulations on completing your first match! Bonus XP and Player Score rewarded!",
+          "translation": "Parabéns por completar sua primeira partida! Você foi premiado com EXP e Pontuação extras!"
+        },
+        "ru": {
+          "original": "Congratulations on completing your first match! Bonus XP and Player Score rewarded!",
+          "translation": "Первый бой самый сложный, но у тебя получилось. Поздравляем! Вот тебе бонусный опыт и очки."
+        }
+      },
+      "text": "Congratulations on completing your first match! Bonus XP and Player Score rewarded!"
+    },
+    "reward_screen_gameplay_upgrade": {
+      "data": {
+        "de": {
+          "original": "LEVEL BONUSES:",
+          "translation": "STUFENBONI:"
+        },
+        "es": {
+          "original": "LEVEL BONUSES:",
+          "translation": "BONIFICACIONES DE NIVEL:"
+        },
+        "fr": {
+          "original": "LEVEL BONUSES:",
+          "translation": "BONUS DE NIVEAU :"
+        },
+        "pt": {
+          "original": "LEVEL BONUSES:",
+          "translation": "BÔNUS DE NÍVEL:"
+        },
+        "ru": {
+          "original": "LEVEL BONUSES:",
+          "translation": "БОНУСЫ УРОВНЯ:"
+        }
+      },
+      "text": "LEVEL BONUSES:"
+    },
+    "reward_screen_gold_booster_reward": {
+      "data": {
+        "de": {
+          "original": "+<NUMBER>% Gold Bar Booster",
+          "translation": "+<NUMBER> % Goldbarren-Booster"
+        },
+        "es": {
+          "original": "+<NUMBER>% Gold Bar Booster",
+          "translation": "Duplicador de oro: +<NUMBER>%"
+        },
+        "fr": {
+          "original": "+<NUMBER>% Gold Bar Booster",
+          "translation": "Doubleur de lingots d'or actif : +<NUMBER> %"
+        },
+        "pt": {
+          "original": "+<NUMBER>% Gold Bar Booster",
+          "translation": "Bônus de +<NUMBER>% de barras de ouro"
+        },
+        "ru": {
+          "original": "+<NUMBER>% Gold Bar Booster",
+          "translation": "+<NUMBER>% к золотым слиткам"
+        }
+      },
+      "text": "+<NUMBER>% Gold Bar Booster"
+    },
+    "reward_screen_hero_full_level": {
+      "data": {
+        "de": {
+          "original": "This hero is fully leveled!",
+          "translation": "Dieser Held hat die höchste Stufe erreicht!"
+        },
+        "es": {
+          "original": "This hero is fully leveled!",
+          "translation": "Este personaje alcanzó su máximo nivel."
+        },
+        "fr": {
+          "original": "This hero is fully leveled!",
+          "translation": "Ce héros a atteint le niveau maximum !"
+        },
+        "pt": {
+          "original": "This hero is fully leveled!",
+          "translation": "Este herói alcançou o nível máximo!"
+        },
+        "ru": {
+          "original": "This hero is fully leveled!",
+          "translation": "Этот герой уже на максимальном уровне."
+        }
+      },
+      "text": "This hero is fully leveled!"
+    },
+    "reward_screen_hero_full_level_ranked": {
+      "data": {
+        "de": {
+          "original": "This hero is fully leveled!",
+          "translation": "Dieser Held hat die höchste Stufe erreicht!"
+        },
+        "es": {
+          "original": "This hero is fully leveled!",
+          "translation": "Este personaje alcanzó su máximo nivel."
+        },
+        "fr": {
+          "original": "This hero is fully leveled!",
+          "translation": "Ce héros a atteint le niveau maximum !"
+        },
+        "pt": {
+          "original": "This hero is fully leveled!",
+          "translation": "Este herói alcançou o nível máximo!"
+        },
+        "ru": {
+          "original": "This hero is fully leveled!",
+          "translation": "Этот герой уже на максимальном уровне."
+        }
+      },
+      "text": "This hero is fully leveled!"
+    },
+    "reward_screen_league_backfiller": {
+      "data": {
+        "de": {
+          "original": "You played in a match that was already in progress.  This match did not influence your League standing or your MMR value.",
+          "translation": "Du hast an einem Match teilgenommen, das bereits lief. Das Match hatte keine Auswirkungen auf deinen Ligarang oder MMR-Wert."
+        },
+        "es": {
+          "original": "You played in a match that was already in progress.  This match did not influence your League standing or your MMR value.",
+          "translation": "Jugaste en una partida que ya había comenzado. Esta partida no influye en tu posición en la liga o al buscar oponentes para crear partidas."
+        },
+        "fr": {
+          "original": "You played in a match that was already in progress.  This match did not influence your League standing or your MMR value.",
+          "translation": "Vous avez participé à une partie en cours. Elle n'a eu aucune influence sur votre classement dans la ligue ni votre MMR (cote de matchmaking)."
+        },
+        "pt": {
+          "original": "You played in a match that was already in progress.  This match did not influence your League standing or your MMR value.",
+          "translation": "Você jogou em uma partida que já estava em andamento. Esta partida não influenciou sua posição na Liga nem seu valor de MMR."
+        },
+        "ru": {
+          "original": "You played in a match that was already in progress.  This match did not influence your League standing or your MMR value.",
+          "translation": "Ты участвовал в бою не сначала. Результаты этого матча не повлияют ни на твой рейтинг в лиге, ни на ни на рейтинг при подборе матчей."
+        }
+      },
+      "text": "You played in a match that was already in progress.  This match did not influence your League standing or your MMR value."
+    },
+    "reward_screen_league_pro_rank": {
+      "data": {
+        "de": {
+          "original": "Pro Rank",
+          "translation": "Profi-Rang"
+        },
+        "es": {
+          "original": "Pro Rank",
+          "translation": "Rango profesional"
+        },
+        "fr": {
+          "original": "Pro Rank",
+          "translation": "Rang Pro"
+        },
+        "pt": {
+          "original": "Pro Rank",
+          "translation": "Classificação Profissional"
+        },
+        "ru": {
+          "original": "Pro Rank",
+          "translation": "Ранг в суперлиге"
+        }
+      },
+      "text": "Pro Rank"
+    },
+    "reward_screen_league_undeveloped": {
+      "data": {
+        "de": {
+          "original": "You played with a Hero that was not fully leveled.  This match did not influence your League standing or your MMR value.",
+          "translation": "Du hast mit einem Helden gespielt, der auf höchster Stufe war. Das Match hatte keine Auswirkungen auf deinen Ligarang oder MMR-Wert."
+        },
+        "es": {
+          "original": "You played with a Hero that was not fully leveled.  This match did not influence your League standing or your MMR value.",
+          "translation": "Jugaste con un personaje que no había alcanzado su máximo nivel. Esta partida no influye en tu posición en la liga o al buscar oponentes para crear partidas."
+        },
+        "fr": {
+          "original": "You played with a Hero that was not fully leveled.  This match did not influence your League standing or your MMR value.",
+          "translation": "Vous avez choisi un héros qui n'a pas atteint le niveau maximal. Cette partie n'a eu aucune influence sur votre classement dans la ligue ni votre MMR (cote de matchmaking)."
+        },
+        "pt": {
+          "original": "You played with a Hero that was not fully leveled.  This match did not influence your League standing or your MMR value.",
+          "translation": "Você jogou com um herói que não estava no nível máximo. Esta partida não influenciou sua posição na Liga nem seu valor de MMR."
+        },
+        "ru": {
+          "original": "You played with a Hero that was not fully leveled.  This match did not influence your League standing or your MMR value.",
+          "translation": "Ты играл героем, который не достиг максимального уровня. Результаты этого матча не повлияют ни на твой рейтинг в лиге, ни на рейтинг при подборе матчей."
+        }
+      },
+      "text": "You played with a Hero that was not fully leveled.  This match did not influence your League standing or your MMR value."
+    },
+    "reward_screen_level_up": {
+      "data": {
+        "de": {
+          "original": "LEVEL UP!",
+          "translation": "STUFENAUFSTIEG!"
+        },
+        "es": {
+          "original": "LEVEL UP!",
+          "translation": "¡SUBISTE DE NIVEL!"
+        },
+        "fr": {
+          "original": "LEVEL UP!",
+          "translation": "NIVEAU SUPÉRIEUR !"
+        },
+        "pt": {
+          "original": "LEVEL UP!",
+          "translation": "NÍVEL ATINGIDO!"
+        },
+        "ru": {
+          "original": "LEVEL UP!",
+          "translation": "НОВЫЙ УРОВЕНЬ!"
+        }
+      },
+      "text": "LEVEL UP!"
+    },
+    "reward_screen_mentor": {
+      "data": {
+        "de": {
+          "original": "Well done playing, and hopefully mentoring, new players in this match. Bonus XP awarded!",
+          "translation": "Hoffentlich hattest du Spaß beim Spielen und auch beim Helfen von neuen Spielern in diesem Match. Du hast Bonus-EP erhalten!"
+        },
+        "es": {
+          "original": "Well done playing, and hopefully mentoring, new players in this match. Bonus XP awarded!",
+          "translation": "¡Felicitaciones por jugar y guiar a los jugadores nuevos en esta partida! Recibes PE."
+        },
+        "fr": {
+          "original": "Well done playing, and hopefully mentoring, new players in this match. Bonus XP awarded!",
+          "translation": "Vous vous êtes bien battu et avez peut-être même réussi à aider des joueurs débutants pendant cette partie. En récompense, vous gagnez de l'XP bonus !"
+        },
+        "pt": {
+          "original": "Well done playing, and hopefully mentoring, new players in this match. Bonus XP awarded!",
+          "translation": "Você fez um bom trabalho jogando e servindo de mentor para novos jogadores nessa partida. Você foi premiado com EXP extra!"
+        },
+        "ru": {
+          "original": "Well done playing, and hopefully mentoring, new players in this match. Bonus XP awarded!",
+          "translation": "Отличная игра. Будем надеяться, новые игроки у тебя многому научились. Вот тебе бонусный опыт."
+        }
+      },
+      "text": "Well done playing, and hopefully mentoring, new players in this match. Bonus XP awarded!"
+    },
+    "reward_screen_mentor_or_first_time": {
+      "data": {
+        "de": {
+          "original": "Mentor/First Timer Bonus",
+          "translation": "Mentor/Erstspieler-Bonus"
+        },
+        "es": {
+          "original": "Mentor/First Timer Bonus",
+          "translation": "Bonificación por mentor o jugador nuevo:"
+        },
+        "fr": {
+          "original": "Mentor/First Timer Bonus",
+          "translation": "Bonus du mentor/débutant"
+        },
+        "pt": {
+          "original": "Mentor/First Timer Bonus",
+          "translation": "Bônus de mentor/primeira vez"
+        },
+        "ru": {
+          "original": "Mentor/First Timer Bonus",
+          "translation": "Бонус за обучение/первый бой"
+        }
+      },
+      "text": "Mentor/First Timer Bonus"
+    },
+    "reward_screen_money_earned": {
+      "data": {
+        "de": {
+          "original": "GOLD EARNED",
+          "translation": "GOLDBARREN VERDIENT"
+        },
+        "es": {
+          "original": "GOLD EARNED",
+          "translation": "ORO GANADO"
+        },
+        "fr": {
+          "original": "GOLD EARNED",
+          "translation": "LINGOTS D'OR GAGNÉS"
+        },
+        "pt": {
+          "original": "GOLD EARNED",
+          "translation": "OURO GANHO"
+        },
+        "ru": {
+          "original": "GOLD EARNED",
+          "translation": "ЗАРАБОТАНО ЗОЛОТА"
+        }
+      },
+      "text": "GOLD EARNED"
+    },
+    "reward_screen_next_gameplay_upgrade": {
+      "data": {
+        "de": {
+          "original": "NEXT LEVEL BONUSES:",
+          "translation": "NÄCHSTE STUFENBONI:"
+        },
+        "es": {
+          "original": "NEXT LEVEL BONUSES:",
+          "translation": "BONIFICACIONES DEL PRÓXIMO NIVEL:"
+        },
+        "fr": {
+          "original": "NEXT LEVEL BONUSES:",
+          "translation": "BONUS DU PROCHAIN NIVEAU :"
+        },
+        "pt": {
+          "original": "NEXT LEVEL BONUSES:",
+          "translation": "BÔNUS DE NÍVEL DO PRÓXIMO NÍVEL:"
+        },
+        "ru": {
+          "original": "NEXT LEVEL BONUSES:",
+          "translation": "БОНУСЫ СЛЕД. УРОВНЯ:"
+        }
+      },
+      "text": "NEXT LEVEL BONUSES:"
+    },
+    "reward_screen_next_unlock": {
+      "data": {
+        "de": {
+          "original": "NEXT UNLOCK:",
+          "translation": "NÄCHSTE FREISCHALTUNG:"
+        },
+        "es": {
+          "original": "NEXT UNLOCK:",
+          "translation": "PRÓXIMO DESBLOQUEO:"
+        },
+        "fr": {
+          "original": "NEXT UNLOCK:",
+          "translation": "PROCHAIN ÉLÉMENT À DÉBLOQUER :"
+        },
+        "pt": {
+          "original": "NEXT UNLOCK:",
+          "translation": "PRÓXIMO DESBLOQUEIO:"
+        },
+        "ru": {
+          "original": "NEXT UNLOCK:",
+          "translation": "СЛЕД. ОТКРЫТИЕ:"
+        }
+      },
+      "text": "NEXT UNLOCK:"
+    },
+    "reward_screen_player_score": {
+      "data": {
+        "de": {
+          "original": "YOUR SCORE",
+          "translation": "DEIN ERGEBNIS"
+        },
+        "es": {
+          "original": "YOUR SCORE",
+          "translation": "PUNTOS:"
+        },
+        "fr": {
+          "original": "YOUR SCORE",
+          "translation": "VOTRE SCORE"
+        },
+        "pt": {
+          "original": "YOUR SCORE",
+          "translation": "SUA PONTUAÇÃO"
+        },
+        "ru": {
+          "original": "YOUR SCORE",
+          "translation": "НАБРАНО ОЧКОВ"
+        }
+      },
+      "text": "YOUR SCORE"
+    },
+    "reward_screen_promotion_matches_won": {
+      "data": {
+        "de": {
+          "original": "Promotion Matches Won",
+          "translation": "Promotion-Matche gewonnen"
+        },
+        "es": {
+          "original": "Promotion Matches Won",
+          "translation": "Partidas clasificatorias ganadas"
+        },
+        "fr": {
+          "original": "Promotion Matches Won",
+          "translation": "Parties qualificatives gagnées"
+        },
+        "pt": {
+          "original": "Promotion Matches Won",
+          "translation": "Partidas Classificatórias Ganhas"
+        },
+        "ru": {
+          "original": "Promotion Matches Won",
+          "translation": "Выиграно матчей на повышение"
+        }
+      },
+      "text": "Promotion Matches Won"
+    },
+    "reward_screen_ranking_points": {
+      "data": {
+        "de": {
+          "original": "League Points",
+          "translation": "Ligapunkte"
+        },
+        "es": {
+          "original": "League Points",
+          "translation": "Puntos de liga"
+        },
+        "fr": {
+          "original": "League Points",
+          "translation": "Points de ligue"
+        },
+        "pt": {
+          "original": "League Points",
+          "translation": "Pontos de Liga"
+        },
+        "ru": {
+          "original": "League Points",
+          "translation": "Очков"
+        }
+      },
+      "text": "League Points"
+    },
+    "reward_screen_result_lost": {
+      "data": {
+        "de": {
+          "original": "LOST",
+          "translation": "VERLOREN"
+        },
+        "es": {
+          "original": "LOST",
+          "translation": "PERDIÓ"
+        },
+        "fr": {
+          "original": "LOST",
+          "translation": "A PERDU"
+        },
+        "pt": {
+          "original": "LOST",
+          "translation": "PERDEU"
+        },
+        "ru": {
+          "original": "LOST",
+          "translation": "ПРОИГРАЛА"
+        }
+      },
+      "text": "LOST"
+    },
+    "reward_screen_result_won": {
+      "data": {
+        "de": {
+          "original": "WON",
+          "translation": "GEWONNEN"
+        },
+        "es": {
+          "original": "WON",
+          "translation": "GANÓ"
+        },
+        "fr": {
+          "original": "WON",
+          "translation": "A GAGNÉ"
+        },
+        "pt": {
+          "original": "WON",
+          "translation": "VENCEU"
+        },
+        "ru": {
+          "original": "WON",
+          "translation": "ВЫИГРАЛА"
+        }
+      },
+      "text": "WON"
+    },
+    "reward_screen_tier_down": {
+      "data": {
+        "de": {
+          "original": "Move down to Tier",
+          "translation": "Runter auf Rang"
+        },
+        "es": {
+          "original": "Move down to Tier",
+          "translation": "Descendiste a la categoría"
+        },
+        "fr": {
+          "original": "Move down to Tier",
+          "translation": "Rang inférieur"
+        },
+        "pt": {
+          "original": "Move down to Tier",
+          "translation": "Rebaixado ao Escalão"
+        },
+        "ru": {
+          "original": "Move down to Tier",
+          "translation": "Понижение уровня"
+        }
+      },
+      "text": "Move down to Tier"
+    },
+    "reward_screen_tier_up": {
+      "data": {
+        "de": {
+          "original": "Move up to Tier",
+          "translation": "Rauf auf Rang"
+        },
+        "es": {
+          "original": "Move up to Tier",
+          "translation": "Ascendiste a la categoría"
+        },
+        "fr": {
+          "original": "Move up to Tier",
+          "translation": "Rang supérieur"
+        },
+        "pt": {
+          "original": "Move up to Tier",
+          "translation": "Promovido ao Escalão"
+        },
+        "ru": {
+          "original": "Move up to Tier",
+          "translation": "Повышение уровня"
+        }
+      },
+      "text": "Move up to Tier"
+    },
+    "reward_screen_time_trial_best_time": {
+      "data": {
+        "de": {
+          "original": "Best Time",
+          "translation": "Beste Zeit"
+        },
+        "es": {
+          "original": "Best Time",
+          "translation": "Mejor tiempo"
+        },
+        "fr": {
+          "original": "Best Time",
+          "translation": "Meilleur temps"
+        },
+        "pt": {
+          "original": "Best Time",
+          "translation": "Melhor Tempo"
+        },
+        "ru": {
+          "original": "Best Time",
+          "translation": "Лучшее время"
+        }
+      },
+      "text": "Best Time"
+    },
+    "reward_screen_time_trial_complete": {
+      "data": {
+        "de": {
+          "original": "Assault Course Complete!",
+          "translation": "Hindernisparcours abgeschlossen!"
+        },
+        "es": {
+          "original": "Assault Course Complete!",
+          "translation": "¡Bien hecho!"
+        },
+        "fr": {
+          "original": "Assault Course Complete!",
+          "translation": "Parcours d'obstacles terminé !"
+        },
+        "pt": {
+          "original": "Assault Course Complete!",
+          "translation": "Percurso de Assalto Concluído!"
+        },
+        "ru": {
+          "original": "Assault Course Complete!",
+          "translation": "Блиц-игра завершена!"
+        }
+      },
+      "text": "Assault Course Complete!"
+    },
+    "reward_screen_time_trial_result_time": {
+      "data": {
+        "de": {
+          "original": "Completion Time",
+          "translation": "Abschlusszeit"
+        },
+        "es": {
+          "original": "Completion Time",
+          "translation": "Tu tiempo"
+        },
+        "fr": {
+          "original": "Completion Time",
+          "translation": "Temps"
+        },
+        "pt": {
+          "original": "Completion Time",
+          "translation": "Tempo de Conclusão"
+        },
+        "ru": {
+          "original": "Completion Time",
+          "translation": "Затрачено времени"
+        }
+      },
+      "text": "Completion Time"
+    },
+    "reward_screen_time_trial_retry": {
+      "data": {
+        "de": {
+          "original": "Retry Assault Course",
+          "translation": "Hindernisparcours wiederholen"
+        },
+        "es": {
+          "original": "Retry Assault Course",
+          "translation": "Volver a jugar"
+        },
+        "fr": {
+          "original": "Retry Assault Course",
+          "translation": "Retenter le parcours d'obstacles"
+        },
+        "pt": {
+          "original": "Retry Assault Course",
+          "translation": "Repetir Percurso de Assalto"
+        },
+        "ru": {
+          "original": "Retry Assault Course",
+          "translation": "Переиграть"
+        }
+      },
+      "text": "Retry Assault Course"
+    },
+    "reward_screen_unlocked": {
+      "data": {
+        "de": {
+          "original": "UNLOCKED:",
+          "translation": "FREIGESCHALTET:"
+        },
+        "es": {
+          "original": "UNLOCKED:",
+          "translation": "DESBLOQUEADO:"
+        },
+        "fr": {
+          "original": "UNLOCKED:",
+          "translation": "DÉBLOQUÉ"
+        },
+        "pt": {
+          "original": "UNLOCKED:",
+          "translation": "DESBLOQUEOU:"
+        },
+        "ru": {
+          "original": "UNLOCKED:",
+          "translation": "ОТКРЫТО:"
+        }
+      },
+      "text": "UNLOCKED:"
+    },
+    "reward_screen_your_team": {
+      "data": {
+        "de": {
+          "original": "YOUR TEAM",
+          "translation": "DEIN TEAM HAT"
+        },
+        "es": {
+          "original": "YOUR TEAM",
+          "translation": "TU EQUIPO"
+        },
+        "fr": {
+          "original": "YOUR TEAM",
+          "translation": "VOTRE ÉQUIPE"
+        },
+        "pt": {
+          "original": "YOUR TEAM",
+          "translation": "SUA EQUIPE"
+        },
+        "ru": {
+          "original": "YOUR TEAM",
+          "translation": "ТВОЯ КОМАНДА"
+        }
+      },
+      "text": "YOUR TEAM"
+    },
+    "reward_skin": {
+      "data": {
+        "de": {
+          "original": "NEW SKIN",
+          "translation": "NEUER SKIN"
+        },
+        "es": {
+          "original": "NEW SKIN",
+          "translation": "NUEVO ASPECTO"
+        },
+        "fr": {
+          "original": "NEW SKIN",
+          "translation": "NOUVELLE APPARENCE"
+        },
+        "pt": {
+          "original": "NEW SKIN",
+          "translation": "NOVO VISUAL"
+        },
+        "ru": {
+          "original": "NEW SKIN",
+          "translation": "НОВАЯ ВНЕШНОСТЬ"
+        }
+      },
+      "text": "NEW SKIN"
+    },
+    "reward_title": {
+      "data": {
+        "de": {
+          "original": "NEW TITLE",
+          "translation": "NEUER TITEL"
+        },
+        "es": {
+          "original": "NEW TITLE",
+          "translation": "NUEVO TÍTULO"
+        },
+        "fr": {
+          "original": "NEW TITLE",
+          "translation": "NOUVEAU TITRE"
+        },
+        "pt": {
+          "original": "NEW TITLE",
+          "translation": "NOVO TÍTULO"
+        },
+        "ru": {
+          "original": "NEW TITLE",
+          "translation": "НОВОЕ ЗВАНИЕ"
+        }
+      },
+      "text": "NEW TITLE"
+    },
+    "scores_team": {
+      "data": {
+        "de": {
+          "original": "TEAM",
+          "translation": "TEAM"
+        },
+        "es": {
+          "original": "TEAM",
+          "translation": "EQUIPO"
+        },
+        "fr": {
+          "original": "TEAM",
+          "translation": "ÉQUIPE"
+        },
+        "pt": {
+          "original": "TEAM",
+          "translation": "EQUIPE "
+        },
+        "ru": {
+          "original": "TEAM",
+          "translation": "КОМАНДА"
+        }
+      },
+      "text": "TEAM"
+    },
+    "surrender_question": {
+      "data": {
+        "de": {
+          "original": "Surrender?",
+          "translation": "Kapitulieren?"
+        },
+        "es": {
+          "original": "Surrender?",
+          "translation": "¿QUIERES RENDIRTE?"
+        },
+        "fr": {
+          "original": "Surrender?",
+          "translation": "Capituler ?"
+        },
+        "pt": {
+          "original": "Surrender?",
+          "translation": "Render-se?"
+        },
+        "ru": {
+          "original": "Surrender?",
+          "translation": "Сдаешься?"
+        }
+      },
+      "text": "Surrender?"
+    },
+    "zone_custom_quit_game_popup": {
+      "data": {
+        "de": {
+          "original": "Are you sure you wish to leave?",
+          "translation": "Möchtest du das Spiel wirklich verlassen?"
+        },
+        "es": {
+          "original": "Are you sure you wish to leave?",
+          "translation": "¿Seguro que quieres salir?"
+        },
+        "fr": {
+          "original": "Are you sure you wish to leave?",
+          "translation": "Voulez-vous vraiment quitter ?"
+        },
+        "pt": {
+          "original": "Are you sure you wish to leave?",
+          "translation": "Tem certeza de que deseja sair?"
+        },
+        "ru": {
+          "original": "Are you sure you wish to leave?",
+          "translation": "Вы уверены что хотите выйти?"
+        }
+      },
+      "text": "Are you sure you wish to leave?"
+    },
+    "zone_first_match_message": {
+      "data": {
+        "de": {
+          "original": "You will gain a significant Gold Bar reward for completing your first match. You can use it to buy your first new Hero!",
+          "translation": "Du bekommst eine ordentliche Goldbarren-Belohnung, wenn du dein erstes Match abschließt. Damit kannst du deinen ersten Helden kaufen!"
+        },
+        "es": {
+          "original": "You will gain a significant Gold Bar reward for completing your first match. You can use it to buy your first new Hero!",
+          "translation": "Ganarás una recompensa por completar tu primera partida. ¡Así podrás iniciar el camino a adquirir tu primer personaje!"
+        },
+        "fr": {
+          "original": "You will gain a significant Gold Bar reward for completing your first match. You can use it to buy your first new Hero!",
+          "translation": "Terminez votre première partie pour remporter une montagne de lingots d'or, grâce auxquels vous pourrez débloquer votre premier héros !"
+        },
+        "pt": {
+          "original": "You will gain a significant Gold Bar reward for completing your first match. You can use it to buy your first new Hero!",
+          "translation": "Você ganhará uma recompensa significativa em barras de ouro ao completar a primeira partida. Você pode usá-la para comprar seu primeiro herói novo!"
+        },
+        "ru": {
+          "original": "You will gain a significant Gold Bar reward for completing your first match. You can use it to buy your first new Hero!",
+          "translation": "За первую игру ты получишь целую кучу золотых слитков, главное — доиграй до конца. Теперь ты сможешь обзавестись героем!"
+        }
+      },
+      "text": "You will gain a significant Gold Bar reward for completing your first match. You can use it to buy your first new Hero!"
+    },
+    "zone_friendly_quit_game_popup": {
+      "data": {
+        "de": {
+          "original": "Leaving the match will hurt your teammates. Are you sure you wish to leave?",
+          "translation": "Wenn du das Match verlässt, schadest du dadurch deinem Team. Willst du wirklich gehen?"
+        },
+        "es": {
+          "original": "Leaving the match will hurt your teammates. Are you sure you wish to leave?",
+          "translation": "Si abandonas la partida, tus compañeros se verán afectados. ¿Seguro que quieres salir?"
+        },
+        "fr": {
+          "original": "Leaving the match will hurt your teammates. Are you sure you wish to leave?",
+          "translation": "Vos coéquipiers auront du mal à gagner si vous quittez la partie. Voulez-vous vraiment quitter la partie ?"
+        },
+        "pt": {
+          "original": "Leaving the match will hurt your teammates. Are you sure you wish to leave?",
+          "translation": "Se sair da partida, sua equipe será prejudicada. Tem certeza de que deseja sair?"
+        },
+        "ru": {
+          "original": "Leaving the match will hurt your teammates. Are you sure you wish to leave?",
+          "translation": "Вы уверены, что хотите кинуть своих товарищей и выйти из матча?"
+        }
+      },
+      "text": "Leaving the match will hurt your teammates. Are you sure you wish to leave?"
+    },
+    "zone_help_screen_click_any_button": {
+      "data": {
+        "de": {
+          "original": "CLICK ANY BUTTON TO CLOSE THIS WINDOW",
+          "translation": "KLICK, UM DAS FENSTER ZU SCHLIESSEN."
+        },
+        "es": {
+          "original": "CLICK ANY BUTTON TO CLOSE THIS WINDOW",
+          "translation": "HAZ CLIC PARA CERRAR ESTA VENTANA"
+        },
+        "fr": {
+          "original": "CLICK ANY BUTTON TO CLOSE THIS WINDOW",
+          "translation": "CLIQUEZ POUR FERMER CETTE FENÊTRE"
+        },
+        "pt": {
+          "original": "CLICK ANY BUTTON TO CLOSE THIS WINDOW",
+          "translation": "CLIQUE EM QUALQUER BOTÃO PARA FECHAR ESTA JANELA"
+        },
+        "ru": {
+          "original": "CLICK ANY BUTTON TO CLOSE THIS WINDOW",
+          "translation": "НАЖМИ ЛЮБУЮ КНОПКУ, ЧТОБЫ ЗАКРЫТЬ ЭТО ОКНО"
+        }
+      },
+      "text": "CLICK ANY BUTTON TO CLOSE THIS WINDOW"
+    },
+    "zone_help_screen_title": {
+      "data": {
+        "de": {
+          "original": "Hints",
+          "translation": "Hinweise"
+        },
+        "es": {
+          "original": "Hints",
+          "translation": "Atajos de teclado"
+        },
+        "fr": {
+          "original": "Hints",
+          "translation": "Astuces"
+        },
+        "pt": {
+          "original": "Hints",
+          "translation": "Dicas"
+        },
+        "ru": {
+          "original": "Hints",
+          "translation": "Подсказки"
+        }
+      },
+      "text": "Hints"
+    },
+    "zone_menu_restart": {
+      "data": {
+        "de": {
+          "original": "Restart",
+          "translation": "Neustart"
+        },
+        "es": {
+          "original": "Restart",
+          "translation": "Reiniciar"
+        },
+        "fr": {
+          "original": "Restart",
+          "translation": "Redémarrer"
+        },
+        "pt": {
+          "original": "Restart",
+          "translation": "Reiniciar"
+        },
+        "ru": {
+          "original": "Restart",
+          "translation": "Переигровка"
+        }
+      },
+      "text": "Restart"
+    },
+    "zone_objective_wrong_weapon": {
+      "data": {
+        "de": {
+          "original": "Use your tool to damage objectives",
+          "translation": "Nutze dein Werkzeug, um Angriffsziele zu beschädigen!"
+        },
+        "es": {
+          "original": "Use your tool to damage objectives",
+          "translation": "Usa la herramienta en lugar de las armas"
+        },
+        "fr": {
+          "original": "Use your tool to damage objectives",
+          "translation": "Utilisez votre outil pour infliger des dégâts aux objectifs."
+        },
+        "pt": {
+          "original": "Use your tool to damage objectives",
+          "translation": "Use sua ferramenta para danificar alvos"
+        },
+        "ru": {
+          "original": "Use your tool to damage objectives",
+          "translation": "Используй инструмент, чтобы ломать объекты"
+        }
+      },
+      "text": "Use your tool to damage objectives"
+    },
+    "zone_quit_game_button": {
+      "data": {
+        "de": {
+          "original": "Quit Match",
+          "translation": "Match verlassen"
+        },
+        "es": {
+          "original": "Quit Match",
+          "translation": "Salir"
+        },
+        "fr": {
+          "original": "Quit Match",
+          "translation": "Quitter la partie"
+        },
+        "pt": {
+          "original": "Quit Match",
+          "translation": "Sair da Partida"
+        },
+        "ru": {
+          "original": "Quit Match",
+          "translation": "Покинуть матч"
+        }
+      },
+      "text": "Quit Match"
+    },
+    "zone_scores_assist_short": {
+      "data": {
+        "de": {
+          "original": "A",
+          "translation": "A"
+        },
+        "es": {
+          "original": "A",
+          "translation": "A"
+        },
+        "fr": {
+          "original": "A",
+          "translation": "A"
+        },
+        "pt": {
+          "original": "A",
+          "translation": "AS"
+        },
+        "ru": {
+          "original": "A",
+          "translation": "А"
+        }
+      },
+      "text": "A"
+    },
+    "zone_scores_death_short": {
+      "data": {
+        "de": {
+          "original": "D",
+          "translation": "T"
+        },
+        "es": {
+          "original": "D",
+          "translation": "D"
+        },
+        "fr": {
+          "original": "D",
+          "translation": "M"
+        },
+        "pt": {
+          "original": "D",
+          "translation": "M"
+        },
+        "ru": {
+          "original": "D",
+          "translation": "С"
+        }
+      },
+      "text": "D"
+    },
+    "zone_scores_kill_short": {
+      "data": {
+        "de": {
+          "original": "K",
+          "translation": "K"
+        },
+        "es": {
+          "original": "K",
+          "translation": "K"
+        },
+        "fr": {
+          "original": "K",
+          "translation": "V"
+        },
+        "pt": {
+          "original": "K",
+          "translation": "AB"
+        },
+        "ru": {
+          "original": "K",
+          "translation": "У"
+        }
+      },
+      "text": "K"
+    },
+    "zone_second_match_message": {
+      "data": {
+        "de": {
+          "original": "At the completion of the match you will be awarded both XP and Gold Bars - win or lose! Use these to unlock new Heroes and Perks!",
+          "translation": "Wenn du das Match abschließt, bekommst du sowohl EP als auch Goldbarren - egal, ob du gewinnst oder verlierst! Verwende sie, um neue Helden und Boni freizuschalten!"
+        },
+        "es": {
+          "original": "At the completion of the match you will be awarded both XP and Gold Bars - win or lose! Use these to unlock new Heroes and Perks!",
+          "translation": "Al final de la partida recibirás PE y oro, ganes o pierdas.\n¡Úsalos para adquirir nuevos personajes y extras!"
+        },
+        "fr": {
+          "original": "At the completion of the match you will be awarded both XP and Gold Bars - win or lose! Use these to unlock new Heroes and Perks!",
+          "translation": "À la fin de la partie, en cas de victoire comme en cas de défaite, vous gagnerez de l'XP et des lingots d'or qui vous permettront de débloquer des nouveaux héros et de nouveaux atouts !"
+        },
+        "pt": {
+          "original": "At the completion of the match you will be awarded both XP and Gold Bars - win or lose! Use these to unlock new Heroes and Perks!",
+          "translation": "Ao completar a partida, você receberá EXP e barras de ouro -  vencendo ou perdendo! Use-as para desbloquear novos heróis e vantagens!"
+        },
+        "ru": {
+          "original": "At the completion of the match you will be awarded both XP and Gold Bars - win or lose! Use these to unlock new Heroes and Perks!",
+          "translation": "Не важно, как закончится бой — победой или поражением, ты получишь бонусный опыт и золото. Эти бонусы — твой ключ к новым героям и особым навыкам!"
+        }
+      },
+      "text": "At the completion of the match you will be awarded both XP and Gold Bars - win or lose! Use these to unlock new Heroes and Perks!"
+    },
+    "zone_switch_hero_max_level": {
+      "data": {
+        "de": {
+          "original": "Only available until level <LEVEL>",
+          "translation": "Nur verfügbar bis Stufe <LEVEL>."
+        },
+        "es": {
+          "original": "Only available until level <LEVEL>",
+          "translation": "Disponible sólo hasta el nivel <LEVEL>"
+        },
+        "fr": {
+          "original": "Only available until level <LEVEL>",
+          "translation": "Disponible uniquement jusqu'au niveau <LEVEL>"
+        },
+        "pt": {
+          "original": "Only available until level <LEVEL>",
+          "translation": "Disponível somente até o nível <LEVEL>"
+        },
+        "ru": {
+          "original": "Only available until level <LEVEL>",
+          "translation": "Доступно только на уровне <LEVEL>"
+        }
+      },
+      "text": "Only available until level <LEVEL>"
+    },
+    "zone_time_trial_restart_notify": {
+      "data": {
+        "de": {
+          "original": "Restart at any time by hitting '<BINDING_RECALL>'",
+          "translation": "Du kannst jederzeit mit '<BINDING_RECALL>' zum Anfangsstartpunkt zurückkehren. "
+        },
+        "es": {
+          "original": "Restart at any time by hitting '<BINDING_RECALL>'",
+          "translation": "Presiona <BINDING_RECALL> para reiniciar este desafío"
+        },
+        "fr": {
+          "original": "Restart at any time by hitting '<BINDING_RECALL>'",
+          "translation": "Pour recommencer à tout moment, appuyez sur la touche '<BINDING_RECALL>'."
+        },
+        "pt": {
+          "original": "Restart at any time by hitting '<BINDING_RECALL>'",
+          "translation": "Reinicie a qualquer momento pressionando \"<BINDING_RECALL>\""
+        },
+        "ru": {
+          "original": "Restart at any time by hitting '<BINDING_RECALL>'",
+          "translation": "Начать игру заново можно в любое время — просто жми «<BINDING_RECALL>»."
+        }
+      },
+      "text": "Restart at any time by hitting '<BINDING_RECALL>'"
+    },
+    "zone_tutorial_quit_game_popup": {
+      "data": {
+        "de": {
+          "original": "Are you sure you want to leave the practice grounds?",
+          "translation": "Möchtest du das Übungsgelände wirklich verlassen?"
+        },
+        "es": {
+          "original": "Are you sure you want to leave the practice grounds?",
+          "translation": "¿Quieres salir del tutorial?"
+        },
+        "fr": {
+          "original": "Are you sure you want to leave the practice grounds?",
+          "translation": "Voulez-vous vraiment quitter le terrain d'entraînement ?"
+        },
+        "pt": {
+          "original": "Are you sure you want to leave the practice grounds?",
+          "translation": "Deseja mesmo sair da Área de Treinamento?"
+        },
+        "ru": {
+          "original": "Are you sure you want to leave the practice grounds?",
+          "translation": "Покинуть учебную площадку?"
+        }
+      },
+      "text": "Are you sure you want to leave the practice grounds?"
+    }
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "_id": "unit_hero_cogwheel",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_cogwheel_volley_throw",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_brawn",
+    "crouch_speed": 1.1,
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_landmine",
+      "device_generic_respawn_point",
+      "device_generic_radar"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_cogwheel_tool",
+      "gear_cogwheel_gatling_gun",
+      "gear_cogwheel_cannon_arm"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Throws a marker a short distance in front of Cogwheel. All available Mortars owned by him then fire at the marker.",
+              "translation": "Platziert in kurzer Distanz vor Cogwheel eine Markierung. Alle verfügbaren Granatwerfer von ihm feuern dann auf das angegebene Ziel."
+            },
+            "es": {
+              "original": "Throws a marker a short distance in front of Cogwheel. All available Mortars owned by him then fire at the marker.",
+              "translation": "Lanza un marcador y todos los morteros que haya colocado previamente dispararán hacia ese blanco."
+            },
+            "fr": {
+              "original": "Throws a marker a short distance in front of Cogwheel. All available Mortars owned by him then fire at the marker.",
+              "translation": "Lance un repère à une courte distance de Cogwheel. Tous ses mortiers tireront alors en direction du repère."
+            },
+            "pt": {
+              "original": "Throws a marker a short distance in front of Cogwheel. All available Mortars owned by him then fire at the marker.",
+              "translation": "Lança um marcador a uma pequena distância em frente a Cogwheel. Todos os morteiros que ele tiver disparam no marcador."
+            },
+            "ru": {
+              "original": "Throws a marker a short distance in front of Cogwheel. All available Mortars owned by him then fire at the marker.",
+              "translation": "Бросает маркер прямо перед Cogwheel. Все построенные мортиры начинают обстрел указанной им области."
+            }
+          },
+          "text": "Throws a marker a short distance in front of Cogwheel. All available Mortars owned by him then fire at the marker."
+        },
+        "icon": "activeability_icon_kworkvolley",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Mortar Volley",
+              "translation": "Granatwerfersalven"
+            },
+            "es": {
+              "original": "Mortar Volley",
+              "translation": "Disparo de mortero"
+            },
+            "fr": {
+              "original": "Mortar Volley",
+              "translation": "Pluie de mortiers"
+            },
+            "pt": {
+              "original": "Mortar Volley",
+              "translation": "Saraivada de Morteiros"
+            },
+            "ru": {
+              "original": "Mortar Volley",
+              "translation": "Залп мортир"
+            }
+          },
+          "text": "Mortar Volley"
+        }
+      },
+      "construction": 0.5,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Schwierigkeit: Mittel"
+          },
+          "es": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Nivel: Intermedio"
+          },
+          "fr": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Difficulté : intermédiaire"
+          },
+          "pt": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Dificuldade: Intermediária"
+          },
+          "ru": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Сложность: любитель"
+          }
+        },
+        "text": "Difficulty: Intermediate"
+      },
+      "difficulty": "easy",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Zerstörung | Distanz | Robustheit"
+          },
+          "es": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destrucción | Alcance | Resistencia"
+          },
+          "fr": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destruction | Portée | Résistance"
+          },
+          "pt": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destruição | Ataque à Distância | Resistência"
+          },
+          "ru": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Разрушение | Дальний бой | Жизнестойкость"
+          }
+        },
+        "text": "Destruction | Range | Resilience"
+      },
+      "icon_portrait": "portrait_cogwheel",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_cogwheel_sk1",
+      "icon_portrait_profile": "shop_cogwheel",
+      "learning_video": "hero_cog.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Cog specializes in getting to the front line and pouring on the damage to both enemy Heroes and enemy blocks. His cannons tear up heroes but it's his Mortars that really bring the hurt. Hide them away then rain destruction from the skies onto enemy bases.",
+            "translation": "Cogwheel ist pure Angriffskraft an der Frontlinie. Seine Kanonen machen deinen Gegnern ordentlich Feuer unterm Hintern und mit seinen Granatwerfern macht er alles dem Erdboden gleich. Versteck sie gut und der Himmel wird zu einem wahren Inferno für deine Gegner!"
+          },
+          "es": {
+            "original": "Cog specializes in getting to the front line and pouring on the damage to both enemy Heroes and enemy blocks. His cannons tear up heroes but it's his Mortars that really bring the hurt. Hide them away then rain destruction from the skies onto enemy bases.",
+            "translation": "Este otro hombre de hojalata tampoco tiene corazón, pero sí una ametralladora rotatoria que hace que todos huyan despavoridos cuando comienza a girar o cuando sus morteros automáticos lanzan una lluvia de bombas gracias a su destreza especial."
+          },
+          "fr": {
+            "original": "Cog specializes in getting to the front line and pouring on the damage to both enemy Heroes and enemy blocks. His cannons tear up heroes but it's his Mortars that really bring the hurt. Hide them away then rain destruction from the skies onto enemy bases.",
+            "translation": "Cogwheel aime être en première ligne et massacrer les héros et les blocs ennemis. S'il peut réduire ses adversaires en bouillie d'un coup de canon, ce dont il faut se méfier, ce sont ses mortiers. Placez-les à l'abri, puis faites pleuvoir les boulets de canon sur les bases ennemies."
+          },
+          "pt": {
+            "original": "Cog specializes in getting to the front line and pouring on the damage to both enemy Heroes and enemy blocks. His cannons tear up heroes but it's his Mortars that really bring the hurt. Hide them away then rain destruction from the skies onto enemy bases.",
+            "translation": "A especialidade de Cog é chegar na linha de frente e sair detonando tanto heróis quanto blocos inimigos. Seu canhões destroçam heróis, mas são seus morteiros que fazem o inimigo chorar de dor. Posicione-os em locais escondidos e acabe com as bases inimigas com poderosos ataques aéreos."
+          },
+          "ru": {
+            "original": "Cog specializes in getting to the front line and pouring on the damage to both enemy Heroes and enemy blocks. His cannons tear up heroes but it's his Mortars that really bring the hurt. Hide them away then rain destruction from the skies onto enemy bases.",
+            "translation": "Cog всегда на передовой ― принимает на себя первый удар и уничтожает врагов и их блоки. Его пушки наводят ужас на вражеских героев, а при виде мортиры враги и вовсе разбегаются кто куда. Припрячь их, а потом внезапно накрой градом огня вражескую базу."
+          }
+        },
+        "text": "Cog specializes in getting to the front line and pouring on the damage to both enemy Heroes and enemy blocks. His cannons tear up heroes but it's his Mortars that really bring the hurt. Hide them away then rain destruction from the skies onto enemy bases."
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Coal Powered Champion",
+            "translation": "Gleich musst du blechen"
+          },
+          "es": {
+            "original": "Coal Powered Champion",
+            "translation": "Robot a vapor"
+          },
+          "fr": {
+            "original": "Coal Powered Champion",
+            "translation": "Carbure au charbon"
+          },
+          "pt": {
+            "original": "Coal Powered Champion",
+            "translation": "Herói Movido a Carvão"
+          },
+          "ru": {
+            "original": "Coal Powered Champion",
+            "translation": "Чемпион на угольной тяге"
+          }
+        },
+        "text": "Coal Powered Champion"
+      },
+      "mobility": 0.3,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Hero loot pickups restore extra health and also restock some ammo.",
+              "translation": "Beim Einsammeln von Beute wird außerdem Gesundheit wiederhergestellt und etwas Munition aufgefüllt."
+            },
+            "es": {
+              "original": "Hero loot pickups restore extra health and also restock some ammo.",
+              "translation": "Los botines que tomes restaurarán salud y municiones."
+            },
+            "fr": {
+              "original": "Hero loot pickups restore extra health and also restock some ammo.",
+              "translation": "En ramassant le butin d'autres héros, vous récupérez des points de vie et des munitions supplémentaires."
+            },
+            "pt": {
+              "original": "Hero loot pickups restore extra health and also restock some ammo.",
+              "translation": "Coletas de espólios de heróis restauram pontos de vida e também reabastecem a munição."
+            },
+            "ru": {
+              "original": "Hero loot pickups restore extra health and also restock some ammo.",
+              "translation": "Выбитые из героев аптечки дают больше здоровья и патронов."
+            }
+          },
+          "text": "Hero loot pickups restore extra health and also restock some ammo."
+        },
+        "icon": "passive_cogwheel_stomp",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Heavy Metal",
+              "translation": "Heavy Metal"
+            },
+            "es": {
+              "original": "Heavy Metal",
+              "translation": "Heavy metal"
+            },
+            "fr": {
+              "original": "Heavy Metal",
+              "translation": "Recyclage de métal"
+            },
+            "pt": {
+              "original": "Heavy Metal",
+              "translation": "Artilharia Pesada"
+            },
+            "ru": {
+              "original": "Heavy Metal",
+              "translation": "Тяжелый металл"
+            }
+          },
+          "text": "Heavy Metal"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 1
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_cogwheel_heavy_metal"
+    ],
+    "run_speed": 2.8875,
+    "skins": [
+      "skin_cogwheel_s1",
+      "skin_cogwheel_s2",
+      "skin_cogwheel_s3",
+      "skin_cogwheel_s4",
+      "skin_cogwheel_s5",
+      "skin_cogwheel_s6",
+      "skin_cogwheel_s7"
+    ],
+    "special_devices": [
+      "device_cogwheel_mortar"
+    ],
+    "sprint_speed": 5.775,
+    "swim_speed": 1.44375,
+    "swim_sprint_speed": 2.8875,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Gearhead"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_cogwheel_gearhead"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Striped Bricks"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_cogwheel",
+          "badge_icon_cogwheel_striped_bricks"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Steampowered"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_cogwheel_steampowered"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Bolt Radar"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_radar_cogwheel",
+          "badge_icon_cogwheel_bolt_radar"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Grinding Gears"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_cogwheel_gears"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Turning Gears"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_cogwheel_gears"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Bombastic"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_cogwheel_bombastic"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_cogwheel_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Full Steam Ahead"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_cogwheel_full_steam_ahead"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Gears XX"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_cogwheel_gears_xx"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Trophy"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_cogwheel_trophy"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Clockwork King"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_cogwheel_clockwork_king"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 200,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Cogwheel",
+        "translation": "Cogwheel"
+      },
+      "es": {
+        "original": "Cogwheel",
+        "translation": "Cogwheel"
+      },
+      "fr": {
+        "original": "Cogwheel",
+        "translation": "Cogwheel"
+      },
+      "pt": {
+        "original": "Cogwheel",
+        "translation": "Cogwheel"
+      },
+      "ru": {
+        "original": "Cogwheel",
+        "translation": "Cogwheel"
+      }
+    },
+    "text": "Cogwheel"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/Cogwheel",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

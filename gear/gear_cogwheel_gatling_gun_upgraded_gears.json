@@ -1,0 +1,209 @@
+{
+  "_id": "gear_cogwheel_gatling_gun_upgraded_gears",
+  "ammo": [
+    {
+      "pool": {
+        "base_regen": 20,
+        "pool_size": 240
+      }
+    }
+  ],
+  "animation_tag": "GattlingGun",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -1,
+    "jump_mod": 15,
+    "max_bloom": 12,
+    "move_mod": 0,
+    "reset_delay": 0.1,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Medium range and rapid firing. <BINDING_CAST1> for controllable, stable aim or <BINDING_CAST2> for spray and pray Alt-Fire.",
+        "translation": "Schnellfeuerwaffe für mittlere Distanzen. Nutz die <BINDING_CAST1> zum kontrollierten zielen oder die <BINDING_CAST2> zum Streufeuern und Hoffen."
+      },
+      "es": {
+        "original": "Medium range and rapid firing. <BINDING_CAST1> for controllable, stable aim or <BINDING_CAST2> for spray and pray Alt-Fire.",
+        "translation": "Arma de alcance medio y disparos rápidos. <BINDING_CAST1> para disparar de manera controlada. <BINDING_CAST2> para disparar sin precisión."
+      },
+      "fr": {
+        "original": "Medium range and rapid firing. <BINDING_CAST1> for controllable, stable aim or <BINDING_CAST2> for spray and pray Alt-Fire.",
+        "translation": "Une arme de moyenne distance à cadence rapide. L'action principale (<BINDING_CAST1>) permet une visée stable et contrôlée, et l'action secondaire (<BINDING_CAST2>) déclenche une rafale de projectiles sans visée."
+      },
+      "pt": {
+        "original": "Medium range and rapid firing. <BINDING_CAST1> for controllable, stable aim or <BINDING_CAST2> for spray and pray Alt-Fire.",
+        "translation": "Alcance médio e disparos rápidos. <BINDING_CAST1> para uma mira estável e controlável, ou <BINDING_CAST2> para uma rajada louca."
+      },
+      "ru": {
+        "original": "Medium range and rapid firing. <BINDING_CAST1> for controllable, stable aim or <BINDING_CAST2> for spray and pray Alt-Fire.",
+        "translation": "Скорострельное оружие средней дальности. Нажимай <BINDING_CAST1> для прицельной стрельбы, а <BINDING_CAST2> ― для огня вразброс."
+      }
+    },
+    "text": "Medium range and rapid firing. <BINDING_CAST1> for controllable, stable aim or <BINDING_CAST2> for spray and pray Alt-Fire."
+  },
+  "drop_time": 0,
+  "equip_effects": [],
+  "icon": "weaponicon_cogwheel_W1",
+  "killscore_icon": "icon_killscore_gattlinggun",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Rotary Cannon",
+        "translation": "Rotationskanone"
+      },
+      "es": {
+        "original": "Rotary Cannon",
+        "translation": "Ametralladora rotativa"
+      },
+      "fr": {
+        "original": "Rotary Cannon",
+        "translation": "Mitrailleuse rotative"
+      },
+      "pt": {
+        "original": "Rotary Cannon",
+        "translation": "Metralhadora"
+      },
+      "ru": {
+        "original": "Rotary Cannon",
+        "translation": "Многоствольный пулемет"
+      }
+    },
+    "text": "Rotary Cannon"
+  },
+  "pickup_time": 0.5,
+  "prefab": "gattling_gun",
+  "primary_fire_icon": "cogwheel_icon_W1_gatlinggun",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 20,
+      "preview_max_range": 40,
+      "show_in_ads": true,
+      "type": "broken_circle"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": false,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "bloom": 0.9,
+      "bullet": {
+        "min_speed": 150,
+        "projectile_key": "projectile_cogwheel_gatling_bullet",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 6,
+          "world_damage": 6
+        },
+        "falloff": {
+          "max_damage_range": 20,
+          "max_range": 40,
+          "min_damage_range": 40,
+          "reduction_coeff": 0.7
+        },
+        "impact": "impact_bullet_common",
+        "type": "damage"
+      },
+      "range": 50,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "first_modifier": 1,
+        "horizontal_tolerance": 1,
+        "magnitude": 1.5,
+        "magnitude_variance": 0.5,
+        "persistent_recovery": true,
+        "recovery": 4,
+        "vertical_tolerance": 4
+      },
+      "spinup_time": 0,
+      "timing": {
+        "attack_time": 0.15,
+        "pre_attack_time": 0.0001
+      },
+      "type": "spinup"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": false,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 2,
+        "reload_message_bullets_count": 0
+      },
+      "auto_switch": true,
+      "bloom": 6,
+      "bullet": {
+        "min_speed": 150,
+        "projectile_key": "projectile_cogwheel_gatling_bullet",
+        "type": "projectile"
+      },
+      "bullets": {
+        "count": 3
+      },
+      "hit_effect": {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 4,
+          "world_damage": 4
+        },
+        "falloff": {
+          "max_damage_range": 20,
+          "max_range": 40,
+          "min_damage_range": 40,
+          "reduction_coeff": 0.7
+        },
+        "impact": "impact_bullet_common",
+        "type": "damage"
+      },
+      "range": 40,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 20,
+        "clearance": 10,
+        "first_modifier": 1,
+        "horizontal_tolerance": 15,
+        "magnitude": 2,
+        "magnitude_variance": 0.5,
+        "persistent_recovery": true,
+        "recovery": 7,
+        "vertical_tolerance": 5
+      },
+      "spinup_time": 0.75,
+      "timing": {
+        "attack_time": 0.2,
+        "pre_attack_time": 0.0001
+      },
+      "type": "spinup"
+    }
+  ]
+}

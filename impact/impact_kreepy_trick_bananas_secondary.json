@@ -1,0 +1,21 @@
+{
+  "_id": "impact_kreepy_trick_bananas_secondary",
+  "affect_material": true,
+  "category": "impact",
+  "hit_for_player_sound": {
+    "container_name": "kreepy_banana",
+    "event_name": "player/tool1/land"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "kreepy_banana",
+    "event_name": "unit/tool1/land"
+  },
+  "hit_sound": {
+    "container_name": "kreepy_banana",
+    "event_name": "player/tool1/land"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "melee",
+  "positive": false,
+  "scope": "public"
+}

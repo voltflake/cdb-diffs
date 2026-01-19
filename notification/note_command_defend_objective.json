@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_defend_objective",
+  "category": "notification",
+  "minimap_notify_prefab": "Defensive",
+  "player_notify_sound": "command_going_defensive",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER>: Defend the objective",
+        "translation": "<PLAYER>: Verteidigt das Angriffsziel!"
+      },
+      "es": {
+        "original": "<PLAYER>: Defend the objective",
+        "translation": "<PLAYER> defenderá el objetivo"
+      },
+      "fr": {
+        "original": "<PLAYER>: Defend the objective",
+        "translation": "<PLAYER> : défendez l'objectif"
+      },
+      "pt": {
+        "original": "<PLAYER>: Defend the objective",
+        "translation": "<PLAYER>: Defenda o objetivo"
+      },
+      "ru": {
+        "original": "<PLAYER>: Defend the objective",
+        "translation": "<PLAYER>: Защищайте цель"
+      }
+    },
+    "text": "<PLAYER>: Defend the objective"
+  },
+  "world_notify_icon": "wsi_defensive"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "skin_ninja_s1",
+  "bundle": "character_ninja",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_ninja"
+  },
+  "fps_bundle": "fps_ninja_s1",
+  "fps_prefab": "Prefabs/Player/NinjaPlayerS1",
+  "hero_key": "unit_hero_ninja",
+  "icon_portrait": "portrait_80s_american_ninja",
+  "icon_portrait_profile": "shop_ninja_s1",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "ninja_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "ninja_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "1980 Juan",
+        "translation": "1980 Juan"
+      },
+      "es": {
+        "original": "1980 Juan",
+        "translation": "Juan 1980"
+      },
+      "fr": {
+        "original": "1980 Juan",
+        "translation": "Juan des années 80"
+      },
+      "pt": {
+        "original": "1980 Juan",
+        "translation": "Juan Anos 1980"
+      },
+      "ru": {
+        "original": "1980 Juan",
+        "translation": "Juan — 1980"
+      }
+    },
+    "text": "1980 Juan"
+  },
+  "prefab": "Prefabs/Units/NinjaS1",
+  "scope": "public"
+}

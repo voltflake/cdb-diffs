@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_daily_build_25_smallbombs",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "device": "device_generic_bomb",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_bomb_boxer",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_bomb_roly",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build as many Dynamite Blocks as you can before the timer runs out (Goal: 10)",
+        "translation": "Platzier vor Ablauf der Zeit so viele Dynamitblöcke, wie du schaffst (Ziel: 10)."
+      },
+      "es": {
+        "original": "Build as many Dynamite Blocks as you can before the timer runs out (Goal: 10)",
+        "translation": "Coloca 10 dinamitas antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Build as many Dynamite Blocks as you can before the timer runs out (Goal: 10)",
+        "translation": "Placer le plus de dynamites avant la fin du chrono (objectif : 10 dynamites)."
+      },
+      "pt": {
+        "original": "Build as many Dynamite Blocks as you can before the timer runs out (Goal: 10)",
+        "translation": "Construir o máximo de blocos de Dinamite que conseguir antes do tempo acabar (Objetivo: 10)"
+      },
+      "ru": {
+        "original": "Build as many Dynamite Blocks as you can before the timer runs out (Goal: 10)",
+        "translation": "Установи максимум динамитов (минимум 10) за отведенное время"
+      }
+    },
+    "text": "Build as many Dynamite Blocks as you can before the timer runs out (Goal: 10)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Mad Bomber - Daily",
+        "translation": "Badabumm - Täglich"
+      },
+      "es": {
+        "original": "Mad Bomber - Daily",
+        "translation": "Bombardero loco"
+      },
+      "fr": {
+        "original": "Mad Bomber - Daily",
+        "translation": "Grenadier fou (quotidien)"
+      },
+      "pt": {
+        "original": "Mad Bomber - Daily",
+        "translation": "Bombardeiro Louco - Diário"
+      },
+      "ru": {
+        "original": "Mad Bomber - Daily",
+        "translation": "Взрывоголик (24 часа)"
+      }
+    },
+    "text": "Mad Bomber - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_bomb": 400
+  },
+  "scope": "public",
+  "total_value_required": 10
+}

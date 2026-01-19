@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_hero_lvl_magnus_god_of_thunder",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_magnus": 100
+  },
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_magnus_god_of_thunder"
+}

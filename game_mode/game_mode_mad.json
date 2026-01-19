@@ -1,0 +1,97 @@
+{
+  "_id": "game_mode_mad",
+  "affected_by_leaver_rating": true,
+  "affects_achievements": false,
+  "affects_challenges": true,
+  "affects_leaver_rating": true,
+  "allow_demo_players": true,
+  "backfilling": {
+    "objective_damage_timeout": 60,
+    "objectives_health_threshold": 0.1,
+    "player_deviation_increase": 10
+  },
+  "category": "game_mode",
+  "exit_match_behaviour": "free",
+  "lobby_mode": {
+    "prestart_time": 5,
+    "reconnect_selection_time": 60,
+    "selection_time": 60,
+    "type": "free_pick"
+  },
+  "loss_crate_weighted_reward": [],
+  "match_mode": "match_shield_rush_mad",
+  "matchmaker": {
+    "queue_max_slot": 70,
+    "queue_min_slot": 0,
+    "queue_slot_size": 50,
+    "realms": [
+      {
+        "allow_backfilling": false,
+        "expand_time": 20,
+        "fallback_time": 180,
+        "max_fallbacks": 1,
+        "max_level": 6,
+        "max_rating": 1600
+      },
+      {
+        "allow_backfilling": true,
+        "expand_time": 20,
+        "fallback_time": 240,
+        "max_fallbacks": 2,
+        "max_level": 20,
+        "max_rating": 2000,
+        "min_level": 6,
+        "min_rating": 1600
+      },
+      {
+        "allow_backfilling": true,
+        "expand_time": 20,
+        "fallback_time": 240,
+        "max_fallbacks": 2,
+        "max_level": 40,
+        "max_rating": 3000,
+        "min_level": 20,
+        "min_rating": 2000
+      },
+      {
+        "allow_backfilling": true,
+        "expand_time": 20,
+        "fallback_time": 360,
+        "max_fallbacks": 1,
+        "min_level": 41,
+        "min_rating": 3000
+      }
+    ],
+    "squad_boost_by_mmr": {
+      "1000": 100,
+      "2000": 70,
+      "3000": 50,
+      "4000": 30
+    },
+    "squad_boost_by_size": {
+      "2": 0.5,
+      "3": 0.6,
+      "4": 0.8,
+      "5": 1
+    }
+  },
+  "max_players_in_squad": 4,
+  "min_players_in_squad": 1,
+  "name": "ABLOCKALYPSE",
+  "players_per_team": 4,
+  "ranking": "friendly",
+  "reward_logic": {
+    "bonuses": {
+      "backfilling": 0.5,
+      "victory": 0.5
+    }
+  },
+  "scope": "public",
+  "selection_maps_count": 3,
+  "win_crate_weighted_reward": [],
+  "xp_logic": {
+    "max_xp_cap": 0,
+    "min_xp_cap": 0,
+    "xp_per_minute": 0
+  }
+}

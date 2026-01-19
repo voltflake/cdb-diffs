@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_destroy_5_heroblock",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "hero_blocks_destroyed",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Destroy 3 enemy Hero Blocks in a single match",
+        "translation": "Zerstör 3 gegnerische Heldenblöcke in einem Match."
+      },
+      "es": {
+        "original": "Destroy 3 enemy Hero Blocks in a single match",
+        "translation": "Destruye 3 bloques propios de cada personaje en una partida"
+      },
+      "fr": {
+        "original": "Destroy 3 enemy Hero Blocks in a single match",
+        "translation": "Détruire 3 blocs spéciaux ennemis en une partie."
+      },
+      "pt": {
+        "original": "Destroy 3 enemy Hero Blocks in a single match",
+        "translation": "Destruir 3 blocos de herói inimigos em uma única partida"
+      },
+      "ru": {
+        "original": "Destroy 3 enemy Hero Blocks in a single match",
+        "translation": "Уничтожь 3 особых вражеских блока в одном сражении"
+      }
+    },
+    "text": "Destroy 3 enemy Hero Blocks in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "destroy",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Keep Your Junk",
+        "translation": "Behalt deinen Schrott"
+      },
+      "es": {
+        "original": "Keep Your Junk",
+        "translation": "Esto te pertenece"
+      },
+      "fr": {
+        "original": "Keep Your Junk",
+        "translation": "Opération recyclage"
+      },
+      "pt": {
+        "original": "Keep Your Junk",
+        "translation": "Suma com as Quinquilharias"
+      },
+      "ru": {
+        "original": "Keep Your Junk",
+        "translation": "Все свое беру с собой"
+      }
+    },
+    "text": "Keep Your Junk"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_landmine": 100
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

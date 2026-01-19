@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_match_killassist_20_duplicate",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "kills",
+      "type": "score"
+    },
+    {
+      "score": "assists",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Get 10 kills and/or assists in one match",
+        "translation": "Erreiche 10 Kills und/oder Assists in einem Macht."
+      },
+      "es": {
+        "original": "Get 10 kills and/or assists in one match",
+        "translation": "Mata a 10 jugadores o brinda 10 asistencias en una partida"
+      },
+      "fr": {
+        "original": "Get 10 kills and/or assists in one match",
+        "translation": "Faire 10 victimes directement et/ou indirectement en une partie."
+      },
+      "pt": {
+        "original": "Get 10 kills and/or assists in one match",
+        "translation": "Obter 10 abates e/ou assistências em uma partida"
+      },
+      "ru": {
+        "original": "Get 10 kills and/or assists in one match",
+        "translation": "Убей или помоги убить 10 врагов в одном сражении"
+      }
+    },
+    "text": "Get 10 kills and/or assists in one match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "killassist",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Suppressing Fire",
+        "translation": "Unterstützungsfeuer"
+      },
+      "es": {
+        "original": "Suppressing Fire",
+        "translation": "Fuego contra fuego"
+      },
+      "fr": {
+        "original": "Suppressing Fire",
+        "translation": "Tir de couverture"
+      },
+      "pt": {
+        "original": "Suppressing Fire",
+        "translation": "Fogo Supressor"
+      },
+      "ru": {
+        "original": "Suppressing Fire",
+        "translation": "Из всех орудий"
+      }
+    },
+    "text": "Suppressing Fire"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_thorn_bush": 100
+  },
+  "scope": "public",
+  "total_value_required": 10
+}

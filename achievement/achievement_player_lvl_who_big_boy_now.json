@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_player_lvl_who_big_boy_now",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_player_lvl": 6
+  },
+  "scope": "public",
+  "steam_tag": "achievement_player_lvl_who_big_boy_now"
+}

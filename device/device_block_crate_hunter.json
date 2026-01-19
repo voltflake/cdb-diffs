@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_crate_hunter",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. Some of the finest tea to ever grace the battlefield. The Crate it comes in works just like any other.",
+        "translation": "Baublock. Einer der feinsten Tees, die jemals auf dem Schlachtfeld gewachsen sind. Die dazugehörige Kiste funktioniert wie alle anderen Kisten."
+      },
+      "es": {
+        "original": "Building Block. Some of the finest tea to ever grace the battlefield. The Crate it comes in works just like any other.",
+        "translation": "De iguales características que las cajas normales, pese a su aspecto diferente."
+      },
+      "fr": {
+        "original": "Building Block. Some of the finest tea to ever grace the battlefield. The Crate it comes in works just like any other.",
+        "translation": "Bloc de construction. Voilà le thé le plus raffiné jamais vu sur un champ de bataille. Cette caisse fonctionne comme n'importe quelle autre."
+      },
+      "pt": {
+        "original": "Building Block. Some of the finest tea to ever grace the battlefield. The Crate it comes in works just like any other.",
+        "translation": "Bloco de construção. Um dos melhores chás a darem as graças no campo de batalha. O caixote que o contém funciona como qualquer outro."
+      },
+      "ru": {
+        "original": "Building Block. Some of the finest tea to ever grace the battlefield. The Crate it comes in works just like any other.",
+        "translation": "Блок. Лучший чай из когда-либо украшавших поле боя. Ящик, в котором он хранится, ничем не отличается от других."
+      }
+    },
+    "text": "Building Block. Some of the finest tea to ever grace the battlefield. The Crate it comes in works just like any other."
+  },
+  "device_levels": [
+    "block_crate_hunter_lvl01",
+    "block_crate_hunter_lvl02",
+    "block_crate_hunter_lvl03",
+    "block_crate_hunter_lvl04",
+    "block_crate_hunter_lvl05",
+    "block_crate_hunter_lvl06",
+    "block_crate_hunter_lvl07",
+    "block_crate_hunter_lvl08",
+    "block_crate_hunter_lvl09",
+    "block_crate_hunter_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_crate",
+  "icon": "block_crate_hunter",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tea Chest Crate",
+        "translation": "Teekiste"
+      },
+      "es": {
+        "original": "Tea Chest Crate",
+        "translation": "Caja de té"
+      },
+      "fr": {
+        "original": "Tea Chest Crate",
+        "translation": "Caisse de thé"
+      },
+      "pt": {
+        "original": "Tea Chest Crate",
+        "translation": "Caixote de Chá"
+      },
+      "ru": {
+        "original": "Tea Chest Crate",
+        "translation": "Ящик с чаем"
+      }
+    },
+    "text": "Tea Chest Crate"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "device_ninja_nest",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Hero Block. Teleport O.P. to his shrine using his Active Ability. Using or building new ones causes old ones to be destroyed.",
+        "translation": "Heldenblock. Teleportier O.P. Juan mithilfe seiner aktiven Fähigkeit zum Schrein. Beim Gebrauch oder Bau eines neuen wird der alte zerstört."
+      },
+      "es": {
+        "original": "Hero Block. Teleport O.P. to his shrine using his Active Ability. Using or building new ones causes old ones to be destroyed.",
+        "translation": "Teletransporta a Juan al usar su destreza activa. Al colocar uno nuevo se eliminará el anterior."
+      },
+      "fr": {
+        "original": "Hero Block. Teleport O.P. to his shrine using his Active Ability. Using or building new ones causes old ones to be destroyed.",
+        "translation": "Bloc spécial. Téléporte O.P. à son temple grâce à sa capacité spéciale. Chaque nouveau temple utilisé ou construit fait disparaître l'ancien."
+      },
+      "pt": {
+        "original": "Hero Block. Teleport O.P. to his shrine using his Active Ability. Using or building new ones causes old ones to be destroyed.",
+        "translation": "Bloco de herói. Teleporte O.P. para seu santuário usando sua habilidade ativa. Usar ou construir novos santuários faz com que os antigos sejam destruídos."
+      },
+      "ru": {
+        "original": "Hero Block. Teleport O.P. to his shrine using his Active Ability. Using or building new ones causes old ones to be destroyed.",
+        "translation": "Особый блок. Телепортирует O.P. к себе при применении активной способности. Использование или постройка нового портала приводит к исчезновению старого."
+      }
+    },
+    "text": "Hero Block. Teleport O.P. to his shrine using his Active Ability. Using or building new ones causes old ones to be destroyed."
+  },
+  "device_levels": [
+    "unit_device_ninja_nest_lvl01",
+    "unit_device_ninja_nest_lvl02",
+    "unit_device_ninja_nest_lvl03",
+    "unit_device_ninja_nest_lvl04",
+    "unit_device_ninja_nest_lvl05",
+    "unit_device_ninja_nest_lvl06",
+    "unit_device_ninja_nest_lvl07",
+    "unit_device_ninja_nest_lvl08",
+    "unit_device_ninja_nest_lvl09",
+    "unit_device_ninja_nest_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_ninja_nest",
+  "icon": "block_shintoshrine",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ninja Shrine",
+        "translation": "Ninja-Schrein"
+      },
+      "es": {
+        "original": "Ninja Shrine",
+        "translation": "Torii"
+      },
+      "fr": {
+        "original": "Ninja Shrine",
+        "translation": "Temple ninja"
+      },
+      "pt": {
+        "original": "Ninja Shrine",
+        "translation": "Santuário Ninja"
+      },
+      "ru": {
+        "original": "Ninja Shrine",
+        "translation": "Портал ниндзя"
+      }
+    },
+    "text": "Ninja Shrine"
+  },
+  "scope": "public"
+}

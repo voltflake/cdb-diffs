@@ -1,0 +1,10 @@
+{
+  "_id": "impact_falling",
+  "affect_material": true,
+  "category": "impact",
+  "hit_prefab_for_player": "icon_killscore_fall",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "falling",
+  "positive": false,
+  "scope": "public"
+}

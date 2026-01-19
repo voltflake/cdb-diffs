@@ -1,0 +1,94 @@
+{
+  "_id": "unit_shield_line_1_to_2",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": true,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "forcefield": {
+      "empty_recharge_delay": 15,
+      "hit_recharge_delay": 15,
+      "max_amount": 60,
+      "recharge_rate": 1000
+    },
+    "health": {
+      "health_type": "objective",
+      "max_health": 1500,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 1000,
+      "team_reward": 1000
+    }
+  },
+  "icon_map_editor": "unit_cube_1_2",
+  "indicator": {
+    "display_range": 10,
+    "icon": "wsi_shieldgen"
+  },
+  "init_effects": [
+    "effect_shield_line_2",
+    "effect_device_immunity_jinx",
+    "effect_shield_debris_spawn",
+    "effect_device_immunity_bleed"
+  ],
+  "killscore_icon": "",
+  "labels": [
+    "shield_generator",
+    "objective",
+    "line_1",
+    "srv2_objective_1"
+  ],
+  "level": 1,
+  "material": "material_shield_gen",
+  "minimap_type": "shield_generator",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Cube 1",
+        "translation": "Generator 1"
+      },
+      "es": {
+        "original": "Cube 1",
+        "translation": "Generador 1"
+      },
+      "fr": {
+        "original": "Cube 1",
+        "translation": "Cube 1"
+      },
+      "pt": {
+        "original": "Cube 1",
+        "translation": "Cubo 1"
+      },
+      "ru": {
+        "original": "Cube 1",
+        "translation": "Куб 1"
+      }
+    },
+    "text": "Cube 1"
+  },
+  "pivot_type": "zero",
+  "prefab": "Prefabs/Objects/RegularCube",
+  "scope": "public",
+  "size": {
+    "x": 2,
+    "y": 2,
+    "z": 2
+  },
+  "treat_hits_as_owner_hits": false
+}

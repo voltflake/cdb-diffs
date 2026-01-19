@@ -1,0 +1,1313 @@
+{
+  "_id": "map_tt_nigel",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 0,
+        "g": 64,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 138
+      },
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 105,
+        "g": 105,
+        "r": 105
+      },
+      {
+        "a": 255,
+        "b": 72,
+        "g": 72,
+        "r": 255
+      }
+    ],
+    "colors_data": "",
+    "match": "time_trial",
+    "properties": {
+      "audio_ambience": "",
+      "barrier_1_team_1": 159.5,
+      "barrier_1_team_2": 169.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 2.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 2.5,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 170,
+      "y": 60,
+      "z": 200
+    },
+    "spawn_points": [
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 35.5,
+          "y": 6,
+          "z": 20.5
+        },
+        "team": "team1"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 31.5,
+          "y": 8.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 8.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 7.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 8.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 6.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 7.5,
+          "z": 81.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 8.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 8.5,
+          "z": 66.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 7.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 7.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 39.5,
+          "y": 6.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 14.5,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 12.5,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 14.5,
+          "z": 66.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 12.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 14.5,
+          "z": 54.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 40.5,
+          "y": 12.5,
+          "z": 48.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 12.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 14.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 12.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 14.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 12.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 14.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 12.5,
+          "z": 81.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 6.5,
+          "z": 100.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 6.5,
+          "z": 98.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 6.5,
+          "z": 96.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 33.5,
+          "y": 6.5,
+          "z": 98.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 9,
+          "z": 98.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_pickup_time_trial"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 12,
+          "z": 25.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_pickup_time_trial"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 10,
+          "z": 118.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_pickup_time_trial"
+      },
+      {
+        "position": {
+          "x": 94.5,
+          "y": 8.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_eliza_acid_trap"
+      },
+      {
+        "position": {
+          "x": 109.5,
+          "y": 7,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_pickup_time_trial"
+      },
+      {
+        "position": {
+          "x": 123.5,
+          "y": 7.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap"
+      },
+      {
+        "position": {
+          "x": 116.5,
+          "y": 8.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 8.5,
+          "z": 67.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 109.5,
+          "y": 9.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 1800
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap"
+      },
+      {
+        "position": {
+          "x": 123.5,
+          "y": 6.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_djinn_lamp"
+      },
+      {
+        "position": {
+          "x": 35.5,
+          "y": 9.5,
+          "z": 98.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_djinn_lamp"
+      },
+      {
+        "position": {
+          "x": 76.5,
+          "y": 4.5,
+          "z": 155.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 90.5,
+          "y": 4.5,
+          "z": 163.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 72.5,
+          "y": 4.5,
+          "z": 163.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 78.5,
+          "y": 4.5,
+          "z": 160.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 84.5,
+          "y": 4.5,
+          "z": 160.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 4.5,
+          "z": 157.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 4.5,
+          "z": 163.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 5,
+          "z": 160.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_pickup_time_trial"
+      },
+      {
+        "position": {
+          "x": 138.5,
+          "y": 8,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_pickup_time_trial"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 9.5,
+          "z": 176.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_djinn_lamp"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 4.5,
+          "z": 151.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 6.5,
+          "z": 97.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 6.5,
+          "z": 97.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 6.5,
+          "z": 101.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 19.5,
+          "y": 6.5,
+          "z": 101.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 6.5,
+          "z": 105.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 19.5,
+          "y": 6.5,
+          "z": 109.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 15.5,
+          "y": 6.5,
+          "z": 109.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 14.5,
+          "y": 6.5,
+          "z": 113.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 18.5,
+          "y": 6.5,
+          "z": 113.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 21.5,
+          "y": 6.5,
+          "z": 113.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 20.5,
+          "y": 6.5,
+          "z": 117.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 24.5,
+          "y": 6.5,
+          "z": 118.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 24.5,
+          "y": 6.5,
+          "z": 115.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 28.5,
+          "y": 6.5,
+          "z": 117.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 32.5,
+          "y": 6.5,
+          "z": 118.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 32.5,
+          "y": 6.5,
+          "z": 114.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 36.5,
+          "y": 6.5,
+          "z": 115.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 84.5,
+          "y": 3.5,
+          "z": 156.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 78.5,
+          "y": 3.5,
+          "z": 150.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 3.5,
+          "z": 152.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 93.5,
+          "y": 3.5,
+          "z": 165.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 3.5,
+          "z": 170.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 72.5,
+          "y": 3.5,
+          "z": 160.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 3.5,
+          "z": 155.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 79.5,
+          "y": 3.5,
+          "z": 154.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 3.5,
+          "z": 161.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 85.5,
+          "y": 3.5,
+          "z": 170.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 77.5,
+          "y": 3.5,
+          "z": 165.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 69.5,
+          "y": 3.5,
+          "z": 165.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 3.5,
+          "z": 160.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_boxer_gravity_well_container"
+      },
+      {
+        "position": {
+          "x": 84.5,
+          "y": 3.5,
+          "z": 150.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_boxer_gravity_well_container"
+      },
+      {
+        "position": {
+          "x": 79.5,
+          "y": 3.5,
+          "z": 170.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_boxer_gravity_well_container"
+      },
+      {
+        "position": {
+          "x": 75.5,
+          "y": 3.5,
+          "z": 162.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_boxer_gravity_well_container"
+      },
+      {
+        "position": {
+          "x": 77.5,
+          "y": 3.5,
+          "z": 168.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_fire_trap_djinn"
+      },
+      {
+        "position": {
+          "x": 109.5,
+          "y": 7.5,
+          "z": 43.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      },
+      {
+        "position": {
+          "x": 109.5,
+          "y": 7.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_hunter_tiki"
+      }
+    ],
+    "version": 114
+  },
+  "description": {
+    "data": {},
+    "text": ""
+  },
+  "image": "",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Raiders of the Lost Block",
+        "translation": "Raiders of the Lost Block"
+      },
+      "es": {
+        "original": "Raiders of the Lost Block",
+        "translation": "Cazadores del bloque perdido"
+      },
+      "fr": {
+        "original": "Raiders of the Lost Block",
+        "translation": "Raiders of the Lost Block"
+      },
+      "pt": {
+        "original": "Raiders of the Lost Block",
+        "translation": "Raiders of the Lost Block"
+      },
+      "ru": {
+        "original": "Raiders of the Lost Block",
+        "translation": "Raiders of the Lost Block"
+      }
+    },
+    "text": "Raiders of the Lost Block"
+  },
+  "scope": "public"
+}

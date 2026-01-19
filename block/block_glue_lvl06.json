@@ -1,0 +1,101 @@
+{
+  "_id": "block_glue_lvl06",
+  "base_cost": 23,
+  "block_id": 745,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": true,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 20,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 1
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 9,
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": false,
+  "special": {
+    "interval": 1,
+    "interval_effect": {
+      "effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_slow_glue_lvl04"
+        ],
+        "instant": [],
+        "type": "bunch"
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "trigger_team": "opponent",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 8,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_glue",
+    "prefabs": [
+      {
+        "icon": "block_glue",
+        "is_back": false,
+        "is_bottom": false,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Glue",
+              "translation": "Klebstoff"
+            },
+            "es": {
+              "original": "Glue",
+              "translation": "Pegamento"
+            },
+            "fr": {
+              "original": "Glue",
+              "translation": "Bloc adhésif"
+            },
+            "pt": {
+              "original": "Glue",
+              "translation": "Cola"
+            },
+            "ru": {
+              "original": "Glue",
+              "translation": "Клей"
+            }
+          },
+          "text": "Glue"
+        },
+        "prefab": "Prefabs/Blocks/Glue"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

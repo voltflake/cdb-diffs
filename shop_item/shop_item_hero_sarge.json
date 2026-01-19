@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_hero_sarge",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. He's not just a state-sponsored, brain-washed killing machine, he can set up spawn points too! Sarge is tough and too dumb to die, with natural regeneration at low health. Sarge loves to blow things up. So much so, we think maybe he needs to see someone about it. Rocket Launchers, grenades and C4 - if it explodes, Sarge has access to it and is itching to use it.",
+        "translation": "Er ist nicht der Hellste, dafür aber definitiv der Härteste. Sarge kann einen ordentlich fertigmachen. Aber er ist nicht bloß eine staatlich geförderte und kontrollierte Tötungsmaschine, er kann auch Respawnfelder platzieren. Sarge ist einfach zu hart und zu dumm zum Sterben! Wenn er nur noch wenig Gesundheit hat, regeneriert er sie wieder! Außerdem liebt er Explosionen! Raketenwerfer, Granaten und C4 - solange es explodiert, kommt Sarge an die Dinger ran und wartet nur darauf, sie einsetzen zu können."
+      },
+      "es": {
+        "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. He's not just a state-sponsored, brain-washed killing machine, he can set up spawn points too! Sarge is tough and too dumb to die, with natural regeneration at low health. Sarge loves to blow things up. So much so, we think maybe he needs to see someone about it. Rocket Launchers, grenades and C4 - if it explodes, Sarge has access to it and is itching to use it.",
+        "translation": "Stone siempre está dispuesto a colocarse al frente de las líneas enemigas y arriesgar su vida por la patria y por su equipo. Su arsenal de explosivos no deja nada librado al azar: lanzacohetes, granadas y C4. ¡Si explota, él lo tiene!"
+      },
+      "fr": {
+        "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. He's not just a state-sponsored, brain-washed killing machine, he can set up spawn points too! Sarge is tough and too dumb to die, with natural regeneration at low health. Sarge loves to blow things up. So much so, we think maybe he needs to see someone about it. Rocket Launchers, grenades and C4 - if it explodes, Sarge has access to it and is itching to use it.",
+        "translation": "Ce n'est pas une lumière, mais c'est l'un des plus costauds. Sarge est une vraie terreur, mais ne vous laissez pas faire. Cette machine à tuer au service du gouvernement peut aussi placer des points d'apparition ! En vrai trompe-la-mort, il se soigne lorsque son nombre de points de vie est au ras des pâquerettes. Sarge adore faire exploser des trucs. Il aime tellement ça qu'il faudrait peut-être d'ailleurs qu'il aille consulter. Lance-roquettes, grenades, C4 : tant que ça pète, Sarge est preneur."
+      },
+      "pt": {
+        "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. He's not just a state-sponsored, brain-washed killing machine, he can set up spawn points too! Sarge is tough and too dumb to die, with natural regeneration at low health. Sarge loves to blow things up. So much so, we think maybe he needs to see someone about it. Rocket Launchers, grenades and C4 - if it explodes, Sarge has access to it and is itching to use it.",
+        "translation": "Ele pode não ser o mais astuto, mas é, sem dúvida, o mais durão. Sarge joga sal na ferida, então não deixe ele chegar perto. Além de ser uma máquina mortífera sem igual, ele sabe montar pontos de ressurgimento também! Sarge é forte e burro demais para morrer, com regeneração natural quando está com poucos pontos de vida. Sarge adora explodir coisas. Adora tanto que achamos que ele devia procurar um psiquiatra. Lança-foguetes, granadas e C4 - se é de explodir, pode ter certeza que Sarge tem acesso e está doido para usar."
+      },
+      "ru": {
+        "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. He's not just a state-sponsored, brain-washed killing machine, he can set up spawn points too! Sarge is tough and too dumb to die, with natural regeneration at low health. Sarge loves to blow things up. So much so, we think maybe he needs to see someone about it. Rocket Launchers, grenades and C4 - if it explodes, Sarge has access to it and is itching to use it.",
+        "translation": "Пусть Sarge и не самый умный, зато уж точно самый крутой. Лучше терпеть его козни и пакости, чем попасться ему на пути. Кстати, это не просто цепной пес, которому Большой брат прополоскал мозги: он умеет создавать площадки возрождения. Sarge здоров как бык и просто слишком глуп, чтобы умереть. Когда он уже почти при смерти, его раны начинают затягиваться сами. Sarge любить взрывы и настолько сильно, что, наверное, ему стоит обратиться к врачу. Ракетницы, гранаты, C4 и так далее — если это попадет к нему в руки, добра не ждите."
+      }
+    },
+    "text": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. He's not just a state-sponsored, brain-washed killing machine, he can set up spawn points too! Sarge is tough and too dumb to die, with natural regeneration at low health. Sarge loves to blow things up. So much so, we think maybe he needs to see someone about it. Rocket Launchers, grenades and C4 - if it explodes, Sarge has access to it and is itching to use it."
+  },
+  "featured_image": "shop_sarge_featured",
+  "free_to_try": true,
+  "image": "shop_sarge",
+  "is_new": false,
+  "items": [
+    "unit_hero_sarge_stone"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Sarge Stone",
+        "translation": "Sarge Stone"
+      },
+      "es": {
+        "original": "Sarge Stone",
+        "translation": "Sarge Stone"
+      },
+      "fr": {
+        "original": "Sarge Stone",
+        "translation": "Sarge Stone"
+      },
+      "pt": {
+        "original": "Sarge Stone",
+        "translation": "Sarge Stone"
+      },
+      "ru": {
+        "original": "Sarge Stone",
+        "translation": "'Sarge' Stone"
+      }
+    },
+    "text": "Sarge Stone"
+  },
+  "price_real": 300,
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "<color=#cf9637>Brawn</color> | Destruction | Range | Resilience",
+        "translation": "<color=#cf9637>Kraftpaket</color> | Zerstörung | Distanz | Robustheit"
+      },
+      "es": {
+        "original": "<color=#cf9637>Brawn</color> | Destruction | Range | Resilience",
+        "translation": "<color=#cf9637>Fuerza</color> | Destrucción | Alcance | Resistencia"
+      },
+      "fr": {
+        "original": "<color=#cf9637>Brawn</color> | Destruction | Range | Resilience",
+        "translation": "<color=#cf9637>Muscles</color> | Destruction | Portée | Résistance"
+      },
+      "pt": {
+        "original": "<color=#cf9637>Brawn</color> | Destruction | Range | Resilience",
+        "translation": "<color=#cf9637>Força</color> | Destruição | Ataque à Distância | Resistência"
+      },
+      "ru": {
+        "original": "<color=#cf9637>Brawn</color> | Destruction | Range | Resilience",
+        "translation": "<color=#cf9637>Сила</color> | Разрушение | Дальний бой | Жизнестойкость"
+      }
+    },
+    "text": "<color=#cf9637>Brawn</color> | Destruction | Range | Resilience"
+  }
+}

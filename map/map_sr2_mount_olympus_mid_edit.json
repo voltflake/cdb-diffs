@@ -1,0 +1,354 @@
+{
+  "_id": "map_sr2_mount_olympus_mid_edit",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 145,
+        "g": 145,
+        "r": 145
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 168,
+        "r": 120
+      },
+      {
+        "a": 255,
+        "b": 252,
+        "g": 158,
+        "r": 215
+      },
+      {
+        "a": 255,
+        "b": 250,
+        "g": 224,
+        "r": 175
+      },
+      {
+        "a": 255,
+        "b": 197,
+        "g": 242,
+        "r": 250
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 136,
+        "r": 68
+      },
+      {
+        "a": 255,
+        "b": 207,
+        "g": 207,
+        "r": 207
+      },
+      {
+        "a": 255,
+        "b": 160,
+        "g": 160,
+        "r": 160
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_mountain_express_v2",
+      "barrier_1_team_1": 129.5,
+      "barrier_1_team_2": 158.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 287.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 0.5,
+      "render": "Night"
+    },
+    "schema": 4,
+    "size": {
+      "x": 288,
+      "y": 48,
+      "z": 128
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 47.5,
+          "y": 9,
+          "z": 77.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 240.5,
+          "y": 9,
+          "z": 50.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 144,
+          "y": 13,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 86,
+          "y": 19,
+          "z": 86
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 118,
+          "y": 10,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 13,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 17,
+          "y": 15,
+          "z": 76
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 200,
+          "y": 19,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 168,
+          "y": 10,
+          "z": 72
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 267,
+          "y": 15,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 19,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 18,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 18,
+          "z": 87
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 19,
+          "z": 98
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 142.5,
+          "y": 16.5,
+          "z": 25.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_extra_world_damage"
+      },
+      {
+        "position": {
+          "x": 145.5,
+          "y": 16.5,
+          "z": 25.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_extra_world_damage"
+      }
+    ],
+    "version": 7
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Statt griechischer Legenden habt ihr Helden hier das Sagen. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Aquí no hay deidades griegas sino héroes cúbicos.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Les divinités grecques ont laissé place aux héros. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Aqui não tem nenhum deus grego, só um monte de heróis destemidos. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Здесь нет мифов, только выбор героев. Два куба и база."
+      }
+    },
+    "text": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-mount-olympus-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-mount-olympus-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Mount Olympus",
+        "translation": "Mount Olympus"
+      },
+      "es": {
+        "original": "Mount Olympus",
+        "translation": "Mount Olympus"
+      },
+      "fr": {
+        "original": "Mount Olympus",
+        "translation": "Mount Olympus"
+      },
+      "pt": {
+        "original": "Mount Olympus",
+        "translation": "Mount Olympus"
+      },
+      "ru": {
+        "original": "Mount Olympus",
+        "translation": "Mount Olympus"
+      }
+    },
+    "text": "Mount Olympus Mid Edit"
+  },
+  "scope": "public"
+}

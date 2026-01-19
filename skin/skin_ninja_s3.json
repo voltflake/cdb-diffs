@@ -1,0 +1,49 @@
+{
+  "_id": "skin_ninja_s3",
+  "bundle": "character_ninja",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_ninja"
+  },
+  "fps_bundle": "fps_ninja_s3",
+  "fps_prefab": "Prefabs/Player/NinjaPlayerS3",
+  "hero_key": "unit_hero_ninja",
+  "icon_portrait": "portrait_ninjaS3",
+  "icon_portrait_profile": "shop_ninja_s3",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "ninja_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "ninja_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "2080 Juan",
+        "translation": "2080 Juan"
+      },
+      "es": {
+        "original": "2080 Juan",
+        "translation": "Juan 2080"
+      },
+      "fr": {
+        "original": "2080 Juan",
+        "translation": "Juan, an 2080"
+      },
+      "pt": {
+        "original": "2080 Juan",
+        "translation": "Juan Anos 2080"
+      },
+      "ru": {
+        "original": "2080 Juan",
+        "translation": "Juan — 2080"
+      }
+    },
+    "text": "2080 Juan"
+  },
+  "prefab": "Prefabs/Units/NinjaS3",
+  "scope": "public"
+}

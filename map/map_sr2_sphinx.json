@@ -1,0 +1,570 @@
+{
+  "_id": "map_sr2_sphinx",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 234,
+        "g": 209,
+        "r": 96
+      },
+      {
+        "a": 255,
+        "b": 55,
+        "g": 55,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 187
+      },
+      {
+        "a": 255,
+        "b": 15,
+        "g": 15,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 191,
+        "g": 191,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 119,
+        "g": 187,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 16,
+        "g": 139,
+        "r": 175
+      },
+      {
+        "a": 255,
+        "b": 166,
+        "g": 210,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 4,
+        "g": 176,
+        "r": 219
+      },
+      {
+        "a": 255,
+        "b": 12,
+        "g": 226,
+        "r": 243
+      },
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "",
+      "barrier_1_team_1": 106.5,
+      "barrier_1_team_2": 145.5,
+      "barrier_2_team_1": 105.5,
+      "barrier_2_team_2": 147.5,
+      "kill_position": 3.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 6.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 252,
+      "y": 48,
+      "z": 132
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 20.5,
+          "y": 26,
+          "z": 67.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 231.5,
+          "y": 26,
+          "z": 67.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 64,
+          "y": 21,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 44,
+          "y": 19,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 20,
+          "z": 40.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 8,
+          "z": 18
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 18,
+          "z": 120
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 12,
+          "z": 97
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 23,
+          "z": 97
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 38,
+          "z": 120
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 8,
+          "z": 27
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 11,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 27,
+          "y": 20,
+          "z": 105
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 186,
+          "y": 21,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 204,
+          "y": 19,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 223,
+          "y": 20,
+          "z": 105
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      }
+    ],
+    "version": 151
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Die Wüste hat einen uralten Ort mit formidablen Monumenten offenbart! Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Arena, tesoros ancestrales y la maldición de una momia.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Les sables mouvants ont révélé un site antique, où les héros peuvent jouer à cache-cache parmi les monuments pharaoniques. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "O movimento das areias revelou um local antigo, onde os heróis batalham em cima e em volta de monumentos formidáveis. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. ",
+        "translation": "Пески расступились и открыли древнее место, на котором герои могут сражаться среди внушительных монументов. Два куба и база. "
+      }
+    },
+    "text": "Shifting sands have revealed an ancient location in which Heroes can battle over and around the formidable monuments. Two Cubes and a Base. "
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2016/06/arena-jinxed-sphinx-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2016/06/arena-jinxed-sphinx-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      },
+      "es": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      },
+      "fr": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      },
+      "pt": {
+        "original": "Jinxed Sphinx",
+        "translation": "Esfinge Amaldiçoada"
+      },
+      "ru": {
+        "original": "Jinxed Sphinx",
+        "translation": "Jinxed Sphinx"
+      }
+    },
+    "text": "Jinxed Sphinx"
+  },
+  "scope": "public"
+}

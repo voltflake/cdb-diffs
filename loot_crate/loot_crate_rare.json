@@ -1,0 +1,72 @@
+{
+  "_id": "loot_crate_rare",
+  "appear_audio": "loot/rare_appear",
+  "category": "loot_crate",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_lootbox_diamond",
+  "hit_audio": "loot/hit",
+  "hits_to_open": 1000,
+  "icon": "shop_chest_diamond",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_center_lootbox_diamond",
+  "loot_entries": [
+    {
+      "max": 0,
+      "min": 0,
+      "type": "gold",
+      "weight": 1
+    }
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Diamond Bounty Block",
+        "translation": "Diamant-Beute-Block"
+      },
+      "es": {
+        "original": "Diamond Bounty Block",
+        "translation": "Regabloque de diamante"
+      },
+      "fr": {
+        "original": "Diamond Bounty Block",
+        "translation": "Bloc de butin de diamant"
+      },
+      "pt": {
+        "original": "Diamond Bounty Block",
+        "translation": "Bloco Premiado Diamante"
+      },
+      "ru": {
+        "original": "Diamond Bounty Block",
+        "translation": "Бриллиантовый блок наживы"
+      }
+    },
+    "text": "Diamond Bounty Block"
+  },
+  "name_plural": {
+    "data": {
+      "de": {
+        "original": "Diamond Bounty Blocks",
+        "translation": "Diamant-Beute-Blöcke"
+      },
+      "es": {
+        "original": "Diamond Bounty Blocks",
+        "translation": "Regabloques de diamante"
+      },
+      "fr": {
+        "original": "Diamond Bounty Blocks",
+        "translation": "Blocs de butin de diamant"
+      },
+      "pt": {
+        "original": "Diamond Bounty Blocks",
+        "translation": "Blocos Premiados Diamante"
+      },
+      "ru": {
+        "original": "Diamond Bounty Blocks",
+        "translation": "Бриллиантовые блоки наживы"
+      }
+    },
+    "text": "Diamond Bounty Blocks"
+  },
+  "open_audio": "loot/rare_open",
+  "prefab": "Prefabs/LootBox/LootBox_Diamond",
+  "rarity": "rare",
+  "scope": "public"
+}

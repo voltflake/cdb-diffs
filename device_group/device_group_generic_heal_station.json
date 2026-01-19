@@ -1,0 +1,25 @@
+{
+  "_id": "device_group_generic_heal_station",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_heal_station",
+    "device_generic_heal_station_trondson",
+    "device_generic_heal_station_firstaid",
+    "device_generic_heal_station_eliza",
+    "device_generic_heal_station_djinn"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_heal_station",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "heal_radius": "{enabled_effects[0]->effect.outer_radius}",
+    "max_health": "{health.health.max_health}",
+    "worse_opponent_loot_item_heal": "{loot.loot_item.opponent_item.loot_unit_key->data.take_effect.constant[0]->duration}"
+  }
+}

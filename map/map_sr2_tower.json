@@ -1,0 +1,254 @@
+{
+  "_id": "map_sr2_tower",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 147,
+        "g": 147,
+        "r": 147
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 145,
+        "g": 226,
+        "r": 240
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_mountain_express_v2",
+      "barrier_1_team_1": 92.5,
+      "barrier_1_team_2": 107.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 200.5,
+      "kill_position": 0.6,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 0.6,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 204,
+      "y": 46,
+      "z": 128
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 22,
+          "z": 64.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 195.5,
+          "y": 22,
+          "z": 64.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 47,
+          "y": 23,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 153,
+          "y": 23,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 21,
+          "z": 104
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 21,
+          "z": 24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 35,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 131,
+          "y": 14,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 71,
+          "y": 14,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 15,
+          "z": 82
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 15,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      }
+    ],
+    "version": 260
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Two massive structures on a narrow spit of land. One Cube and a Base.",
+        "translation": "Zwei massive Gebilde auf einer schmalen Spur von Land. Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Two massive structures on a narrow spit of land. One Cube and a Base.",
+        "translation": "Dos estructuras gigantes en un pequeño terruño.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Two massive structures on a narrow spit of land. One Cube and a Base.",
+        "translation": "Deux structures monumentales sur une langue de terre étroite. Un cube et une base."
+      },
+      "pt": {
+        "original": "Two massive structures on a narrow spit of land. One Cube and a Base.",
+        "translation": "Duas enormes estruturas numa faixa estreita de terra. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Two massive structures on a narrow spit of land. One Cube and a Base.",
+        "translation": "Два массивных строения на клочке земли. Один куб и база."
+      }
+    },
+    "text": "Two massive structures on a narrow spit of land. One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-tower-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-tower-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tower",
+        "translation": "Tower"
+      },
+      "es": {
+        "original": "Tower",
+        "translation": "Tower"
+      },
+      "fr": {
+        "original": "Tower",
+        "translation": "Tower"
+      },
+      "pt": {
+        "original": "Tower",
+        "translation": "Tower"
+      },
+      "ru": {
+        "original": "Tower",
+        "translation": "Tower"
+      }
+    },
+    "text": "Tower"
+  },
+  "scope": "public"
+}

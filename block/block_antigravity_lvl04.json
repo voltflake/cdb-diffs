@@ -1,0 +1,72 @@
+{
+  "_id": "block_antigravity_lvl04",
+  "base_cost": 18,
+  "block_id": 1025,
+  "build_time": 0.15,
+  "can_stay_in_air": true,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 15,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 1
+  },
+  "killscore_icon": "",
+  "level": 4,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 5,
+    "mining": true,
+    "player_reward": 5
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "solid",
+    "face_align": true,
+    "icon": "block_antigravity",
+    "material": "material_antigravity",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {},
+      "text": "Block Cloud"
+    },
+    "prefabs": [
+      {
+        "icon": "block_antigravity",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {},
+          "text": "Block Cloud"
+        },
+        "prefab": "Prefabs/Blocks/BlockCloud"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

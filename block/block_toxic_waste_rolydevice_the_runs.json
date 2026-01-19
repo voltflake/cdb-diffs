@@ -1,0 +1,111 @@
+{
+  "_id": "block_toxic_waste_rolydevice_the_runs",
+  "block_id": 3002,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": true,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "icon_killscore_skull",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": true,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "interval": 1,
+    "interval_effect": {
+      "effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_slow_glue_toxic_waste",
+          "effect_status_poison"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 0,
+              "world_damage": 3.25
+            },
+            "impact": "impact_acid",
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "target_self": true,
+      "target_unit": true
+    },
+    "trigger_team": "opponent",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_dirt",
+    "prefabs": [
+      {
+        "icon": "block_toxic_waste",
+        "is_back": false,
+        "is_bottom": false,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Toxic Waste",
+              "translation": "Giftmüll"
+            },
+            "es": {
+              "original": "Toxic Waste",
+              "translation": "Residuos tóxicos"
+            },
+            "fr": {
+              "original": "Toxic Waste",
+              "translation": "Déchets toxiques"
+            },
+            "pt": {
+              "original": "Toxic Waste",
+              "translation": "Lixo Tóxico"
+            },
+            "ru": {
+              "original": "Toxic Waste",
+              "translation": "Токсические отходы"
+            }
+          },
+          "text": "Toxic Waste"
+        },
+        "prefab": "Prefabs/Blocks/ToxicWaste"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "_id": "block_metal",
+  "block_id": 10,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Sie werden für die Wände von Spawnräumen verwendet.\nBelastbarkeit: Unzerstörbar"
+      },
+      "es": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Se usa para los muros de los sectores de reaparición.\nDurabilidad: indestructible."
+      },
+      "fr": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Utilisé pour les murs des salles contenant des points d'apparition.\nRésistance : indestructible."
+      },
+      "pt": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Usado para as paredes das Salas de Ressurgimento.\nDurabilidade: Indestrutível"
+      },
+      "ru": {
+        "original": "Used for the walls of Spawn Rooms.\nDurability: Indestructible",
+        "translation": "Используется для возведения стен в комнатах возрождения.\nСтепень прочности: неразрушимый"
+      }
+    },
+    "text": "Used for the walls of Spawn Rooms.\nDurability: Indestructible"
+  },
+  "destructible": false,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_metalbox",
+    "material": "material_metal_solid",
+    "materials": [
+      "BlockBumpedReflective"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Metal",
+          "translation": "Metall"
+        },
+        "es": {
+          "original": "Metal",
+          "translation": "Metal"
+        },
+        "fr": {
+          "original": "Metal",
+          "translation": "Métal"
+        },
+        "pt": {
+          "original": "Metal",
+          "translation": "Metal"
+        },
+        "ru": {
+          "original": "Metal",
+          "translation": "Металл"
+        }
+      },
+      "text": "Metal"
+    },
+    "texture_indices": [
+      [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    ],
+    "type": "cube"
+  }
+}

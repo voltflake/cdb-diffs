@@ -1,0 +1,422 @@
+{
+  "_id": "map_sr2_search_and_destroy",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 249,
+        "g": 198,
+        "r": 113
+      },
+      {
+        "a": 255,
+        "b": 130,
+        "g": 109,
+        "r": 245
+      },
+      {
+        "a": 255,
+        "b": 182,
+        "g": 182,
+        "r": 182
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_kollosus",
+      "barrier_1_team_1": 63.5,
+      "barrier_1_team_2": 84.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 3.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 3.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 148,
+      "y": 34,
+      "z": 68
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 10.5,
+          "y": 15,
+          "z": 33.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 137.5,
+          "y": 15,
+          "z": 33.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 35,
+          "y": 18,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 17.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 17.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 48.5,
+          "y": 17.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 48.5,
+          "y": 17.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 16,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 20,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 19.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 62.5,
+          "y": 19.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 19,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 16,
+          "z": 14
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 19,
+          "z": 54
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 18,
+          "z": 28
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 18,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 18,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 103.5,
+          "y": 17.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 103.5,
+          "y": 17.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 99.5,
+          "y": 17.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 99.5,
+          "y": 17.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 85.5,
+          "y": 19.5,
+          "z": 33.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 85.5,
+          "y": 19.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      }
+    ],
+    "version": 31
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Hunt down the opposing team and annihilate their Base to ensure your victory. One Base.",
+        "translation": "Jagt das gegnerische Team und zerstört ihre Basis, um euch den Sieg zu sichern. Eine Basis."
+      },
+      "es": {
+        "original": "Hunt down the opposing team and annihilate their Base to ensure your victory. One Base.",
+        "translation": "Acorrala al equipo enemigo y no les des escapatoria.\nUn núcleo."
+      },
+      "fr": {
+        "original": "Hunt down the opposing team and annihilate their Base to ensure your victory. One Base.",
+        "translation": "Traquez vos ennemis et annihiler leur base pour remporter la victoire. Une base."
+      },
+      "pt": {
+        "original": "Hunt down the opposing team and annihilate their Base to ensure your victory. One Base.",
+        "translation": "Persiga a equipe inimiga e aniquile sua base para assegurar a vitória. Uma Base."
+      },
+      "ru": {
+        "original": "Hunt down the opposing team and annihilate their Base to ensure your victory. One Base.",
+        "translation": "Выследи врага, а затем сровняй с землей его базу. Одна база."
+      }
+    },
+    "text": "Hunt down the opposing team and annihilate their Base to ensure your victory. One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-search-and-destroy-thumb2.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-search-and-destroy-full1.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Search and Destroy",
+        "translation": "Search and Destroy"
+      },
+      "es": {
+        "original": "Search and Destroy",
+        "translation": "Search and Destroy"
+      },
+      "fr": {
+        "original": "Search and Destroy",
+        "translation": "Search and Destroy"
+      },
+      "pt": {
+        "original": "Search and Destroy",
+        "translation": "Search and Destroy"
+      },
+      "ru": {
+        "original": "Search and Destroy",
+        "translation": "Search and Destroy"
+      }
+    },
+    "text": "Search and Destroy"
+  },
+  "scope": "public"
+}

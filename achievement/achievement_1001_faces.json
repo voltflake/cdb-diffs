@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_1001_faces",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_collect_all_badges": 1
+  },
+  "scope": "public",
+  "steam_tag": "achievement_1001_faces"
+}

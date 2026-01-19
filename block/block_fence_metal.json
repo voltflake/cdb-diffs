@@ -1,0 +1,154 @@
+{
+  "_id": "block_fence_metal",
+  "block_id": 39,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 10
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_fence_metal",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Barrier Metal",
+              "translation": "Metallbarriere"
+            },
+            "es": {
+              "original": "Barrier Metal",
+              "translation": "Valla metálica"
+            },
+            "fr": {
+              "original": "Barrier Metal",
+              "translation": "Barrière en métal"
+            },
+            "pt": {
+              "original": "Barrier Metal",
+              "translation": "Barreira de Metal"
+            },
+            "ru": {
+              "original": "Barrier Metal",
+              "translation": "Металлический барьер"
+            }
+          },
+          "text": "Barrier Metal"
+        },
+        "prefab": "Prefabs/Blocks/FenceMetalAlone"
+      },
+      {
+        "icon": "block_fence_metal_1",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": false,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Barrier Metal (Middle)",
+              "translation": "Metallbarriere (Mitte)"
+            },
+            "es": {
+              "original": "Barrier Metal (Middle)",
+              "translation": "Valla metálica (centro)"
+            },
+            "fr": {
+              "original": "Barrier Metal (Middle)",
+              "translation": "Barrière en métal (milieu)"
+            },
+            "pt": {
+              "original": "Barrier Metal (Middle)",
+              "translation": "Barreira de Metal (Meio)"
+            },
+            "ru": {
+              "original": "Barrier Metal (Middle)",
+              "translation": "Металлический барьер (середина)"
+            }
+          },
+          "text": "Barrier Metal (Middle)"
+        },
+        "prefab": "Prefabs/Blocks/FenceMetalMid"
+      },
+      {
+        "icon": "block_fence_metal_2",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Barrier Metal (End)",
+              "translation": "Metallbarriere (Ende)"
+            },
+            "es": {
+              "original": "Barrier Metal (End)",
+              "translation": "Valla metálica (extremo)"
+            },
+            "fr": {
+              "original": "Barrier Metal (End)",
+              "translation": "Barrière en métal (fin)"
+            },
+            "pt": {
+              "original": "Barrier Metal (End)",
+              "translation": "Barreira de Metal (Extremidade)"
+            },
+            "ru": {
+              "original": "Barrier Metal (End)",
+              "translation": "Металлический барьер (конец)"
+            }
+          },
+          "text": "Barrier Metal (End)"
+        },
+        "prefab": "Prefabs/Blocks/FenceMetalSide"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

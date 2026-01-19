@@ -1,0 +1,254 @@
+{
+  "_id": "map_sr2_get_cutting_mid_edit",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 196,
+        "g": 196,
+        "r": 196
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "barrier_1_team_1": 84.5,
+      "barrier_1_team_2": 111.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 2,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 2,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 196,
+      "y": 44,
+      "z": 84
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 41.5,
+          "y": 9,
+          "z": 41.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 154.5,
+          "y": 9,
+          "z": 42.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 183,
+          "y": 22,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 28,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 29,
+          "z": 11
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 28,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 9,
+          "y": 22,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 41,
+          "y": 13,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 76,
+          "y": 26,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 118,
+          "y": 26,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 153,
+          "y": 13,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      }
+    ],
+    "version": 62
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Towers galore to climb or destroy.  Two Cubes and a Base.",
+        "translation": "Türme zum Erklimmen und Zerstören im Übermaß! Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Towers galore to climb or destroy.  Two Cubes and a Base.",
+        "translation": "Torres por doquier para trepar o destruir.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Towers galore to climb or destroy.  Two Cubes and a Base.",
+        "translation": "Des tours en veux-tu en voilà. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Towers galore to climb or destroy.  Two Cubes and a Base.",
+        "translation": "Muitas torres para escalar ou destruir. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Towers galore to climb or destroy.  Two Cubes and a Base.",
+        "translation": "Башни повсюду - можно залезть, можно разрушить. Два куба и база."
+      }
+    },
+    "text": "Towers galore to climb or destroy.  Two Cubes and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-a-cut-above-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-a-cut-above-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "A Cut Above",
+        "translation": "A Cut Above"
+      },
+      "es": {
+        "original": "A Cut Above",
+        "translation": "A Cut Above"
+      },
+      "fr": {
+        "original": "A Cut Above",
+        "translation": "A Cut Above"
+      },
+      "pt": {
+        "original": "A Cut Above",
+        "translation": "A Cut Above"
+      },
+      "ru": {
+        "original": "A Cut Above",
+        "translation": "A Cut Above"
+      }
+    },
+    "text": "A Cut Above Mid Edit"
+  },
+  "scope": "public"
+}

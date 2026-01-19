@@ -1,0 +1,16 @@
+{
+  "_id": "effect_hero_cogwheel_heavy_metal",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "supply_ammo": 2,
+      "supply_health": 25
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

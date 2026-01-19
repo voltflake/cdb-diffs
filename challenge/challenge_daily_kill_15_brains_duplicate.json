@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_kill_15_brains_duplicate",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "kill_brains",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Töte vor Ablauf der Zeit so viele Genie-Helden, wie du schaffst (Ziel: 5)."
+      },
+      "es": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Mata a 5 personajes de clase Inteligencia antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Tuer le plus de héros de la classe « Cerveaux » avant la fin du chrono (objectif : 5 victimes)."
+      },
+      "pt": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Matar o máximo de heróis no papel de Mente que conseguir antes do tempo acabar (Objetivo: 5)"
+      },
+      "ru": {
+        "original": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)",
+        "translation": "Убей максимум героев «Голова» (минимум 5) за отведенное время"
+      }
+    },
+    "text": "Kill as many Brains Role Heroes as you can before the timer runs out (Goal: 5)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Verteidigungsbrecher - Täglich"
+      },
+      "es": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Defensa quebrantada"
+      },
+      "fr": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Briseur de barrages (quotidien)"
+      },
+      "pt": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Destruidor de Defesas - Diário"
+      },
+      "ru": {
+        "original": "Defense Breacher - Daily",
+        "translation": "Разрушитель (24 часа)"
+      }
+    },
+    "text": "Defense Breacher - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_caltrops": 400
+  },
+  "scope": "public",
+  "total_value_required": 5
+}

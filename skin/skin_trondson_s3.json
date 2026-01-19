@@ -1,0 +1,49 @@
+{
+  "_id": "skin_trondson_s3",
+  "bundle": "character_trondson",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_trondson_s3",
+  "fps_prefab": "Prefabs/Player/TrondsonPlayerS3",
+  "hero_key": "unit_hero_trondson",
+  "icon_portrait": "portrait_trondsonS3",
+  "icon_portrait_profile": "shop_trondson_s3",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Fashion Collier Trondson"
+      },
+      "es": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Minero a la moda"
+      },
+      "fr": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Défilé de mine"
+      },
+      "pt": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Trondson Minerador Fashion"
+      },
+      "ru": {
+        "original": "Fashion Collier Trondson",
+        "translation": "Модный рудокоп Trondson"
+      }
+    },
+    "text": "HARDLY DAVID'S SON"
+  },
+  "prefab": "Prefabs/Units/TrondsonS3",
+  "scope": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "effect_blockbuster_classic_buff",
+  "category": "effect",
+  "duration": 90,
+  "effect": {
+    "buffs": {
+      "objective_damage": 1,
+      "world_damage": 1
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_blockbusterclassic",
+    "icon_form_type": "square",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

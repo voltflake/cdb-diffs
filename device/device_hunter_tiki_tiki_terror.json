@@ -1,0 +1,67 @@
+{
+  "_id": "device_hunter_tiki_tiki_terror",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Heldenblock. Feuert Pfeile auf kurze Distanz ab, die Gegner zum Bluten bringen, verwirren und auf dem Radar erscheinen lassen."
+      },
+      "es": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Dispara dardos que desorientan y dañan al enemigo y revelan su posición en el radar."
+      },
+      "fr": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Bloc spécial. Lance automatiquement des fléchettes de courte portée, causant saignements et désorientation, et faisant apparaître la cible sur le radar."
+      },
+      "pt": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Bloco de herói. Dispara automaticamente dardos de curto alcance que desorientam o alvo, causando sangramento e fazendo com que ele apareça no radar."
+      },
+      "ru": {
+        "original": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar.",
+        "translation": "Особый блок. Автоматически стреляет дротиками малой дальности по навесной траектории, вызывая у врага кровотечение, дезориентируя и показывая его на радаре."
+      }
+    },
+    "text": "Hero Block. Automatically fires short range darts in a small arc that bleed, disorient, and place the target on the radar."
+  },
+  "device_levels": [
+    "unit_device_hunter_tiki_tiki_terror"
+  ],
+  "full_block": true,
+  "ghost_radius": 5,
+  "ghost_sector": 30,
+  "group_key": "device_group_hunter_tiki_tiki_terror",
+  "icon": "block_tiki",
+  "inverse_direction": true,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tiki Head",
+        "translation": "Tiki-Kopf"
+      },
+      "es": {
+        "original": "Tiki Head",
+        "translation": "Cabeza tiki"
+      },
+      "fr": {
+        "original": "Tiki Head",
+        "translation": "Totem tiki"
+      },
+      "pt": {
+        "original": "Tiki Head",
+        "translation": "Cabeça Tiki"
+      },
+      "ru": {
+        "original": "Tiki Head",
+        "translation": "Стреляющая голова"
+      }
+    },
+    "text": "Tiki Head"
+  },
+  "scope": "public"
+}

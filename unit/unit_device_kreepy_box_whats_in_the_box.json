@@ -1,0 +1,161 @@
+{
+  "_id": "unit_device_kreepy_box_whats_in_the_box",
+  "allow_underwater": false,
+  "base_cost": 165,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 2,
+  "can_rotate": true,
+  "category": "unit",
+  "data": {
+    "attack_range": 10,
+    "attack_time": 100,
+    "azimuth_angle": 360,
+    "cone_of_fire": {
+      "angle": 4,
+      "crouch_mod": 0,
+      "jump_mod": 0,
+      "max_bloom": 10,
+      "move_mod": 0,
+      "reset_delay": 0,
+      "reset_speed": 10
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "instant": [
+        {
+          "crit_modifier": 1,
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 40,
+            "world_damage": 40
+          },
+          "impact": "impact_kreepy_box",
+          "targeting": {
+            "affected_team": "opponent",
+            "caster_owned_only": false,
+            "ignore_caster": false
+          },
+          "type": "damage"
+        },
+        {
+          "affect_caster": false,
+          "effect_range": 2,
+          "force": 15,
+          "linear_falloff": true,
+          "midair_force": 15,
+          "type": "knockback"
+        },
+        {
+          "break_on_effect_fail": false,
+          "constant": [],
+          "instant": [
+            {
+              "crit_modifier": 1,
+              "damage": {
+                "ignore_defences": false,
+                "ignore_invincibility": false,
+                "melee": false,
+                "mining": false,
+                "objective_damage": 0,
+                "player_damage": 200,
+                "world_damage": 200
+              },
+              "type": "damage"
+            }
+          ],
+          "type": "caster_bunch"
+        }
+      ],
+      "targeting": {
+        "affected_team": "opponent",
+        "affected_units": [],
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "bunch"
+    },
+    "pre_attack_time": 0.4,
+    "predict_target_movement": false,
+    "prediction_modifier": 2,
+    "projectile_key": "projectile_kreepy_box",
+    "projectile_speed": 100,
+    "requires_target": true,
+    "spinup_time": 0,
+    "type": "turret",
+    "zenith_angle": 90
+  },
+  "device_type": "hero",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 50,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": true,
+      "player_reward": 100
+    }
+  },
+  "icon_map_editor": "block_kreepy_box",
+  "init_effects": [
+    "effect_device_immunity_bleed",
+    "effect_device_buff_splash_damage_reduction"
+  ],
+  "killscore_icon": "icon_killscore_kreepybox",
+  "labels": [
+    "repairable"
+  ],
+  "level": 1,
+  "material": "material_kreepy_box",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kreepy in the Box",
+        "translation": "Kreepy-Geschenkbox"
+      },
+      "es": {
+        "original": "Kreepy in the Box",
+        "translation": "Caja de sorpresas"
+      },
+      "fr": {
+        "original": "Kreepy in the Box",
+        "translation": "Kreepy en boîte"
+      },
+      "pt": {
+        "original": "Kreepy in the Box",
+        "translation": "Caixa de Kreepy"
+      },
+      "ru": {
+        "original": "Kreepy in the Box",
+        "translation": "Kreepy в коробке"
+      }
+    },
+    "text": "Kreepy in the Box"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/KreepyBlock",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

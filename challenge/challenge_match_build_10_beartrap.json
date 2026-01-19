@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_match_build_10_beartrap",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "device": "device_generic_bear_trap",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_bear_trap_astro",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 10 Bear Trap Blocks",
+        "translation": "Platzier 10 Bärenfallen."
+      },
+      "es": {
+        "original": "Build 10 Bear Trap Blocks",
+        "translation": "Coloca 10 trampas metálicas"
+      },
+      "fr": {
+        "original": "Build 10 Bear Trap Blocks",
+        "translation": "Placer 10 pièges à ours."
+      },
+      "pt": {
+        "original": "Build 10 Bear Trap Blocks",
+        "translation": "Construir 10 blocos de armadilha para ursos"
+      },
+      "ru": {
+        "original": "Build 10 Bear Trap Blocks",
+        "translation": "Сооруди 10 медвежьих капканов"
+      }
+    },
+    "text": "Build 10 Bear Trap Blocks"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Where's The Honey",
+        "translation": "Wo ist der Honig?"
+      },
+      "es": {
+        "original": "Where's The Honey",
+        "translation": "Trampas para osos"
+      },
+      "fr": {
+        "original": "Where's The Honey",
+        "translation": "La peau de l'ours"
+      },
+      "pt": {
+        "original": "Where's The Honey",
+        "translation": "Cadê o Mel?"
+      },
+      "ru": {
+        "original": "Where's The Honey",
+        "translation": "Кто съел весь мед?"
+      }
+    },
+    "text": "Where's The Honey"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_bear_trap": 100
+  },
+  "scope": "public",
+  "total_value_required": 10
+}

@@ -1,0 +1,342 @@
+{
+  "_id": "map_sr2_processing_plant",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 122,
+        "g": 122,
+        "r": 122
+      },
+      {
+        "a": 255,
+        "b": 28,
+        "g": 28,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 58,
+        "g": 58,
+        "r": 58
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 183,
+        "r": 183
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "",
+      "barrier_1_team_1": 94.5,
+      "barrier_1_team_2": 115.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 6.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 210,
+      "y": 66,
+      "z": 96
+    },
+    "spawn_points": [
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 201.5,
+          "y": 11,
+          "z": 61.5
+        },
+        "team": "team2"
+      },
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 201.5,
+          "y": 11,
+          "z": 34.5
+        },
+        "team": "team2"
+      },
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 11,
+          "z": 61.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 8.5,
+          "y": 11,
+          "z": 34.5
+        },
+        "team": "team1"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 105,
+          "y": 47,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 167,
+          "y": 14,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 139,
+          "y": 18,
+          "z": 77
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 123,
+          "y": 13,
+          "z": 6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 111,
+          "y": 32,
+          "z": 74
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 69,
+          "y": 18,
+          "z": 17
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 39,
+          "y": 14,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 85,
+          "y": 13,
+          "z": 88
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 99,
+          "y": 32,
+          "z": 22
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 101,
+          "y": 32,
+          "z": 24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 97.5,
+          "y": 32,
+          "z": 20
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 32,
+          "z": 72.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 113,
+          "y": 32,
+          "z": 76
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      }
+    ],
+    "version": 247
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "With a number of routes over, around, and through the arena there's a way to attack or defend for every Hero. Two Cubes and a Base.",
+        "translation": "Bei so vielen Wegen über, um und durch die Arena gibt es für jeden Helden perfekte Offensiv- und Defensivstrategien. Zwei Generator und eine Basis."
+      },
+      "es": {
+        "original": "With a number of routes over, around, and through the arena there's a way to attack or defend for every Hero. Two Cubes and a Base.",
+        "translation": "Varios caminos que cruzan el mapa de punta a punta.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "With a number of routes over, around, and through the arena there's a way to attack or defend for every Hero. Two Cubes and a Base.",
+        "translation": "Avec sa multitude de voies d'accès, cette arène fera le bonheur de tous les héros. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "With a number of routes over, around, and through the arena there's a way to attack or defend for every Hero. Two Cubes and a Base.",
+        "translation": "Com inúmeros caminhos por cima, ao redor e através da arena, há uma forma de atacar ou defender para todos os heróis. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "With a number of routes over, around, and through the arena there's a way to attack or defend for every Hero. Two Cubes and a Base.",
+        "translation": "На этой арене есть масса подземных, надземных и обходных ходов, поэтому атаковать и защищаться здесь сможет любой герой. Два куба и база."
+      }
+    },
+    "text": "With a number of routes over, around, and through the arena there's a way to attack or defend for every Hero. Two Cubes and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-processing-plant-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/10/arena-processing-plant-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Processing Plant",
+        "translation": "Processing Plant"
+      },
+      "es": {
+        "original": "Processing Plant",
+        "translation": "Processing Plant"
+      },
+      "fr": {
+        "original": "Processing Plant",
+        "translation": "Processing Plant"
+      },
+      "pt": {
+        "original": "Processing Plant",
+        "translation": "Processing Plant"
+      },
+      "ru": {
+        "original": "Processing Plant",
+        "translation": "Processing Plant"
+      }
+    },
+    "text": "Processing Plant"
+  },
+  "scope": "public"
+}

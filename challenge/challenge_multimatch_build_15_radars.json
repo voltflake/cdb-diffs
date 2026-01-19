@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_multimatch_build_15_radars",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "device": "device_generic_radar_cogwheel",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_radar",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_radar_engineer",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Platzier 9 Radare in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Coloca 9 radares en una o más partidas"
+      },
+      "fr": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Placer 9 radars (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Construir 9 blocos de radar num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Build 9 Radar Blocks over any number of matches",
+        "translation": "Установи 9 радаров за любое число матчей"
+      }
+    },
+    "text": "Build 9 Radar Blocks over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Gut vernetzt - Multimatch"
+      },
+      "es": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Red de telecomunicaciones"
+      },
+      "fr": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Réseaux de télécom (multi)"
+      },
+      "pt": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Rede de Telecomunicações - Várias Partidas"
+      },
+      "ru": {
+        "original": "Telecom Network - Multimatch",
+        "translation": "Да будет связь (несколько боев)"
+      }
+    },
+    "text": "Telecom Network - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_radar": 200
+  },
+  "scope": "public",
+  "total_value_required": 9
+}

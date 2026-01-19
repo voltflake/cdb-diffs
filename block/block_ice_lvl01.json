@@ -1,0 +1,99 @@
+{
+  "_id": "block_ice_lvl01",
+  "base_cost": 8,
+  "block_id": 755,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "hero",
+  "grounded": false,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 75,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 4,
+    "mining": true,
+    "player_reward": 4
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "special": {
+    "acceleration_mod": 0.1,
+    "affect_team": "opponent",
+    "friction_mod": 0.3,
+    "type": "slippery"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_ice",
+    "material": "material_ice",
+    "materials": [
+      "BlockIce"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Ice",
+          "translation": "Eis"
+        },
+        "es": {
+          "original": "Ice",
+          "translation": "Hielo"
+        },
+        "fr": {
+          "original": "Ice",
+          "translation": "Bloc de glace"
+        },
+        "pt": {
+          "original": "Ice",
+          "translation": "Gelo"
+        },
+        "ru": {
+          "original": "Ice",
+          "translation": "Лед"
+        }
+      },
+      "text": "Ice"
+    },
+    "texture_indices": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "type": "cube"
+  }
+}

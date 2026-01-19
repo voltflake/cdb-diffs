@@ -1,0 +1,266 @@
+{
+  "_id": "map_sr2_the_last_bastion",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion  ",
+      "barrier_1_team_1": 157.5,
+      "barrier_1_team_2": 188.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 1.2,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 1.2,
+      "render": "Night"
+    },
+    "schema": 4,
+    "size": {
+      "x": 346,
+      "y": 38,
+      "z": 80
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 84.5,
+          "y": 13,
+          "z": 39.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 261.5,
+          "y": 13,
+          "z": 40.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [
+      {
+        "labels": [
+          "audio"
+        ],
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 346,
+          "y": 38,
+          "z": 80
+        },
+        "tag": "new_box",
+        "type": "box"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 307,
+          "y": 18,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 35,
+          "y": 18,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 173,
+          "y": 8,
+          "z": 61
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 173,
+          "y": 8,
+          "z": 19
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 142,
+          "y": 11,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 100,
+          "y": 15,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 202,
+          "y": 11,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 244,
+          "y": 15,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 173,
+          "y": 13,
+          "z": 40
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      }
+    ],
+    "version": 12
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "Gebt niemals auf! Bei dieser letzten Bastion wird nicht desertiert! Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "¡Defiende el último bastión!\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "N'abandonnez jamais ! Interdiction de fuir et de déserter ce bastion ! Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "O último dos bastiões! Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base.",
+        "translation": "Никогда не сдавайся и не убегай, ведь это последний бастион! Два куба и база."
+      }
+    },
+    "text": "Never give up, never run away and desert the Last Bastion! Two Cubes and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-last-bastion-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-last-bastion-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "es": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "fr": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "pt": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      },
+      "ru": {
+        "original": "Last Bastion",
+        "translation": "Last Bastion"
+      }
+    },
+    "text": "Last Bastion"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "unit_device_generic_large_bomb_gift_wrapped_lvl01",
+  "allow_underwater": false,
+  "base_cost": 1000,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 3,
+  "can_rotate": true,
+  "category": "unit",
+  "data": {
+    "fall_timer_reset_height_limit": 2.8,
+    "timeout": 15,
+    "trigger_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "impact": "impact_explosion_bomb_large",
+      "instant": [
+        {
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 400,
+            "world_damage": 400
+          },
+          "radius": 4,
+          "type": "splash_damage",
+          "unit_const_effects": [],
+          "unit_inst_effects": []
+        },
+        {
+          "affect_caster": true,
+          "effect_range": 4,
+          "force": 8,
+          "linear_falloff": true,
+          "midair_force": 8,
+          "type": "knockback"
+        }
+      ],
+      "type": "bunch"
+    },
+    "trigger_on_block_destroyed": true,
+    "trigger_on_damage": false,
+    "type": "bomb"
+  },
+  "device_type": "device",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": false,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 600,
+      "melee_only": false,
+      "mining_only": true,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": true,
+      "player_reward": 500
+    }
+  },
+  "init_effects": [],
+  "killscore_icon": "icon_killscore_jackbomb",
+  "labels": [],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/JackBomb_xmas",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

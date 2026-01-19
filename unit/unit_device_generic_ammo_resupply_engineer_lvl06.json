@@ -1,0 +1,103 @@
+{
+  "_id": "unit_device_generic_ammo_resupply_engineer_lvl06",
+  "allow_underwater": false,
+  "base_cost": 180,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 2.75,
+  "can_rotate": true,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "device",
+  "enabled_effects": [
+    "effect_device_ammo_resupply_aura_lvl05"
+  ],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 140,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "enemy_reward": 100,
+      "mining": true,
+      "player_reward": 100
+    }
+  },
+  "icon_map_editor": "block_ammo_engineer",
+  "indicator": {
+    "display_range": 20,
+    "icon": "wsi_ammoblock"
+  },
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "repairable",
+    "ammmo_supply"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_ammokit"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_ammokit"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": true,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_metal",
+  "minimap_type": "ammo_supply",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Acme Ammo Crate",
+        "translation": "Kojoten-Munitionskiste"
+      },
+      "es": {
+        "original": "Acme Ammo Crate",
+        "translation": "Caja de municiones acme"
+      },
+      "fr": {
+        "original": "Acme Ammo Crate",
+        "translation": "Caisse de munitions Acme"
+      },
+      "pt": {
+        "original": "Acme Ammo Crate",
+        "translation": "Caixa de Munição Acme"
+      },
+      "ru": {
+        "original": "Acme Ammo Crate",
+        "translation": "Улучшенный ящик с боеприпасами"
+      }
+    },
+    "text": "Acme Ammo Crate"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/AmmoBoxEngineer",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

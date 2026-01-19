@@ -1,0 +1,420 @@
+{
+  "_id": "map_sr2_shiprekt",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 160,
+        "g": 160,
+        "r": 160
+      },
+      {
+        "a": 255,
+        "b": 253,
+        "g": 245,
+        "r": 202
+      },
+      {
+        "a": 255,
+        "b": 21,
+        "g": 98,
+        "r": 71
+      },
+      {
+        "a": 255,
+        "b": 237,
+        "g": 116,
+        "r": 222
+      },
+      {
+        "a": 255,
+        "b": 45,
+        "g": 41,
+        "r": 182
+      },
+      {
+        "a": 255,
+        "b": 140,
+        "g": 215,
+        "r": 247
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_island_assault",
+      "barrier_1_team_1": 93.5,
+      "barrier_1_team_2": 102.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 196.5,
+      "kill_position": 0,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 3.2,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 196,
+      "y": 64,
+      "z": 128
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 25.5,
+          "y": 29,
+          "z": 64.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 169.5,
+          "y": 29,
+          "z": 64.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 169,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 91
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 67,
+          "y": 13,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 127,
+          "y": 13,
+          "z": 63
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 8,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 98,
+          "y": 7,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 10.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 82.5,
+          "y": 10.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 10.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 23,
+          "y": 15,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 89.5,
+          "y": 10.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 87.5,
+          "y": 10.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 108.5,
+          "y": 10.5,
+          "z": 74.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 106.5,
+          "y": 10.5,
+          "z": 53.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 12.5,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 60.5,
+          "y": 12.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 135.5,
+          "y": 12.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 135.5,
+          "y": 12.5,
+          "z": 83.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      }
+    ],
+    "version": 183
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Da sieht man ja vor lauter Schiffen den Ozean nicht mehr."
+      },
+      "en": {
+        "original": "",
+        "translation": ""
+      },
+      "es": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Un lugar lleno de barcos sombríos."
+      },
+      "fr": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Une armada de navires échoués."
+      },
+      "pt": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) Os navios mais maneiros das redondezas."
+      },
+      "ru": {
+        "original": "(DRAFT) The dankest ships around.",
+        "translation": "(DRAFT) The dankest ships around."
+      }
+    },
+    "text": "(DRAFT) The dankest ships around."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/03/map_stronghold.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "en": {
+        "original": "",
+        "translation": ""
+      },
+      "es": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "fr": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "pt": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      },
+      "ru": {
+        "original": "(DRAFT) Shiprekt",
+        "translation": "(DRAFT) Shiprekt"
+      }
+    },
+    "text": "(DRAFT) Shiprekt"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,11 @@
+{
+  "_id": "impact_kreepy_extendo_gloves_secondary",
+  "affect_material": true,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/KreepyExtendoGlovesSecondaryHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/KreepyExtendoGlovesSecondaryHit",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "melee",
+  "positive": false,
+  "scope": "public"
+}

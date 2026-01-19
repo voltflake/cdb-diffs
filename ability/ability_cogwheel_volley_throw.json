@@ -1,0 +1,100 @@
+{
+  "_id": "ability_cogwheel_volley_throw",
+  "behavior": {
+    "application": {
+      "projectile_key": "projectile_cogwheel_volley_marker",
+      "speed": 10,
+      "type": "projectile"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "impact": "impact_cogwheel_beacon_land",
+      "instant": [
+        {
+          "impact": "impact_cogwheel_beacon_land",
+          "type": "unit_spawn",
+          "unit_key": "unit_device_cogwheel_volley_marker"
+        },
+        {
+          "base_fire_delay": 0.5,
+          "base_spread": 1,
+          "distance_spread": 0.05,
+          "fire_delay_modifier": 0.8,
+          "hit_effect": {
+            "break_on_effect_fail": false,
+            "constant": [],
+            "instant": [
+              {
+                "damage": {
+                  "ignore_defences": false,
+                  "ignore_invincibility": false,
+                  "melee": false,
+                  "mining": false,
+                  "objective_damage": 0,
+                  "player_damage": 80,
+                  "world_damage": 80
+                },
+                "impact": "impact_explosion_mortar_block",
+                "radius": 4,
+                "type": "splash_damage",
+                "unit_const_effects": [],
+                "unit_inst_effects": []
+              },
+              {
+                "affect_caster": false,
+                "effect_range": 5,
+                "force": 6,
+                "linear_falloff": false,
+                "midair_force": 6,
+                "type": "knockback"
+              }
+            ],
+            "type": "bunch"
+          },
+          "incremental_spread": 1,
+          "min_spread_percent": 0.2,
+          "mortar_fire_effect": {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 0,
+              "world_damage": 50
+            },
+            "type": "damage"
+          },
+          "owned_mortars_only": true,
+          "type": "fire_mortars"
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 60,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public",
+  "validate": {
+    "device_targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "mortar"
+      ],
+      "caster_owned_only": true,
+      "ignore_caster": false
+    },
+    "min_count": 1,
+    "owned_only": true,
+    "type": "devices"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "skin_hunter_s5",
+  "bundle": "character_longshot",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_hunter"
+  },
+  "fps_bundle": "fps_longshot_s5",
+  "fps_prefab": "Prefabs/Player/LongshotPlayerS5",
+  "hero_key": "unit_hero_hunter",
+  "icon_portrait": "portrait_longshotS5",
+  "icon_portrait_profile": "shop_hunter_s5",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "nigel_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "nigel_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fallen Nigel",
+        "translation": "Gefallener Nigel"
+      },
+      "es": {
+        "original": "Fallen Nigel",
+        "translation": "Nigel muerto vivo"
+      },
+      "fr": {
+        "original": "Fallen Nigel",
+        "translation": "Nigel zombie"
+      },
+      "pt": {
+        "original": "Fallen Nigel",
+        "translation": "Nigel Arruinado"
+      },
+      "ru": {
+        "original": "Fallen Nigel",
+        "translation": "Падший Nigel"
+      }
+    },
+    "text": "Fallen Nigel"
+  },
+  "prefab": "Prefabs/Units/LongshotS5",
+  "scope": "public"
+}

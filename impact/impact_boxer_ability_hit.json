@@ -1,0 +1,13 @@
+{
+  "_id": "impact_boxer_ability_hit",
+  "affect_material": false,
+  "category": "impact",
+  "hit_sound": {
+    "container_name": "character_sweetscience",
+    "event_name": "ability_impact"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "none",
+  "positive": false,
+  "scope": "public"
+}

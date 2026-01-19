@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_ninja_bloody_bleeding",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Bleed now disables healing / Lower ammo pool by 20%",
+        "translation": "Blutung deaktiviert jetzt Heilung / Munitionsreserve −20 %"
+      },
+      "es": {
+        "original": "Bleed now disables healing / Lower ammo pool by 20%",
+        "translation": "El sangrado ahora desactiva la curación / Reserva de munición −20 %"
+      },
+      "fr": {
+        "original": "Bleed now disables healing / Lower ammo pool by 20%",
+        "translation": "Le saignement empêche désormais les soins / Réserve de munitions −20 %"
+      },
+      "pt": {
+        "original": "Bleed now disables healing / Lower ammo pool by 20%",
+        "translation": "O sangramento agora desativa a cura / Reserva de munição −20 %"
+      },
+      "ru": {
+        "original": "Bleed now disables healing / Lower ammo pool by 20%",
+        "translation": "Кровотечение теперь блокирует лечение / Запас боеприпасов −20 %"
+      }
+    },
+    "text": "Bleed now disables healing / Lower ammo pool by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_ninja_bloody_bleeding",
+  "is_new": false,
+  "items": [
+    "perk_hero_ninja_bloody_bleeding"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bloody Bleeding III",
+        "translation": "Bis aufs Blut III"
+      },
+      "es": {
+        "original": "Bloody Bleeding III",
+        "translation": "Herida sangrante III"
+      },
+      "fr": {
+        "original": "Bloody Bleeding III",
+        "translation": "Hémorragie III"
+      },
+      "pt": {
+        "original": "Bloody Bleeding III",
+        "translation": "Sangue Sangrento III"
+      },
+      "ru": {
+        "original": "Bloody Bleeding III",
+        "translation": "Кровопускание III"
+      }
+    },
+    "text": "Bloody Bleeding"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

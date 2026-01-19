@@ -1,0 +1,74 @@
+{
+  "_id": "device_generic_respawn_point_sarge",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Place this block and a shining beacon of light directs friendlies to this spawn point. The more you build, the more they cost.",
+        "translation": "Geräteblock. Errichte dieses Respawnfeld und ein leuchtender Strahl leitet deine Verbündeten zum ausgewählten Ort. Je mehr du baust, desto teurer werden sie."
+      },
+      "es": {
+        "original": "Device Block. Place this block and a shining beacon of light directs friendlies to this spawn point. The more you build, the more they cost.",
+        "translation": "Este bloque actúa como un faro y le indica su posición a los aliados. Cuantos más coloques, más caros son."
+      },
+      "fr": {
+        "original": "Device Block. Place this block and a shining beacon of light directs friendlies to this spawn point. The more you build, the more they cost.",
+        "translation": "Dispositif. Émet un repère lumineux visible par vos alliés. Plus vous en placez, plus ils sont coûteux en ressources."
+      },
+      "pt": {
+        "original": "Device Block. Place this block and a shining beacon of light directs friendlies to this spawn point. The more you build, the more they cost.",
+        "translation": "Bloco de dispositivo. Posicione este bloco e um feixe luminoso vai direcionar seus aliados para este ponto de ressurgimento. Quanto mais você constrói, maior é seu custo."
+      },
+      "ru": {
+        "original": "Device Block. Place this block and a shining beacon of light directs friendlies to this spawn point. The more you build, the more they cost.",
+        "translation": "Устройство. Яркий свет маяка будет указывать вашим товарищам путь к этой точке воскрешения. Стоимость зависит от количества уже построенных платформ с маяком."
+      }
+    },
+    "text": "Device Block. Place this block and a shining beacon of light directs friendlies to this spawn point. The more you build, the more they cost."
+  },
+  "device_levels": [
+    "unit_device_generic_respawn_point_sarge_lvl01",
+    "unit_device_generic_respawn_point_sarge_lvl02",
+    "unit_device_generic_respawn_point_sarge_lvl03",
+    "unit_device_generic_respawn_point_sarge_lvl04",
+    "unit_device_generic_respawn_point_sarge_lvl05",
+    "unit_device_generic_respawn_point_sarge_lvl06",
+    "unit_device_generic_respawn_point_sarge_lvl07",
+    "unit_device_generic_respawn_point_sarge_lvl08",
+    "unit_device_generic_respawn_point_sarge_lvl09",
+    "unit_device_generic_respawn_point_sarge_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_generic_respawn_point",
+  "icon": "block_respawn_sarge",
+  "inverse_direction": true,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Leucht-Respawnfeld"
+      },
+      "es": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Bloque de reaparición señalizado"
+      },
+      "fr": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Point de réapparition balisé"
+      },
+      "pt": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Farol de Ressurgimento"
+      },
+      "ru": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Платформа возрождения с маяком"
+      }
+    },
+    "text": "Beacon Respawn Pad"
+  },
+  "scope": "public"
+}

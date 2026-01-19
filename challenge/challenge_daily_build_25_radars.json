@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_daily_build_25_radars",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "device": "device_generic_radar_cogwheel",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_radar",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_radar_engineer",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build as many Radar Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Platzier vor Ablauf der Zeit so viele Radare, wie du schaffst (Ziel: 15)."
+      },
+      "es": {
+        "original": "Build as many Radar Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Coloca 15 radares antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Build as many Radar Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Placer le plus de radars avant la fin du chrono (objectif : 15 radars)."
+      },
+      "pt": {
+        "original": "Build as many Radar Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Construir o máximo de blocos de radar que conseguir antes do tempo acabar (Objetivo: 15)"
+      },
+      "ru": {
+        "original": "Build as many Radar Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Установи максимум радаров (минимум 15) за отведенное время"
+      }
+    },
+    "text": "Build as many Radar Blocks as you can before the timer runs out (Goal: 15)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Telecom Network - Daily",
+        "translation": "Gut vernetzt - Täglich"
+      },
+      "es": {
+        "original": "Telecom Network - Daily",
+        "translation": "Red de telecomunicaciones"
+      },
+      "fr": {
+        "original": "Telecom Network - Daily",
+        "translation": "Réseaux de télécom (quotidien)"
+      },
+      "pt": {
+        "original": "Telecom Network - Daily",
+        "translation": "Rede de Telecomunicações - Diário"
+      },
+      "ru": {
+        "original": "Telecom Network - Daily",
+        "translation": "Да будет связь (24 часа)"
+      }
+    },
+    "text": "Telecom Network - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_radar": 400
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_adversary_at_gates",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_critical_hits": 1000
+  },
+  "scope": "public",
+  "steam_tag": "achievement_adversary_at_gates"
+}

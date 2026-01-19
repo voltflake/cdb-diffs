@@ -1,0 +1,13 @@
+{
+  "_id": "impact_engineer_turret",
+  "affect_material": true,
+  "category": "impact",
+  "hit_sound": {
+    "container_name": "blocks_turret",
+    "event_name": "hit"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "bullet",
+  "positive": false,
+  "scope": "public"
+}

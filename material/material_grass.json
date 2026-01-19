@@ -1,0 +1,18 @@
+{
+  "_id": "material_grass",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_grass",
+  "block_falling_impact_sound": "Play_grass_impact",
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_grass",
+  "destroy_sound": {
+    "container_name": "blocks_grass",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Grass",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_grass",
+  "impact_sound": {
+    "container_name": "blocks_grass",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

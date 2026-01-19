@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_kill_9_brains_duplicate",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "kill_brains",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Töte 3 Genie-Helden in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Mata a 3 personajes de clase Inteligencia en una o más partidas"
+      },
+      "fr": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Tuer 3 héros de la classe « Cerveaux » (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Matar 3 heróis no papel de Mente num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Kill 3 Brains Role Heroes over any number of matches",
+        "translation": "Убей 3 вражеских героев «Голова» за любое число матчей"
+      }
+    },
+    "text": "Kill 3 Brains Role Heroes over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Verteidigungsbrecher - Multimatch"
+      },
+      "es": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Defensa quebrantada"
+      },
+      "fr": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Briseur de barrages (multi)"
+      },
+      "pt": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Destruidor de Defesas - Várias Partidas"
+      },
+      "ru": {
+        "original": "Defense Breacher - Multimatch",
+        "translation": "Разрушитель (несколько боев)"
+      }
+    },
+    "text": "Defense Breacher - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_caltrops": 200
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

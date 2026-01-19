@@ -1,0 +1,11 @@
+{
+  "_id": "impact_djinn_tool",
+  "affect_material": true,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/DjinnToolPrimaryHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/DjinnToolPrimaryHit",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "melee",
+  "positive": false,
+  "scope": "public"
+}

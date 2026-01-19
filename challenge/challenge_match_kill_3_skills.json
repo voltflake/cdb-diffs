@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_kill_3_skills",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "kill_skills",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kill a Skill Role Hero",
+        "translation": "Töte einen Profi-Helden."
+      },
+      "es": {
+        "original": "Kill a Skill Role Hero",
+        "translation": "Mata a un personaje de clase Destreza"
+      },
+      "fr": {
+        "original": "Kill a Skill Role Hero",
+        "translation": "Tuer un héros de la classe « Experts »."
+      },
+      "pt": {
+        "original": "Kill a Skill Role Hero",
+        "translation": "Matar um herói no papel de Habilidade"
+      },
+      "ru": {
+        "original": "Kill a Skill Role Hero",
+        "translation": "Убей героя «Умение»"
+      }
+    },
+    "text": "Kill a Skill Role Hero"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Is Dead",
+        "translation": "Nieder mit dem Killer"
+      },
+      "es": {
+        "original": "Killer Is Dead",
+        "translation": "Quien a hierro mata..."
+      },
+      "fr": {
+        "original": "Killer Is Dead",
+        "translation": "Tueur à gages"
+      },
+      "pt": {
+        "original": "Killer Is Dead",
+        "translation": "O Matador Está Morto"
+      },
+      "ru": {
+        "original": "Killer Is Dead",
+        "translation": "Смерть убийце"
+      }
+    },
+    "text": "Killer Is Dead"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_roly_toxic_waste": 75
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

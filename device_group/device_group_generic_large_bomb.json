@@ -1,0 +1,22 @@
+{
+  "_id": "device_group_generic_large_bomb",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_large_bomb",
+    "device_generic_large_bomb_hunter",
+    "device_generic_large_bomb_gift_wrapped"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_large_bomb",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "damage_radius": "{data.trigger_effect.instant[0].radius}",
+    "max_health": "{health.health.max_health}",
+    "timeout_time": "{data.timeout}"
+  }
+}

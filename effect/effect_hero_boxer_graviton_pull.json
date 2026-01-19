@@ -1,0 +1,28 @@
+{
+  "_id": "effect_hero_boxer_graviton_pull",
+  "category": "effect",
+  "duration": 0.8,
+  "effect": {
+    "bind_to_unit": true,
+    "force": 20,
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "pull"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_gravitypull",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/SSGravitonPull",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSGravitonPull",
+  "scope": "public"
+}

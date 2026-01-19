@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_spend_15000_blocks",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "blocks_built_resource",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Verwende in egal wie vielen Matchen 1.500 Bausteine auf Baublöcke."
+      },
+      "es": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Gasta 1500 cubos en bloques de construcción en una o más partidas"
+      },
+      "fr": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Dépenser 1 500 briques en blocs de construction (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Gastar 1.500 tijolos em blocos de construção num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Spend 1,500 Bricks on Building Blocks over any number of matches",
+        "translation": "Потрать 1500 кирпичей на строительные блоки за любое число матчей"
+      }
+    },
+    "text": "Spend 1,500 Bricks on Building Blocks over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "spend",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Bausteinfan - Multimatch"
+      },
+      "es": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Constructor excelso"
+      },
+      "fr": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Maçon (multi)"
+      },
+      "pt": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Pedreiro - Várias Partidas"
+      },
+      "ru": {
+        "original": "Bricklayer - Multimatch",
+        "translation": "Кирпичных дел мастер (несколько боев)"
+      }
+    },
+    "text": "Bricklayer - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_sandbag": 200
+  },
+  "scope": "public",
+  "total_value_required": 1500
+}

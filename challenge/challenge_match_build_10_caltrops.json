@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_match_build_10_caltrops",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "device": "device_generic_caltrops",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_caltrops_astro",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_caltrops_kreepy",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Platzier 10 Krähenfüße."
+      },
+      "es": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[DRAFT] Coloca 10 abrojos"
+      },
+      "fr": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Placer 10 chausse-trapes."
+      },
+      "pt": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Construir 10 blocos de estrepes"
+      },
+      "ru": {
+        "original": "[Draft] Build 10 Caltrops Blocks",
+        "translation": "[Draft] Сооруди 10 ловушек с шипами"
+      }
+    },
+    "text": "[Draft] Build 10 Caltrops Blocks"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Pass auf, wo du hintrittst!"
+      },
+      "es": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[DRAFT] Cuidado donde pisas"
+      },
+      "fr": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Regardez où vous mettez les pieds !"
+      },
+      "pt": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Olhe onde Pisa"
+      },
+      "ru": {
+        "original": "[Draft] Watch Your Steps",
+        "translation": "[Draft] Смотри под ноги"
+      }
+    },
+    "text": "[Draft] Watch Your Steps"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_caltrops": 100
+  },
+  "scope": "public",
+  "total_value_required": 10
+}

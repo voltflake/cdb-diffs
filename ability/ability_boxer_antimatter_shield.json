@@ -1,0 +1,35 @@
+{
+  "_id": "ability_boxer_antimatter_shield",
+  "behavior": {
+    "application": {
+      "include_self_unit": true,
+      "type": "self"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_antimatter_shield_reactive"
+      ],
+      "instant": [
+        {
+          "forcefield_amount": 0,
+          "objective_heal": 0,
+          "player_heal": 75,
+          "type": "heal",
+          "world_heal": 0
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 30,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "icon_killscore_graviton",
+  "prefab": "",
+  "scope": "public"
+}

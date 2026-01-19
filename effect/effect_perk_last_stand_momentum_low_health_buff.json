@@ -1,0 +1,22 @@
+{
+  "_id": "effect_perk_last_stand_momentum_low_health_buff",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "run_speed": 0.25,
+      "sprint_speed": 0.25,
+      "swim_speed": 0.25
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_boosted",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "prefabs/effects/constant/unit/astroabilityspeedbuff",
+  "prefab_unit": "prefabs/effects/constant/unit/astroabilityspeedbuff",
+  "scope": "public"
+}

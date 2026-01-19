@@ -1,0 +1,29 @@
+{
+  "_id": "effect_status_regen_health_doc_eliza_self",
+  "category": "effect",
+  "duration": 3.3,
+  "effect": {
+    "constant_effects": [
+      "effect_status_regen_health"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "targeting": {
+      "affected_labels": [],
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": true,
+      "ignore_caster": false
+    },
+    "type": "self"
+  },
+  "labels": [
+    "heal"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

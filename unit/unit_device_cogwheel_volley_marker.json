@@ -1,0 +1,45 @@
+{
+  "_id": "unit_device_cogwheel_volley_marker",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 1,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "init_effects": [],
+  "killscore_icon": "icon_weapon_mine",
+  "labels": [],
+  "level": 1,
+  "lifetime": 5,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/UnitsEffects/CogwheelAbilityTarget",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

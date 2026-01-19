@@ -1,0 +1,88 @@
+{
+  "_id": "challenge_multimatch_build_15_health",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "device": "device_generic_heal_station",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_djinn",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_eliza",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_trondson",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_firstaid",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 9 Heal Stations over any number of matches",
+        "translation": "Platzier 9 Heilstationen in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Build 9 Heal Stations over any number of matches",
+        "translation": "Coloca 9 bloques curativos en una o más partidas"
+      },
+      "fr": {
+        "original": "Build 9 Heal Stations over any number of matches",
+        "translation": "Placer 9 stations de soins (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Build 9 Heal Stations over any number of matches",
+        "translation": "Construir 9 estações de cura num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Build 9 Heal Stations over any number of matches",
+        "translation": "Установи 9 лечебных блоков за любое число матчей"
+      }
+    },
+    "text": "Build 9 Heal Stations over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Community Hospital - Multimatch",
+        "translation": "Krankenhaus - Multimatch"
+      },
+      "es": {
+        "original": "Community Hospital - Multimatch",
+        "translation": "Hospital comunal"
+      },
+      "fr": {
+        "original": "Community Hospital - Multimatch",
+        "translation": "Hôpital local (multi)"
+      },
+      "pt": {
+        "original": "Community Hospital - Multimatch",
+        "translation": "Hospital Comunitário - Várias Partidas"
+      },
+      "ru": {
+        "original": "Community Hospital - Multimatch",
+        "translation": "Вылечим всех (несколько боев)"
+      }
+    },
+    "text": "Community Hospital - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_heal_station": 200
+  },
+  "scope": "public",
+  "total_value_required": 9
+}

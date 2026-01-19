@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_trondson_echo_location",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2",
+        "translation": "+3 Reichweite des Schallstab-Echopulses / +2 Munitionsverbrauch durch den Schallstab-Echopuls"
+      },
+      "es": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2",
+        "translation": "+3 espacios rango de Báculo sónico / +2 consumo de municiones de Báculo sónico"
+      },
+      "fr": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2",
+        "translation": "Bâton sonique – Portée d'Onde de choc : +3 / Bâton sonique – Munitions utilisées par Onde de choc : +2"
+      },
+      "pt": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2",
+        "translation": "Aumenta o alcance do pulso de ecolocalização do Cajado Sônico em 3 / Aumenta a quantia de munição consumida pelo pulso de ecolocalização do Cajado Sônico em 2"
+      },
+      "ru": {
+        "original": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 2",
+        "translation": "Увеличивает дальность действия эхо-импульса сверхзвукового посоха на 3 / Увеличивает объем боеприпасов, расходуемый эхо-импульсом сверхзвукового посоха, на 2"
+      }
+    },
+    "text": "Increases the range of the Sonic Staff Echo Pulse by 3 / Increases the ammo consummed by the Sonic Staff Echo Pulse by 3"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_trondson_echo_location",
+  "is_new": false,
+  "items": [
+    "perk_hero_trondson_echo_location"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Echo Location III",
+        "translation": "Echoposition III"
+      },
+      "es": {
+        "original": "Echo Location III",
+        "translation": "Sonar III"
+      },
+      "fr": {
+        "original": "Echo Location III",
+        "translation": "Écholocalisation III"
+      },
+      "pt": {
+        "original": "Echo Location III",
+        "translation": "Ecolocalização III"
+      },
+      "ru": {
+        "original": "Echo Location III",
+        "translation": "Эхолокация III"
+      }
+    },
+    "text": "Echo Location"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

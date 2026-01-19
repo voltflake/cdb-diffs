@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_match_build_5_respawn",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "device": "device_generic_respawn_point_sarge",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_respawn_point",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build a Respawn Pad",
+        "translation": "Platzier 1 Respawnfeld."
+      },
+      "es": {
+        "original": "Build a Respawn Pad",
+        "translation": "Coloca un bloque de reaparición"
+      },
+      "fr": {
+        "original": "Build a Respawn Pad",
+        "translation": "Placer un bloc de réapparition."
+      },
+      "pt": {
+        "original": "Build a Respawn Pad",
+        "translation": "Construir um ponto de ressurgimento"
+      },
+      "ru": {
+        "original": "Build a Respawn Pad",
+        "translation": "Сооруди площадку возрождения"
+      }
+    },
+    "text": "Build a Respawn Pad"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "It's alive, ALIVE!",
+        "translation": "Es lebt, es leeebt!"
+      },
+      "es": {
+        "original": "It's alive, ALIVE!",
+        "translation": "Misión resurrección"
+      },
+      "fr": {
+        "original": "It's alive, ALIVE!",
+        "translation": "Il est vivant ! VIVANT !"
+      },
+      "pt": {
+        "original": "It's alive, ALIVE!",
+        "translation": "Está vivo, está VIVO!"
+      },
+      "ru": {
+        "original": "It's alive, ALIVE!",
+        "translation": "Жить БУДЕТ!"
+      }
+    },
+    "text": "It's alive, ALIVE!"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_respawn_point": 100
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

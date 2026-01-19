@@ -1,0 +1,13 @@
+{
+  "_id": "projectile_kira_uzi_bullet",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": false,
+    "timeout": 0.15,
+    "trigger_radius": 0.02,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/EmptyRocket",
+  "scope": "public"
+}

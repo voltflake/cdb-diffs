@@ -1,0 +1,504 @@
+{
+  "_id": "unit_hero_boxer",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_boxer_power_surge",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_brawn",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_bomb",
+      "device_generic_respawn_point",
+      "device_generic_radar"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_boxer_hammer_fists",
+      "gear_boxer_blitz_stance",
+      "gear_boxer_graviton_stance"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Stromstoß heilt Sweet Science und deaktiviert für eine kurze Zeitspanne gegnerische Geräte in der Nähe."
+            },
+            "es": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Cura a Sweet Science y desactiva los dispositivos enemigos cercanos durante un breve período."
+            },
+            "fr": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Surtension guérit Sweet Science et désactive pendant un court laps de temps les dispositifs ennemis à proximité."
+            },
+            "pt": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Sobrecarga de Energia cura Sweet Science e desativa os dispositivos inimigos por um curto período."
+            },
+            "ru": {
+              "original": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period.",
+              "translation": "Power Surge позволяет Sweet Science восстанавливать свое действие и ненадолго отключать вражеские устройства поблизости."
+            }
+          },
+          "text": "Power Surge heals Sweet Science and disables nearby enemy Devices for a short period."
+        },
+        "icon": "activeability_icon_sweetscience",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Power Surge",
+              "translation": "Stromstoß"
+            },
+            "es": {
+              "original": "Power Surge",
+              "translation": "Refuerzo de potencia"
+            },
+            "fr": {
+              "original": "Power Surge",
+              "translation": "Surtension"
+            },
+            "pt": {
+              "original": "Power Surge",
+              "translation": "Sobrecarga de Energia"
+            },
+            "ru": {
+              "original": "Power Surge",
+              "translation": "Взрыв энергии"
+            }
+          },
+          "text": "Power Surge"
+        }
+      },
+      "construction": 0.7,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          }
+        },
+        "text": "Difficulty: Advanced"
+      },
+      "difficulty": "medium",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Mobilität | Berserker | Robustheit"
+          },
+          "es": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Movilidad | Exterminio | Resistencia"
+          },
+          "fr": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Mobilité | Dégâts | Résistance"
+          },
+          "pt": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Mobilidade | Extermínio | Resistência"
+          },
+          "ru": {
+            "original": "Mobility | Slayer | Resilience",
+            "translation": "Мобильность | Убийца | Жизнестойкость"
+          }
+        },
+        "text": "Mobility | Slayer | Resilience"
+      },
+      "icon_portrait": "portrait_sweetscience",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_sweetscience_sk1",
+      "icon_portrait_profile": "shop_boxer",
+      "learning_video": "hero_boxer.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Genius Bruiser Long Desc"
+          },
+          "es": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Boxeador exótico"
+          },
+          "fr": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Brute de génie - Longue description"
+          },
+          "pt": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Gênio Brutal Desc. Longa"
+          },
+          "ru": {
+            "original": "Genius Bruiser Long Desc",
+            "translation": "Гениальный боец (длинное описание)"
+          }
+        },
+        "text": "Genius Bruiser Long Desc"
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Die Wissenschaft schafft's"
+          },
+          "es": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Boxeador exótico"
+          },
+          "fr": {
+            "original": "Blinding ‘em with Science",
+            "translation": "La science plein les yeux"
+          },
+          "pt": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Cegando com Ciência"
+          },
+          "ru": {
+            "original": "Blinding ‘em with Science",
+            "translation": "Ослепим их наукой"
+          }
+        },
+        "text": "Blinding ‘em with Science"
+      },
+      "mobility": 0.7,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science füllt seine Munition wieder auf, wenn er Schaden nimmt. Beim Rennen ist er geschützt."
+            },
+            "es": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science recarga sus municiones al recibir daño y también se encuentra protegido al correr."
+            },
+            "fr": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science refait le plein de munitions en subissant des dégâts et bénéficie aussi d'une protection en courant."
+            },
+            "pt": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science recarrega sua munição ao sofrer dano e fica PROTEGIDO ao dar arrancadas."
+            },
+            "ru": {
+              "original": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting.",
+              "translation": "Sweet Science сможет восполнять боеприпасы при получении урона, а во время бега будет защищен щитом."
+            }
+          },
+          "text": "Sweet Science refills his ammo when taking damage, and is also Shielded when sprinting."
+        },
+        "icon": "passive_sweetscience_shield",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Kinetic Shield",
+              "translation": "Kinetikschild"
+            },
+            "es": {
+              "original": "Kinetic Shield",
+              "translation": "Escudo cinético"
+            },
+            "fr": {
+              "original": "Kinetic Shield",
+              "translation": "Bouclier cinétique"
+            },
+            "pt": {
+              "original": "Kinetic Shield",
+              "translation": "Escudo Cinético"
+            },
+            "ru": {
+              "original": "Kinetic Shield",
+              "translation": "Кинетический щит"
+            }
+          },
+          "text": "Kinetic Shield"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.7
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_boxer_kinetic_shield",
+      "effect_hero_boxer_reactive_ammo"
+    ],
+    "run_speed": 3.25,
+    "skins": [
+      "skin_boxer_s1",
+      "skin_boxer_s2",
+      "skin_boxer_s3",
+      "skin_boxer_s4",
+      "skin_boxer_s5",
+      "skin_boxer_s6"
+    ],
+    "special_devices": [
+      "device_boxer_gravity_well"
+    ],
+    "sprint_speed": 6.5,
+    "swim_speed": 1.5,
+    "swim_sprint_speed": 3,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: 10-Ton Fist"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_10_ton_fist"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Achtung Crate"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_boxer",
+          "badge_icon_boxer_achtung_crate"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Chess Boxer"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_chess_boxer"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Science's Dynamite"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_bomb_boxer",
+          "badge_icon_boxer_sciences_dynamite"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: The Champ"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_boxer_1"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Sweet Gauntlet"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_boxer_gauntlet"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Genius Bruiser"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_genius_bruiser"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_boxer_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Contender"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_contender"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Mustachioed"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_boxer_2"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Gentleman's Pipe"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_boxer_pipe"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: The Champ"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_boxer_the_champ"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 150,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "es": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "fr": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "pt": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      },
+      "ru": {
+        "original": "Sweet Science",
+        "translation": "Sweet Science"
+      }
+    },
+    "text": "Sweet Science"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/SweetScience",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_daily_build_25_respawn",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "device": "device_generic_respawn_point_sarge",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_respawn_point",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build as many Respawn Pads as you can before the timer runs out (Goal: 5)",
+        "translation": "Platzier vor Ablauf der Zeit so viele Respawnfelder, wie du schaffst (Ziel: 5)."
+      },
+      "es": {
+        "original": "Build as many Respawn Pads as you can before the timer runs out (Goal: 5)",
+        "translation": "Coloca 5 bloques de reaparición antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Build as many Respawn Pads as you can before the timer runs out (Goal: 5)",
+        "translation": "Placer le plus de blocs de réapparition avant la fin du chrono (objectif : 5 blocs)."
+      },
+      "pt": {
+        "original": "Build as many Respawn Pads as you can before the timer runs out (Goal: 5)",
+        "translation": "Construir o máximo de pontos de ressurgimento que conseguir antes do tempo acabar (Objetivo: 5)"
+      },
+      "ru": {
+        "original": "Build as many Respawn Pads as you can before the timer runs out (Goal: 5)",
+        "translation": "Установи максимум площадок возрождения (минимум 5) за отведенное время"
+      }
+    },
+    "text": "Build as many Respawn Pads as you can before the timer runs out (Goal: 5)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "It's alive, ALIVE! - Daily",
+        "translation": "Es lebt, es leeebt! - Täglich"
+      },
+      "es": {
+        "original": "It's alive, ALIVE! - Daily",
+        "translation": "Misión resurrección"
+      },
+      "fr": {
+        "original": "It's alive, ALIVE! - Daily",
+        "translation": "Il est vivant ! VIVANT ! (quotidien)"
+      },
+      "pt": {
+        "original": "It's alive, ALIVE! - Daily",
+        "translation": "Está vivo, está VIVO! - Diário"
+      },
+      "ru": {
+        "original": "It's alive, ALIVE! - Daily",
+        "translation": "Жить БУДЕТ! (24 часа)"
+      }
+    },
+    "text": "It's alive, ALIVE! - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_respawn_point": 400
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "effect_antimatter_shield",
+  "category": "effect",
+  "duration": 10,
+  "effect": {
+    "buffs": {
+      "shield": 1
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "scope": "public",
+  "scores": 20
+}

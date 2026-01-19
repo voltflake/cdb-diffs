@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_kreepy_psycho_circus",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "+3 Sekunden Dauer der aktiven Fähigkeit 'Killerclown' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Killerclown'"
+      },
+      "es": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "+3 segundos duración de la destreza Broma malévola / +5 segundos tiempo de recarga de la destreza activa"
+      },
+      "fr": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "Clown tueur – Durée : +3 sec. / Clown tueur – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a duração da habilidade ativa Palhaçada Apavorante em 3 segundo / Aumenta o tempo de espera da Habilidade Ativa Palhaçada Apavorante em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "Увеличивает длительность активной способности Убийца-клоун на 3 сек. / Увеличивает перезарядку активной способности Убийца-клоун на 5 сек."
+      }
+    },
+    "text": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 9 seconds"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kreepy",
+  "icon": "shop_perk_hero_kreepy_psycho_circus",
+  "label": "psycho_circus",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Psycho Circus",
+        "translation": "Psychozirkus"
+      },
+      "es": {
+        "original": "Psycho Circus",
+        "translation": "Circópata"
+      },
+      "fr": {
+        "original": "Psycho Circus",
+        "translation": "Psycho-clown"
+      },
+      "pt": {
+        "original": "Psycho Circus",
+        "translation": "Armando o Circo"
+      },
+      "ru": {
+        "original": "Psycho Circus",
+        "translation": "Парад уродов"
+      }
+    },
+    "text": "Psycho Circus"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_kreepy_killer_klown_psycho_circus",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

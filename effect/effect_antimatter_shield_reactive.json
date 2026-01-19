@@ -1,0 +1,37 @@
+{
+  "_id": "effect_antimatter_shield_reactive",
+  "category": "effect",
+  "duration": 10,
+  "effect": {
+    "effect": {
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 10,
+        "world_damage": 0
+      },
+      "radius": 3,
+      "targeting": {
+        "affected_team": "opponent",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "splash_damage"
+    },
+    "type": "on_damage_taken"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "scope": "public",
+  "scores": 15
+}

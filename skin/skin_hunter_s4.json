@@ -1,0 +1,49 @@
+{
+  "_id": "skin_hunter_s4",
+  "bundle": "character_longshot",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_hunter"
+  },
+  "fps_bundle": "fps_longshot_s4",
+  "fps_prefab": "Prefabs/Player/LongshotPlayerS4",
+  "hero_key": "unit_hero_hunter",
+  "icon_portrait": "portrait_longshotS4",
+  "icon_portrait_profile": "shop_hunter_s4",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "nigel_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "nigel_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Cavalry Nigel",
+        "translation": "Kavallerie-Nigel"
+      },
+      "es": {
+        "original": "Cavalry Nigel",
+        "translation": "Nigel jinete"
+      },
+      "fr": {
+        "original": "Cavalry Nigel",
+        "translation": "Nigel le cavalier"
+      },
+      "pt": {
+        "original": "Cavalry Nigel",
+        "translation": "Nigel da Cavalaria"
+      },
+      "ru": {
+        "original": "Cavalry Nigel",
+        "translation": "Кавалерист Nigel"
+      }
+    },
+    "text": "Cavalry Nigel"
+  },
+  "prefab": "Prefabs/Units/LongshotS4",
+  "scope": "public"
+}

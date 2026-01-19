@@ -1,0 +1,32 @@
+{
+  "_id": "effect_status_dizzy_tiki_lvl10",
+  "category": "effect",
+  "duration": 5,
+  "effect": {
+    "buffs": {
+      "sway": 5
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_jinxdizzy",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "soft_control"
+  ],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/GenericDizzy",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericDizzy",
+  "scope": "public",
+  "scores": 15
+}

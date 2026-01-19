@@ -1,0 +1,354 @@
+{
+  "_id": "map_sr2_valentine",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 192,
+        "g": 128,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 128,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 225,
+        "g": 196,
+        "r": 255
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_valentines",
+      "barrier_1_team_1": 95.5,
+      "barrier_1_team_2": 168.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 3.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 264,
+      "y": 48,
+      "z": 94
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 9.5,
+          "y": 19,
+          "z": 62.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 254.5,
+          "y": 19,
+          "z": 31.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [
+      {
+        "labels": [
+          "audio"
+        ],
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "tag": "new_box",
+        "type": "box"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 164,
+          "y": 10,
+          "z": 25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 74,
+          "y": 19,
+          "z": 68
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 190,
+          "y": 19,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 24,
+          "y": 28,
+          "z": 39
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 160.5,
+          "y": 5,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 103.5,
+          "y": 5,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 132,
+          "y": 13,
+          "z": 47
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 121.5,
+          "y": 20,
+          "z": 81
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 142.5,
+          "y": 20,
+          "z": 13
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 103.5,
+          "y": 9,
+          "z": 48
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 236,
+          "y": 28,
+          "z": 51
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 160.5,
+          "y": 9,
+          "z": 46
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 10,
+          "z": 43
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 179,
+          "y": 10,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      }
+    ],
+    "version": 44
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "A bloodbath on Valentine's Day. What could be more romantic? One Cube and a Base.",
+        "translation": "Ein Blutbad am Valentinstag. Was könnte romantischer sein? Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "A bloodbath on Valentine's Day. What could be more romantic? One Cube and a Base.",
+        "translation": "Un escenario romántico y bélico para el día de San Valentín.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "A bloodbath on Valentine's Day. What could be more romantic? One Cube and a Base.",
+        "translation": "Rien de plus romantique qu'un bain de sang pour la Saint-Valentin ! Un cube et une base."
+      },
+      "pt": {
+        "original": "A bloodbath on Valentine's Day. What could be more romantic? One Cube and a Base.",
+        "translation": "Um banho de sangue no Dia de São Valentim. O que poderia ser mais romântico? Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "A bloodbath on Valentine's Day. What could be more romantic? One Cube and a Base.",
+        "translation": "Резня в День святого Валентина. Что может быть романтичнее? Два куба и база."
+      }
+    },
+    "text": "A bloodbath on Valentine's Day. What could be more romantic? One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2016/02/arena-love-hurts-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2016/02/arena-love-hurts-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Love Hurts",
+        "translation": "Love Hurts"
+      },
+      "es": {
+        "original": "Love Hurts",
+        "translation": "Love Hurts"
+      },
+      "fr": {
+        "original": "Love Hurts",
+        "translation": "Love Hurts"
+      },
+      "pt": {
+        "original": "Love Hurts",
+        "translation": "Love Hurts"
+      },
+      "ru": {
+        "original": "Love Hurts",
+        "translation": "Love Hurts"
+      }
+    },
+    "text": "Love Hurts"
+  },
+  "scope": "public"
+}

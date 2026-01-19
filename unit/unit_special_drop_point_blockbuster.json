@@ -1,0 +1,55 @@
+{
+  "_id": "unit_special_drop_point_blockbuster",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "icon_map_editor": "unit_blockbuster",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "drop_point_blockbuster"
+  ],
+  "level": 1,
+  "material": "material_none",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Blockbuster Drop Point",
+        "translation": "Blockbuster-Abwurfstelle"
+      },
+      "es": {
+        "original": "Blockbuster Drop Point",
+        "translation": "Punto de suministros"
+      },
+      "fr": {
+        "original": "Blockbuster Drop Point",
+        "translation": "Point d'apparition du bloc-Xtra"
+      },
+      "pt": {
+        "original": "Blockbuster Drop Point",
+        "translation": "Ponto de Superbloco"
+      },
+      "ru": {
+        "original": "Blockbuster Drop Point",
+        "translation": "Место появления суперблоков"
+      }
+    },
+    "text": "Blockbuster Drop Point"
+  },
+  "pivot_type": "point_bottom",
+  "prefab": "Prefabs/Pickups/MapEditor/BlockbusterClosed",
+  "scope": "public",
+  "treat_hits_as_owner_hits": false
+}

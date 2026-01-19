@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_kreepy_whats_in_the_box",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "+5 % Schaden durch Kreepy-Geschenkboxen / +10 % Baukosten bei Kreepy-Geschenkboxen"
+      },
+      "es": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "+5 daño de Caja de sorpresas / +10% costo de construcción de Caja de sorpresas"
+      },
+      "fr": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "Kreepy en boîte – Dégâts : + 5 / Kreepy en boîte – Coût de construction : + 10 %"
+      },
+      "pt": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "Dano da Caixa de Kreepy aumentado em 5 / Custo de construção da Caixa de Kreepy aumentado em 10%"
+      },
+      "ru": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "«Коробка с клоуном» позволяет Kreepy наносить врагу на 5 ед. больше урона. / Стоимость изготовления коробки возрастет на 10%."
+      }
+    },
+    "text": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kreepy_whats_in_the_box",
+  "is_new": false,
+  "items": [
+    "perk_hero_kreepy_whats_in_the_box"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "What's in the Box? III",
+        "translation": "Was ist in der Box? III"
+      },
+      "es": {
+        "original": "What's in the Box? III",
+        "translation": "Abre la caja III"
+      },
+      "fr": {
+        "original": "What's in the Box? III",
+        "translation": "Boîte à cauchemars III"
+      },
+      "pt": {
+        "original": "What's in the Box? III",
+        "translation": "O Que Há na Caixa? III"
+      },
+      "ru": {
+        "original": "What's in the Box? III",
+        "translation": "Что внутри? III"
+      }
+    },
+    "text": "What's in the Box?"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

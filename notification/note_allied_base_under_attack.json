@@ -1,0 +1,32 @@
+{
+  "_id": "note_allied_base_under_attack",
+  "category": "notification",
+  "minimap_notify_prefab": "Ping",
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "Our base is being attacked!",
+        "translation": "Unsere Basis wird angegriffen!"
+      },
+      "es": {
+        "original": "Our base is being attacked!",
+        "translation": "¡Están atacando nuestro núcleo!"
+      },
+      "fr": {
+        "original": "Our base is being attacked!",
+        "translation": "Notre base est attaquée !"
+      },
+      "pt": {
+        "original": "Our base is being attacked!",
+        "translation": "Nossa base está sendo atacada!"
+      },
+      "ru": {
+        "original": "Our base is being attacked!",
+        "translation": "Наша база атакована!"
+      }
+    },
+    "text": "Our base is being attacked!"
+  }
+}

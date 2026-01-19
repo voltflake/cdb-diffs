@@ -1,0 +1,27 @@
+{
+  "_id": "effect_device_radar_spot",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "vision_mark": 1
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_radarspot",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "soft_control"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/MarkerEffect",
+  "scope": "public"
+}

@@ -1,0 +1,97 @@
+{
+  "_id": "perk_hero_cogwheel_upgraded_gears",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "No windup time on primary fire with the mini gun / Ammo poll reduced by 20%",
+        "translation": "Aucun temps de préparation sur le tir principal de la minigun / Réserve de munitions −20 %"
+      },
+      "es": {
+        "original": "No windup time on primary fire with the mini gun / Ammo poll reduced by 20%",
+        "translation": "Основной огонь минигана без времени раскрутки / Запас боеприпасов −20 %"
+      },
+      "fr": {
+        "original": "No windup time on primary fire with the mini gun / Ammo poll reduced by 20%",
+        "translation": "Sin tiempo de carga en el fuego primario de la minigun / Reserva de munición −20 %"
+      },
+      "pt": {
+        "original": "No windup time on primary fire with the mini gun / Ammo poll reduced by 20%",
+        "translation": "Sem tempo de preparação no disparo primário da minigun / Reserva de munição −20 %"
+      },
+      "ru": {
+        "original": "No windup time on primary fire with the mini gun / Ammo poll reduced by 20%",
+        "translation": "Kein Anlauf beim Primärfeuer der Minigun / Munitionsreserve −20 %"
+      }
+    },
+    "text": "No windup time on primary fire with the mini gun / Ammo poll reduced by 20%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_cogwheel",
+  "icon": "shop_perk_hero_hunter_hunter_sense",
+  "label": "",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Last Bot Shooting",
+        "translation": "Füll die Taschen"
+      },
+      "es": {
+        "original": "Last Bot Shooting",
+        "translation": "Último robot en pie"
+      },
+      "fr": {
+        "original": "Last Bot Shooting",
+        "translation": "Le dernier des bots"
+      },
+      "pt": {
+        "original": "Last Bot Shooting",
+        "translation": "O Último dos Robôs"
+      },
+      "ru": {
+        "original": "Last Bot Shooting",
+        "translation": "Убить всех до единого"
+      }
+    },
+    "text": "Upgraded Gears"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_cogwheel_gatling_gun",
+      "replace_to": "gear_cogwheel_gatling_gun_upgraded_gears",
+      "type": "gear"
+    },
+    {
+      "replace_from": "gear_cogwheel_cannon_arm",
+      "replace_to": "gear_cogwheel_cannon_arm_upgraded_gears",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

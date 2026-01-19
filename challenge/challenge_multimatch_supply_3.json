@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_supply_3",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "supply_collected",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Collect 3 Supply Drops over any number of matches",
+        "translation": "Sammle 3 Nachschubkisten in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Collect 3 Supply Drops over any number of matches",
+        "translation": "Obtén 3 suministros en una o más partidas"
+      },
+      "fr": {
+        "original": "Collect 3 Supply Drops over any number of matches",
+        "translation": "Récupérer 3 caisses de matériel (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Collect 3 Supply Drops over any number of matches",
+        "translation": "Coletar 3 suprimentos de paraquedas num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Collect 3 Supply Drops over any number of matches",
+        "translation": "Собери 3 ящика с припасами за любое число матчей"
+      }
+    },
+    "text": "Collect 3 Supply Drops over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "supply",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Restocking - Multimatch",
+        "translation": "Vorräte - Multimatch"
+      },
+      "es": {
+        "original": "Restocking - Multimatch",
+        "translation": "Reabastecimiento"
+      },
+      "fr": {
+        "original": "Restocking - Multimatch",
+        "translation": "La cigale et la fourmi (multi)"
+      },
+      "pt": {
+        "original": "Restocking - Multimatch",
+        "translation": "Estocagem - Várias Partidas"
+      },
+      "ru": {
+        "original": "Restocking - Multimatch",
+        "translation": "Пора пополнить запасы (несколько боев)"
+      }
+    },
+    "text": "Restocking - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_bounce": 200
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

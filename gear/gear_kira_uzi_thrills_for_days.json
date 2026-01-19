@@ -1,0 +1,220 @@
+{
+  "_id": "gear_kira_uzi_thrills_for_days",
+  "ammo": [
+    {
+      "mag_size": 80,
+      "pool": {
+        "base_regen": 36,
+        "pool_size": 432
+      }
+    }
+  ],
+  "animation_tag": "",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -1,
+    "jump_mod": 12.5,
+    "max_bloom": 8.5,
+    "move_mod": 1,
+    "reset_delay": 0.2,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "A pair of customised Minebea PM-9 SMGs. <BINDING_CAST1> for stable semi-auto shooting, <BINDING_CAST2> for full auto mayhem!",
+        "translation": "Modifizierte Minebea PM-9 MPs. <BINDING_CAST1> für beständiges, halbautomatisches Feuern, <BINDING_CAST2> für vollautomatisches Chaos!"
+      },
+      "es": {
+        "original": "A pair of customised Minebea PM-9 SMGs. <BINDING_CAST1> for stable semi-auto shooting, <BINDING_CAST2> for full auto mayhem!",
+        "translation": "Dos pistolas ametralladoras personalizadas. <BINDING_CAST1> para disparar de manera controlada. <BINDING_CAST2> para disparar sin precisión."
+      },
+      "fr": {
+        "original": "A pair of customised Minebea PM-9 SMGs. <BINDING_CAST1> for stable semi-auto shooting, <BINDING_CAST2> for full auto mayhem!",
+        "translation": "Deux pistolets-mitrailleurs Minebea PM-9 SMG modifiés. Tirez en mode semi-automatique avec l'action principale (<BINDING_CAST1>), et lâchez une rafale de plombs avec l'action secondaire (<BINDING_CAST2>)."
+      },
+      "pt": {
+        "original": "A pair of customised Minebea PM-9 SMGs. <BINDING_CAST1> for stable semi-auto shooting, <BINDING_CAST2> for full auto mayhem!",
+        "translation": "Um par de submetralhadoras Minebea PM-9 personalizadas. Aperte <BINDING_CAST1> para disparos semiautomáticos estáveis, ou <BINDING_CAST2> para loucas saraivadas automáticas!"
+      },
+      "ru": {
+        "original": "A pair of customised Minebea PM-9 SMGs. <BINDING_CAST1> for stable semi-auto shooting, <BINDING_CAST2> for full auto mayhem!",
+        "translation": "Пара переделанных пистолетов-пулеметов Minebea PM-9. Чтобы стрелять очередями, жми <BINDING_CAST1>; чтобы непрерывно поливать врагов свинцом — <BINDING_CAST2>."
+      }
+    },
+    "text": "A pair of customised Minebea PM-9 SMGs. <BINDING_CAST1> for stable semi-auto shooting, <BINDING_CAST2> for full auto mayhem!"
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_kira_W1",
+  "killscore_icon": "icon_killscore_kirauzi",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Hidari & Migi",
+        "translation": "Hidari & Migi"
+      },
+      "es": {
+        "original": "Hidari & Migi",
+        "translation": "Hidari y Migi"
+      },
+      "fr": {
+        "original": "Hidari & Migi",
+        "translation": "Hidari & Migi"
+      },
+      "pt": {
+        "original": "Hidari & Migi",
+        "translation": "Hidari & Migi"
+      },
+      "ru": {
+        "original": "Hidari & Migi",
+        "translation": "Сладкая парочка"
+      }
+    },
+    "text": "Hidari & Migi"
+  },
+  "pickup_time": 0.3,
+  "prefab": "kira_uzi",
+  "primary_fire_icon": "kira_icon_W1_uzi",
+  "reload": {
+    "reload_time": 2,
+    "type": "full_clip"
+  },
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 30,
+      "preview_max_range": 60,
+      "show_in_ads": false,
+      "type": "crosshair"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 2,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.175,
+      "bullet": {
+        "min_speed": 400,
+        "projectile_key": "projectile_kira_uzi_bullet",
+        "type": "projectile"
+      },
+      "bullets": {
+        "count": 2
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 4,
+          "world_damage": 4
+        },
+        "falloff": {
+          "max_damage_range": 30,
+          "max_range": 60,
+          "min_damage_range": 50,
+          "reduction_coeff": 0.7
+        },
+        "impact": "impact_kira_uzi",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 60,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "first_modifier": 1,
+        "horizontal_tolerance": 5,
+        "magnitude": 1.5,
+        "magnitude_variance": 0.5,
+        "persistent_recovery": true,
+        "recovery": 9,
+        "vertical_tolerance": 7
+      },
+      "timing": {
+        "attack_time": 0.2,
+        "pre_attack_time": 0.0001
+      },
+      "type": "shot"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 2,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.675,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "bullets": {
+        "count": 2
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 3,
+          "world_damage": 3
+        },
+        "falloff": {
+          "max_damage_range": 20,
+          "max_range": 60,
+          "min_damage_range": 40,
+          "reduction_coeff": 0.7
+        },
+        "impact": "impact_kira_uzi",
+        "interrupt": {
+          "recall": true
+        },
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 60,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 1,
+        "clearance": 0,
+        "first_modifier": 1,
+        "horizontal_tolerance": 5,
+        "magnitude": 1.5,
+        "magnitude_variance": 0.5,
+        "persistent_recovery": true,
+        "recovery": 9,
+        "vertical_tolerance": 7
+      },
+      "timing": {
+        "attack_time": 0.09,
+        "pre_attack_time": 0.0001
+      },
+      "type": "shot"
+    }
+  ]
+}

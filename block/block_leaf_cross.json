@@ -1,0 +1,87 @@
+{
+  "_id": "block_leaf_cross",
+  "block_id": 51,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 1,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_leaf_cross",
+    "material": "material_greenleaves",
+    "materials": [
+      "BlockLeaf"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Bush",
+          "translation": "Busch"
+        },
+        "es": {
+          "original": "Bush",
+          "translation": "Arbusto"
+        },
+        "fr": {
+          "original": "Bush",
+          "translation": "Buisson"
+        },
+        "pt": {
+          "original": "Bush",
+          "translation": "Arbusto"
+        },
+        "ru": {
+          "original": "Bush",
+          "translation": "Куст"
+        }
+      },
+      "text": "Bush"
+    },
+    "texture_indices": [
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    ],
+    "type": "leaf"
+  }
+}

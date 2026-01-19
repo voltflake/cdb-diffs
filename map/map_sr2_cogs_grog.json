@@ -1,0 +1,586 @@
+{
+  "_id": "map_sr2_cogs_grog",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 235,
+        "g": 209,
+        "r": 96
+      },
+      {
+        "a": 255,
+        "b": 55,
+        "g": 55,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 53,
+        "g": 92,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 65,
+        "g": 113,
+        "r": 156
+      },
+      {
+        "a": 255,
+        "b": 146,
+        "g": 187,
+        "r": 250
+      },
+      {
+        "a": 255,
+        "b": 141,
+        "g": 219,
+        "r": 241
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_swamp",
+      "barrier_1_team_1": 61.5,
+      "barrier_1_team_2": 104.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 5.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 166,
+      "y": 40,
+      "z": 116
+    },
+    "spawn_points": [
+      {
+        "direction": "front",
+        "label": "base",
+        "position": {
+          "x": 9.5,
+          "y": 12,
+          "z": 14.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "back",
+        "label": "base",
+        "position": {
+          "x": 156.5,
+          "y": 12,
+          "z": 101.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 36,
+          "y": 22,
+          "z": 78
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 11.5,
+          "y": 30.5,
+          "z": 16.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 9.5,
+          "y": 11.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 23.5,
+          "z": 81.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 28.5,
+          "z": 51.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 52.5,
+          "y": 28.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 23.5,
+          "z": 80.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 28,
+          "z": 20
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 28,
+          "z": 96
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 22,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 33,
+          "y": 21,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 33,
+          "z": 20
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 33,
+          "z": 96
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 22,
+          "y": 10,
+          "z": 103
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 144,
+          "y": 10,
+          "z": 13
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 22,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 154.5,
+          "y": 30.5,
+          "z": 99.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 156.5,
+          "y": 11.5,
+          "z": 70.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 121.5,
+          "y": 23.5,
+          "z": 34.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 28.5,
+          "z": 64.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 113.5,
+          "y": 28.5,
+          "z": 63.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 121.5,
+          "y": 23.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 131,
+          "y": 21,
+          "z": 91
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 8,
+          "z": 27
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 64,
+          "y": 8,
+          "z": 89
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 15.5,
+          "z": 96.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 128.5,
+          "y": 15.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 135.5,
+          "y": 27.5,
+          "z": 98.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 30.5,
+          "y": 27.5,
+          "z": 17.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 121.5,
+          "y": 24.5,
+          "z": 55.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 44.5,
+          "y": 24.5,
+          "z": 60.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      }
+    ],
+    "version": 181
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Defend the booty fellow salty sea dawgs, use all hidden paths to sabotage the enemies grog. One Cube and a Base.",
+        "translation": "Verteidigt eure Schätze, ihr Seebären, und nutzt versteckte Pfade, um den Rum der Gegner zu sabotieren! Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Defend the booty fellow salty sea dawgs, use all hidden paths to sabotage the enemies grog. One Cube and a Base.",
+        "translation": "Un escenario de piratas con brisa marina y mucho grog.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Defend the booty fellow salty sea dawgs, use all hidden paths to sabotage the enemies grog. One Cube and a Base.",
+        "translation": "À l'abordage, marins d'eau douce ! Empruntez les passages secrets pour voler le rhum des ennemis ! Un cube et une base."
+      },
+      "pt": {
+        "original": "Defend the booty fellow salty sea dawgs, use all hidden paths to sabotage the enemies grog. One Cube and a Base.",
+        "translation": "Defenda os tesouros dos companheiros lobos-do-mar, e use os caminhos escondidos para sabotar o rum inimigo. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Defend the booty fellow salty sea dawgs, use all hidden paths to sabotage the enemies grog. One Cube and a Base.",
+        "translation": "Настоящий пират не только товарища в беде не бросит, но и сделает всё, чтобы вместе одолеть врага. Сделать это можно с помощью секретных ходов. Один куб и база."
+      }
+    },
+    "text": "Defend the booty fellow salty sea dawgs, use all hidden paths to sabotage the enemies grog. One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-cogs-grog-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-cogs-grog-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Cog's Grog",
+        "translation": "Cog's Grog"
+      },
+      "es": {
+        "original": "Cog's Grog",
+        "translation": "Cog's Grog"
+      },
+      "fr": {
+        "original": "Cog's Grog",
+        "translation": "Cog's Grog"
+      },
+      "pt": {
+        "original": "Cog's Grog",
+        "translation": "Cog's Grog"
+      },
+      "ru": {
+        "original": "Cog's Grog",
+        "translation": "Cog's Grog"
+      }
+    },
+    "text": "Cog's Grog"
+  },
+  "scope": "public"
+}

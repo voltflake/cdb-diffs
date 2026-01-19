@@ -1,0 +1,49 @@
+{
+  "_id": "skin_magnus_s1",
+  "bundle": "character_magnus",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_magnus_s1",
+  "fps_prefab": "Prefabs/Player/MagnusPlayerS1",
+  "hero_key": "unit_hero_magnus",
+  "icon_portrait": "portrait_magnusS1",
+  "icon_portrait_profile": "shop_magnus",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "es": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "fr": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "pt": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "ru": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      }
+    },
+    "text": "Vander Graaf"
+  },
+  "prefab": "Prefabs/Units/MagnusS1",
+  "scope": "public"
+}

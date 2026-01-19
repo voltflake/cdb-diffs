@@ -1,0 +1,11 @@
+{
+  "_id": "impact_boxer_ability_cast",
+  "affect_material": false,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/SSAbilityCast",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/SSAbilityCast",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "none",
+  "positive": false,
+  "scope": "public"
+}

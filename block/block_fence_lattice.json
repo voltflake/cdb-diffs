@@ -1,0 +1,262 @@
+{
+  "_id": "block_fence_lattice",
+  "block_id": 41,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 8
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_stone",
+    "prefabs": [
+      {
+        "icon": "block_fence_lattice",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Lattice (Column Base)",
+              "translation": "Gitterzaun (Säulenbasis)"
+            },
+            "es": {
+              "original": "Fence Lattice (Column Base)",
+              "translation": "Entramado de valla (base de columna)"
+            },
+            "fr": {
+              "original": "Fence Lattice (Column Base)",
+              "translation": "Base de muret avec colonne"
+            },
+            "pt": {
+              "original": "Fence Lattice (Column Base)",
+              "translation": "Grade de Cerca (Base de Coluna)"
+            },
+            "ru": {
+              "original": "Fence Lattice (Column Base)",
+              "translation": "Забор (низ колонны)"
+            }
+          },
+          "text": "Fence Lattice (Column Base)"
+        },
+        "prefab": "Prefabs/Blocks/FenceLatticeColumnBottom"
+      },
+      {
+        "icon": "block_fence_lattice_1",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Lattice (Column Top)",
+              "translation": "Gitterzaun (Säulenende)"
+            },
+            "es": {
+              "original": "Fence Lattice (Column Top)",
+              "translation": "Entramado de valla (parte superior de columna)"
+            },
+            "fr": {
+              "original": "Fence Lattice (Column Top)",
+              "translation": "Haut de muret avec colonne"
+            },
+            "pt": {
+              "original": "Fence Lattice (Column Top)",
+              "translation": "Grade de Cerca (Topo de Coluna)"
+            },
+            "ru": {
+              "original": "Fence Lattice (Column Top)",
+              "translation": "Забор (верх колонны)"
+            }
+          },
+          "text": "Fence Lattice (Column Top)"
+        },
+        "prefab": "Prefabs/Blocks/FenceLatticeColumnTop"
+      },
+      {
+        "icon": "block_fence_lattice_2",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Lattice (Wall Base)",
+              "translation": "Gitterzaun (Mauerbasis)"
+            },
+            "es": {
+              "original": "Fence Lattice (Wall Base)",
+              "translation": "Entramado de valla (base de muro)"
+            },
+            "fr": {
+              "original": "Fence Lattice (Wall Base)",
+              "translation": "Clôture grillagée simple (avec base en pierre)"
+            },
+            "pt": {
+              "original": "Fence Lattice (Wall Base)",
+              "translation": "Grade de Cerca (Base de Parede)"
+            },
+            "ru": {
+              "original": "Fence Lattice (Wall Base)",
+              "translation": "Забор (низ стены)"
+            }
+          },
+          "text": "Fence Lattice (Wall Base)"
+        },
+        "prefab": "Prefabs/Blocks/FenceLatticeWallBottom"
+      },
+      {
+        "icon": "block_fence_lattice_3",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": false,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence Lattice (Wall Top)",
+              "translation": "Gitterzaun (Mauerende)"
+            },
+            "es": {
+              "original": "Fence Lattice (Wall Top)",
+              "translation": "Entramado de valla (parte superior de muro)"
+            },
+            "fr": {
+              "original": "Fence Lattice (Wall Top)",
+              "translation": "Haut de clôture grillagée simple (pour base en pierre)"
+            },
+            "pt": {
+              "original": "Fence Lattice (Wall Top)",
+              "translation": "Grade de Cerca (Topo de Parede)"
+            },
+            "ru": {
+              "original": "Fence Lattice (Wall Top)",
+              "translation": "Забор (верх стены)"
+            }
+          },
+          "text": "Fence Lattice (Wall Top)"
+        },
+        "prefab": "Prefabs/Blocks/FenceLatticeWallTop"
+      },
+      {
+        "icon": "block_fence_lattice_4",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": false,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence (Lattice Wall Top Wide)",
+              "translation": "Zaun (Gitter, weites Mauerende)"
+            },
+            "es": {
+              "original": "Fence (Lattice Wall Top Wide)",
+              "translation": "Valla (entramado superior ancho)"
+            },
+            "fr": {
+              "original": "Fence (Lattice Wall Top Wide)",
+              "translation": "Haut de clôture grillagée large (pour base en pierre)"
+            },
+            "pt": {
+              "original": "Fence (Lattice Wall Top Wide)",
+              "translation": "Cerca (Topo de Parede de Grade Larga)"
+            },
+            "ru": {
+              "original": "Fence (Lattice Wall Top Wide)",
+              "translation": "Забор (верх стены: широкий)"
+            }
+          },
+          "text": "Fence (Lattice Wall Top Wide)"
+        },
+        "prefab": "Prefabs/Blocks/FenceLatticeWallTopBig"
+      },
+      {
+        "icon": "block_fence_lattice_5",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "line_x",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Fence (Lattice Wall Base Wide)",
+              "translation": "Zaun (Gitter, weite Mauerbasis)"
+            },
+            "es": {
+              "original": "Fence (Lattice Wall Base Wide)",
+              "translation": "Valla (entramado inferior ancho)"
+            },
+            "fr": {
+              "original": "Fence (Lattice Wall Base Wide)",
+              "translation": "Clôture grillagée large (avec base en pierre)"
+            },
+            "pt": {
+              "original": "Fence (Lattice Wall Base Wide)",
+              "translation": "Cerca (Base de Parede de Grade Larga)"
+            },
+            "ru": {
+              "original": "Fence (Lattice Wall Base Wide)",
+              "translation": "Забор (низ стены: широкий)"
+            }
+          },
+          "text": "Fence (Lattice Wall Base Wide)"
+        },
+        "prefab": "Prefabs/Blocks/FenceLatticeWallBottomBig"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

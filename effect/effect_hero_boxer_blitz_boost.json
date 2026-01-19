@@ -1,0 +1,22 @@
+{
+  "_id": "effect_hero_boxer_blitz_boost",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "jump_height": 1,
+      "run_speed": 0.5,
+      "sprint_speed": 0.5
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_boosted10",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

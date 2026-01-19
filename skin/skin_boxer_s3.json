@@ -1,0 +1,49 @@
+{
+  "_id": "skin_boxer_s3",
+  "bundle": "character_sweetscience",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sweetscience"
+  },
+  "fps_bundle": "fps_sweetscience_s3",
+  "fps_prefab": "Prefabs/Player/SweetSciencePlayerS3",
+  "hero_key": "unit_hero_boxer",
+  "icon_portrait": "portrait_sweetscienceS3",
+  "icon_portrait_profile": "shop_boxer_s3",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "science_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "science_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tribal Science",
+        "translation": "Tribal-Science"
+      },
+      "es": {
+        "original": "Tribal Science",
+        "translation": "Tatuajes tribales"
+      },
+      "fr": {
+        "original": "Tribal Science",
+        "translation": "Science tribale"
+      },
+      "pt": {
+        "original": "Tribal Science",
+        "translation": "Ciência Tribal"
+      },
+      "ru": {
+        "original": "Tribal Science",
+        "translation": "Древний Science"
+      }
+    },
+    "text": "Tribal Science"
+  },
+  "prefab": "Prefabs/Units/SweetScienceS3",
+  "scope": "public"
+}

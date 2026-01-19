@@ -1,0 +1,83 @@
+{
+  "_id": "block_lamp",
+  "base_cost": 12,
+  "block_id": 13,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 6
+  },
+  "scope": "public",
+  "self_light": 15,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_lamp",
+    "prefabs": [
+      {
+        "icon": "block_lamp",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Lamp",
+              "translation": "Lampe"
+            },
+            "es": {
+              "original": "Lamp",
+              "translation": "Lámpara"
+            },
+            "fr": {
+              "original": "Lamp",
+              "translation": "Lampe"
+            },
+            "pt": {
+              "original": "Lamp",
+              "translation": "Lanterna"
+            },
+            "ru": {
+              "original": "Lamp",
+              "translation": "Светильник"
+            }
+          },
+          "text": "Lamp"
+        },
+        "prefab": "Prefabs/Blocks/Lamp"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "block_concrete",
+  "block_id": 9,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 8
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 19
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_concrete",
+    "material": "material_concrete",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Concrete",
+          "translation": "Beton"
+        },
+        "es": {
+          "original": "Concrete",
+          "translation": "Hormigón"
+        },
+        "fr": {
+          "original": "Concrete",
+          "translation": "Béton"
+        },
+        "pt": {
+          "original": "Concrete",
+          "translation": "Concreto"
+        },
+        "ru": {
+          "original": "Concrete",
+          "translation": "Бетон"
+        }
+      },
+      "text": "Concrete"
+    },
+    "texture_indices": [
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    ],
+    "type": "slope"
+  }
+}

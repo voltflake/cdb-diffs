@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_help_destroy_structure",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> needs help destroying a large structure",
+        "translation": "<PLAYER> braucht Hilfe beim Zerstören einer großen Struktur"
+      },
+      "es": {
+        "original": "<PLAYER> needs help destroying a large structure",
+        "translation": "<PLAYER> pide ayuda para destruir una estructura de gran tamaño"
+      },
+      "fr": {
+        "original": "<PLAYER> needs help destroying a large structure",
+        "translation": "<PLAYER> a besoin d'aide pour détruire une grande structure."
+      },
+      "pt": {
+        "original": "<PLAYER> needs help destroying a large structure",
+        "translation": "<PLAYER> precisa de ajuda para destruir uma estrutura grande"
+      },
+      "ru": {
+        "original": "<PLAYER> needs help destroying a large structure",
+        "translation": "<PLAYER> нуждается в помощи, чтобы уничтожить крупную постройку"
+      }
+    },
+    "text": "<PLAYER> needs help destroying a large structure"
+  },
+  "world_notify_icon": "wsi_help"
+}

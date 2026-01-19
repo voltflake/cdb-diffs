@@ -1,0 +1,49 @@
+{
+  "_id": "skin_kira_s3",
+  "bundle": "character_kira",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_kira_s3",
+  "fps_prefab": "Prefabs/Player/KiraPlayerS3",
+  "hero_key": "unit_hero_kira",
+  "icon_portrait": "portrait_kiraS3",
+  "icon_portrait_profile": "shop_kira_s3",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Camo Kitty Kira",
+        "translation": "Tarnkitty Kira"
+      },
+      "es": {
+        "original": "Camo Kitty Kira",
+        "translation": "Camuflada con gatos"
+      },
+      "fr": {
+        "original": "Camo Kitty Kira",
+        "translation": "Chaton de la jungle"
+      },
+      "pt": {
+        "original": "Camo Kitty Kira",
+        "translation": "Kira Gatinha Camuflada"
+      },
+      "ru": {
+        "original": "Camo Kitty Kira",
+        "translation": "Kira в кошачьем камуфляже"
+      }
+    },
+    "text": "Camo Kitty Kira"
+  },
+  "prefab": "Prefabs/Units/KiraS3",
+  "scope": "public"
+}

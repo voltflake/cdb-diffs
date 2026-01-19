@@ -1,0 +1,19 @@
+{
+  "_id": "ability_roly_emplacement_mode_rolling_wild",
+  "behavior": {
+    "max_duration": 10,
+    "trigger_effects": [
+      "effect_hero_roly_emplacement_mode_rolling_wild"
+    ],
+    "type": "trigger"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 55,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public"
+}

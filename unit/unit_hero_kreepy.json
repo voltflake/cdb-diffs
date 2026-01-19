@@ -1,0 +1,499 @@
+{
+  "_id": "unit_hero_kreepy",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_kreepy_killer_klown",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_skills",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_brick",
+      "device_generic_caltrops",
+      "device_generic_bomb",
+      "device_block_bounce",
+      "device_block_fast_movement"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_kreepy_balloon_shovel",
+      "gear_kreepy_extendo_gloves",
+      "gear_kreepy_trick_bananas"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Unleashes a terrifying psychic attack on all nearby enemies, filling them with fear and dread and reducing their combat effectiveness for a short duration.",
+              "translation": "Er lässt eine furchterregende Psychoattacke auf alle nahen Gegner los, die sie mit Angst und Schrecken erfüllt, wodurch ihre Effektivität im Kampf für kurze Zeit sinkt."
+            },
+            "es": {
+              "original": "Unleashes a terrifying psychic attack on all nearby enemies, filling them with fear and dread and reducing their combat effectiveness for a short duration.",
+              "translation": "Ejecuta un ataque psíquico sobre los enemigos cercanos que los llena de miedo y disminuye su efectividad en combate durante un breve período."
+            },
+            "fr": {
+              "original": "Unleashes a terrifying psychic attack on all nearby enemies, filling them with fear and dread and reducing their combat effectiveness for a short duration.",
+              "translation": "Semez la terreur chez vos ennemis : flanquez une frousse d'enfer à tous vos adversaires à proximité et réduisez leur efficacité au combat pendant une courte durée."
+            },
+            "pt": {
+              "original": "Unleashes a terrifying psychic attack on all nearby enemies, filling them with fear and dread and reducing their combat effectiveness for a short duration.",
+              "translation": "Lança um ataque psíquico aterrorizante em todos os inimigos próximos, enchendo-os de pavor e reduzindo sua eficácia em combate por um curto período."
+            },
+            "ru": {
+              "original": "Unleashes a terrifying psychic attack on all nearby enemies, filling them with fear and dread and reducing their combat effectiveness for a short duration.",
+              "translation": "Обрушивает всю свою ярость на психику оказавшихся рядом врагов, вселяя в их сердца панический ужас и ненадолго снижая их боеспособность."
+            }
+          },
+          "text": "Unleashes a terrifying psychic attack on all nearby enemies, filling them with fear and dread and reducing their combat effectiveness for a short duration."
+        },
+        "icon": "activeability_icon_kreepy",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Killer Klown",
+              "translation": "Killerclown"
+            },
+            "es": {
+              "original": "Killer Klown",
+              "translation": "Broma malévola"
+            },
+            "fr": {
+              "original": "Killer Klown",
+              "translation": "Clown tueur"
+            },
+            "pt": {
+              "original": "Killer Klown",
+              "translation": "Palhaçada Apavorante"
+            },
+            "ru": {
+              "original": "Killer Klown",
+              "translation": "Убийца клоун"
+            }
+          },
+          "text": "Killer Klown"
+        }
+      },
+      "construction": 0.6,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Schwierigkeit: Mittel"
+          },
+          "es": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Nivel: Intermedio"
+          },
+          "fr": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Difficulté : intermédiaire"
+          },
+          "pt": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Dificuldade: Intermediária"
+          },
+          "ru": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Сложность: любитель"
+          }
+        },
+        "text": "Difficulty: Intermediate"
+      },
+      "difficulty": "medium",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Mobility | Slayer | Utility",
+            "translation": "Mobilität | Berserker | Versorger"
+          },
+          "es": {
+            "original": "Mobility | Slayer | Utility",
+            "translation": "Movilidad | Exterminio | Utilidad"
+          },
+          "fr": {
+            "original": "Mobility | Slayer | Utility",
+            "translation": "Mobilité | Dégâts | Résistance"
+          },
+          "pt": {
+            "original": "Mobility | Slayer | Utility",
+            "translation": "Mobilidade | Extermínio | Utilitários"
+          },
+          "ru": {
+            "original": "Mobility | Slayer | Utility",
+            "translation": "Мобильность | Убийца | Универсальность"
+          }
+        },
+        "text": "Mobility | Slayer | Utility"
+      },
+      "icon_portrait": "portrait_kreepyS1",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_kreepy_sk1",
+      "icon_portrait_profile": "shop_kreepy",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "",
+            "translation": ""
+          },
+          "es": {
+            "original": "",
+            "translation": ""
+          },
+          "fr": {
+            "original": "",
+            "translation": ""
+          },
+          "pt": {
+            "original": "",
+            "translation": ""
+          },
+          "ru": {
+            "original": "",
+            "translation": ""
+          }
+        },
+        "text": ""
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Malevolent Mischief-Maker ",
+            "translation": "Der unheimliche Unheilstifter"
+          },
+          "es": {
+            "original": "Malevolent Mischief-Maker ",
+            "translation": "Bromista malvado"
+          },
+          "fr": {
+            "original": "Malevolent Mischief-Maker ",
+            "translation": "Fauteur de troubles maléfique"
+          },
+          "pt": {
+            "original": "Malevolent Mischief-Maker ",
+            "translation": "Pregador de Peças Maligno"
+          },
+          "ru": {
+            "original": "Malevolent Mischief-Maker ",
+            "translation": "Злобного клоуна"
+          }
+        },
+        "text": "Malevolent Mischief-Maker "
+      },
+      "mobility": 0.7,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Kreepy has increased jump height and takes reduced fall damage, thanks to his Klown Shoes.",
+              "translation": "Kreepy kann mithilfe seiner Clownschuhe höher springen und erleidet weniger Fallschaden."
+            },
+            "es": {
+              "original": "Kreepy has increased jump height and takes reduced fall damage, thanks to his Klown Shoes.",
+              "translation": "Aumenta la altura de sus saltos y disminuye el daño por caída."
+            },
+            "fr": {
+              "original": "Kreepy has increased jump height and takes reduced fall damage, thanks to his Klown Shoes.",
+              "translation": "Les chaussures de clown de Kreepy lui permettent de sauter plus haut et amortissent les dégâts en cas de chute."
+            },
+            "pt": {
+              "original": "Kreepy has increased jump height and takes reduced fall damage, thanks to his Klown Shoes.",
+              "translation": "Kreepy pula mais alto e sofre danos de queda menores, graças aos seus Sapatos de Palhaço."
+            },
+            "ru": {
+              "original": "Kreepy has increased jump height and takes reduced fall damage, thanks to his Klown Shoes.",
+              "translation": "Kreepy высоко прыгает и почти не получает травм при падении — и все это благодаря его обуви клоуна."
+            }
+          },
+          "text": "Kreepy has increased jump height and takes reduced fall damage, thanks to his Klown Shoes."
+        },
+        "icon": "passive_kreepy_klownshoes",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Klown Shoes",
+              "translation": "Clownschuhe"
+            },
+            "es": {
+              "original": "Klown Shoes",
+              "translation": "Zapatos muy grandes"
+            },
+            "fr": {
+              "original": "Klown Shoes",
+              "translation": "Chaussures de clown"
+            },
+            "pt": {
+              "original": "Klown Shoes",
+              "translation": "Sapatos de Palhaço"
+            },
+            "ru": {
+              "original": "Klown Shoes",
+              "translation": "Обувь клоуна"
+            }
+          },
+          "text": "Klown Shoes"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.4
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 2.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_kreepy_klown_shoes"
+    ],
+    "run_speed": 3.5,
+    "skins": [
+      "skin_kreepy_s1",
+      "skin_kreepy_s2",
+      "skin_kreepy_s3",
+      "skin_kreepy_s4"
+    ],
+    "special_devices": [
+      "device_kreepy_box"
+    ],
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Klass Klown"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kreepy_class_clown"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Multi-brick"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_kreepy",
+          "badge_icon_kreepy_multi_brick"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Joker"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kreepy_joker"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Jacks Caltrops"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_caltrops_kreepy",
+          "badge_icon_kreepy_jacks_caltrops"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Klown hats"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_kreepy_hats"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Clown Hat"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kreepy_clown_hat"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Hysterical"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kreepy_hysterical"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kreepy_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Send In The Clown"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kreepy_send_in_the_klown"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Klown Horns"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_kreepy_horns"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Balloon Animal"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_kreepy_ballon_animal"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Eater Of Worlds"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_kreepy_eater_of_worlds"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "es": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "fr": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "pt": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "ru": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      }
+    },
+    "text": "Kreepy the Klown"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "shop_item_skin_genie_s2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "unit_hero_djinn",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ready to bring mystical mayhem, she's at your command in this Spellbound skin.",
+        "translation": "Mit diesem Aussehen verbreitet ihr auf jeder Karte zauberhafte Zerstörung!"
+      },
+      "es": {
+        "original": "Ready to bring mystical mayhem, she's at your command in this Spellbound skin.",
+        "translation": "Pide tres deseos, una vez más. Ella seguirá estando a tus órdenes pero esta vez con un nuevo atuendo."
+      },
+      "fr": {
+        "original": "Ready to bring mystical mayhem, she's at your command in this Spellbound skin.",
+        "translation": "Prête à semer un bazar inouï, Dream Genie est à vos ordres dans cette apparence digne des plus beaux palais orientaux."
+      },
+      "pt": {
+        "original": "Ready to bring mystical mayhem, she's at your command in this Spellbound skin.",
+        "translation": "Pronta para criar o caos místico, ela está ao seu comando com este visual encantado."
+      },
+      "ru": {
+        "original": "Ready to bring mystical mayhem, she's at your command in this Spellbound skin.",
+        "translation": "Хотите наполнить бой мистическим хаосом? Тогда примерьте на себя роль чародейки."
+      }
+    },
+    "text": "Ready to bring mystical mayhem, she's at your command in this Spellbound skin."
+  },
+  "featured_image": "shop_genie_s2_featured",
+  "free_to_try": false,
+  "image": "shop_genie_s2",
+  "is_new": false,
+  "items": [
+    "skin_djinn_s2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Spellbound",
+        "translation": "Bezauberte Genie"
+      },
+      "es": {
+        "original": "Spellbound",
+        "translation": "Mil y una noches"
+      },
+      "fr": {
+        "original": "Spellbound",
+        "translation": "Mille et une nuits"
+      },
+      "pt": {
+        "original": "Spellbound",
+        "translation": "Encantada"
+      },
+      "ru": {
+        "original": "Spellbound",
+        "translation": "Чародейка"
+      }
+    },
+    "text": "Spellbound"
+  },
+  "price_virtual": 0,
+  "release_date": "2015-06-18T12:00:00",
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    },
+    "text": "Excellent Skin"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "match_medal_healthy_as_a_baby",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You are a lover not a fighter!",
+        "translation": "Du willst Liebe, keine Hiebe!"
+      },
+      "es": {
+        "original": "You are a lover not a fighter!",
+        "translation": "¡Buscar pleitos no está en tus planes!"
+      },
+      "fr": {
+        "original": "You are a lover not a fighter!",
+        "translation": "Vous préférez les câlins aux combats !"
+      },
+      "pt": {
+        "original": "You are a lover not a fighter!",
+        "translation": "Você não faz guerra, faz amor!"
+      },
+      "ru": {
+        "original": "You are a lover not a fighter!",
+        "translation": "Ты пацифист, а не милитарист!"
+      }
+    },
+    "text": "You are a lover not a fighter!"
+  },
+  "icon": "medal_skills",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Healthy as a Baby",
+        "translation": "Ausweichkünstler"
+      },
+      "es": {
+        "original": "Healthy as a Baby",
+        "translation": "Ni un rasguño"
+      },
+      "fr": {
+        "original": "Healthy as a Baby",
+        "translation": "Sans une égratignure"
+      },
+      "pt": {
+        "original": "Healthy as a Baby",
+        "translation": "Nem um Arranhão"
+      },
+      "ru": {
+        "original": "Healthy as a Baby",
+        "translation": "Здоров, как бык"
+      }
+    },
+    "text": "Healthy as a Baby"
+  },
+  "scope": "public",
+  "server_counters": {
+    "max_health_time": 1
+  }
+}

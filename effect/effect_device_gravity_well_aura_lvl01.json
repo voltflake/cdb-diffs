@@ -1,0 +1,25 @@
+{
+  "_id": "effect_device_gravity_well_aura_lvl01",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_device_gravity_well"
+    ],
+    "interval": 8,
+    "interval_effects": [],
+    "outer_radius": 3,
+    "type": "aura"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_gravitywell",
+    "icon_form_type": "square",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "soft_control"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

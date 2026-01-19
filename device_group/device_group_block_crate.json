@@ -1,0 +1,25 @@
+{
+  "_id": "device_group_block_crate",
+  "block_category": "building",
+  "category": "device_group",
+  "devices": [
+    "device_block_crate",
+    "device_block_crate_boxer",
+    "device_block_crate_eliza",
+    "device_block_crate_hunter",
+    "device_block_crate_ninja",
+    "device_block_crate_roly",
+    "device_block_crate_mvp"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_block_crate",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "enemy_reward": "{reward.enemy_reward}",
+    "max_health": "{health.max_health}",
+    "splash_resistance": "{splash_resistance}"
+  }
+}

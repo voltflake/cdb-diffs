@@ -1,0 +1,33 @@
+{
+  "_id": "effect_hero_roly_emplacement_mode",
+  "category": "effect",
+  "duration": 10,
+  "effect": {
+    "buffs": {
+      "root": 1,
+      "shield": 0.4
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_shielded",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/RolyPolyActiveShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/RolyPolyActiveShield",
+  "scope": "public",
+  "scores": 20,
+  "sound_for_player": {
+    "container_name": "character_sfx_roly_poly",
+    "end_event_name": "ability_loop_end",
+    "start_event_name": "ability_loop_start"
+  },
+  "sound_for_unit": {
+    "container_name": "character_sfx_roly_poly",
+    "end_event_name": "ability_loop_end",
+    "start_event_name": "ability_loop_start"
+  }
+}

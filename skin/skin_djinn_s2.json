@@ -1,0 +1,49 @@
+{
+  "_id": "skin_djinn_s2",
+  "bundle": "character_djinn",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_farah"
+  },
+  "fps_bundle": "fps_djinn_s2",
+  "fps_prefab": "Prefabs/Player/DjinnPlayerS2",
+  "hero_key": "unit_hero_djinn",
+  "icon_portrait": "portrait_djinnS2",
+  "icon_portrait_profile": "shop_genie_s2",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "farah_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "farah_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Spellbound",
+        "translation": "Bezauberte Genie"
+      },
+      "es": {
+        "original": "Spellbound",
+        "translation": "Mil y una noches"
+      },
+      "fr": {
+        "original": "Spellbound",
+        "translation": "Mille et une nuits"
+      },
+      "pt": {
+        "original": "Spellbound",
+        "translation": "Encantada"
+      },
+      "ru": {
+        "original": "Spellbound",
+        "translation": "Чародейка"
+      }
+    },
+    "text": "Spellbound"
+  },
+  "prefab": "Prefabs/Units/DjinnS2",
+  "scope": "public"
+}

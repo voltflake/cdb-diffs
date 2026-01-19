@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_brick_cogwheel",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. The Bricks for people (or robots) that enjoy lines whilst keeping the durability of Bricks.",
+        "translation": "Baublock. Bausteine für Jedermann (oder Roboter), der Spaß an Linien hat und trotzdem die Haltbarkeit von Bausteinen schätzt."
+      },
+      "es": {
+        "original": "Building Block. The Bricks for people (or robots) that enjoy lines whilst keeping the durability of Bricks.",
+        "translation": "El favorito de los robots. Tan duradero y resistente como los ladrillos normales."
+      },
+      "fr": {
+        "original": "Building Block. The Bricks for people (or robots) that enjoy lines whilst keeping the durability of Bricks.",
+        "translation": "Bloc de construction. Idéal pour tous ceux (robots y compris) qui aiment les rayures et les briques durables."
+      },
+      "pt": {
+        "original": "Building Block. The Bricks for people (or robots) that enjoy lines whilst keeping the durability of Bricks.",
+        "translation": "Bloco de construção. Os tijolos para as pessoas (ou robôs) que gostam de linhas sem perder a durabilidade dos tijolos."
+      },
+      "ru": {
+        "original": "Building Block. The Bricks for people (or robots) that enjoy lines whilst keeping the durability of Bricks.",
+        "translation": "Блок. Кирпичи для тех людей (или роботов), которым нравятся линии в сочетании с прочностью."
+      }
+    },
+    "text": "Building Block. The Bricks for people (or robots) that enjoy lines whilst keeping the durability of Bricks."
+  },
+  "device_levels": [
+    "block_brick_cogwheel_lvl01",
+    "block_brick_cogwheel_lvl02",
+    "block_brick_cogwheel_lvl03",
+    "block_brick_cogwheel_lvl04",
+    "block_brick_cogwheel_lvl05",
+    "block_brick_cogwheel_lvl06",
+    "block_brick_cogwheel_lvl07",
+    "block_brick_cogwheel_lvl08",
+    "block_brick_cogwheel_lvl09",
+    "block_brick_cogwheel_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_brick",
+  "icon": "block_brick_cogwheel",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Striped Brick",
+        "translation": "Gestreifte Bausteine"
+      },
+      "es": {
+        "original": "Striped Brick",
+        "translation": "Ladrillo a rayas"
+      },
+      "fr": {
+        "original": "Striped Brick",
+        "translation": "Briques à rayures"
+      },
+      "pt": {
+        "original": "Striped Brick",
+        "translation": "Tijolos Listrados"
+      },
+      "ru": {
+        "original": "Striped Brick",
+        "translation": "Полосатый кирпич"
+      }
+    },
+    "text": "Striped Brick"
+  },
+  "scope": "public"
+}

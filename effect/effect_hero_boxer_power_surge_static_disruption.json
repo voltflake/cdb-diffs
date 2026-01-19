@@ -1,0 +1,33 @@
+{
+  "_id": "effect_hero_boxer_power_surge_static_disruption",
+  "category": "effect",
+  "duration": 11,
+  "effect": {
+    "buffs": {
+      "disabled": 11
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "common",
+        "landmine",
+        "bomb",
+        "turret",
+        "mortar",
+        "tesla_coil",
+        "portal"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "hard_control"
+  ],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/SSAbilityDisabled",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSAbilityDisabled",
+  "scope": "public",
+  "scores": 15
+}

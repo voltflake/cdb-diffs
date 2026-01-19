@@ -1,0 +1,26 @@
+{
+  "_id": "shop_item_block_skin_ammo_djinn_ghost",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {},
+    "text": "Magical Ammo Crate"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_chest_silver",
+  "is_new": false,
+  "items": [
+    "device_generic_ammo_resupply_djinn_ghost"
+  ],
+  "name": {
+    "data": {},
+    "text": "Magical Ammo Crate"
+  },
+  "price_real": 10000,
+  "scope": "public",
+  "short_description": {
+    "data": {},
+    "text": ""
+  }
+}

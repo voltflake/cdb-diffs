@@ -1,0 +1,23 @@
+{
+  "_id": "effect_status_slow_stein",
+  "category": "effect",
+  "duration": 10,
+  "effect": {
+    "buffs": {
+      "run_speed": -0.65,
+      "sprint_speed": -0.65
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_slow",
+    "icon_form_type": "square",
+    "icon_pos_type": "negative"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericSlow",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericSlow",
+  "scope": "public",
+  "scores": 25
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "device_generic_caltrops_astro",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Periodically damages heroes standing on them. Cheap way to protect objectives and defenses.",
+        "translation": "Geräteblock. Fügen auf ihnen stehenden Gegnern regelmäßig Schaden zu. Eine günstige Variante zur Verteidigung von Zielen."
+      },
+      "es": {
+        "original": "Device Block. Periodically damages heroes standing on them. Cheap way to protect objectives and defenses.",
+        "translation": "Dañan a quienes los pisan. Una forma barata de proteger tus defensas."
+      },
+      "fr": {
+        "original": "Device Block. Periodically damages heroes standing on them. Cheap way to protect objectives and defenses.",
+        "translation": "Dispositif. Infligent des dégâts périodiques aux héros qui y posent le pied et protègent vos objectifs et vos défenses à moindres frais."
+      },
+      "pt": {
+        "original": "Device Block. Periodically damages heroes standing on them. Cheap way to protect objectives and defenses.",
+        "translation": "Bloco de dispositivo. Causa danos periódicos em heróis que estiverem sobre eles. Uma forma barata de proteger objetivos e defesas."
+      },
+      "ru": {
+        "original": "Device Block. Periodically damages heroes standing on them. Cheap way to protect objectives and defenses.",
+        "translation": "Устройство. Наносят периодический урон героям, которые на них стоят. Дешевый способ защиты целей и оборонительных сооружений."
+      }
+    },
+    "text": "Device Block. Periodically damages heroes standing on them. Cheap way to protect objectives and defenses."
+  },
+  "device_levels": [
+    "block_caltrops_astro_lvl01",
+    "block_caltrops_astro_lvl02",
+    "block_caltrops_astro_lvl03",
+    "block_caltrops_astro_lvl04",
+    "block_caltrops_astro_lvl05",
+    "block_caltrops_astro_lvl06",
+    "block_caltrops_astro_lvl07",
+    "block_caltrops_astro_lvl08",
+    "block_caltrops_astro_lvl09",
+    "block_caltrops_astro_lvl10"
+  ],
+  "full_block": false,
+  "group_key": "device_group_generic_caltrops",
+  "icon": "block_caltrops_astro",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Caltrops",
+        "translation": "Krähenfüße"
+      },
+      "es": {
+        "original": "Caltrops",
+        "translation": "Abrojos"
+      },
+      "fr": {
+        "original": "Caltrops",
+        "translation": "Chausse-trapes"
+      },
+      "pt": {
+        "original": "Caltrops",
+        "translation": "Estrepes"
+      },
+      "ru": {
+        "original": "Caltrops",
+        "translation": "Шипы"
+      }
+    },
+    "text": "Caltrops"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "effect_shield_for_line_base",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "invulnerability": 1
+    },
+    "targeting": {
+      "affected_labels": [
+        "line_base",
+        "objective"
+      ],
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/ObjectiveShieldActivator",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/ObjectiveShieldActivator",
+  "scope": "public"
+}

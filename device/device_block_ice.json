@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_ice",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Hero Block. Slippery ice makes Yury feel at home (and his enemies feel unstable), and is stronger and more durable than snow.",
+        "translation": "Heldenblock. Zwischen rutschigem Eis fühlt sich Yury ganz zu Hause (und seine Gegner ziemlich wacklig auf den Beinen). Es ist außerdem härter und langlebiger als Schnee."
+      },
+      "es": {
+        "original": "Hero Block. Slippery ice makes Yury feel at home (and his enemies feel unstable), and is stronger and more durable than snow.",
+        "translation": "Es resbaladizo para los enemigos y potencia la destreza pasiva de Yury. Es más resistente y dura más que la nieve."
+      },
+      "fr": {
+        "original": "Hero Block. Slippery ice makes Yury feel at home (and his enemies feel unstable), and is stronger and more durable than snow.",
+        "translation": "Bloc spécial. Sur la glace, Yury est comme un poisson dans l'eau, mais ses ennemis patinent. Il est plus résistant et durable que les blocs de neige."
+      },
+      "pt": {
+        "original": "Hero Block. Slippery ice makes Yury feel at home (and his enemies feel unstable), and is stronger and more durable than snow.",
+        "translation": "Bloco de herói. Gelo escorregadio faz com que Yury se sinta em casa (e desestabiliza seus inimigos), além de ser mais resistente e durável que neve."
+      },
+      "ru": {
+        "original": "Hero Block. Slippery ice makes Yury feel at home (and his enemies feel unstable), and is stronger and more durable than snow.",
+        "translation": "Особый блок. На скользком льду Yury ― как рыба в воде, а его враги ― как на катке. К тому же такой лед более прочный и держится дольше снега."
+      }
+    },
+    "text": "Hero Block. Slippery ice makes Yury feel at home (and his enemies feel unstable), and is stronger and more durable than snow."
+  },
+  "device_levels": [
+    "block_ice_lvl01",
+    "block_ice_lvl02",
+    "block_ice_lvl03",
+    "block_ice_lvl04",
+    "block_ice_lvl05",
+    "block_ice_lvl06",
+    "block_ice_lvl07",
+    "block_ice_lvl08",
+    "block_ice_lvl09",
+    "block_ice_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_ice",
+  "icon": "block_ice",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ice",
+        "translation": "Eis"
+      },
+      "es": {
+        "original": "Ice",
+        "translation": "Hielo"
+      },
+      "fr": {
+        "original": "Ice",
+        "translation": "Bloc de glace"
+      },
+      "pt": {
+        "original": "Ice",
+        "translation": "Gelo"
+      },
+      "ru": {
+        "original": "Ice",
+        "translation": "Лед"
+      }
+    },
+    "text": "Ice"
+  },
+  "scope": "public"
+}

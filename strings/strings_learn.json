@@ -1,0 +1,282 @@
+{
+  "_id": "strings_learn",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "learn_how_to_play_desc1": {
+      "data": {
+        "de": {
+          "original": "Take a trip to the Practice Grounds! Learn about the Heroes, blocks, controls and the objectives.",
+          "translation": "Besuch das Übungsgelände und lern alles Wissenswerte über die Helden, Blöcke, Steuerung und Angriffsziele!"
+        },
+        "es": {
+          "original": "Take a trip to the Practice Grounds! Learn about the Heroes, blocks, controls and the objectives.",
+          "translation": "Visita la pista de entrenamiento y descubre las nociones básicas del juego. Allí aprenderás sobre los personajes, los bloques, los controles y los objetivos."
+        },
+        "fr": {
+          "original": "Take a trip to the Practice Grounds! Learn about the Heroes, blocks, controls and the objectives.",
+          "translation": "Partez à la découverte du terrain d'entraînement pour en savoir plus sur les héros, les blocs, les commandes et les objectifs."
+        },
+        "pt": {
+          "original": "Take a trip to the Practice Grounds! Learn about the Heroes, blocks, controls and the objectives.",
+          "translation": "Faça um passeio pela Área de Treinamento! Aprenda mais sobre os heróis, blocos, controles e objetivos."
+        },
+        "ru": {
+          "original": "Take a trip to the Practice Grounds! Learn about the Heroes, blocks, controls and the objectives.",
+          "translation": "Отправляйся на учебную площадку! Узнай больше о героях, блоках, управлении и целях."
+        }
+      },
+      "text": "Take a trip to the Practice Grounds! Learn about the Heroes, blocks, controls and the objectives."
+    },
+    "learn_how_to_play_desc2": {
+      "data": {
+        "de": {
+          "original": "We'll show you how to work on your base defenses, traps and set-ups before charging into action. Go under, go over and go around. Put the enemy down, destroy their defenses and take their base!",
+          "translation": "Lern, wie du deine Basis mit Fallen bestücken und verteidigen kannst, bevor du dich ins Getümmel stürzt und dich unterirdisch, durch die Luft oder über die Flanke an deine Gegner heranschleichst. Besiege deine Gegner, zerstör ihre Verteidigung und nimm ihre Basis ein!"
+        },
+        "es": {
+          "original": "We'll show you how to work on your base defenses, traps and set-ups before charging into action. Go under, go over and go around. Put the enemy down, destroy their defenses and take their base!",
+          "translation": "Aprende a mejorar las defensas y a optimizar la colocación de trampas antes de lanzarte a la acción.\n¡Acaba con el enemigo, elimina sus defensas y destruye su núcleo!"
+        },
+        "fr": {
+          "original": "We'll show you how to work on your base defenses, traps and set-ups before charging into action. Go under, go over and go around. Put the enemy down, destroy their defenses and take their base!",
+          "translation": "Nous vous montrerons comment établir les défenses de votre base, installer des pièges et semer des embûches avant de lancer l'offensive en passant par les airs, sous terre, ou par les flancs. Mettez les ennemis à genoux, détruisez leurs défenses et emparez-vous de leur base !"
+        },
+        "pt": {
+          "original": "We'll show you how to work on your base defenses, traps and set-ups before charging into action. Go under, go over and go around. Put the enemy down, destroy their defenses and take their base!",
+          "translation": "Vamos mostrar a você como desenvolver suas bases de defesa, armadilhas e estruturas antes de partir para a ação. Acabe com o inimigo, destrua suas defesas e tome sua base!"
+        },
+        "ru": {
+          "original": "We'll show you how to work on your base defenses, traps and set-ups before charging into action. Go under, go over and go around. Put the enemy down, destroy their defenses and take their base!",
+          "translation": "Мы покажем, как создавать оборону базы, ставить ловушки и другие устройства, прежде чем идти в бой. Иди верхом, низом или посередине. Ликвидируй врагов, уничтожай их оборону и захватывай их базу!"
+        }
+      },
+      "text": "We'll show you how to work on your base defenses, traps and set-ups before charging into action. Go under, go over and go around. Put the enemy down, destroy their defenses and take their base!"
+    },
+    "learn_how_to_play_the_game": {
+      "data": {
+        "de": {
+          "original": "LEARN HOW TO PLAY THE GAME",
+          "translation": "SO SPIELST DU"
+        },
+        "es": {
+          "original": "LEARN HOW TO PLAY THE GAME",
+          "translation": "APRENDE A JUGAR"
+        },
+        "fr": {
+          "original": "LEARN HOW TO PLAY THE GAME",
+          "translation": "APPRENEZ À MAÎTRISER LES BASES DU JEU !"
+        },
+        "pt": {
+          "original": "LEARN HOW TO PLAY THE GAME",
+          "translation": "APRENDA A JOGAR"
+        },
+        "ru": {
+          "original": "LEARN HOW TO PLAY THE GAME",
+          "translation": "ОБУЧЕНИЕ ИГРЕ"
+        }
+      },
+      "text": "LEARN HOW TO PLAY THE GAME"
+    },
+    "learn_page_ability": {
+      "data": {
+        "de": {
+          "original": "ABILITY",
+          "translation": "FÄHIGKEIT"
+        },
+        "es": {
+          "original": "ABILITY",
+          "translation": "DESTREZA"
+        },
+        "fr": {
+          "original": "ABILITY",
+          "translation": "CAPACITÉ"
+        },
+        "pt": {
+          "original": "ABILITY",
+          "translation": "HABILIDADE"
+        },
+        "ru": {
+          "original": "ABILITY",
+          "translation": "СПОСОБНОСТЬ"
+        }
+      },
+      "text": "ABILITY"
+    },
+    "learn_page_ability_active": {
+      "data": {
+        "de": {
+          "original": "ACTIVE",
+          "translation": "AKTIV"
+        },
+        "es": {
+          "original": "ACTIVE",
+          "translation": "ACTIVO"
+        },
+        "fr": {
+          "original": "ACTIVE",
+          "translation": "ACTIF"
+        },
+        "pt": {
+          "original": "ACTIVE",
+          "translation": "ATIVA"
+        },
+        "ru": {
+          "original": "ACTIVE",
+          "translation": "АКТИВНАЯ"
+        }
+      },
+      "text": "ACTIVE"
+    },
+    "learn_page_ability_passive": {
+      "data": {
+        "de": {
+          "original": "PASSIVE",
+          "translation": "PASSIV"
+        },
+        "es": {
+          "original": "PASSIVE",
+          "translation": "PASIVO"
+        },
+        "fr": {
+          "original": "PASSIVE",
+          "translation": "PASSIVE"
+        },
+        "pt": {
+          "original": "PASSIVE",
+          "translation": "PASSIVA"
+        },
+        "ru": {
+          "original": "PASSIVE",
+          "translation": "ПАССИВНАЯ"
+        }
+      },
+      "text": "PASSIVE"
+    },
+    "learn_page_special_block": {
+      "data": {
+        "de": {
+          "original": "SPECIAL BLOCK",
+          "translation": "SPEZIALBLOCK"
+        },
+        "es": {
+          "original": "SPECIAL BLOCK",
+          "translation": "BLOQUE ESPECIAL"
+        },
+        "fr": {
+          "original": "SPECIAL BLOCK",
+          "translation": "BLOC SPÉCIAL"
+        },
+        "pt": {
+          "original": "SPECIAL BLOCK",
+          "translation": "BLOCO ESPECIAL"
+        },
+        "ru": {
+          "original": "SPECIAL BLOCK",
+          "translation": "СПЕЦИАЛЬНЫЙ БЛОК"
+        }
+      },
+      "text": "SPECIAL BLOCK"
+    },
+    "learn_page_tool": {
+      "data": {
+        "de": {
+          "original": "TOOL",
+          "translation": "WERKZEUG"
+        },
+        "es": {
+          "original": "TOOL",
+          "translation": "HERRAMIENTA"
+        },
+        "fr": {
+          "original": "TOOL",
+          "translation": "OUTIL"
+        },
+        "pt": {
+          "original": "TOOL",
+          "translation": "FERRAMENTA"
+        },
+        "ru": {
+          "original": "TOOL",
+          "translation": "ИНСТРУМЕНТ"
+        }
+      },
+      "text": "TOOL"
+    },
+    "learn_page_weapon": {
+      "data": {
+        "de": {
+          "original": "WEAPON",
+          "translation": "WAFFE"
+        },
+        "es": {
+          "original": "WEAPON",
+          "translation": "ARMA"
+        },
+        "fr": {
+          "original": "WEAPON",
+          "translation": "ARME"
+        },
+        "pt": {
+          "original": "WEAPON",
+          "translation": "ARMA"
+        },
+        "ru": {
+          "original": "WEAPON",
+          "translation": "ОРУЖИЕ"
+        }
+      },
+      "text": "WEAPON"
+    },
+    "learn_page_weapon_primary": {
+      "data": {
+        "de": {
+          "original": "PRIMARY",
+          "translation": "HAUPTWAFFE"
+        },
+        "es": {
+          "original": "PRIMARY",
+          "translation": "PRINCIPAL"
+        },
+        "fr": {
+          "original": "PRIMARY",
+          "translation": "PRINCIPALE"
+        },
+        "pt": {
+          "original": "PRIMARY",
+          "translation": "PRIMÁRIA"
+        },
+        "ru": {
+          "original": "PRIMARY",
+          "translation": "ОСНОВНОЕ"
+        }
+      },
+      "text": "PRIMARY"
+    },
+    "learn_page_weapon_secondary": {
+      "data": {
+        "de": {
+          "original": "SECONDARY",
+          "translation": "ZWEITWAFFE"
+        },
+        "es": {
+          "original": "SECONDARY",
+          "translation": "SECUNDARIO"
+        },
+        "fr": {
+          "original": "SECONDARY",
+          "translation": "SECONDAIRE"
+        },
+        "pt": {
+          "original": "SECONDARY",
+          "translation": "SECUNDÁRIA"
+        },
+        "ru": {
+          "original": "SECONDARY",
+          "translation": "ДОПОЛНИТЕЛЬНОЕ"
+        }
+      },
+      "text": "SECONDARY"
+    }
+  }
+}

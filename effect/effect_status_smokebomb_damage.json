@@ -1,0 +1,30 @@
+{
+  "_id": "effect_status_smokebomb_damage",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "poisoned": 3
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_acidclouddamage",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "soft_control"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

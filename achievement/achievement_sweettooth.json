@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_sweettooth",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_win_matches": 10
+  },
+  "scope": "public",
+  "steam_tag": "achievement_sweettooth"
+}

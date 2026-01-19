@@ -1,0 +1,85 @@
+{
+  "_id": "unit_device_kira_portal_lvl08",
+  "allow_underwater": false,
+  "base_cost": 475,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 3.5,
+  "can_rotate": false,
+  "category": "unit",
+  "count_limit": {
+    "drop_last": true,
+    "limit": 2,
+    "scope": "owner"
+  },
+  "data": {
+    "type": "portal"
+  },
+  "device_type": "hero",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 150,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "enemy_reward": 200,
+      "mining": true,
+      "player_reward": 250
+    }
+  },
+  "icon_map_editor": "killscroll_turret_icon",
+  "init_effects": [
+    null
+  ],
+  "killscore_icon": "",
+  "labels": [],
+  "level": 1,
+  "material": "material_metal",
+  "minimap_type": "portal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Popstar Portal",
+        "translation": "Popstarportal"
+      },
+      "es": {
+        "original": "Popstar Portal",
+        "translation": "Portal musical"
+      },
+      "fr": {
+        "original": "Popstar Portal",
+        "translation": "Portail de popstar"
+      },
+      "pt": {
+        "original": "Popstar Portal",
+        "translation": "Portal Popstar"
+      },
+      "ru": {
+        "original": "Popstar Portal",
+        "translation": "Портал поп-звезды"
+      }
+    },
+    "text": "Popstar Portal"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/KiraPortal",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

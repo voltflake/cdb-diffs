@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_multimatch_build_15_smallbombs",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "device": "device_generic_bomb",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_bomb_boxer",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_bomb_roly",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 6 Dynamite Blocks over any number of matches",
+        "translation": "Platzier 6 Dynamitblöcke in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Build 6 Dynamite Blocks over any number of matches",
+        "translation": "Coloca 6 dinamitas en una o más partidas"
+      },
+      "fr": {
+        "original": "Build 6 Dynamite Blocks over any number of matches",
+        "translation": "Placer 6 dynamites (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Build 6 Dynamite Blocks over any number of matches",
+        "translation": "Construir 6 blocos de dinamite num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Build 6 Dynamite Blocks over any number of matches",
+        "translation": "Установи 6 динамитов за любое число матчей"
+      }
+    },
+    "text": "Build 6 Dynamite Blocks over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Mad Bomber - Multimatch",
+        "translation": "Badabumm - Multimatch"
+      },
+      "es": {
+        "original": "Mad Bomber - Multimatch",
+        "translation": "Bombardero loco"
+      },
+      "fr": {
+        "original": "Mad Bomber - Multimatch",
+        "translation": "Grenadier fou (multi)"
+      },
+      "pt": {
+        "original": "Mad Bomber - Multimatch",
+        "translation": "Bombardeiro Loucão - Várias Partidas"
+      },
+      "ru": {
+        "original": "Mad Bomber - Multimatch",
+        "translation": "Взрывоголик (несколько боев)"
+      }
+    },
+    "text": "Mad Bomber - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_bomb": 200
+  },
+  "scope": "public",
+  "total_value_required": 6
+}

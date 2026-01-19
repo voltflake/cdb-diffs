@@ -1,0 +1,144 @@
+{
+  "_id": "unit_device_magnus_tesla_coil_lvl06",
+  "allow_underwater": false,
+  "base_cost": 90,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 0.8,
+  "can_rotate": false,
+  "category": "unit",
+  "cost_inc_per_unit": 100,
+  "data": {
+    "attack_delay": 1.25,
+    "attack_effect": {
+      "crit_modifier": 1,
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 0,
+        "world_damage": 10
+      },
+      "type": "damage"
+    },
+    "attack_range": 10,
+    "attack_targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "hit_effect": {
+      "crit_modifier": 1,
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 18,
+        "world_damage": 0
+      },
+      "targeting": {
+        "affected_team": "opponent",
+        "affected_units": [
+          "player"
+        ],
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "damage"
+    },
+    "init_charges": 0,
+    "max_charges": 1,
+    "propagation_effect": {
+      "crit_modifier": 1,
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 0,
+        "world_damage": 5
+      },
+      "type": "damage"
+    },
+    "propagation_range": 10,
+    "type": "tesla_coil"
+  },
+  "device_type": "hero",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": true,
+      "player_reward": 50
+    }
+  },
+  "icon_map_editor": "block_tesla",
+  "init_effects": [
+    "effect_device_immunity_bleed",
+    "effect_device_tesla_coil_on_death",
+    "effect_device_buff_splash_damage_reduction"
+  ],
+  "killscore_icon": "icon_killscore_teslacoil",
+  "labels": [
+    "repairable",
+    "ignore_friendly_fire_crosshair"
+  ],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tesla Coil",
+        "translation": "Teslaspule"
+      },
+      "es": {
+        "original": "Tesla Coil",
+        "translation": "Bobina Tesla"
+      },
+      "fr": {
+        "original": "Tesla Coil",
+        "translation": "Bobine Tesla"
+      },
+      "pt": {
+        "original": "Tesla Coil",
+        "translation": "Bobina de Tesla"
+      },
+      "ru": {
+        "original": "Tesla Coil",
+        "translation": "Катушка Тесла"
+      }
+    },
+    "text": "Tesla Coil"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/TeslaCoil",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

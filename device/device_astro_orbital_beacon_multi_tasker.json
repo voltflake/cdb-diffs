@@ -1,0 +1,65 @@
+{
+  "_id": "device_astro_orbital_beacon_multi_tasker",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Heldenblock. Ein Laserbohrer aus dem All! Er bohrt riesige Löcher durch alles, was im Weg steht."
+      },
+      "es": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Emite un haz de luz que destruye todo lo que lo rodea."
+      },
+      "fr": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Bloc spécial. Une perceuse laser de l'espace ! Capable de forer à travers tout ce qui se trouve sur son passage."
+      },
+      "pt": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Bloco de herói. Furadeira a laser do espaço! Abre um buraco gigante em qualquer coisa em seu caminho."
+      },
+      "ru": {
+        "original": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path.",
+        "translation": "Особый блок. Убей 5 врагов в одном сражении. Можно использовать только устройства."
+      }
+    },
+    "text": "Hero Block. Lazer drill from space! Bores a giant hole through everything in its path."
+  },
+  "device_levels": [
+    "unit_device_astro_orbital_beacon_multi_tasker"
+  ],
+  "full_block": false,
+  "group_key": "device_group_astro_orbital_beacon",
+  "icon": "block_astro_orbital_beacon",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Orbit-Leuchtstrahl"
+      },
+      "es": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Fanal orbital"
+      },
+      "fr": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Dispositif de frappe orbital"
+      },
+      "pt": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Sinalizador Orbital"
+      },
+      "ru": {
+        "original": "Orbital Strike Beacon",
+        "translation": "Непревзойденный стратег"
+      }
+    },
+    "text": "Orbital Strike Beacon"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_win_skills_1",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "win_skills",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win a match with a Skill Role Hero",
+        "translation": "Gewinn ein Match mit einem Profi-Helden."
+      },
+      "es": {
+        "original": "Win a match with a Skill Role Hero",
+        "translation": "Gana una partida con un personaje de la clase Destreza"
+      },
+      "fr": {
+        "original": "Win a match with a Skill Role Hero",
+        "translation": "Remporter une partie avec un héros de la classe « Experts »."
+      },
+      "pt": {
+        "original": "Win a match with a Skill Role Hero",
+        "translation": "Vencer uma partida com um herói no papel de Habilidade"
+      },
+      "ru": {
+        "original": "Win a match with a Skill Role Hero",
+        "translation": "Выиграй сражение героем «Умение»"
+      }
+    },
+    "text": "Win a match with a Skill Role Hero"
+  },
+  "friend_challenge_allowed": false,
+  "label": "skills",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Stay Agile",
+        "translation": "Bleib locker"
+      },
+      "es": {
+        "original": "Stay Agile",
+        "translation": "Hasta la victoria, con destreza"
+      },
+      "fr": {
+        "original": "Stay Agile",
+        "translation": "Agile comme un chat"
+      },
+      "pt": {
+        "original": "Stay Agile",
+        "translation": "Agilidade em Primeiro Lugar"
+      },
+      "ru": {
+        "original": "Stay Agile",
+        "translation": "Не дай себе засохнуть"
+      }
+    },
+    "text": "Stay Agile"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_astro_orbital_beacon": 75
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

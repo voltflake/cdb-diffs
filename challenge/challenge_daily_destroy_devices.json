@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_destroy_devices",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "devices_destroyed",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Destroy as many enemy Device Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Zerstör vor Ablauf der Zeit so viele gegnerische Geräteblöcke, wie du schaffst (Ziel: 15)."
+      },
+      "es": {
+        "original": "Destroy as many enemy Device Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Destruye 15 dispositivos antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Destroy as many enemy Device Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Détruire le plus de dispositifs ennemis avant la fin du chrono (objectif : 15 dispositifs)."
+      },
+      "pt": {
+        "original": "Destroy as many enemy Device Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Destruir o máximo de blocos de dispositivos inimigos que conseguir antes do tempo acabar (Objetivo: 15)"
+      },
+      "ru": {
+        "original": "Destroy as many enemy Device Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Уничтожь максимум устройств (минимум 15) за отведенное время"
+      }
+    },
+    "text": "Destroy as many enemy Device Blocks as you can before the timer runs out (Goal: 15)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "destroy",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Luddite - Daily",
+        "translation": "Technikfeind - Täglich"
+      },
+      "es": {
+        "original": "Luddite - Daily",
+        "translation": "Viva el ludismo"
+      },
+      "fr": {
+        "original": "Luddite - Daily",
+        "translation": "Technophobe (quotidien)"
+      },
+      "pt": {
+        "original": "Luddite - Daily",
+        "translation": "Ludita - Diário"
+      },
+      "ru": {
+        "original": "Luddite - Daily",
+        "translation": "Ретроград (24 часа)"
+      }
+    },
+    "text": "Luddite - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_nuke_bomb": 400
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

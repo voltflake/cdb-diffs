@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_multimatch_build_30_beartrap",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "device": "device_generic_bear_trap",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_bear_trap_astro",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Platzier 30 Bärenfallen."
+      },
+      "es": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Coloca 30 trampas metálicas"
+      },
+      "fr": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Placer 30 pièges à ours."
+      },
+      "pt": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Construir 30 blocos de armadilha para ursos"
+      },
+      "ru": {
+        "original": "Build 30 Bear Trap Blocks",
+        "translation": "Сооруди 30 медвежьих капканов"
+      }
+    },
+    "text": "Build 30 Bear Trap Blocks"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Wo ist der Honig? - Multimatch"
+      },
+      "es": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Trampas para osos"
+      },
+      "fr": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "La peau de l'ours (multi)"
+      },
+      "pt": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Cadê o Mel? - Várias Partidas"
+      },
+      "ru": {
+        "original": "Where's The Honey - Multimatch",
+        "translation": "Кто съел весь мед? (несколько боев)"
+      }
+    },
+    "text": "Where's The Honey - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_bear_trap": 200
+  },
+  "scope": "public",
+  "total_value_required": 30
+}

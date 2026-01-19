@@ -1,0 +1,91 @@
+{
+  "_id": "shop_item_skin_tony_s2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "unit_hero_engineer",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Tony's more than happy to do non-union work at the weekend so long as he's done before game time.",
+        "translation": "Tony hat kein Problem damit, mal in einem anderen Block zu arbeiten, solange er passend zum Spiel wieder zu Hause ist."
+      },
+      "es": {
+        "original": "Tony's more than happy to do non-union work at the weekend so long as he's done before game time.",
+        "translation": "Tony no tiene problemas en trabajar los fines de semana, siempre y cuando no termine muy tarde y le quede tiempo para jugar videojuegos con sus amigos."
+      },
+      "fr": {
+        "original": "Tony's more than happy to do non-union work at the weekend so long as he's done before game time.",
+        "translation": "Tony est content de laisser son travail de syndicaliste de côté durant le week-end tant qu'il est prêt pour la prochaine partie."
+      },
+      "pt": {
+        "original": "Tony's more than happy to do non-union work at the weekend so long as he's done before game time.",
+        "translation": "Tony fica contente em trabalhar fora do sindicato no fim de semana, desde que termine antes da hora do jogo."
+      },
+      "ru": {
+        "original": "Tony's more than happy to do non-union work at the weekend so long as he's done before game time.",
+        "translation": "Tony с удовольствием берет работу на выходные, если, конечно, ее можно закончить до начала игры."
+      }
+    },
+    "text": "Tony's more than happy to do non-union work at the weekend so long as he's done before game time."
+  },
+  "featured_image": "shop_tony_s2_featured",
+  "free_to_try": false,
+  "image": "shop_tony_s2",
+  "is_new": false,
+  "items": [
+    "skin_engineer_s2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Weekend Tony",
+        "translation": "Wochenend-Tony"
+      },
+      "es": {
+        "original": "Weekend Tony",
+        "translation": "Tony de fin de semana"
+      },
+      "fr": {
+        "original": "Weekend Tony",
+        "translation": "Tony en week-end"
+      },
+      "pt": {
+        "original": "Weekend Tony",
+        "translation": "Tony Dominical"
+      },
+      "ru": {
+        "original": "Weekend Tony",
+        "translation": "Воскресный Tony"
+      }
+    },
+    "text": "Weekend Tony"
+  },
+  "price_virtual": 0,
+  "release_date": "2014-12-20T12:00:00",
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    },
+    "text": "Excellent Skin"
+  }
+}

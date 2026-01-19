@@ -1,0 +1,92 @@
+{
+  "_id": "perk_def_greedy",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Earn 25% more Bricks  / All build times are 10% longer",
+        "translation": "25 % mehr Ziegel erhalten / Alle Bauzeiten sind um 10 % länger"
+      },
+      "es": {
+        "original": "Earn 25% more Bricks  / All build times are 10% longer",
+        "translation": "Gana un 25 % más de ladrillos / Todos los tiempos de construcción son un 10 % más largos"
+      },
+      "fr": {
+        "original": "Earn 25% more Bricks  / All build times are 10% longer",
+        "translation": "Gagnez 25 % de briques supplémentaires / Tous les temps de construction sont augmentés de 10 %"
+      },
+      "pt": {
+        "original": "Earn 25% more Bricks  / All build times are 10% longer",
+        "translation": "Ganhe 25 % mais tijolos / Todos os tempos de construção são 10 % mais longos"
+      },
+      "ru": {
+        "original": "Earn 25% more Bricks  / All build times are 10% longer",
+        "translation": "Получайте на 25 % больше кирпичей / Время строительства увеличено на 10 %"
+      }
+    },
+    "text": "Earn 25% more Bricks  / All build times are 10% longer"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "",
+        "translation": ""
+      },
+      "es": {
+        "original": "",
+        "translation": ""
+      },
+      "fr": {
+        "original": "",
+        "translation": ""
+      },
+      "pt": {
+        "original": "",
+        "translation": ""
+      },
+      "ru": {
+        "original": "",
+        "translation": ""
+      }
+    },
+    "text": ""
+  },
+  "icon": "shop_perk_def_greedy",
+  "label": "greedy",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Greedy",
+        "translation": "Völlerei"
+      },
+      "es": {
+        "original": "Greedy",
+        "translation": "Avaricia"
+      },
+      "fr": {
+        "original": "Greedy",
+        "translation": "Toujours plus"
+      },
+      "pt": {
+        "original": "Greedy",
+        "translation": "Ganância"
+      },
+      "ru": {
+        "original": "Greedy",
+        "translation": "Жадина"
+      }
+    },
+    "text": "Greedy"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_greedy"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "ability_abe_avalanche_yury_n_ice",
+  "behavior": {
+    "application": {
+      "projectile_key": "projectile_abe_avalanche_marker",
+      "speed": 10,
+      "type": "projectile"
+    },
+    "hit_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "instant": [
+        {
+          "type": "unit_spawn",
+          "unit_key": "unit_dummy_abe_avalanche_yury_n_ice"
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 45,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public"
+}

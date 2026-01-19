@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_brawn_nemesis",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You beat the bullies!",
+        "translation": "Du bist besser als die Muskelprotze!"
+      },
+      "es": {
+        "original": "You beat the bullies!",
+        "translation": "¡Le ganaste a los pandilleros!"
+      },
+      "fr": {
+        "original": "You beat the bullies!",
+        "translation": "Vous avez vaincu les brutes !"
+      },
+      "pt": {
+        "original": "You beat the bullies!",
+        "translation": "Você detonou os valentões!"
+      },
+      "ru": {
+        "original": "You beat the bullies!",
+        "translation": "Одержана победа над хулиганами!"
+      }
+    },
+    "text": "You beat the bullies!"
+  },
+  "icon": "medal_brain",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Brawn Nemesis",
+        "translation": "Kraftpaket-Nemesis"
+      },
+      "es": {
+        "original": "Brawn Nemesis",
+        "translation": "Némesis de los forzudos"
+      },
+      "fr": {
+        "original": "Brawn Nemesis",
+        "translation": "Fléau des muscles"
+      },
+      "pt": {
+        "original": "Brawn Nemesis",
+        "translation": "Nêmesis Muscular"
+      },
+      "ru": {
+        "original": "Brawn Nemesis",
+        "translation": "Возмездие сильным"
+      }
+    },
+    "text": "Brawn Nemesis"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damage_brawn": 1,
+    "kill_brawn": 20
+  }
+}

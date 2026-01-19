@@ -1,0 +1,31 @@
+{
+  "_id": "rubble_generic_heal_station",
+  "category": "rubble",
+  "icon": "rubble_generic_heal_station",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Heal Station",
+        "translation": "Heilstation"
+      },
+      "es": {
+        "original": "Heal Station",
+        "translation": "Bloque curativo"
+      },
+      "fr": {
+        "original": "Heal Station",
+        "translation": "Station de soins"
+      },
+      "pt": {
+        "original": "Heal Station",
+        "translation": "Estação de Cura"
+      },
+      "ru": {
+        "original": "Heal Station",
+        "translation": "Лечебный блок"
+      }
+    },
+    "text": "Heal Station"
+  },
+  "scope": "public"
+}

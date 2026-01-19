@@ -1,0 +1,16 @@
+{
+  "_id": "effect_shield_debris_spawn_sc",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "type": "unit_spawn",
+      "unit_key": "unit_shield_debris_sc"
+    },
+    "type": "on_death"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

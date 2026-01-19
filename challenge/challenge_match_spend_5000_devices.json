@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_spend_5000_devices",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "devices_built_resource",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Verwende in einem Match 1.750 Bausteine auf Geräteblöcke."
+      },
+      "es": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Gasta 1750 cubos en dispositivos en una partida"
+      },
+      "fr": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Dépenser 1 750 briques en dispositifs en une partie."
+      },
+      "pt": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Gastar 1.750 tijolos em blocos de dispositivos em uma única partida"
+      },
+      "ru": {
+        "original": "Spend 1,750 Bricks on Device Blocks in a single match",
+        "translation": "Потрать 1750 кирпичей в одном сражении на изготовление устройств"
+      }
+    },
+    "text": "Spend 1,750 Bricks on Device Blocks in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "spend",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Toolmaker",
+        "translation": "Gerätespezialist"
+      },
+      "es": {
+        "original": "Toolmaker",
+        "translation": "Fabricante de herramientas"
+      },
+      "fr": {
+        "original": "Toolmaker",
+        "translation": "Outilleur"
+      },
+      "pt": {
+        "original": "Toolmaker",
+        "translation": "Ferramenteiro"
+      },
+      "ru": {
+        "original": "Toolmaker",
+        "translation": "Инженер"
+      }
+    },
+    "text": "Toolmaker"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_force_gate": 100
+  },
+  "scope": "public",
+  "total_value_required": 1750
+}

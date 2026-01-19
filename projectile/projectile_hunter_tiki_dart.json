@@ -1,0 +1,13 @@
+{
+  "_id": "projectile_hunter_tiki_dart",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": false,
+    "timeout": 0.1,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/TikiDart",
+  "scope": "public"
+}

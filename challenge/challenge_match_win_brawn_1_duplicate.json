@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_win_brawn_1_duplicate",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "win_brawn",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win a match with a Brawn Role Hero",
+        "translation": "Gewinn ein Match mit einem Kraftpaket-Helden."
+      },
+      "es": {
+        "original": "Win a match with a Brawn Role Hero",
+        "translation": "Gana una partida con un personaje de la clase Fuerza"
+      },
+      "fr": {
+        "original": "Win a match with a Brawn Role Hero",
+        "translation": "Remporter une partie avec un héros de la classe « Muscles »."
+      },
+      "pt": {
+        "original": "Win a match with a Brawn Role Hero",
+        "translation": "Vencer uma partida com um herói no papel de Força"
+      },
+      "ru": {
+        "original": "Win a match with a Brawn Role Hero",
+        "translation": "Выиграй сражение героем «Сила»"
+      }
+    },
+    "text": "Win a match with a Brawn Role Hero"
+  },
+  "friend_challenge_allowed": false,
+  "label": "brawn",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Move Out",
+        "translation": "Auf geht's!"
+      },
+      "es": {
+        "original": "Move Out",
+        "translation": "Hasta la victoria, con fuerza"
+      },
+      "fr": {
+        "original": "Move Out",
+        "translation": "Guerre de mouvement"
+      },
+      "pt": {
+        "original": "Move Out",
+        "translation": "Ofensiva"
+      },
+      "ru": {
+        "original": "Move Out",
+        "translation": "В атаку!"
+      }
+    },
+    "text": "Move Out"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_cogwheel_mortar": 75
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

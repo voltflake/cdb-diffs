@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_kreepy_psycho_circus",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "+3 Sekunden Dauer der aktiven Fähigkeit 'Killerclown' / +5 Sekunden Aufladezeit der aktiven Fähigkeit 'Killerclown'"
+      },
+      "es": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "+3 segundos duración de la destreza Broma malévola / +5 segundos tiempo de recarga de la destreza activa"
+      },
+      "fr": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "Clown tueur – Durée : +3 sec. / Clown tueur – Temps de rechargement : +5 sec."
+      },
+      "pt": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "Aumenta a duração da habilidade ativa Palhaçada Apavorante em 3 segundo / Aumenta o tempo de espera da Habilidade Ativa Palhaçada Apavorante em 5 segundos"
+      },
+      "ru": {
+        "original": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 5 seconds",
+        "translation": "Увеличивает длительность активной способности Убийца-клоун на 3 сек. / Увеличивает перезарядку активной способности Убийца-клоун на 5 сек."
+      }
+    },
+    "text": "Increases the duration of the Killer Klown Active Ability by 3 seconds / Increases the duration of the Killer Klown Active Ability cooldown by 9 seconds"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_kreepy_psycho_circus",
+  "is_new": false,
+  "items": [
+    "perk_hero_kreepy_psycho_circus"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Psycho Circus III",
+        "translation": "Psychozirkus III"
+      },
+      "es": {
+        "original": "Psycho Circus III",
+        "translation": "Circópata III"
+      },
+      "fr": {
+        "original": "Psycho Circus III",
+        "translation": "Psycho-clown III"
+      },
+      "pt": {
+        "original": "Psycho Circus III",
+        "translation": "Armando o Circo III"
+      },
+      "ru": {
+        "original": "Psycho Circus III",
+        "translation": "Парад уродов III"
+      }
+    },
+    "text": "Psycho Circus"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

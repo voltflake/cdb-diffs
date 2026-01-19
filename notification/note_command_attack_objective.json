@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_attack_objective",
+  "category": "notification",
+  "minimap_notify_prefab": "Offensive",
+  "player_notify_sound": "command_going_offensive",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER>: Attack the objective",
+        "translation": "<PLAYER>: Greift das Angriffsziel an!"
+      },
+      "es": {
+        "original": "<PLAYER>: Attack the objective",
+        "translation": "<PLAYER> atacará el objetivo"
+      },
+      "fr": {
+        "original": "<PLAYER>: Attack the objective",
+        "translation": "<PLAYER> : attaquez l'objectif"
+      },
+      "pt": {
+        "original": "<PLAYER>: Attack the objective",
+        "translation": "<PLAYER>: Ataque o objetivo"
+      },
+      "ru": {
+        "original": "<PLAYER>: Attack the objective",
+        "translation": "<PLAYER>: Атакуйте цель"
+      }
+    },
+    "text": "<PLAYER>: Attack the objective"
+  },
+  "world_notify_icon": "wsi_offensive"
+}

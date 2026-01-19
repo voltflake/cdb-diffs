@@ -1,0 +1,13 @@
+{
+  "_id": "impact_cogwheel_beacon_land",
+  "affect_material": false,
+  "category": "impact",
+  "hit_sound": {
+    "container_name": "blocks_mortar",
+    "event_name": "beacon_land"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "none",
+  "positive": true,
+  "scope": "public"
+}

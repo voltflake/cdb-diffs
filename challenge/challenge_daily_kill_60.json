@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_kill_60",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "kills",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Kill 60 enemy Heroes before the timer runs out",
+        "translation": "[Draft] Töte vor Ablauf der Zeit 60 Gegner."
+      },
+      "es": {
+        "original": "[Draft] Kill 60 enemy Heroes before the timer runs out",
+        "translation": "[DRAFT] Mata a 60 enemigos antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "[Draft] Kill 60 enemy Heroes before the timer runs out",
+        "translation": "[Draft] Faire 60 victimes avant la fin du chrono."
+      },
+      "pt": {
+        "original": "[Draft] Kill 60 enemy Heroes before the timer runs out",
+        "translation": "[Draft] Matar 60 jogadores inimigos antes do tempo acabar"
+      },
+      "ru": {
+        "original": "[Draft] Kill 60 enemy Heroes before the timer runs out",
+        "translation": "[Draft] Убей 60 вражеских героев за отведенное время"
+      }
+    },
+    "text": "[Draft] Kill 60 enemy Heroes before the timer runs out"
+  },
+  "friend_challenge_allowed": true,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Kill Daily",
+        "translation": "[Draft] Tägliche Kills"
+      },
+      "es": {
+        "original": "[Draft] Kill Daily",
+        "translation": "[DRAFT] Aniquilación diaria"
+      },
+      "fr": {
+        "original": "[Draft] Kill Daily",
+        "translation": "[Draft] Nombre de victimes (par jour)"
+      },
+      "pt": {
+        "original": "[Draft] Kill Daily",
+        "translation": "[Draft] Matar Diariamente"
+      },
+      "ru": {
+        "original": "[Draft] Kill Daily",
+        "translation": "[Draft] Судный день"
+      }
+    },
+    "text": "[Draft] Kill Daily"
+  },
+  "random_weight": 75,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_crate": 400
+  },
+  "scope": "public",
+  "total_value_required": 60
+}

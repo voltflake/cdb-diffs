@@ -1,0 +1,32 @@
+{
+  "_id": "projectile_sarge_rpg_rocket",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "no_penetration": true,
+    "timeout": 2,
+    "trigger_radius": 0.05,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 10,
+    "name": "AttachmentNode_RocketLauncher",
+    "offset": {
+      "x": 0,
+      "y": 0.126,
+      "z": 1.098
+    }
+  },
+  "prefab": "Prefabs/Projectiles/Rocket",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 10,
+    "name": "AttachmentNode_RocketLauncher",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0.933
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "effect_status_rooted_bear_trap_lvl05",
+  "category": "effect",
+  "duration": 1.6,
+  "effect": {
+    "buffs": {
+      "root": 1
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_stunned",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative"
+  },
+  "labels": [
+    "hard_control"
+  ],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/SSAbilityStunned",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/SSAbilityStunned",
+  "scope": "public",
+  "scores": 15
+}

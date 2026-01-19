@@ -1,0 +1,131 @@
+{
+  "_id": "block_bear_trap_astro_lvl04",
+  "base_cost": 38,
+  "block_id": 848,
+  "build_time": 0.3,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": true,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 30,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 2
+  },
+  "killscore_icon": "icon_killscore_beartrap",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 25,
+    "mining": true,
+    "player_reward": 25
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "enter_effect": {
+      "effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_rooted_bear_trap_lvl01"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": true,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 50,
+              "world_damage": 500
+            },
+            "targeting": {
+              "affected_team": "opponent",
+              "affected_units": [
+                "player"
+              ],
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "damage"
+          }
+        ],
+        "targeting": {
+          "affected_team": "opponent",
+          "affected_units": [
+            "player"
+          ],
+          "caster_owned_only": false,
+          "ignore_caster": false
+        },
+        "type": "bunch"
+      },
+      "target_self": true,
+      "target_unit": true
+    },
+    "trigger_team": "opponent",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_beartrap_astro",
+        "is_back": false,
+        "is_bottom": false,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Electro Lazer Trap",
+              "translation": "Schocklaserfalle"
+            },
+            "es": {
+              "original": "Electro Lazer Trap",
+              "translation": "Trampa láser"
+            },
+            "fr": {
+              "original": "Electro Lazer Trap",
+              "translation": "Piège électro-laser"
+            },
+            "pt": {
+              "original": "Electro Lazer Trap",
+              "translation": "Armadilha Eletrolaser"
+            },
+            "ru": {
+              "original": "Electro Lazer Trap",
+              "translation": "Лазерная ловушка"
+            }
+          },
+          "text": "Electro Lazer Trap"
+        },
+        "prefab": "Prefabs/Blocks/BearTrapAstro"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

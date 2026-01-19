@@ -1,0 +1,28 @@
+{
+  "_id": "effect_device_tesla_coil_on_death",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 25,
+        "world_damage": 0
+      },
+      "impact": "impact_magnus_ball_lightning",
+      "radius": 2,
+      "type": "splash_damage",
+      "unit_const_effects": [],
+      "unit_inst_effects": []
+    },
+    "type": "on_death"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

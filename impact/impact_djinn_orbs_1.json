@@ -1,0 +1,15 @@
+{
+  "_id": "impact_djinn_orbs_1",
+  "affect_material": true,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/DjinnOrbsPrimaryHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/DjinnOrbsPrimaryHit",
+  "hit_sound": {
+    "container_name": "earth_orbs",
+    "event_name": "primary_impact"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "explosion",
+  "positive": false,
+  "scope": "public"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "note_teammate_need_help",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> needs help!",
+        "translation": "<PLAYER> braucht Hilfe!"
+      },
+      "es": {
+        "original": "<PLAYER> needs help!",
+        "translation": "<PLAYER> pide ayuda"
+      },
+      "fr": {
+        "original": "<PLAYER> needs help!",
+        "translation": "<PLAYER> a besoin d'aide !"
+      },
+      "pt": {
+        "original": "<PLAYER> needs help!",
+        "translation": "<PLAYER> precisa de ajuda!"
+      },
+      "ru": {
+        "original": "<PLAYER> needs help!",
+        "translation": "<PLAYER>\nнуждается в помощи!"
+      }
+    },
+    "text": "<PLAYER> needs help!"
+  },
+  "world_notify_icon": "wsi_help"
+}

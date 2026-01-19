@@ -1,0 +1,22 @@
+{
+  "_id": "material_brick",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_brick",
+  "block_falling_impact_sound": "Play_brick_impact",
+  "category": "material",
+  "create_sound": {
+    "container_name": "blocks_brick",
+    "event_name": "place"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_brick",
+  "destroy_sound": {
+    "container_name": "blocks_brick",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Stone",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_brick",
+  "impact_sound": {
+    "container_name": "blocks_brick",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

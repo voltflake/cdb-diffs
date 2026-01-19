@@ -1,0 +1,32 @@
+{
+  "_id": "projectile_trondson_kobold_lamps_secondary",
+  "behaviour": {
+    "collide_with": "both",
+    "gravity": 18,
+    "hit_on_timeout": true,
+    "timeout": 3,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 10,
+    "name": "CameraRoot",
+    "offset": {
+      "x": 0.2,
+      "y": 0.5,
+      "z": 0
+    }
+  },
+  "prefab": "Prefabs/Projectiles/TrondsonKoboldLampsProjectileSecondary",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 10,
+    "name": "AttachmentNode_RigthHand",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "_id": "unit_hero_hunter",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_hunter_spot_prey_targeted",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_skills",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_generic_bear_trap",
+      "device_block_brick",
+      "device_block_false",
+      "device_block_bounce",
+      "device_block_fast_movement"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_hunter_blade",
+      "gear_hunter_rifle",
+      "gear_hunter_revolver"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Expose enemies in the targeted area.",
+              "translation": "Entlarve Gegner im Zielbereich!"
+            },
+            "es": {
+              "original": "Expose enemies in the targeted area.",
+              "translation": "Revela los enemigos de la zona atacada."
+            },
+            "fr": {
+              "original": "Expose enemies in the targeted area.",
+              "translation": "Expose les ennemis situés dans la zone ciblée."
+            },
+            "pt": {
+              "original": "Expose enemies in the targeted area.",
+              "translation": "Expõe inimigos na área selecionada."
+            },
+            "ru": {
+              "original": "Expose enemies in the targeted area.",
+              "translation": "Позволяет обнаружить врагов в заданной области."
+            }
+          },
+          "text": "Expose enemies in the targeted area."
+        },
+        "icon": "activeability_icon_spotprey",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Spot Prey",
+              "translation": "Zielerfassung"
+            },
+            "es": {
+              "original": "Spot Prey",
+              "translation": "Localizador de presas"
+            },
+            "fr": {
+              "original": "Spot Prey",
+              "translation": "Ciblage de proie"
+            },
+            "pt": {
+              "original": "Spot Prey",
+              "translation": "Localizador de Presas"
+            },
+            "ru": {
+              "original": "Spot Prey",
+              "translation": "Зоркий глаз"
+            }
+          },
+          "text": "Spot Prey"
+        }
+      },
+      "construction": 0.5,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Schwierigkeit: Mittel"
+          },
+          "es": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Nivel: Intermedio"
+          },
+          "fr": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Difficulté : intermédiaire"
+          },
+          "pt": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Dificuldade: Intermediária"
+          },
+          "ru": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Сложность: любитель"
+          }
+        },
+        "text": "Difficulty: Intermediate"
+      },
+      "difficulty": "easy",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Berserker | Distanz | Versorgung"
+          },
+          "es": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Utilidad | Alcance | Exterminio"
+          },
+          "fr": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Dégâts | Portée | Support"
+          },
+          "pt": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Extermínio | Ataque à Distância | Utilitários"
+          },
+          "ru": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Убийца | Дальний бой | Универсальность"
+          }
+        },
+        "text": "Slayer | Range | Utility"
+      },
+      "icon_portrait": "portrait_longshot",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_longshott_sk1",
+      "icon_portrait_profile": "shop_hunter",
+      "learning_video": "hero_nigel.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "From a forgotten corner of the old empire comes a gent who got lost up-stream and went seriously native! Nigel used to hunt big game but now he’s hunting you! A skilled marksman and trapper who can also get savage with a machete at close-quarters. Whether it's bushcraft or witchcraft we don’t know, but Nigel has surprises for the unprepared.",
+            "translation": "Dieser Gentleman hat sich in einem vergessenen Teil des alten Weltreichs verirrt und sich unter die Eingeborenen gemischt. Sonst jagt Nigel Großwild, doch jetzt jagt er dich! Er ist ein sehr guter Scharfschütze und Fallenleger, aber auch mit der Machete tödlich. Ob es Überlebenskunst oder Hexerei ist, wissen wir nicht, aber Nigel hat für die Unvorbereiteten immer eine Überraschung parat."
+          },
+          "es": {
+            "original": "From a forgotten corner of the old empire comes a gent who got lost up-stream and went seriously native! Nigel used to hunt big game but now he’s hunting you! A skilled marksman and trapper who can also get savage with a machete at close-quarters. Whether it's bushcraft or witchcraft we don’t know, but Nigel has surprises for the unprepared.",
+            "translation": "Para este cazador experto, eres la próxima presa de su colección... ¡y no podrás escapar! Es el francotirador por excelencia del juego y gracias a su destreza pasiva recarga con el doble de rapidez cada vez que mata a alguien. Además, con su destreza activa puede divisar a sus enemigos con tanta facilidad como si se tratara de gorilas en la nieve. Pero no sólo se dedica a la caza mayor y apuntar desde lejos: también da pelea en el combate cuerpo a cuerpo con su machete."
+          },
+          "fr": {
+            "original": "From a forgotten corner of the old empire comes a gent who got lost up-stream and went seriously native! Nigel used to hunt big game but now he’s hunting you! A skilled marksman and trapper who can also get savage with a machete at close-quarters. Whether it's bushcraft or witchcraft we don’t know, but Nigel has surprises for the unprepared.",
+            "translation": "Sorti tout droit de l'époque victorienne, ce gentleman s'est perdu en cours de route et ne fait désormais plus qu'un avec son environnement ! Autrefois, il chassait le gros gibier. Maintenant, c'est vous qu'il pourchasse ! Ce tireur d'élite peut aussi faire un carnage à la machette en combat rapproché. Que ce soit grâce à ses techniques de survie ou ses connaissances en sorcellerie, Nigel a plus d'un tour dans son sac."
+          },
+          "pt": {
+            "original": "From a forgotten corner of the old empire comes a gent who got lost up-stream and went seriously native! Nigel used to hunt big game but now he’s hunting you! A skilled marksman and trapper who can also get savage with a machete at close-quarters. Whether it's bushcraft or witchcraft we don’t know, but Nigel has surprises for the unprepared.",
+            "translation": "De um lugar esquecido do velho império, vem um cavalheiro que se fundiu com a natureza. Nigel costumava caçar grandes animais, mas agora ele vai caçar você! Um atirador experiente que sabe montar ótimas armadilhas, além de se tornar um selvagem com um facão quando alguém chega perto demais. Com seus conhecimentos de sobrevivência na selva, Nigel é cheio de surpresas para os despreparados."
+          },
+          "ru": {
+            "original": "From a forgotten corner of the old empire comes a gent who got lost up-stream and went seriously native! Nigel used to hunt big game but now he’s hunting you! A skilled marksman and trapper who can also get savage with a machete at close-quarters. Whether it's bushcraft or witchcraft we don’t know, but Nigel has surprises for the unprepared.",
+            "translation": "Этот старый джентльмен появился из затерянных уголков старой империи! Nigel когда-то охотился на крупную дичь, а теперь охотится на вас! Опытный стрелок и зверолов, который с мачете в руке становится особенно опасен. Какое бы колдовство ни было ему ведомо, Nigel явно может удивить неподготовленных."
+          }
+        },
+        "text": "From a forgotten corner of the old empire comes a gent who got lost up-stream and went seriously native! Nigel used to hunt big game but now he’s hunting you! A skilled marksman and trapper who can also get savage with a machete at close-quarters. Whether it's bushcraft or witchcraft we don’t know, but Nigel has surprises for the unprepared."
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Big Game Hunter",
+            "translation": "Der Großwildjäger"
+          },
+          "es": {
+            "original": "Big Game Hunter",
+            "translation": "Cazador experto"
+          },
+          "fr": {
+            "original": "Big Game Hunter",
+            "translation": "Chasseur de gros gibier"
+          },
+          "pt": {
+            "original": "Big Game Hunter",
+            "translation": "Caçador Experiente"
+          },
+          "ru": {
+            "original": "Big Game Hunter",
+            "translation": "Опытный охотник"
+          }
+        },
+        "text": "Big Game Hunter"
+      },
+      "mobility": 0.5,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Each Hero on Nigel's team is awarded 100 bonus Bricks every time Nigel kills an enemy.",
+              "translation": "Jedes Mal, wenn Nigel einen Gegner tötet, erhalten alle Helden in Nigels Team 100 Bonusbausteine."
+            },
+            "es": {
+              "original": "Each Hero on Nigel's team is awarded 100 bonus Bricks every time Nigel kills an enemy.",
+              "translation": "Cada vez que Nigel mata un enemigo, cada miembro de su equipo recibe 100 cubos extras."
+            },
+            "fr": {
+              "original": "Each Hero on Nigel's team is awarded 100 bonus Bricks every time Nigel kills an enemy.",
+              "translation": "Chaque héros de l'équipe de Nigel remporte 100 briques bonus chaque fois que Nigel abat un héros de l'équipe adverse."
+            },
+            "pt": {
+              "original": "Each Hero on Nigel's team is awarded 100 bonus Bricks every time Nigel kills an enemy.",
+              "translation": "Cada herói da equipe de Nigel recebe 100 tijolos de bônus cada vez que Nigel mata um inimigo."
+            },
+            "ru": {
+              "original": "Each Hero on Nigel's team is awarded 100 bonus Bricks every time Nigel kills an enemy.",
+              "translation": "Каждый герой команды Nigel получает 100 бонусных кирпичей каждый раз, как Nigel убивает врага."
+            }
+          },
+          "text": "Each Hero on Nigel's team is awarded 100 bonus Bricks every time Nigel kills an enemy."
+        },
+        "icon": "passive_longshot_spotted",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Bounty",
+              "translation": "Kopfgeld"
+            },
+            "es": {
+              "original": "Bounty",
+              "translation": "Cazarrecompensas"
+            },
+            "fr": {
+              "original": "Bounty",
+              "translation": "Abondance de butin"
+            },
+            "pt": {
+              "original": "Bounty",
+              "translation": "Caçador de Recompensas"
+            },
+            "ru": {
+              "original": "Bounty",
+              "translation": "Нажива"
+            }
+          },
+          "text": "Bounty"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.4
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_hunter_bounty"
+    ],
+    "run_speed": 3.5,
+    "skins": [
+      "skin_hunter_s1",
+      "skin_hunter_s2",
+      "skin_hunter_s3",
+      "skin_hunter_s4",
+      "skin_hunter_s5",
+      "skin_hunter_s6"
+    ],
+    "special_devices": [
+      "device_hunter_tiki"
+    ],
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Spotter"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_hunter_spotter"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Tea Chest Crate"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_hunter",
+          "badge_icon_hunter_tea_chest_crate"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Man Of Style"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_hunter_man_of_taste"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Barrel O' TNT"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_large_bomb_hunter",
+          "badge_icon_hunter_barrel_o_tnt"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Baroque Style"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_hunter_pith"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Binoculars"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_hunter_binocs"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Hero Hunter"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_hunter_hero_hunter"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_hunter_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: On The Hunt"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_hunter_on_the_hunt"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Ancestral Baroque"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_hunter_baroque_style_gold"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Mustache Cream"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_hunter_mustache_cream"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title The Most Dangerous Game"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_hunter_the_most_dangerous_game"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_sniper",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nigel Purdey-Longshott ",
+        "translation": "Nigel Purdey-Longshott"
+      },
+      "es": {
+        "original": "Nigel Purdey-Longshott ",
+        "translation": "Nigel Purdey-Longshott"
+      },
+      "fr": {
+        "original": "Nigel Purdey-Longshott ",
+        "translation": "Nigel Purdey-Longshott"
+      },
+      "pt": {
+        "original": "Nigel Purdey-Longshott ",
+        "translation": "Nigel Purdey-Longshott"
+      },
+      "ru": {
+        "original": "Nigel Purdey-Longshott ",
+        "translation": "Nigel Purdey-Longshott"
+      }
+    },
+    "text": "Nigel Purdey-Longshott "
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/Longshot",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

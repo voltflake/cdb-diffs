@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_spend_15000_devices",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "devices_built_resource",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Verwende in egal wie vielen Matchen 5.250 Bausteine auf Geräteblöcke."
+      },
+      "es": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Gasta 5250 cubos en dispositivos en una o más partidas"
+      },
+      "fr": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Dépenser 5 250 briques en dispositifs (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Gastar 5.250 tijolos em blocos de dispositivos num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Spend 5,250 Bricks on Device Blocks over any number of matches",
+        "translation": "Потрать 5250 кирпичей на устройства за любое число матчей"
+      }
+    },
+    "text": "Spend 5,250 Bricks on Device Blocks over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "spend",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Gerätespezialist - Multimatch"
+      },
+      "es": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Fabricante de herramientas"
+      },
+      "fr": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Outilleur (multi)"
+      },
+      "pt": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Ferramenteiro - Várias Partidas"
+      },
+      "ru": {
+        "original": "Toolmaker - Multimatch",
+        "translation": "Инженер (несколько боев)"
+      }
+    },
+    "text": "Toolmaker - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_force_gate": 200
+  },
+  "scope": "public",
+  "total_value_required": 5250
+}

@@ -1,0 +1,308 @@
+{
+  "_id": "map_sr2_stronghold_novice",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 197,
+        "g": 197,
+        "r": 197
+      },
+      {
+        "a": 255,
+        "b": 153,
+        "g": 153,
+        "r": 153
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_stronghold",
+      "barrier_1_team_1": 117.5,
+      "barrier_1_team_2": 138.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.4,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 3.5,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 256,
+      "y": 38,
+      "z": 64
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 39.5,
+          "y": 13,
+          "z": 32.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 216.5,
+          "y": 13,
+          "z": 31.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 128,
+          "y": 9,
+          "z": 32
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 161,
+          "y": 11,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 91,
+          "y": 11,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 101.5,
+          "y": 12.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 75.5,
+          "y": 12.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 101.5,
+          "y": 12.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 98.5,
+          "y": 12.5,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 157.5,
+          "y": 12.5,
+          "z": 24.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 180.5,
+          "y": 12.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 900,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 125,
+          "y": 11,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 131,
+          "y": 11,
+          "z": 7
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 154.5,
+          "y": 12.5,
+          "z": 28.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 154.5,
+          "y": 12.5,
+          "z": 35.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 2700,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      }
+    ],
+    "version": 96
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Take down their walls! One Base.",
+        "translation": "Bringt ihre Mauern zum Einstürzen! Eine Basis."
+      },
+      "en": {
+        "original": "Take down their walls! One Base.",
+        "translation": ""
+      },
+      "es": {
+        "original": "Take down their walls! One Base.",
+        "translation": "¡Derriba las paredes que lo rodean!\nUn núcleo."
+      },
+      "fr": {
+        "original": "Take down their walls! One Base.",
+        "translation": "Prenez les murs d'assaut ! Une base."
+      },
+      "pt": {
+        "original": "Take down their walls! One Base.",
+        "translation": "Derrube as muralhas! Uma Base."
+      },
+      "ru": {
+        "original": "Take down their walls! One Base.",
+        "translation": "Немного настойчивости, и вражеские стены падут. Одна база."
+      }
+    },
+    "text": "Take down their walls! One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-bulwark-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-bulwark-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bulwark",
+        "translation": "Bulwark"
+      },
+      "es": {
+        "original": "Bulwark",
+        "translation": "Bulwark"
+      },
+      "fr": {
+        "original": "Bulwark",
+        "translation": "Bulwark"
+      },
+      "pt": {
+        "original": "Bulwark",
+        "translation": "Bulwark"
+      },
+      "ru": {
+        "original": "Bulwark",
+        "translation": "Bulwark"
+      }
+    },
+    "text": "Bulwark"
+  },
+  "scope": "public"
+}

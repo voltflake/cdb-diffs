@@ -1,0 +1,23 @@
+{
+  "_id": "effect_hero_engineer_hard_hat",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_status_shielded"
+    ],
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "on_building"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

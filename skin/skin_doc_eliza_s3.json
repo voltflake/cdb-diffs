@@ -1,0 +1,49 @@
+{
+  "_id": "skin_doc_eliza_s3",
+  "bundle": "character_eliza",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_eliza"
+  },
+  "fps_bundle": "fps_eliza_s3",
+  "fps_prefab": "Prefabs/Player/ElizaPlayerS3",
+  "hero_key": "unit_hero_doc_eliza",
+  "icon_portrait": "portrait_elizaS3",
+  "icon_portrait_profile": "shop_eliza_s3",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "eliza_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "eliza_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Hazmat Eliza",
+        "translation": "Eliza Gefahrengut"
+      },
+      "es": {
+        "original": "Hazmat Eliza",
+        "translation": "Eliza radioactiva"
+      },
+      "fr": {
+        "original": "Hazmat Eliza",
+        "translation": "Combi Hazmat"
+      },
+      "pt": {
+        "original": "Hazmat Eliza",
+        "translation": "Eliza Protegida"
+      },
+      "ru": {
+        "original": "Hazmat Eliza",
+        "translation": "Eliza в химзащите"
+      }
+    },
+    "text": "Hazmat Eliza"
+  },
+  "prefab": "Prefabs/Units/ElizaS3",
+  "scope": "public"
+}

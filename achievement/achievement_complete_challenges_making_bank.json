@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_complete_challenges_making_bank",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_challendes_completed": 100
+  },
+  "scope": "public",
+  "steam_tag": "achievement_complete_challenges_making_bank"
+}

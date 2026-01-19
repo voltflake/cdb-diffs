@@ -1,0 +1,101 @@
+{
+  "_id": "unit_device_ninja_bomb_bomber_man",
+  "allow_underwater": false,
+  "block_binding": "detach",
+  "block_movement": false,
+  "can_rotate": true,
+  "category": "unit",
+  "data": {
+    "timeout": 0.3,
+    "trigger_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "instant": [
+        {
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 50,
+            "world_damage": 50
+          },
+          "impact": "impact_explosion_bomb_dynamite",
+          "radius": 3,
+          "type": "splash_damage",
+          "unit_const_effects": [],
+          "unit_inst_effects": []
+        },
+        {
+          "affect_caster": true,
+          "effect_range": 3,
+          "force": 6,
+          "linear_falloff": true,
+          "midair_force": 6,
+          "type": "knockback"
+        }
+      ],
+      "type": "bunch"
+    },
+    "trigger_on_block_destroyed": true,
+    "trigger_on_damage": false,
+    "type": "bomb"
+  },
+  "device_type": "device",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": false,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": true,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": true
+    }
+  },
+  "init_effects": [],
+  "killscore_icon": "icon_killscore_dynamite",
+  "labels": [],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bomb",
+        "translation": "Bombe"
+      },
+      "es": {
+        "original": "Bomb",
+        "translation": "Dinamita"
+      },
+      "fr": {
+        "original": "Bomb",
+        "translation": "Dynamite"
+      },
+      "pt": {
+        "original": "Bomb",
+        "translation": "Bomba"
+      },
+      "ru": {
+        "original": "Bomb",
+        "translation": "Бомба"
+      }
+    },
+    "text": "Bomb"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/UnitsEffects/NinjaSmokeTrap",
+  "scope": "public",
+  "treat_hits_as_owner_hits": false
+}

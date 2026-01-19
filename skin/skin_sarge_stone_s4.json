@@ -1,0 +1,49 @@
+{
+  "_id": "skin_sarge_stone_s4",
+  "bundle": "character_sergeant",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_sergeant_s4",
+  "fps_prefab": "Prefabs/Player/SergeantPlayerS4",
+  "hero_key": "unit_hero_sarge_stone",
+  "icon_portrait": "portrait_sergeantS4",
+  "icon_portrait_profile": "shop_sarge_s4",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "General Sarge",
+        "translation": "General Sarge"
+      },
+      "es": {
+        "original": "General Sarge",
+        "translation": "General"
+      },
+      "fr": {
+        "original": "General Sarge",
+        "translation": "Général Sarge"
+      },
+      "pt": {
+        "original": "General Sarge",
+        "translation": "General Sarge"
+      },
+      "ru": {
+        "original": "General Sarge",
+        "translation": "Обычный Sarge"
+      }
+    },
+    "text": "General Sarge"
+  },
+  "prefab": "Prefabs/Units/SergeantS4",
+  "scope": "public"
+}

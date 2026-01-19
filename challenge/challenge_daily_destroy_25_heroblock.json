@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_destroy_25_heroblock",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "hero_blocks_destroyed",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Destroy as many enemy Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Zerstör vor Ablauf der Zeit so viele gegnerische Heldenblöcke, wie du schaffst (Ziel: 15)."
+      },
+      "es": {
+        "original": "Destroy as many enemy Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Destruye 15 bloques propios de cada personaje antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Destroy as many enemy Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Détruire le plus de blocs spéciaux ennemis avant la fin du chrono (objectif : 15 blocs)."
+      },
+      "pt": {
+        "original": "Destroy as many enemy Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Destruir o máximo de blocos de herói inimigos que conseguir antes do tempo acabar (Objetivo: 15)"
+      },
+      "ru": {
+        "original": "Destroy as many enemy Hero Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Уничтожь максимум особых блоков (минимум 15) за отведенное время"
+      }
+    },
+    "text": "Destroy as many enemy Hero Blocks as you can before the timer runs out (Goal: 15)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "destroy",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Keep Your Junk - Daily",
+        "translation": "Behalt deinen Schrott - Täglich"
+      },
+      "es": {
+        "original": "Keep Your Junk - Daily",
+        "translation": "Esto te pertenece"
+      },
+      "fr": {
+        "original": "Keep Your Junk - Daily",
+        "translation": "Opération recyclage (quotidien)"
+      },
+      "pt": {
+        "original": "Keep Your Junk - Daily",
+        "translation": "Suma com as Quinquilharias - Diário"
+      },
+      "ru": {
+        "original": "Keep Your Junk - Daily",
+        "translation": "Все свое беру с собой (24 часа)"
+      }
+    },
+    "text": "Keep Your Junk - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_landmine": 400
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

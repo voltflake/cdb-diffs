@@ -1,0 +1,11 @@
+{
+  "_id": "impact_trondson_sonic_staff_secondary_hit",
+  "affect_material": false,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/TrondsonSonicStaffSecondaryHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/TrondsonSonicStaffSecondaryHit",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "none",
+  "positive": false,
+  "scope": "public"
+}

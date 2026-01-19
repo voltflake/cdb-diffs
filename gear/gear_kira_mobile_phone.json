@@ -1,0 +1,124 @@
+{
+  "_id": "gear_kira_mobile_phone",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "A holographic shovel to use for digging, building and damaging objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Eine holografische Schaufel, mit der man graben, bauen und zerstören kann. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "A holographic shovel to use for digging, building and damaging objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "A holographic shovel to use for digging, building and damaging objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Une pelle holographique utilisée pour creuser, construire et infliger des dégâts aux objectifs. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "A holographic shovel to use for digging, building and damaging objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Uma pá holográfica usada para cavar, construir e destruir objetivos. Aperte <BINDING_CAST1> para cavar ou <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "A holographic shovel to use for digging, building and damaging objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Голографическая лопата подходит для раскопок, а также для строительства и разрушения объектов. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "A holographic shovel to use for digging, building and damaging objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_kira_tool",
+  "killscore_icon": "icon_killscore_kiratool",
+  "name": {
+    "data": {
+      "de": {
+        "original": "MyDiggingPal.app",
+        "translation": "MeinBuddelKumpel.app"
+      },
+      "es": {
+        "original": "MyDiggingPal.app",
+        "translation": "Teléfono celular"
+      },
+      "fr": {
+        "original": "MyDiggingPal.app",
+        "translation": "MaPelleVirtuelle.app"
+      },
+      "pt": {
+        "original": "MyDiggingPal.app",
+        "translation": "AmigoEscavador.app"
+      },
+      "ru": {
+        "original": "MyDiggingPal.app",
+        "translation": "Моя верная лопата"
+      }
+    },
+    "text": "MyDiggingPal.app"
+  },
+  "pickup_time": 0.3,
+  "prefab": "kira_mobile_phone",
+  "primary_fire_icon": "kira_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_melee_common",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.15,
+        "pre_attack_time": 0.15
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

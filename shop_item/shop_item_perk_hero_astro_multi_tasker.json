@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_astro_multi_tasker",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Orbital Strike Beacon escalating costs reduced by 50% / All build costs increased by 15%",
+        "translation": "-50 % steigende Kosten beim Orbit-Leuchtstrahl  / +15 % auf alle Baukosten"
+      },
+      "es": {
+        "original": "Orbital Strike Beacon escalating costs reduced by 50% / All build costs increased by 15%",
+        "translation": "-50% costo progresivo de Fanal orbital / +15% costo de construcción"
+      },
+      "fr": {
+        "original": "Orbital Strike Beacon escalating costs reduced by 50% / All build costs increased by 15%",
+        "translation": "Coût du prochain dispositif de frappe orbital : - 50 % / Coûts de construction (tous) : + 15 %"
+      },
+      "pt": {
+        "original": "Orbital Strike Beacon escalating costs reduced by 50% / All build costs increased by 15%",
+        "translation": "Aumento no custo de construção do Sinalizador Orbital reduzido em 50% / Todos os tempos de construção aumentados em 15%"
+      },
+      "ru": {
+        "original": "Orbital Strike Beacon escalating costs reduced by 50% / All build costs increased by 15%",
+        "translation": "Стоимость постройки маяка для орбитального удара будет повышаться на 50% медленнее. / Стоимость строительства возрастет на 15%."
+      }
+    },
+    "text": "Orbital Strike Beacon escalating costs reduced by 50% / All build costs increased by 15%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_astro_multi_tasker",
+  "is_new": false,
+  "items": [
+    "perk_hero_astro_multi_tasker"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Multi Tasker III",
+        "translation": "Multitasker III"
+      },
+      "es": {
+        "original": "Multi Tasker III",
+        "translation": "Multitarea III"
+      },
+      "fr": {
+        "original": "Multi Tasker III",
+        "translation": "Multitâche III"
+      },
+      "pt": {
+        "original": "Multi Tasker III",
+        "translation": "Multitarefas III"
+      },
+      "ru": {
+        "original": "Multi Tasker III",
+        "translation": "Многозадачность III"
+      }
+    },
+    "text": "Multi Tasker"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

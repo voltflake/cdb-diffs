@@ -1,0 +1,33 @@
+{
+  "_id": "unit_dummy_eliza_acid_cloud",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "init_effects": [
+    "effect_hero_doc_eliza_acid_cloud",
+    "effect_device_immunity_jinx"
+  ],
+  "killscore_icon": "icon_killscore_skull",
+  "labels": [
+    "destroy_on_match_end"
+  ],
+  "level": 1,
+  "lifetime": 5,
+  "material": "material_none",
+  "movement": {
+    "type": "static"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/UnitsEffects/ElizaAcidSmoke",
+  "scope": "public",
+  "treat_hits_as_owner_hits": false
+}

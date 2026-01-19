@@ -1,0 +1,93 @@
+{
+  "_id": "block_crate_hunter_lvl02",
+  "base_cost": 4,
+  "block_id": 566,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 52,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 4
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 1,
+    "mining": true,
+    "player_reward": 1
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_crate_hunter",
+    "material": "material_crate",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Tea Chest Crate",
+          "translation": "Teekiste"
+        },
+        "es": {
+          "original": "Tea Chest Crate",
+          "translation": "Caja de té"
+        },
+        "fr": {
+          "original": "Tea Chest Crate",
+          "translation": "Caisse de thé"
+        },
+        "pt": {
+          "original": "Tea Chest Crate",
+          "translation": "Caixote de Chá"
+        },
+        "ru": {
+          "original": "Tea Chest Crate",
+          "translation": "Ящик с чаем"
+        }
+      },
+      "text": "Tea Chest Crate"
+    },
+    "texture_indices": [
+      [
+        44,
+        43,
+        43,
+        43,
+        43,
+        43
+      ]
+    ],
+    "type": "cube"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "device_group_cogwheel_mortar",
+  "block_category": "hero",
+  "category": "device_group",
+  "devices": [
+    "device_cogwheel_mortar"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_cogwheel_mortar",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "cost_inc_per_unit": "{cost_inc_per_unit}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "max_health": "{health.health.max_health}",
+    "splash_damage_reduction": "{init_effects[1]->effect.buffs.splash_damage_reduction}"
+  }
+}

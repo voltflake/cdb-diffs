@@ -1,0 +1,49 @@
+{
+  "_id": "skin_hunter_s3",
+  "bundle": "character_longshot",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_hunter"
+  },
+  "fps_bundle": "fps_longshot_s3",
+  "fps_prefab": "Prefabs/Player/LongshotPlayerS3",
+  "hero_key": "unit_hero_hunter",
+  "icon_portrait": "portrait_longshotS3",
+  "icon_portrait_profile": "shop_hunter_s3",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "nigel_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "nigel_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Old School Nigel",
+        "translation": "Oldschool-Nigel"
+      },
+      "es": {
+        "original": "Old School Nigel",
+        "translation": "Nigel de antaño"
+      },
+      "fr": {
+        "original": "Old School Nigel",
+        "translation": "Nigel à Eton"
+      },
+      "pt": {
+        "original": "Old School Nigel",
+        "translation": "Nigel das Antigas"
+      },
+      "ru": {
+        "original": "Old School Nigel",
+        "translation": "Nigel а-ля ретро"
+      }
+    },
+    "text": "Old School Nigel"
+  },
+  "prefab": "Prefabs/Units/LongshotS3",
+  "scope": "public"
+}

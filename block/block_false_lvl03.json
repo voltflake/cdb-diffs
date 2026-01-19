@@ -1,0 +1,90 @@
+{
+  "_id": "block_false_lvl03",
+  "base_cost": 10,
+  "block_id": 647,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 10,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "enemy",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 6
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "special": {
+    "enter_effect": {
+      "effect": {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 0,
+          "world_damage": 1000
+        },
+        "type": "damage"
+      },
+      "target_self": true,
+      "target_unit": false
+    },
+    "trigger_team": "opponent",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 10,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "icon": "block_false",
+    "material": "material_false",
+    "name": {
+      "data": {
+        "de": {
+          "original": "Fake Block",
+          "translation": "Blockattrappe"
+        },
+        "es": {
+          "original": "Fake Block",
+          "translation": "Bloque falso"
+        },
+        "fr": {
+          "original": "Fake Block",
+          "translation": "Bloc factice"
+        },
+        "pt": {
+          "original": "Fake Block",
+          "translation": "Bloco Falso"
+        },
+        "ru": {
+          "original": "Fake Block",
+          "translation": "Ложный блок"
+        }
+      },
+      "text": "Fake Block"
+    },
+    "type": "clone"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "badge_title_sarge_master_sergeant",
+  "badge_type": "title",
+  "category": "badge",
+  "icon": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Master Sergeant",
+        "translation": "Oberfeldwebel"
+      },
+      "es": {
+        "original": "Master Sergeant",
+        "translation": "Ya eres sargento"
+      },
+      "fr": {
+        "original": "Master Sergeant",
+        "translation": "Sergent-chef"
+      },
+      "pt": {
+        "original": "Master Sergeant",
+        "translation": "Sargento Mestre"
+      },
+      "ru": {
+        "original": "Master Sergeant",
+        "translation": "Старшина"
+      }
+    },
+    "text": "Master Sergeant"
+  },
+  "scope": "public",
+  "visible_in_emblems": true
+}

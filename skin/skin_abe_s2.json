@@ -1,0 +1,49 @@
+{
+  "_id": "skin_abe_s2",
+  "bundle": "character_abe",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_abe_s2",
+  "fps_prefab": "Prefabs/Player/AbePlayerS2",
+  "hero_key": "unit_hero_abe",
+  "icon_portrait": "portrait_abeS2",
+  "icon_portrait_profile": "shop_abe_s2",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Boris",
+        "translation": "Boris"
+      },
+      "es": {
+        "original": "Boris",
+        "translation": "Boris"
+      },
+      "fr": {
+        "original": "Boris",
+        "translation": "Boris"
+      },
+      "pt": {
+        "original": "Boris",
+        "translation": "Boris"
+      },
+      "ru": {
+        "original": "Boris",
+        "translation": "Борис"
+      }
+    },
+    "text": "Boris"
+  },
+  "prefab": "Prefabs/Units/AbeS2",
+  "scope": "public"
+}

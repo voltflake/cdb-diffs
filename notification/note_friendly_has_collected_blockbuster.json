@@ -1,0 +1,32 @@
+{
+  "_id": "note_friendly_has_collected_blockbuster",
+  "category": "notification",
+  "scope": "public",
+  "show_on_kill_scroll": true,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> has collected",
+        "translation": "<PLAYER> sammelte"
+      },
+      "es": {
+        "original": "<PLAYER> has collected",
+        "translation": "<PLAYER> tomó"
+      },
+      "fr": {
+        "original": "<PLAYER> has collected",
+        "translation": "<PLAYER> a collecté"
+      },
+      "pt": {
+        "original": "<PLAYER> has collected",
+        "translation": "<PLAYER> pegou"
+      },
+      "ru": {
+        "original": "<PLAYER> has collected",
+        "translation": "<PLAYER> подбирает"
+      }
+    },
+    "text": "<PLAYER> has collected"
+  },
+  "world_notify_icon": "activityscroll_blockbuster"
+}

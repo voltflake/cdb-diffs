@@ -1,0 +1,31 @@
+{
+  "_id": "rubble_generic_respawn_point",
+  "category": "rubble",
+  "icon": "rubble_generic_respawn_point",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Respawn Pad",
+        "translation": "Respawnfeld"
+      },
+      "es": {
+        "original": "Respawn Pad",
+        "translation": "Bloque de reaparición"
+      },
+      "fr": {
+        "original": "Respawn Pad",
+        "translation": "Bloc de réapparition"
+      },
+      "pt": {
+        "original": "Respawn Pad",
+        "translation": "Ponto de Ressurgimento"
+      },
+      "ru": {
+        "original": "Respawn Pad",
+        "translation": "Платформа возрождения"
+      }
+    },
+    "text": "Respawn Pad"
+  },
+  "scope": "public"
+}

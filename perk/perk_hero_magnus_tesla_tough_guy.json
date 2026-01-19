@@ -1,0 +1,94 @@
+{
+  "_id": "perk_hero_magnus_tesla_tough_guy",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Tesla Coils have 100% more health / Tesla Coils cost 35% more",
+        "translation": "+100 % Trefferpunkte für Teslaspulen / +35% Baukosten bei Teslaspulen"
+      },
+      "es": {
+        "original": "Tesla Coils have 100% more health / Tesla Coils cost 35% more",
+        "translation": "+100% salud de bobinas Tesla / +35% costo de bobinas Tesla"
+      },
+      "fr": {
+        "original": "Tesla Coils have 100% more health / Tesla Coils cost 35% more",
+        "translation": "Bobine Tesla – Points de vie : + 100 % / Bobine Tesla – Coût de construction : + 35 %"
+      },
+      "pt": {
+        "original": "Tesla Coils have 100% more health / Tesla Coils cost 35% more",
+        "translation": "Bobinas de Tesla possuem 100% mais pontos de vida / Bobinas de Tesla custam 35% a mais"
+      },
+      "ru": {
+        "original": "Tesla Coils have 100% more health / Tesla Coils cost 35% more",
+        "translation": "Катушки Теслы будут на 100% крепче. / Но и стоить они будут на 35% дороже."
+      }
+    },
+    "text": "Tesla Coils have 100% more health / Tesla Coils cost 35% more"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_magnus",
+  "icon": "shop_perk_hero_magnus_tesla_tough_guy",
+  "label": "tesla_tough_guy",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tesla Tough Guy",
+        "translation": "Tesla-Terminator"
+      },
+      "es": {
+        "original": "Tesla Tough Guy",
+        "translation": "Resistencia Tesla"
+      },
+      "fr": {
+        "original": "Tesla Tough Guy",
+        "translation": "Bobine de résistance"
+      },
+      "pt": {
+        "original": "Tesla Tough Guy",
+        "translation": "Tesla Durão"
+      },
+      "ru": {
+        "original": "Tesla Tough Guy",
+        "translation": "Тесла жив"
+      }
+    },
+    "text": "Tesla Tough Guy"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [
+        "device_magnus_tesla_coil"
+      ],
+      "replace_to": "device_magnus_tesla_coil_tesla_tough_guy",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

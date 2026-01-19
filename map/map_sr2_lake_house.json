@@ -1,0 +1,270 @@
+{
+  "_id": "map_sr2_lake_house",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 128,
+        "g": 128,
+        "r": 128
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion",
+      "barrier_1_team_1": 91.5,
+      "barrier_1_team_2": 112.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 5.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 204,
+      "y": 44,
+      "z": 72
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 14.5,
+          "y": 14,
+          "z": 35.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 189.5,
+          "y": 14,
+          "z": 35.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 83,
+          "y": 22,
+          "z": 35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 35,
+          "y": 16,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 6,
+          "z": 36
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 23,
+          "z": 8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 23,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 12,
+          "z": 2.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 102,
+          "y": 12,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 119,
+          "y": 22,
+          "z": 35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 165,
+          "y": 16,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 101.5,
+          "y": 23.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_extra_world_damage"
+      },
+      {
+        "position": {
+          "x": 103.5,
+          "y": 23.5,
+          "z": 6.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_extra_world_damage"
+      }
+    ],
+    "version": 62
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Nahkampf im Hausinneren. Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Combate en un espacio reducido.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Un combat au corps à corps entre les murs. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Combate à queima-roupa dentro de uma casa. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Close quarters combat inside of the house. One Cube and a Base.",
+        "translation": "Ближний бой внутри дома. Один куб и база."
+      }
+    },
+    "text": "Close quarters combat inside of the house. One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-lake-house-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-lake-house-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "es": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "fr": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "pt": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      },
+      "ru": {
+        "original": "Lake House",
+        "translation": "Lake House"
+      }
+    },
+    "text": "Lake House"
+  },
+  "scope": "public"
+}

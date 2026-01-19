@@ -1,0 +1,94 @@
+{
+  "_id": "perk_hero_kreepy_whats_in_the_box",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "+5 % Schaden durch Kreepy-Geschenkboxen / +10 % Baukosten bei Kreepy-Geschenkboxen"
+      },
+      "es": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "+5 daño de Caja de sorpresas / +10% costo de construcción de Caja de sorpresas"
+      },
+      "fr": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "Diable en boîte – Dégâts : + 5 / Diable en boîte – Coût de construction : + 10 %"
+      },
+      "pt": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "Dano da Caixa de Kreepy aumentado em 5 / Custo de construção da Caixa de Kreepy aumentado em 10%"
+      },
+      "ru": {
+        "original": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%",
+        "translation": "«Коробка с клоуном» позволяет Kreepy наносить врагу на 5 ед. больше урона. / Стоимость изготовления коробки возрастет на 10%."
+      }
+    },
+    "text": "Kreepy in the Box damage increased by 5 / Kreepy in the Box build cost increased by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kreepy",
+  "icon": "shop_perk_hero_kreepy_whats_in_the_box",
+  "label": "whats_in_the_box",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "What's in the Box?",
+        "translation": "Was ist in der Box?"
+      },
+      "es": {
+        "original": "What's in the Box?",
+        "translation": "Abre la caja"
+      },
+      "fr": {
+        "original": "What's in the Box?",
+        "translation": "Boîte à cauchemars"
+      },
+      "pt": {
+        "original": "What's in the Box?",
+        "translation": "O Que Há na Caixa?"
+      },
+      "ru": {
+        "original": "What's in the Box?",
+        "translation": "Что внутри?"
+      }
+    },
+    "text": "What's in the Box?"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [
+        "device_kreepy_box"
+      ],
+      "replace_to": "device_kreepy_box_whats_in_the_box",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_ninja_bomber_man",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Shrine bomb now instantly explodes / Shrine damage reduced to 50",
+        "translation": "Schreinbombe explodiert jetzt sofort / Schrein-Schaden auf 50 reduziert"
+      },
+      "es": {
+        "original": "Shrine bomb now instantly explodes / Shrine damage reduced to 50",
+        "translation": "La bomba del santuario ahora explota al instante / Daño del santuario reducido a 50"
+      },
+      "fr": {
+        "original": "Bleed now disables healing / Lower ammo pool by 20%",
+        "translation": "La bombe du sanctuaire explose désormais instantanément / Dégâts du sanctuaire réduits à 50"
+      },
+      "pt": {
+        "original": "Shrine bomb now instantly explodes / Shrine damage reduced to 50",
+        "translation": "A bomba do santuário agora explode instantaneamente / Dano do santuário reduzido para 50"
+      },
+      "ru": {
+        "original": "Shrine bomb now instantly explodes / Shrine damage reduced to 50",
+        "translation": "Бомба святилища теперь взрывается мгновенно / Урон святилища снижен до 50"
+      }
+    },
+    "text": "Shrine bomb now instantly explodes / Shrine damage reduced to 50"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_ninja",
+  "icon": "shop_perk_hero_ninja_mystical_teleport",
+  "label": "",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bloody Bleeding",
+        "translation": "Bis aufs Blut"
+      },
+      "es": {
+        "original": "Bloody Bleeding",
+        "translation": "Herida sangrante"
+      },
+      "fr": {
+        "original": "Bloody Bleeding",
+        "translation": "Hémorragie"
+      },
+      "pt": {
+        "original": "Bloody Bleeding",
+        "translation": "Sangue Sangrento"
+      },
+      "ru": {
+        "original": "Bloody Bleeding",
+        "translation": "До последней капли крови"
+      }
+    },
+    "text": "Bomber Man"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_ninja_vanish_bomber_man",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

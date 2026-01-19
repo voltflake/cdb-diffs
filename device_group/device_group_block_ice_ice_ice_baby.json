@@ -1,0 +1,39 @@
+{
+  "_id": "device_group_block_ice_ice_ice_baby",
+  "block_category": "hero",
+  "category": "device_group",
+  "devices": [
+    "device_block_ice_ice_ice_baby"
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "is_upgradable": false,
+  "rubble_key": "rubble_block_ice",
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "enemy_reward": "{reward.enemy_reward}",
+    "max_health": "{health.max_health}",
+    "splash_resistance": "{splash_resistance}"
+  }
+}

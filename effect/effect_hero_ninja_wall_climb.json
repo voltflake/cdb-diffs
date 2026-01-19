@@ -1,0 +1,17 @@
+{
+  "_id": "effect_hero_ninja_wall_climb",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "wall_climb": 3
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "buff_mobility"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

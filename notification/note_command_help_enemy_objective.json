@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_help_enemy_objective",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER>: Help at the enemy objective",
+        "translation": "<PLAYER>: Helft beim gegnerischen Angriffsziel!"
+      },
+      "es": {
+        "original": "<PLAYER>: Help at the enemy objective",
+        "translation": "<PLAYER>: ¡Ayuden a destruir el objetivo!"
+      },
+      "fr": {
+        "original": "<PLAYER>: Help at the enemy objective",
+        "translation": "<PLAYER> : j'ai besoin d'aide pour attaquer l'objectif ennemi"
+      },
+      "pt": {
+        "original": "<PLAYER>: Help at the enemy objective",
+        "translation": "<PLAYER>: Ajude no objetivo do inimigo"
+      },
+      "ru": {
+        "original": "<PLAYER>: Help at the enemy objective",
+        "translation": "<PLAYER>: Помогите с целью врагов"
+      }
+    },
+    "text": "<PLAYER>: Help at the enemy objective"
+  },
+  "world_notify_icon": "wsi_help"
+}

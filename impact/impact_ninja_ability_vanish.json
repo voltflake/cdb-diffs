@@ -1,0 +1,15 @@
+{
+  "_id": "impact_ninja_ability_vanish",
+  "affect_material": false,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/NinjaVanish",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/NinjaVanish",
+  "hit_sound": {
+    "container_name": "blocks_ninja_nest",
+    "event_name": "initiate_ability"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "none",
+  "positive": true,
+  "scope": "public"
+}

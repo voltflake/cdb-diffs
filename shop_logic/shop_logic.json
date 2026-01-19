@@ -1,0 +1,461 @@
+{
+  "_id": "shop_logic",
+  "category": "shop_logic",
+  "inviting_shop_message": {
+    "data": {
+      "de": {
+        "original": "You've earned enough Gold Bars to buy your first Hero! Would you like to go to the Shop and buy one now?",
+        "translation": "Du hast dir genug Goldbarren verdient, um dir deinen ersten Helden zu kaufen! Möchtest du jetzt zum Laden?"
+      },
+      "es": {
+        "original": "You've earned enough Gold Bars to buy your first Hero! Would you like to go to the Shop and buy one now?",
+        "translation": "¡Con todo el oro que ganaste ya te alcanza para comprar tu primer personaje! ¿Quieres ir a la tienda y comprar uno?"
+      },
+      "fr": {
+        "original": "You've earned enough Gold Bars to buy your first Hero! Would you like to go to the Shop and buy one now?",
+        "translation": "Vous avez gagné suffisamment de lingots d'or pour acheter votre premier héros ! Voulez-vous ouvrir le magasin et en acheter un maintenant ?"
+      },
+      "pt": {
+        "original": "You've earned enough Gold Bars to buy your first Hero! Would you like to go to the Shop and buy one now?",
+        "translation": "Você ganhou barras de ouro suficientes para comprar seu primeiro herói! Deseja ir à loja para comprá-lo agora?"
+      },
+      "ru": {
+        "original": "You've earned enough Gold Bars to buy your first Hero! Would you like to go to the Shop and buy one now?",
+        "translation": "У тебя достаточно золотых слитков, и теперь ты можешь купить своего первого героя! Купить его в магазине прямо сейчас?"
+      }
+    },
+    "text": "You've earned enough Gold Bars to buy your first Hero! Would you like to go to the Shop and buy one now?"
+  },
+  "inviting_shop_threshold": 3000,
+  "main_featured": [
+    {
+      "header": {
+        "data": {
+          "de": {
+            "original": "Block Progression Rework",
+            "translation": "Block-Upgrades-Überarbeitung"
+          },
+          "es": {
+            "original": "Block Progression Rework",
+            "translation": "Progreso y mejora de bloques"
+          },
+          "fr": {
+            "original": "Block Progression Rework",
+            "translation": "Système d'amélioration de blocs"
+          },
+          "pt": {
+            "original": "Block Progression Rework",
+            "translation": "Reformulação da Progressão de Blocos"
+          },
+          "ru": {
+            "original": "Block Progression Rework",
+            "translation": "Изменения в системе развития блоков"
+          }
+        },
+        "text": "Block Progression Rework"
+      },
+      "image": {
+        "data": {},
+        "original": "main_nigel_kreepy_promo_featured"
+      },
+      "text": {
+        "data": {
+          "de": {
+            "original": "We’ve got a new selection of Block Skins, along with sweeping changes to the Block Levelling system and Bounty Blocks.",
+            "translation": "Wir haben eine Reihe an zusätzlichen Blockskins für euch sowie Änderungen am Block-Upgradesystem und den Beute-Blöcken."
+          },
+          "es": {
+            "original": "We’ve got a new selection of Block Skins, along with sweeping changes to the Block Levelling system and Bounty Blocks.",
+            "translation": "Nuevos aspectos de bloques y grandes cambios a los regabloques y al sistema de progreso de bloques, entre otras cosas."
+          },
+          "fr": {
+            "original": "We’ve got a new selection of Block Skins, along with sweeping changes to the Block Levelling system and Bounty Blocks.",
+            "translation": "Au programme : de nouvelles apparences de blocs à ajouter à votre panoplie et d'importants changements apportés au système d'amélioration des blocs et aux blocs de butin."
+          },
+          "pt": {
+            "original": "We’ve got a new selection of Block Skins, along with sweeping changes to the Block Levelling system and Bounty Blocks.",
+            "translation": "Temos uma nova seleção de Visuais de Bloco, além de grandes mudanças no sistema de Nível de Blocos e nos Blocos Premiados."
+          },
+          "ru": {
+            "original": "We’ve got a new selection of Block Skins, along with sweeping changes to the Block Levelling system and Bounty Blocks.",
+            "translation": "Мы представляем новые варианты внешнего вида блоков, а также вносим масштабные изменения в системы повышения уровня блоков и блоков наживы."
+          }
+        },
+        "text": "We’ve got a new selection of Block Skins, along with sweeping changes to the Block Levelling system and Bounty Blocks."
+      },
+      "url": ""
+    },
+    {
+      "header": {
+        "data": {},
+        "text": ""
+      },
+      "image": {
+        "original": "main_genie_s5_featured"
+      },
+      "text": {
+        "data": {},
+        "text": ""
+      }
+    },
+    {
+      "header": {
+        "data": {},
+        "text": ""
+      },
+      "image": {
+        "original": "main_boxer_s6_featured"
+      },
+      "text": {
+        "data": {},
+        "text": ""
+      }
+    }
+  ],
+  "scope": "public",
+  "shop": {
+    "categories": [
+      {
+        "items": [
+          "shop_item_perks_bundle",
+          "shop_item_hero_skins_bundle"
+        ],
+        "label": "featured",
+        "name": {
+          "data": {
+            "de": {
+              "original": "FEATURED",
+              "translation": "EMPFOHLEN"
+            },
+            "es": {
+              "original": "FEATURED",
+              "translation": "DESTACADOS"
+            },
+            "fr": {
+              "original": "FEATURED",
+              "translation": "À L'AFFICHE"
+            },
+            "pt": {
+              "original": "FEATURED",
+              "translation": "DESTAQUE"
+            },
+            "ru": {
+              "original": "FEATURED",
+              "translation": "РЕКОМЕНДУЕМ"
+            }
+          },
+          "text": "FEATURED"
+        },
+        "type": "featured"
+      },
+      {
+        "featured": "shop_item_hero_trondson",
+        "items": [
+          "shop_item_hero_kira",
+          "shop_item_hero_abe",
+          "shop_item_hero_magnus",
+          "shop_item_hero_kreepy",
+          "shop_item_hero_roly",
+          "shop_item_hero_djinn",
+          "shop_item_hero_astarella",
+          "shop_item_hero_boxer",
+          "shop_item_hero_ninja",
+          "shop_item_hero_doc_eliza",
+          "shop_item_hero_cogwheel",
+          "shop_item_hero_nigel",
+          "shop_item_hero_engineer",
+          "shop_item_hero_sarge",
+          "shop_item_hero_trondson"
+        ],
+        "label": "heroes",
+        "name": {
+          "data": {
+            "de": {
+              "original": "HEROES",
+              "translation": "HELDEN"
+            },
+            "es": {
+              "original": "HEROES",
+              "translation": "PERSONAJES"
+            },
+            "fr": {
+              "original": "HEROES",
+              "translation": "HÉROS"
+            },
+            "pt": {
+              "original": "HEROES",
+              "translation": "HERÓIS"
+            },
+            "ru": {
+              "original": "HEROES",
+              "translation": "ГЕРОИ"
+            }
+          },
+          "text": "HEROES"
+        },
+        "type": "common"
+      },
+      {
+        "featured": "shop_item_skin_trondson_s3",
+        "items": [
+          "shop_item_skin_abe_s3",
+          "shop_item_skin_abe_s2",
+          "shop_item_skin_magnus_s3",
+          "shop_item_skin_magnus_s5",
+          "shop_item_skin_magnus_s2",
+          "shop_item_skin_magnus_s4",
+          "shop_item_skin_tony_s5",
+          "shop_item_skin_tony_s2",
+          "shop_item_skin_tony_s3",
+          "shop_item_skin_boxer_s3",
+          "shop_item_skin_boxer_s2",
+          "shop_item_skin_boxer_s5",
+          "shop_item_skin_sarge_s5",
+          "shop_item_skin_sarge_s6",
+          "shop_item_skin_sarge_s2",
+          "shop_item_skin_sarge_s3",
+          "shop_item_skin_roly_s2",
+          "shop_item_skin_roly_s4",
+          "shop_item_skin_ninja_s6",
+          "shop_item_skin_ninja_s5",
+          "shop_item_skin_ninja_s1",
+          "shop_item_skin_ninja_s3",
+          "shop_item_skin_nigel_s5",
+          "shop_item_skin_nigel_s4",
+          "shop_item_skin_nigel_s2",
+          "shop_item_skin_nigel_s3",
+          "shop_item_skin_kreepy_s2",
+          "shop_item_skin_kreepy_s3",
+          "shop_item_skin_kreepy_s4",
+          "shop_item_skin_kira_s4",
+          "shop_item_skin_kira_s3",
+          "shop_item_skin_kira_s2",
+          "shop_item_skin_genie_s2",
+          "shop_item_skin_genie_s3",
+          "shop_item_skin_genie_s4",
+          "shop_item_skin_eliza_s4",
+          "shop_item_skin_eliza_s5",
+          "shop_item_skin_eliza_s2",
+          "shop_item_skin_eliza_s3",
+          "shop_item_skin_cogwheel_s6",
+          "shop_item_skin_cogwheel_s5",
+          "shop_item_skin_cogwheel_s2",
+          "shop_item_skin_cogwheel_s7",
+          "shop_item_skin_cogwheel_s4",
+          "shop_item_skin_cogwheel_s3",
+          "shop_item_skin_astarella_s5",
+          "shop_item_skin_astarella_s4",
+          "shop_item_skin_astarella_s6",
+          "shop_item_skin_astarella_s2",
+          "shop_item_skin_trondson_s2",
+          "shop_item_skin_trondson_s3",
+          "shop_item_skin_boxer_s6",
+          "shop_item_skin_boxer_s4",
+          "shop_item_skin_genie_s5"
+        ],
+        "label": "hero_skin",
+        "name": {
+          "data": {
+            "de": {
+              "original": "HERO SKINS",
+              "translation": "HELDEN-SKINS"
+            },
+            "es": {
+              "original": "HERO SKINS",
+              "translation": "ASPECTOS DE PERSONAJES"
+            },
+            "fr": {
+              "original": "HERO SKINS",
+              "translation": "APPARENCES DE HÉROS"
+            },
+            "pt": {
+              "original": "HERO SKINS",
+              "translation": "VISUAIS DE HERÓI"
+            },
+            "ru": {
+              "original": "HERO SKINS",
+              "translation": "ВНЕШНОСТЬ ГЕРОЯ"
+            }
+          },
+          "text": "HERO SKINS"
+        },
+        "type": "common"
+      },
+      {
+        "featured": "shop_item_block_skin_foam_soap",
+        "items": [
+          "shop_item_block_skin_ammo_djinn_ghost",
+          "shop_item_block_skin_bounce_hunter",
+          "shop_item_block_skin_bounce_plastic",
+          "shop_item_block_skin_brick_engineer",
+          "shop_item_block_skin_caltrops_astro",
+          "shop_item_block_skin_crate_mvp",
+          "shop_item_block_skin_fire_trap_genie",
+          "shop_item_block_skin_foam_soap",
+          "shop_item_block_skin_glue_alien",
+          "shop_item_block_skin_heal_eliza",
+          "shop_item_block_skin_heal_first_aid",
+          "shop_item_block_skin_heal_oasis",
+          "shop_item_block_skin_large_bomb_gift_wrapped",
+          "shop_item_block_skin_mine_golden",
+          "shop_item_block_skin_nuke_doomsday",
+          "shop_item_block_skin_radar_bolt",
+          "shop_item_block_skin_respawn_cog",
+          "shop_item_block_skin_thorn_bush_pale"
+        ],
+        "label": "none",
+        "name": {
+          "data": {
+            "de": {
+              "original": "BLOCK SKINS",
+              "translation": "BLOCK-SKINS"
+            },
+            "es": {
+              "original": "BLOCK SKINS",
+              "translation": "ASPECTOS DE BLOQUES"
+            },
+            "fr": {
+              "original": "BLOCK SKINS",
+              "translation": "APPARENCES DE BLOC"
+            },
+            "pt": {
+              "original": "BLOCK SKINS",
+              "translation": "VISUAIS DE BLOCO"
+            },
+            "ru": {
+              "original": "BLOCK SKINS",
+              "translation": "ВНЕШНИЙ ВИД БЛОКА"
+            }
+          },
+          "text": "BLOCK SKINS"
+        },
+        "type": "common"
+      },
+      {
+        "items": [
+          "shop_item_perk_def_greedy",
+          "shop_item_perk_def_fleet_footed",
+          "shop_item_perk_def_killer_bricks",
+          "shop_item_perk_def_killer_build",
+          "shop_item_perk_def_killer_speed",
+          "shop_item_perk_def_toe_ball_heel_knee",
+          "shop_item_perk_def_walk_it_off",
+          "shop_item_perk_def_fast_restock",
+          "shop_item_perk_def_health_scavenger",
+          "shop_item_perk_def_rapid_supplys",
+          "shop_item_perk_def_last_stand_momentum",
+          "shop_item_perk_off_quick_draw",
+          "shop_item_perk_off_nerves_of_steel",
+          "shop_item_perk_off_dig_that_health_and_ammo",
+          "shop_item_perk_off_quick_fingers",
+          "shop_item_perk_off_bags_off_bullets",
+          "shop_item_perk_off_killer_shield",
+          "shop_item_perk_off_killer_ammo",
+          "shop_item_perk_off_mags_off_bullets",
+          "shop_item_perk_off_rapid_reset",
+          "shop_item_perk_hero_engineer_wider",
+          "shop_item_perk_hero_engineer_world_builder",
+          "shop_item_perk_hero_engineer_lil_buddy_boost",
+          "shop_item_perk_hero_engineer_super_rivet_gun",
+          "shop_item_perk_hero_hunter_for_the_empire",
+          "shop_item_perk_hero_hunter_hunter_sense",
+          "shop_item_perk_hero_hunter_tiki_terror",
+          "shop_item_perk_hero_hunter_spot_shot",
+          "shop_item_perk_hero_kira_kitty_party",
+          "shop_item_perk_hero_kira_idoru",
+          "shop_item_perk_hero_kira_thrills_for_days",
+          "shop_item_perk_hero_kira_portal_party",
+          "shop_item_perk_hero_magnus_lightning_builder",
+          "shop_item_perk_hero_magnus_static_pants",
+          "shop_item_perk_hero_magnus_ball_to_the_wall",
+          "shop_item_perk_hero_magnus_tesla_tough_guy",
+          "shop_item_perk_hero_ninja_bloody_bleeding",
+          "shop_item_perk_hero_ninja_mystical_teleport",
+          "shop_item_perk_hero_ninja_shadow_lizard",
+          "shop_item_perk_hero_ninja_vanisher",
+          "shop_item_perk_hero_abe_chill_dude",
+          "shop_item_perk_hero_abe_yury_n_ice",
+          "shop_item_perk_hero_abe_ice_ice_baby",
+          "shop_item_perk_hero_astro_fly_away_bad_guy",
+          "shop_item_perk_hero_astro_go_go_go",
+          "shop_item_perk_hero_astro_multi_tasker",
+          "shop_item_perk_hero_astro_no_one_lives_forever",
+          "shop_item_perk_hero_boxer_dashing_gentleman",
+          "shop_item_perk_hero_boxer_pleased_to_meet_you",
+          "shop_item_perk_hero_boxer_static_disruption",
+          "shop_item_perk_hero_boxer_deep_grav_wells",
+          "shop_item_perk_hero_cogwheel_last_bot_shooting",
+          "shop_item_perk_hero_cogwheel_pusher",
+          "shop_item_perk_hero_cogwheel_upgraded_gears",
+          "shop_item_perk_hero_djinn_djinns_jinx",
+          "shop_item_perk_hero_djinn_magic_builder",
+          "shop_item_perk_hero_djinn_speed_ball",
+          "shop_item_perk_hero_djinn_djinns_bounty",
+          "shop_item_perk_hero_eliza_alive",
+          "shop_item_perk_hero_eliza_wasnt_me",
+          "shop_item_perk_hero_eliza_splashing_heals",
+          "shop_item_perk_hero_eliza_beautiful_bubbles",
+          "shop_item_perk_hero_sarge_behind_enemy_lines",
+          "shop_item_perk_hero_sarge_grenade_blast",
+          "shop_item_perk_hero_sarge_kobe",
+          "shop_item_perk_hero_sarge_just_a_scratch",
+          "shop_item_perk_hero_sarge_c4_you_know_it",
+          "shop_item_perk_hero_roly_baller",
+          "shop_item_perk_hero_roly_rolling_wild",
+          "shop_item_perk_hero_roly_the_runs",
+          "shop_item_perk_hero_kreepy_going_bananas",
+          "shop_item_perk_hero_kreepy_nightmare_fuel",
+          "shop_item_perk_hero_kreepy_psycho_circus",
+          "shop_item_perk_hero_kreepy_whats_in_the_box",
+          "shop_item_perk_hero_trondson_echo_location",
+          "shop_item_perk_hero_trondson_fire_lamps",
+          "shop_item_perk_hero_trondson_singin_in_the_mine",
+          "shop_item_perk_hero_bomber_man"
+        ],
+        "label": "perks",
+        "name": {
+          "data": {
+            "de": {
+              "original": "PERKS",
+              "translation": "BONI"
+            },
+            "es": {
+              "original": "PERKS",
+              "translation": "EXTRAS"
+            },
+            "fr": {
+              "original": "PERKS",
+              "translation": "ATOUTS"
+            },
+            "pt": {
+              "original": "PERKS",
+              "translation": "VANTAGENS"
+            },
+            "ru": {
+              "original": "PERKS",
+              "translation": "ОСОБЫЕ НАВЫКИ"
+            }
+          },
+          "text": "PERKS"
+        },
+        "type": "perks"
+      }
+    ]
+  },
+  "steam_dlc_items": [
+    "steam_dlc_platinum_bars",
+    "steam_dlc_premium_pack",
+    "steam_dlc_skins_for_the_win",
+    "steam_dlc_starter_pack",
+    "steam_dlc_partner_pack",
+    "steam_dlc_scary_monsters_pack",
+    "steam_dlc_exclusive_pack"
+  ],
+  "steam_items": [
+    "steam_shop_item_1",
+    "steam_shop_item_2",
+    "steam_shop_item_3",
+    "steam_shop_item_4",
+    "steam_shop_item_5"
+  ]
+}

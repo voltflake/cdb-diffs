@@ -1,0 +1,502 @@
+{
+  "_id": "unit_hero_magnus",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_magnus_lightning_cage",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_brains",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_brick",
+      "device_block_force_gate",
+      "device_generic_fire_trap",
+      "device_generic_heal_station",
+      "device_generic_ammo_resupply"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_magnus_electric_shovel",
+      "gear_magnus_static_gloves",
+      "gear_magnus_ball_lightning"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Creates a spherical cage of writhing electricity centred on Vander's position. While it lasts, the cage deals damage to enemies who enter or leave it. Vander is immune to his own cages.",
+              "translation": "Löst bei Vanders Position einen sphärischen Käfig aus Elektrizität aus. Während er anhält, richtet der Käfig bei Gegnern, die ihn betreten oder verlassen, Schaden an. Vander ist gegenüber seinen Käfigen immun."
+            },
+            "es": {
+              "original": "Creates a spherical cage of writhing electricity centred on Vander's position. While it lasts, the cage deals damage to enemies who enter or leave it. Vander is immune to his own cages.",
+              "translation": "Crea una burbuja que daña a los enemigos que entran o salen de ella."
+            },
+            "fr": {
+              "original": "Creates a spherical cage of writhing electricity centred on Vander's position. While it lasts, the cage deals damage to enemies who enter or leave it. Vander is immune to his own cages.",
+              "translation": "Crée une sphère d'électricité crépitante autour de Vander. Tant qu'elle est active, elle inflige des dégâts aux ennemis qui s'en approchent ou en sortent. En revanche, Vander ne subit pas de dégâts."
+            },
+            "pt": {
+              "original": "Creates a spherical cage of writhing electricity centred on Vander's position. While it lasts, the cage deals damage to enemies who enter or leave it. Vander is immune to his own cages.",
+              "translation": "Cria uma jaula esférica de eletricidade serpenteante ao redor da posição de Vander. Enquanto durar, essa jaula causa danos nos inimigos que entrarem ou saírem dela. Vander é imune a suas próprias jaulas."
+            },
+            "ru": {
+              "original": "Creates a spherical cage of writhing electricity centred on Vander's position. While it lasts, the cage deals damage to enemies who enter or leave it. Vander is immune to his own cages.",
+              "translation": "Вокруг Vander образуется сетка из электрических нитей, которая травмирует врагов, если они попытаются пройти через нее. Самому Vander вреда она не причинит."
+            }
+          },
+          "text": "Creates a spherical cage of writhing electricity centred on Vander's position. While it lasts, the cage deals damage to enemies who enter or leave it. Vander is immune to his own cages."
+        },
+        "icon": "activeability_icon_vandergraaf",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Lightning Cage",
+              "translation": "Blitzkäfig"
+            },
+            "es": {
+              "original": "Lightning Cage",
+              "translation": "Domo electromagnético"
+            },
+            "fr": {
+              "original": "Lightning Cage",
+              "translation": "Cage électrique"
+            },
+            "pt": {
+              "original": "Lightning Cage",
+              "translation": "Jaula Lampejante"
+            },
+            "ru": {
+              "original": "Lightning Cage",
+              "translation": "Энергетическая сетка"
+            }
+          },
+          "text": "Lightning Cage"
+        }
+      },
+      "construction": 0.7,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          }
+        },
+        "text": "Difficulty: Advanced"
+      },
+      "difficulty": "hard",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Construction | Utility | Slayer",
+            "translation": "Bauen | Versorgung | Berserker"
+          },
+          "es": {
+            "original": "Construction | Utility | Slayer",
+            "translation": "Construcción | Utilidad | Exterminio"
+          },
+          "fr": {
+            "original": "Construction | Utility | Slayer",
+            "translation": "Construction | Support | Dégâts"
+          },
+          "pt": {
+            "original": "Construction | Utility | Slayer",
+            "translation": "Construção | Utilitários | Extermínio"
+          },
+          "ru": {
+            "original": "Construction | Utility | Slayer",
+            "translation": "Строительство | Универсальность | Убийца"
+          }
+        },
+        "text": "Construction | Utility | Slayer"
+      },
+      "icon_portrait": "portrait_magnusS1",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_magnus_sk1",
+      "icon_portrait_profile": "shop_magnus",
+      "learning_video": "hero_magnus.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Master of electricity and cool dance moves, Vander Graaf is a walking dynamo. With clever use of his Tesla Coils, he can be shockingly effective in both attack and defense.",
+            "translation": "Er ist ein Meister der Elektrizität und coolen Tanzbewegungen. Vander Graaf ist ein krasser wandelnder Dynamo! Er setzt seine Teslaspulen clever ein, um schockierende Effekte im Angriff und der Verteidigung auszulösen."
+          },
+          "es": {
+            "original": "Master of electricity and cool dance moves, Vander Graaf is a walking dynamo. With clever use of his Tesla Coils, he can be shockingly effective in both attack and defense.",
+            "translation": "Podría decirse que este enmascarado es como un dínamo andante. Al fin y al cabo es un maestro de la electricidad y del baile. Gracias a sus bobinas Tesla puede ser tan efectivo en la defensa como en el ataque."
+          },
+          "fr": {
+            "original": "Master of electricity and cool dance moves, Vander Graaf is a walking dynamo. With clever use of his Tesla Coils, he can be shockingly effective in both attack and defense.",
+            "translation": "Maître de l'électricité et roi du dance-floor, Vander Graaf est une dynamo vivante. S'il combine correctement ses bobines Tesla et ses gants statiques, il peut s'avérer particulièrement efficace en attaque comme en défense."
+          },
+          "pt": {
+            "original": "Master of electricity and cool dance moves, Vander Graaf is a walking dynamo. With clever use of his Tesla Coils, he can be shockingly effective in both attack and defense.",
+            "translation": "Mestre da eletricidade e dos passos de dança, Vander Graaf é um dínamo ambulante. Com o uso inteligente de suas Bobinas de Tesla, ele pode ter uma eficácia chocante tanto em ataque quanto defesa."
+          },
+          "ru": {
+            "original": "Master of electricity and cool dance moves, Vander Graaf is a walking dynamo. With clever use of his Tesla Coils, he can be shockingly effective in both attack and defense.",
+            "translation": "Vander Graaf — это ходячая динамо-машина: он подчинил себе электричество и может исполнить отпадный танец. Катушки Теслы и наэлектризованные перчатки делают его грозной силой в атаке и помогают отлично держать оборону. "
+          }
+        },
+        "text": "Master of electricity and cool dance moves, Vander Graaf is a walking dynamo. With clever use of his Tesla Coils, he can be shockingly effective in both attack and defense."
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Shocking Base Builder",
+            "translation": "Der schockierende Basisbauer"
+          },
+          "es": {
+            "original": "Shocking Base Builder",
+            "translation": "Alienígena electrizante"
+          },
+          "fr": {
+            "original": "Shocking Base Builder",
+            "translation": "Bâtisseur survolté"
+          },
+          "pt": {
+            "original": "Shocking Base Builder",
+            "translation": "Construtor de Base Chocante"
+          },
+          "ru": {
+            "original": "Shocking Base Builder",
+            "translation": "Гениальный строитель"
+          }
+        },
+        "text": "Shocking Base Builder"
+      },
+      "mobility": 0.5,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Sprinting rapidly regenerates ammunition for all of Vander's weapons.",
+              "translation": "Schnelles Rennen lädt die Munition aller Waffen von Vander wieder auf."
+            },
+            "es": {
+              "original": "Sprinting rapidly regenerates ammunition for all of Vander's weapons.",
+              "translation": "Al correr se recargan las municiones de todas las armas de Vander."
+            },
+            "fr": {
+              "original": "Sprinting rapidly regenerates ammunition for all of Vander's weapons.",
+              "translation": "Les munitions de Vander se rechargent rapidement lorsqu'il sprinte."
+            },
+            "pt": {
+              "original": "Sprinting rapidly regenerates ammunition for all of Vander's weapons.",
+              "translation": "Arrancadas regeneram rapidamente a munição de todas as armas de Vander."
+            },
+            "ru": {
+              "original": "Sprinting rapidly regenerates ammunition for all of Vander's weapons.",
+              "translation": "Чем быстрее Vander бежит, тем быстрее перезаряжается его оружие."
+            }
+          },
+          "text": "Sprinting rapidly regenerates ammunition for all of Vander's weapons."
+        },
+        "icon": "passive_vandergraaf_staticboots",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Static Boots",
+              "translation": "Statikstiefel"
+            },
+            "es": {
+              "original": "Static Boots",
+              "translation": "Botas electroestáticas"
+            },
+            "fr": {
+              "original": "Static Boots",
+              "translation": "Bottes statiques"
+            },
+            "pt": {
+              "original": "Static Boots",
+              "translation": "Botas Estáticas"
+            },
+            "ru": {
+              "original": "Static Boots",
+              "translation": "Наэлектризованные ботинки"
+            }
+          },
+          "text": "Static Boots"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.4
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_magnus_static_boots"
+    ],
+    "run_speed": 3.5,
+    "skins": [
+      "skin_magnus_s1",
+      "skin_magnus_s2",
+      "skin_magnus_s3",
+      "skin_magnus_s4",
+      "skin_magnus_s5"
+    ],
+    "special_devices": [
+      "device_magnus_tesla_coil"
+    ],
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Shocking"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_magnus_shocking"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Black Bricks"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_magnus",
+          "badge_icon_magnus_black_bricks"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Overcharged"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_magnus_overcharged"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Disco Force Gate"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_force_gate_disco",
+          "badge_icon_magnus_disco_force_gate"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Equalizer"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_magnus_1"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Ball Lighting"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_magnus_tesla"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Electrocutioner"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_magnus_electrocutioner"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_magnus_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Bringing The Lighting"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_magnus_bringing_the_lightning"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Tesla Towers"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_magnus_2"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Thundercloud"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_magnus_thundercloud"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: God Of Thunder"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_magnus_god_of_thunder"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "es": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "fr": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "pt": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      },
+      "ru": {
+        "original": "Vander Graaf",
+        "translation": "Vander Graaf"
+      }
+    },
+    "text": "Vander Graaf"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/MagnusS1",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

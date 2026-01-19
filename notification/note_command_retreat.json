@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_retreat",
+  "category": "notification",
+  "minimap_notify_prefab": "FollowMe",
+  "player_notify_sound": "command_follow_me",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> is retreating",
+        "translation": "<PLAYER> hat den Rückzug angetreten"
+      },
+      "es": {
+        "original": "<PLAYER> is retreating",
+        "translation": "<PLAYER> está en retirada"
+      },
+      "fr": {
+        "original": "<PLAYER> is retreating",
+        "translation": "<PLAYER> bat en retraite"
+      },
+      "pt": {
+        "original": "<PLAYER> is retreating",
+        "translation": "<PLAYER> está batendo em retirada"
+      },
+      "ru": {
+        "original": "<PLAYER> is retreating",
+        "translation": "<PLAYER> отступает"
+      }
+    },
+    "text": "<PLAYER> is retreating"
+  },
+  "world_notify_icon": "wsi_followme"
+}

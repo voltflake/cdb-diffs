@@ -1,0 +1,93 @@
+{
+  "_id": "perk_test_nw_hero_ninja_wall_climb",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount",
+        "translation": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount"
+      },
+      "es": {
+        "original": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount",
+        "translation": "[DRAFT] Extra aumenta la velocidad de Antigravedad de 3 a una cantidad muy alta"
+      },
+      "fr": {
+        "original": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount",
+        "translation": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount"
+      },
+      "pt": {
+        "original": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount",
+        "translation": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount"
+      },
+      "ru": {
+        "original": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount",
+        "translation": "[DRAFT] Тестовый особый навык увеличивает скорость навыка Влезть по стенке с 3 до очень высокого значения"
+      }
+    },
+    "text": "[DRAFT] Test Perk increases Wall Climb Speed from 3 to a very high amount"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_ninja",
+  "icon": "",
+  "label": "wall_climb",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "[DRAFT] Test Perk - Wall Climb",
+        "translation": "[DRAFT] Test Perk - Wall Climb"
+      },
+      "es": {
+        "original": "[DRAFT] Test Perk - Wall Climb",
+        "translation": "[DRAFT] Extra - Antigravedad"
+      },
+      "fr": {
+        "original": "[DRAFT] Test Perk - Wall Climb",
+        "translation": "[DRAFT] Test Perk - Wall Climb"
+      },
+      "pt": {
+        "original": "[DRAFT] Test Perk - Wall Climb",
+        "translation": "[DRAFT] Test Perk - Wall Climb"
+      },
+      "ru": {
+        "original": "[DRAFT] Test Perk - Wall Climb",
+        "translation": "[DRAFT] Тестовый особый навык — Влезть по стенке"
+      }
+    },
+    "text": "[DRAFT] Test Perk - Wall Climb"
+  },
+  "perk_mods": [
+    {
+      "replace_effects": [
+        "effect_test_nw_hero_ninja_wall_climb_boosted"
+      ],
+      "type": "passive"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

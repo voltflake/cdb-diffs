@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_need_healing",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> needs healing",
+        "translation": "<PLAYER> braucht Heilung"
+      },
+      "es": {
+        "original": "<PLAYER> needs healing",
+        "translation": "<PLAYER> pide bloques curativos"
+      },
+      "fr": {
+        "original": "<PLAYER> needs healing",
+        "translation": "<PLAYER> a besoin de soins"
+      },
+      "pt": {
+        "original": "<PLAYER> needs healing",
+        "translation": "<PLAYER> precisa de cura"
+      },
+      "ru": {
+        "original": "<PLAYER> needs healing",
+        "translation": "<PLAYER>: Нужно лечение"
+      }
+    },
+    "text": "<PLAYER> needs healing"
+  },
+  "world_notify_icon": "wsi_help"
+}

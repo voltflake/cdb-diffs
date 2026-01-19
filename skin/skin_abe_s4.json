@@ -1,0 +1,49 @@
+{
+  "_id": "skin_abe_s4",
+  "bundle": "character_abe",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_abe_s4",
+  "fps_prefab": "Prefabs/Player/AbePlayerS4",
+  "hero_key": "unit_hero_abe",
+  "icon_portrait": "portrait_abeS4",
+  "icon_portrait_profile": "shop_abe_s4",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ghillie Yury",
+        "translation": "Jagdführer Yury"
+      },
+      "es": {
+        "original": "Ghillie Yury",
+        "translation": "Yury invernal"
+      },
+      "fr": {
+        "original": "Ghillie Yury",
+        "translation": "Ghillie"
+      },
+      "pt": {
+        "original": "Ghillie Yury",
+        "translation": "Yury Camuflado"
+      },
+      "ru": {
+        "original": "Ghillie Yury",
+        "translation": "Ghillie Yury"
+      }
+    },
+    "text": "Ghillie Yury"
+  },
+  "prefab": "Prefabs/Units/AbeS4",
+  "scope": "public"
+}

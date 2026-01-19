@@ -1,0 +1,107 @@
+{
+  "_id": "strings_loader",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "loader_main_menu": {
+      "data": {
+        "de": {
+          "original": "MAIN MENU",
+          "translation": "HAUPTMENÜ"
+        },
+        "es": {
+          "original": "MAIN MENU",
+          "translation": "MENÚ PRINCIPAL"
+        },
+        "fr": {
+          "original": "MAIN MENU",
+          "translation": "DU MENU PRINCIPAL"
+        },
+        "pt": {
+          "original": "MAIN MENU",
+          "translation": "MENU PRINCIPAL"
+        },
+        "ru": {
+          "original": "MAIN MENU",
+          "translation": "ГЛАВНОЕ МЕНЮ"
+        }
+      },
+      "text": "MAIN MENU"
+    },
+    "loader_progress_ready": {
+      "data": {
+        "de": {
+          "original": "READY",
+          "translation": "BEREIT"
+        },
+        "es": {
+          "original": "READY",
+          "translation": "LISTO"
+        },
+        "fr": {
+          "original": "READY",
+          "translation": "OK"
+        },
+        "pt": {
+          "original": "READY",
+          "translation": "PRONTO"
+        },
+        "ru": {
+          "original": "READY",
+          "translation": "ГОТОВ"
+        }
+      },
+      "text": "READY"
+    },
+    "loader_tip": {
+      "data": {
+        "de": {
+          "original": "Tip",
+          "translation": "Tipp"
+        },
+        "es": {
+          "original": "Tip",
+          "translation": "¡Consejo"
+        },
+        "fr": {
+          "original": "Tip",
+          "translation": "Conseil "
+        },
+        "pt": {
+          "original": "Tip",
+          "translation": "Dica"
+        },
+        "ru": {
+          "original": "Tip",
+          "translation": "Совет"
+        }
+      },
+      "text": "Tip"
+    },
+    "loading_title_tutorial": {
+      "data": {
+        "de": {
+          "original": "PRACTICE GROUNDS TUTORIAL",
+          "translation": "ÜBUNGSGELÄNDE-EINFÜHRUNG"
+        },
+        "es": {
+          "original": "PRACTICE GROUNDS TUTORIAL",
+          "translation": "TUTORIAL"
+        },
+        "fr": {
+          "original": "PRACTICE GROUNDS TUTORIAL",
+          "translation": "DU DIDACTICIEL – TERRAIN D'ENTRAÎNEMENT"
+        },
+        "pt": {
+          "original": "PRACTICE GROUNDS TUTORIAL",
+          "translation": "TUTORIAL DA ÁREA DE TREINAMENTO"
+        },
+        "ru": {
+          "original": "PRACTICE GROUNDS TUTORIAL",
+          "translation": "ОБУЧЕНИЕ НА УЧЕБНОЙ ПЛОЩАДКЕ"
+        }
+      },
+      "text": "PRACTICE GROUNDS TUTORIAL"
+    }
+  }
+}

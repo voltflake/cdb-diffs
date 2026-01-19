@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_crossed_the_line",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_kill_players": 1
+  },
+  "scope": "public",
+  "steam_tag": "achievement_crossed_the_line"
+}

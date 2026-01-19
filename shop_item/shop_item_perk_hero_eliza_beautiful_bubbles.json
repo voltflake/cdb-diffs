@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_eliza_beautiful_bubbles",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Globe Gun damage increased by 20% / Chem Grenade ammo decreased by 3",
+        "translation": "+20 % Säurekugelgewehr-Schaden / -3 Chemiegranaten-Munition"
+      },
+      "es": {
+        "original": "Globe Gun damage increased by 20% / Chem Grenade ammo decreased by 3",
+        "translation": "+20% daño de Lanzaesferas / -3 municiones de Granada química"
+      },
+      "fr": {
+        "original": "Globe Gun damage increased by 20% / Chem Grenade ammo decreased by 3",
+        "translation": "Fusil corrosif – Dégâts : + 20 % / Grenade chimique – Munitions : - 3"
+      },
+      "pt": {
+        "original": "Globe Gun damage increased by 20% / Chem Grenade ammo decreased by 3",
+        "translation": "Dano da Arma de Glóbulos aumentado em 20% / Munição da Granada Química reduzida em 3"
+      },
+      "ru": {
+        "original": "Globe Gun damage increased by 20% / Chem Grenade ammo decreased by 3",
+        "translation": "+20% к огневой мощи кислотной пушки. / -3 химические гранаты."
+      }
+    },
+    "text": "Globe Gun damage increased by 20% / Chem Grenade ammo decreased by 3"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_eliza_beautiful_bubbles",
+  "is_new": false,
+  "items": [
+    "perk_hero_eliza_beautiful_bubbles"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Beautiful Bubbles III",
+        "translation": "Säureregen  III"
+      },
+      "es": {
+        "original": "Beautiful Bubbles III",
+        "translation": "Burbujas hermosas III"
+      },
+      "fr": {
+        "original": "Beautiful Bubbles III",
+        "translation": "Jolies bulles III"
+      },
+      "pt": {
+        "original": "Beautiful Bubbles III",
+        "translation": "Glóbulos Fatais III"
+      },
+      "ru": {
+        "original": "Beautiful Bubbles III",
+        "translation": "Красивые пузырьки III"
+      }
+    },
+    "text": "Beautiful Bubbles III"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_supply_5",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "supply_collected",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Collect as many Supply Drops as you can before the timer runs out (Goal: 5)",
+        "translation": "Sammle vor Ablauf der Zeit so viele Nachschubkisten, wie du schaffst (Ziel: 5)."
+      },
+      "es": {
+        "original": "Collect as many Supply Drops as you can before the timer runs out (Goal: 5)",
+        "translation": "Junta 5 provisiones antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Collect as many Supply Drops as you can before the timer runs out (Goal: 5)",
+        "translation": "Récupérer le plus de caisses de matériel avant la fin du chrono (objectif : 5 caisses)."
+      },
+      "pt": {
+        "original": "Collect as many Supply Drops as you can before the timer runs out (Goal: 5)",
+        "translation": "Coletar o máximo de suprimentos de paraquedas que puder antes do tempo acabar (Objetivo: 5)"
+      },
+      "ru": {
+        "original": "Collect as many Supply Drops as you can before the timer runs out (Goal: 5)",
+        "translation": "Собери максимум ящиков с припасами за отведенное время (минимум 5)"
+      }
+    },
+    "text": "Collect as many Supply Drops as you can before the timer runs out (Goal: 5)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "supply",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Restocking - Daily",
+        "translation": "Vorräte - Täglich"
+      },
+      "es": {
+        "original": "Restocking - Daily",
+        "translation": "Reabastecimiento"
+      },
+      "fr": {
+        "original": "Restocking - Daily",
+        "translation": "La cigale et la fourmi (quotidien)"
+      },
+      "pt": {
+        "original": "Restocking - Daily",
+        "translation": "Estocagem - Diário"
+      },
+      "ru": {
+        "original": "Restocking - Daily",
+        "translation": "Пора пополнить запасы (24 часа)"
+      }
+    },
+    "text": "Restocking - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_bounce": 400
+  },
+  "scope": "public",
+  "total_value_required": 5
+}

@@ -1,0 +1,500 @@
+{
+  "_id": "unit_hero_djinn",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_djinn_jinx",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_brains",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_brick",
+      "device_generic_fire_trap",
+      "device_generic_bomb",
+      "device_generic_heal_station",
+      "device_generic_ammo_resupply"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_djinn_conjuration",
+      "gear_djinn_spikes",
+      "gear_djinn_orbs"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Ruft das Auge von Si‘lat herbei, welches etwas nach vorne reist und für kurze Zeit oder bis es zerstört wird bestehen bleibt. Während das Artefakt im Spiel ist, fallen Geräte in der Nähe davon unter deine Kontrolle und die Zielfähigkeiten deiner Gegner werden gestört."
+            },
+            "es": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Coloca un artefacto llamado Ojo de silat que, mientras está activo, hace que los dispositivos enemigos estén bajo tu control y que los enemigos no puedan apuntar con precisión."
+            },
+            "fr": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Fait apparaître l'Œil du Si'lat, qui se déplace sur une courte distance pendant quelques instants, ou jusqu'à ce qu'il soit détruit. Tant que cet artéfact est actif, les dispositifs ennemis à proximité tomberont sous votre contrôle, et les héros ennemis seront déstabilisés et ne pourront pas viser correctement."
+            },
+            "pt": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Cria o artefato Olho de Si'lat, que viaja uma curta distância para frente e persiste por um curto tempo ou até ser destruído. Enquanto o artefato estiver em jogo, dispositivos inimigos próximos ao Olho de Si'lat ficam sob seu controle, e os heróis inimigos têm a sua mira atrapalhada."
+            },
+            "ru": {
+              "original": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted.",
+              "translation": "Создает артефакт Око Си'лата, который летит вперед короткое время, либо пока не будет уничтожен. Пока артефакт в игре, вражеские устройства рядом с Оком Си'лата окажутся под твоим контролем, а у вражеских героев будет сбит прицел."
+            }
+          },
+          "text": "Creates the Eye of Si'Lat Artefact which travels forwards a small distance and will persist for a short time, or until it is destroyed. Whilst the artefact is in play enemy devices near the Eye of Si'Lat will fall under your control and enemy Heroes will have their aim disrupted."
+        },
+        "icon": "activeability_icon_farah",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Jinx",
+              "translation": "Fluch"
+            },
+            "es": {
+              "original": "Jinx",
+              "translation": "Hechizo"
+            },
+            "fr": {
+              "original": "Jinx",
+              "translation": "Malédiction"
+            },
+            "pt": {
+              "original": "Jinx",
+              "translation": "Maldição"
+            },
+            "ru": {
+              "original": "Jinx",
+              "translation": "Проклятие"
+            }
+          },
+          "text": "Jinx"
+        }
+      },
+      "construction": 0.8,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          }
+        },
+        "text": "Difficulty: Advanced"
+      },
+      "difficulty": "hard",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Utility | Range | Construction",
+            "translation": "Versorgung | Distanz | Bauen"
+          },
+          "es": {
+            "original": "Utility | Range | Construction",
+            "translation": "Utilidad | Alcance | Construcción"
+          },
+          "fr": {
+            "original": "Utility | Range | Construction",
+            "translation": "Support | Portée | Construction"
+          },
+          "pt": {
+            "original": "Utility | Range | Construction",
+            "translation": "Utilitários | Ataque à Distância | Construção"
+          },
+          "ru": {
+            "original": "Utility | Range | Construction",
+            "translation": "Универсальность | Жизнестойкость | Строительство"
+          }
+        },
+        "text": "Utility | Range | Construction"
+      },
+      "icon_portrait": "portrait_djinnS1",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_farah_sk1",
+      "icon_portrait_profile": "shop_genie",
+      "learning_video": "hero_djinn.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Block Djinn Long Desc"
+          },
+          "es": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Genio revoltosa"
+          },
+          "fr": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Djinn des blocs - Longue description"
+          },
+          "pt": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Block Djinn Long Desc"
+          },
+          "ru": {
+            "original": "Block Djinn Long Desc",
+            "translation": "Джинн (длинное описание)"
+          }
+        },
+        "text": "Block Djinn Long Desc"
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "At your command, Master",
+            "translation": "Zu Befehl, Meister!"
+          },
+          "es": {
+            "original": "At your command, Master",
+            "translation": "Genio ingeniosa"
+          },
+          "fr": {
+            "original": "At your command, Master",
+            "translation": "À vos ordres, maître"
+          },
+          "pt": {
+            "original": "At your command, Master",
+            "translation": "Ao seu comando, Mestre"
+          },
+          "ru": {
+            "original": "At your command, Master",
+            "translation": "Слушаю и повинуюсь, господин!"
+          }
+        },
+        "text": "At your command, Master"
+      },
+      "mobility": 0.5,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "Das Werkzeug feuert ein Projektil ab, das den ausgewählten Block am Zielort errichtet. Sowohl normale als auch Heldenblöcke können so aus der Ferne gebaut werden."
+            },
+            "es": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "Construye el bloque elegido en el lugar donde impacta. Puede usarse para colocar bloques genéricos o exclusivos."
+            },
+            "fr": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "L'outil lance un projectile qui construit le bloc sélectionné sur le lieu d'impact. Les blocs spéciaux et génériques peuvent ainsi être déployés à distance."
+            },
+            "pt": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "A ferramenta dispara um projétil que constrói o bloco selecionado no local atingido. Pode instalar blocos de herói ou genéricos à distância."
+            },
+            "ru": {
+              "original": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar.",
+              "translation": "Выпускает снаряд, который строит выбранный блок в месте попадания. Позволяет ставить обычные и особые блоки, находясь на расстоянии."
+            }
+          },
+          "text": "Tool fires a projectile that builds the selected block at hit location. Can deploy Hero and generic blocks from afar."
+        },
+        "icon": "passive_farah_farbuild",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Conjuration",
+              "translation": "Kunst der Beschwörung"
+            },
+            "es": {
+              "original": "Conjuration",
+              "translation": "Conjuro"
+            },
+            "fr": {
+              "original": "Conjuration",
+              "translation": "Invocation occulte"
+            },
+            "pt": {
+              "original": "Conjuration",
+              "translation": "Conjuração"
+            },
+            "ru": {
+              "original": "Conjuration",
+              "translation": "Материализация"
+            }
+          },
+          "text": "Conjuration"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.4
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [],
+    "run_speed": 3.5,
+    "skins": [
+      "skin_djinn_s1",
+      "skin_djinn_s2",
+      "skin_djinn_s3",
+      "skin_djinn_s4",
+      "skin_djinn_s5"
+    ],
+    "special_devices": [
+      "device_djinn_lamp"
+    ],
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Trickster"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_trickster"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Buff Bricks"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_djinn",
+          "badge_icon_djinn_buff_bricks"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Seraph"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_seraph"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Magical Ammo Crate"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_ammo_resupply_djinn",
+          "badge_icon_djinn_magical_ammo_crate"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Ifrit's Flame"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_djinn_1"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Eye Of Si'lat"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_djinn_eye"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Free Spirit"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_free_spirit"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_djinn_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Lighting The Lamp"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_lighting_the_lamp"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Marid's Rest"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_djinn_2"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Ifrit's Grudge"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_djinn_lamp"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Your Wish Is Their Command"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_djinn_your_wish_is_their_command"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "es": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "fr": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "pt": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      },
+      "ru": {
+        "original": "Dream Genie",
+        "translation": "Dream Genie"
+      }
+    },
+    "text": "Dream Genie"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/Umay",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

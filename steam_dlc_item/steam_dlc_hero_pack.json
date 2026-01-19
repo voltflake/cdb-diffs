@@ -1,0 +1,42 @@
+{
+  "_id": "steam_dlc_hero_pack",
+  "category": "steam_dlc_item",
+  "dlc_id": 0,
+  "items": [
+    "unit_hero_ninja",
+    "unit_hero_cogwheel",
+    "unit_hero_doc_eliza",
+    "unit_hero_astro",
+    "unit_hero_boxer",
+    "unit_hero_djinn"
+  ],
+  "message": {
+    "data": {
+      "de": {
+        "original": "6 Heroes (O.P., Cogwheel, Eliza, Astarella, Sweet, and Genie) plus 900 Platinum Bars have been added to your inventory!",
+        "translation": "Du hast 6 Helden (O.P., Cogwheel, Eliza, Astarella, Sweet und Genie) und 900 Platinbarren erhalten!"
+      },
+      "es": {
+        "original": "6 Heroes (O.P., Cogwheel, Eliza, Astarella, Sweet, and Genie) plus 900 Platinum Bars have been added to your inventory!",
+        "translation": "Se añadieron a tu cuenta seis personajes (Juan, Cogwheel, Eliza, Astarella, Sweet y Genie) y 900 barras de platino."
+      },
+      "fr": {
+        "original": "6 Heroes (O.P., Cogwheel, Eliza, Astarella, Sweet, and Genie) plus 900 Platinum Bars have been added to your inventory!",
+        "translation": "6 héros (O.P., Cogwheel, Eliza, Astarella, Sweet et Genie) et 900 lingots de platine ont été ajoutés à votre inventaire !"
+      },
+      "pt": {
+        "original": "6 Heroes (O.P., Cogwheel, Eliza, Astarella, Sweet, and Genie) plus 900 Platinum Bars have been added to your inventory!",
+        "translation": "6 heróis (O.P., Cogwheel, Eliza, Astarella, Sweet e Genie) e 900 barras de platina foram adicionados ao seu inventário!"
+      },
+      "ru": {
+        "original": "6 Heroes (O.P., Cogwheel, Eliza, Astarella, Sweet, and Genie) plus 900 Platinum Bars have been added to your inventory!",
+        "translation": "6 героев (O.P., Cogwheel, Eliza, Astarella, Sweet и Genie) и 900 слитков платины ― уже в твоем инвентаре!"
+      }
+    },
+    "text": "6 Heroes (O.P., Cogwheel, Eliza, Astarella, Sweet, and Genie) plus 900 Platinum Bars have been added to your inventory!"
+  },
+  "money": {
+    "real": 900
+  },
+  "scope": "public"
+}

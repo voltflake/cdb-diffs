@@ -1,0 +1,47 @@
+{
+  "_id": "unit_supply_super_resource",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "fall_speed": 5,
+    "pickup_on_use": false,
+    "take_effect": {
+      "affected_team": "friendly",
+      "ignore_caster_player": false,
+      "impact": "impact_pickup_supply_box",
+      "include_dead_players": true,
+      "resource": 2000,
+      "supply": true,
+      "type": "resource_all"
+    },
+    "timeout": 299,
+    "type": "pickup"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "indicator": {
+    "icon": "wsi_supplydrop"
+  },
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "supply_resource"
+  ],
+  "level": 1,
+  "material": "material_supply_pickup",
+  "minimap_type": "supply_resource",
+  "movement": {
+    "gravity": 0,
+    "start_speed": 10,
+    "type": "falling"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Pickups/CrateMetalParachute",
+  "scope": "public",
+  "treat_hits_as_owner_hits": false
+}

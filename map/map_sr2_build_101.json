@@ -1,0 +1,450 @@
+{
+  "_id": "map_sr2_build_101",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 48,
+        "g": 48,
+        "r": 48
+      },
+      {
+        "a": 255,
+        "b": 74,
+        "g": 74,
+        "r": 74
+      },
+      {
+        "a": 255,
+        "b": 98,
+        "g": 98,
+        "r": 98
+      },
+      {
+        "a": 255,
+        "b": 27,
+        "g": 179,
+        "r": 228
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 185
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      },
+      {
+        "a": 255,
+        "b": 182,
+        "g": 182,
+        "r": 182
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_factory",
+      "barrier_1_team_1": 67.5,
+      "barrier_1_team_2": 98.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 5.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 5.5,
+      "render": "DaytimeCold"
+    },
+    "schema": 4,
+    "size": {
+      "x": 166,
+      "y": 40,
+      "z": 116
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 5.5,
+          "y": 22,
+          "z": 57.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 160.5,
+          "y": 22,
+          "z": 57.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 19,
+          "y": 20,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 25.5,
+          "y": 21.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 49.5,
+          "y": 29.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 29.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 6.5,
+          "y": 29.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 33,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 33,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 34,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 19.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 25.5,
+          "y": 21.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 38,
+          "z": 41
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 38,
+          "z": 75
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 143,
+          "y": 20,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 140.5,
+          "y": 21.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 116.5,
+          "y": 29.5,
+          "z": 41.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 1800,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 159.5,
+          "y": 29.5,
+          "z": 47.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 159.5,
+          "y": 29.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 148.5,
+          "y": 19.5,
+          "z": 61.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 140.5,
+          "y": 21.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 30,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      }
+    ],
+    "version": 104
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Bring your best blocks and finish the job! This arena establishes base building 101. One Base.",
+        "translation": "Bringt eure besten Blöcke mit! In dieser Arena kriegt ihr einen Grundkurs im Bauen. Eine Basis."
+      },
+      "es": {
+        "original": "Bring your best blocks and finish the job! This arena establishes base building 101. One Base.",
+        "translation": "Usa este escenario para aprender a construir.\nUn núcleo."
+      },
+      "fr": {
+        "original": "Bring your best blocks and finish the job! This arena establishes base building 101. One Base.",
+        "translation": "Ramenez vos meilleurs blocs et finissez le travail ! Une arène parfaite pour découvrir les bases de la construction. Une base."
+      },
+      "pt": {
+        "original": "Bring your best blocks and finish the job! This arena establishes base building 101. One Base.",
+        "translation": "Traga seus melhores blocos de teste e termine o trabalho! Esta arena apresenta os fundamentos da construção de bases. Uma base."
+      },
+      "ru": {
+        "original": "Bring your best blocks and finish the job! This arena establishes base building 101. One Base.",
+        "translation": "Бери свои лучшие блоки и заканчивай начатое. На этой арене ты пройдешь курс молодого строителя. Одна база."
+      }
+    },
+    "text": "Bring your best blocks and finish the job! This arena establishes base building 101. One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/12/arena-build-101-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-build-101-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Build 101",
+        "translation": "Build 101"
+      },
+      "es": {
+        "original": "Build 101",
+        "translation": "Build 101"
+      },
+      "fr": {
+        "original": "Build 101",
+        "translation": "Build 101"
+      },
+      "pt": {
+        "original": "Build 101",
+        "translation": "Build 101"
+      },
+      "ru": {
+        "original": "Build 101",
+        "translation": "Build 101"
+      }
+    },
+    "text": "Build 101"
+  },
+  "scope": "public"
+}

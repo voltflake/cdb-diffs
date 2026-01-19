@@ -1,0 +1,20 @@
+{
+  "_id": "effect_perk_killer_build_kill",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_perk_killer_build_kill_buff"
+      ],
+      "instant": [],
+      "type": "bunch"
+    },
+    "type": "on_kill"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

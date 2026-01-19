@@ -1,0 +1,91 @@
+{
+  "_id": "shop_item_skin_genie_s3",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "unit_hero_djinn",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Nightmare Genie will haunt your enemies day and night. Combat is kinda crazy with a spooky little girl like Genie!",
+        "translation": "Albtraumgenie verfolgt deine Gegner Tag und Nacht. Sie verwandelt jede Arena in ein schauriges Schlachtfeld."
+      },
+      "es": {
+        "original": "Nightmare Genie will haunt your enemies day and night. Combat is kinda crazy with a spooky little girl like Genie!",
+        "translation": "Una versión fantasmagórica para infundir el terror por las noches y en lugares oscuros. Y también en el campo de batalla, obviamente."
+      },
+      "fr": {
+        "original": "Nightmare Genie will haunt your enemies day and night. Combat is kinda crazy with a spooky little girl like Genie!",
+        "translation": "Avec cette apparence, Dream Genie va hanter les rêves de vos ennemis. Le combat va tourner au cauchemar..."
+      },
+      "pt": {
+        "original": "Nightmare Genie will haunt your enemies day and night. Combat is kinda crazy with a spooky little girl like Genie!",
+        "translation": "Ela passará dia e noite assombrando os inimigos. O combate fica meio maluco com uma menininha assustadora como Genie!"
+      },
+      "ru": {
+        "original": "Nightmare Genie will haunt your enemies day and night. Combat is kinda crazy with a spooky little girl like Genie!",
+        "translation": "Она будет охотиться за твоими врагами и днем и ночью. Если Genie на поле боя, будет жарко!"
+      }
+    },
+    "text": "Nightmare Genie will haunt your enemies day and night. Combat is kinda crazy with a spooky little girl like Genie!"
+  },
+  "featured_image": "shop_genie_s3_featured",
+  "free_to_try": false,
+  "image": "shop_genie_s3",
+  "is_new": false,
+  "items": [
+    "skin_djinn_s3"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nightmare Genie",
+        "translation": "Albtraumgenie"
+      },
+      "es": {
+        "original": "Nightmare Genie",
+        "translation": "Genie fantasma"
+      },
+      "fr": {
+        "original": "Nightmare Genie",
+        "translation": "Mauvais génie"
+      },
+      "pt": {
+        "original": "Nightmare Genie",
+        "translation": "Gênio dos Pesadelos"
+      },
+      "ru": {
+        "original": "Nightmare Genie",
+        "translation": "Genie кошмаров"
+      }
+    },
+    "text": "Nightmare Genie"
+  },
+  "price_virtual": 0,
+  "release_date": "2015-06-18T12:00:00",
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Awesome Skin",
+        "translation": "Hammer Skin"
+      },
+      "es": {
+        "original": "Awesome Skin",
+        "translation": "Aspecto asombroso"
+      },
+      "fr": {
+        "original": "Awesome Skin",
+        "translation": "Apparence sensass"
+      },
+      "pt": {
+        "original": "Awesome Skin",
+        "translation": "Visual Incrível"
+      },
+      "ru": {
+        "original": "Awesome Skin",
+        "translation": "Отпадная внешность"
+      }
+    },
+    "text": "Awesome Skin"
+  }
+}

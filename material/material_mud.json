@@ -1,0 +1,26 @@
+{
+  "_id": "material_mud",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_mud",
+  "block_falling_impact_sound": "Play_mud_impact",
+  "block_loop_play": {
+    "container_name": "blocks_mud",
+    "event_name": "block_loop_play"
+  },
+  "block_loop_stop": {
+    "container_name": "blocks_mud",
+    "event_name": "block_loop_stop"
+  },
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_mud",
+  "destroy_sound": {
+    "container_name": "blocks_mud",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Mud",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_mud",
+  "impact_sound": {
+    "container_name": "blocks_mud",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

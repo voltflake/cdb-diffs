@@ -1,0 +1,29 @@
+{
+  "_id": "effect_hero_engineer_turret_buff",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "player_damage": 1
+    },
+    "targeting": {
+      "affected_labels": [
+        "engineer_turret"
+      ],
+      "affected_team": "friendly",
+      "affected_units": [
+        "turret"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericAmmo",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericIconAmmo",
+  "scope": "public",
+  "scores": 1
+}

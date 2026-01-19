@@ -1,0 +1,124 @@
+{
+  "_id": "gear_astro_tool",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "JackHammer",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Dieses Hightech-Wunder ist darauf ausgerichtet zu bauen und Angriffsziele zu vernichten. <BINDING_Cast1> zum Graben, <BINDING_Cast2> zum Bauen."
+      },
+      "es": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Cette merveille high-tech a été conçue pour construire et détruire des blocs, mais aussi pour infliger des dégâts aux objectifs. L'action principale (<BINDING_CAST1>) consiste à creuser, et l'action secondaire (<BINDING_CAST2>), à construire."
+      },
+      "pt": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Esta maravilha da tecnologia foi projetada para construir e causar danos tanto em blocos quanto em objetivos."
+      },
+      "ru": {
+        "original": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build.",
+        "translation": "Это чудо инженерной мысли поможет тебе как сооружать блоки и объекты, так и уничтожать их. <BINDING_Cast1> ― копать, <BINDING_Cast2> ― строить."
+      }
+    },
+    "text": "This high tech wonder is designed to build and do damage to blocks and objectives as well. <BINDING_Cast1> to dig, <BINDING_Cast2> to build."
+  },
+  "drop_time": 0.1,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_astro_tool",
+  "killscore_icon": "icon_killscore_sonicdrill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Sonic Drill",
+        "translation": "Schallbohrer"
+      },
+      "es": {
+        "original": "Sonic Drill",
+        "translation": "Taladro sónico"
+      },
+      "fr": {
+        "original": "Sonic Drill",
+        "translation": "Perceuse sonique"
+      },
+      "pt": {
+        "original": "Sonic Drill",
+        "translation": "Furadeira Sônica"
+      },
+      "ru": {
+        "original": "Sonic Drill",
+        "translation": "Звуковая дрель"
+      }
+    },
+    "text": "Sonic Drill"
+  },
+  "pickup_time": 0.4,
+  "prefab": "tool",
+  "primary_fire_icon": "astro_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_melee_common",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.3,
+        "pre_attack_time": 0.0001
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

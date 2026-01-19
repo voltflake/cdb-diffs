@@ -1,0 +1,22 @@
+{
+  "_id": "device_group_generic_caltrops",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_caltrops",
+    "device_generic_caltrops_kreepy",
+    "device_generic_caltrops_astro"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_caltrops",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "damage": "{special.interval_effect.effect.damage.player_damage}",
+    "damage_interval": "{special.interval}",
+    "player_reward": "{reward.enemy_reward}",
+    "splash_resistance": "{splash_resistance}"
+  }
+}

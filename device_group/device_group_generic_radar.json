@@ -1,0 +1,22 @@
+{
+  "_id": "device_group_generic_radar",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_radar",
+    "device_generic_radar_engineer",
+    "device_generic_radar_cogwheel"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_radar",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "detect_radius": "{enabled_effects[0]->effect.outer_radius}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "max_health": "{health.health.max_health}"
+  }
+}

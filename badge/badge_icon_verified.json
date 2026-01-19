@@ -1,0 +1,58 @@
+{
+  "_id": "badge_icon_verified",
+  "badge_type": "icon",
+  "category": "badge",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Player community team member",
+        "translation": "Team-Mitglied der Spieler-Community"
+      },
+      "es": {
+        "original": "Player community team member",
+        "translation": "Miembro del equipo de la comunidad"
+      },
+      "fr": {
+        "original": "Player community team member",
+        "translation": "Membre de l'équipe de communauté des joueurs"
+      },
+      "pt": {
+        "original": "Player community team member",
+        "translation": "Membro da equipe da comunidade de jogadores"
+      },
+      "ru": {
+        "original": "Player community team member",
+        "translation": "Член команды из сообщества игроков"
+      }
+    },
+    "text": "Verified"
+  },
+  "icon": "icon_verified",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Community Representative",
+        "translation": "Community-Repräsentant"
+      },
+      "es": {
+        "original": "Community Representative",
+        "translation": "Representante de la comunidad"
+      },
+      "fr": {
+        "original": "Community Representative",
+        "translation": "Représentant de la communauté"
+      },
+      "pt": {
+        "original": "Community Representative",
+        "translation": "Representante da Comunidade"
+      },
+      "ru": {
+        "original": "Community Representative",
+        "translation": "Представитель сообщества"
+      }
+    },
+    "text": "Verified"
+  },
+  "scope": "public",
+  "visible_in_emblems": false
+}

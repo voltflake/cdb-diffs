@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_multimatch_win_any_3_duplicate",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "win_brains",
+      "type": "score"
+    },
+    {
+      "score": "win_skills",
+      "type": "score"
+    },
+    {
+      "score": "win_brawn",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Gewinn 2 Matche mit einem beliebigen Helden."
+      },
+      "es": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Gana 2 partidas con cualquier personaje"
+      },
+      "fr": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Remporter 2 parties avec n'importe quel héros."
+      },
+      "pt": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Vencer 2 partidas com qualquer herói"
+      },
+      "ru": {
+        "original": "Win 2 matches with any Heroes",
+        "translation": "Выиграй 2 сражения любым героем"
+      }
+    },
+    "text": "Win 2 matches with any Heroes"
+  },
+  "friend_challenge_allowed": false,
+  "label": "win",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Victorious - Multimatch",
+        "translation": "Siegreich - Multimatch"
+      },
+      "es": {
+        "original": "Victorious - Multimatch",
+        "translation": "Hasta la victoria, siempre"
+      },
+      "fr": {
+        "original": "Victorious - Multimatch",
+        "translation": "Victoire ! (multi)"
+      },
+      "pt": {
+        "original": "Victorious - Multimatch",
+        "translation": "Vitorioso - Várias Partidas"
+      },
+      "ru": {
+        "original": "Victorious - Multimatch",
+        "translation": "Победитель (несколько боев)"
+      }
+    },
+    "text": "Victorious - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_fast_movement": 200
+  },
+  "scope": "public",
+  "total_value_required": 2
+}

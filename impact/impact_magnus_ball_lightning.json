@@ -1,0 +1,19 @@
+{
+  "_id": "impact_magnus_ball_lightning",
+  "affect_material": true,
+  "category": "impact",
+  "hit_for_player_sound": {
+    "container_name": "vander_ball_lighting",
+    "event_name": "impact_primary/player"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "vander_ball_lighting",
+    "event_name": "impact_primary/unit"
+  },
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/MagnusBallLightningHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/MagnusBallLightningHit",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "explosion",
+  "positive": false,
+  "scope": "public"
+}

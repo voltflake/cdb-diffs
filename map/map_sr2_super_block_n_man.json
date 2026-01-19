@@ -1,0 +1,178 @@
+{
+  "_id": "map_sr2_super_block_n_man",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion",
+      "barrier_1_team_1": 75.5,
+      "barrier_1_team_2": 92.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 0.5,
+      "kill_position": 0.8,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "",
+      "plane_position": 8.5,
+      "render": ""
+    },
+    "schema": 4,
+    "size": {
+      "x": 168,
+      "y": 58,
+      "z": 102
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 36.5,
+          "y": 34,
+          "z": 50.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 131.5,
+          "y": 34,
+          "z": 51.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 8,
+          "y": 19,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 156,
+          "y": 19,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 67,
+          "y": 13,
+          "z": 50
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 99,
+          "y": 13,
+          "z": 50
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      }
+    ],
+    "version": 80
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Statt griechischer Legenden habt ihr Helden hier das Sagen. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Aquí no encontrarás deidades griegas sino héroes cúbicos. Dos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Les divinités grecques ont laissé place aux héros. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Aqui não tem nenhum deus grego, só um monte de Heróis destemidos. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "No Greek legends, just a selection of Heroes.  Two Cubes and a Base.",
+        "translation": "Здесь нет мифов, только выбор героев. Два куба и база."
+      }
+    },
+    "text": ""
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/05/arena-mount-olympus.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "(Draft) Super Block'N Man",
+        "translation": "(Draft) Super Block'N Man"
+      },
+      "es": {
+        "original": "(Draft) Super Block'N Man",
+        "translation": "(Draft) Super Block'N Man"
+      },
+      "fr": {
+        "original": "(Draft) Super Block'N Man",
+        "translation": "(Draft) Super Block'N Man"
+      },
+      "pt": {
+        "original": "(Draft) Super Block'N Man",
+        "translation": "(Draft) Super Block'N Man"
+      },
+      "ru": {
+        "original": "(Draft) Super Block'N Man",
+        "translation": "(Draft) Super Block'N Man"
+      }
+    },
+    "text": "(Draft) Super Block'N Man"
+  },
+  "scope": "public"
+}

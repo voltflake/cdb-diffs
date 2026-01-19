@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_outsmarted",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Beaten by nerd rage!",
+        "translation": "Besiegt vom Klassenstreber!"
+      },
+      "es": {
+        "original": "Beaten by nerd rage!",
+        "translation": "¡Te derrotó la furia nerd!"
+      },
+      "fr": {
+        "original": "Beaten by nerd rage!",
+        "translation": "Vous n'avez pas résisté à la fureur des intellos !"
+      },
+      "pt": {
+        "original": "Beaten by nerd rage!",
+        "translation": "Destruído pelos espertos!"
+      },
+      "ru": {
+        "original": "Beaten by nerd rage!",
+        "translation": "Ярость ботаников страшна!"
+      }
+    },
+    "text": "Beaten by nerd rage!"
+  },
+  "icon": "medal_brain",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Outsmarted!",
+        "translation": "Überlistet!"
+      },
+      "es": {
+        "original": "Outsmarted!",
+        "translation": "Víctima de los inteligentes"
+      },
+      "fr": {
+        "original": "Outsmarted!",
+        "translation": "Dernier de la classe"
+      },
+      "pt": {
+        "original": "Outsmarted!",
+        "translation": "Enganado!"
+      },
+      "ru": {
+        "original": "Outsmarted!",
+        "translation": "Горе от ума!"
+      }
+    },
+    "text": "Outsmarted!"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damaged_by_brains": 1,
+    "killed_by_brains": 20
+  }
+}

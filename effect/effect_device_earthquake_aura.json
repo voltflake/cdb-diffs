@@ -1,0 +1,32 @@
+{
+  "_id": "effect_device_earthquake_aura",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_status_dizzy"
+    ],
+    "interval": 1,
+    "interval_effects": [
+      {
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 0,
+          "world_damage": 7
+        },
+        "range": 5,
+        "type": "damage_blocks"
+      }
+    ],
+    "outer_radius": 5,
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_trondson_fire_lamps",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 4 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Fügt der Kobold-Lampe für 4 Sekunden einen Brenneffekt zu / -1 max. Munitionsvorrat der Kobold-Lampen"
+      },
+      "es": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 4 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "+4 segundos duración del efecto incendiario de los faroles kobold / 1 reserva de municiones máxima de los faroles kobold"
+      },
+      "fr": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 4 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Lampes Kobold – Durée de combustion : +4 sec. / Lampes Kobold – Munitions max. : 1"
+      },
+      "pt": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 4 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Adiciona um efeito flamejante às Lâmpadas de Kobold que dura 4 segundos / Reduz o acervo de munição máximo das Lâmpadas de Kobold em 1"
+      },
+      "ru": {
+        "original": "Adds a Burning effect to the Kobold Lamps that lasts for 4 seconds / Reduces max ammo pool of Kobold Lamps by 1",
+        "translation": "Добавляет эффект горения к кобольдовым фонарям на 4 сек. / Снижает максимальное количество доступных кобольдовых фонарей на 1"
+      }
+    },
+    "text": "Adds a Burning effect to the Kobold Lamps that lasts for 7.5 seconds / Reduces max ammo pool of Kobold Lamps by 3"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_trondson",
+  "icon": "shop_perk_hero_trondson_fire_lamps",
+  "label": "fire_lamps",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fire Lamps III",
+        "translation": "Feuerlampen III"
+      },
+      "es": {
+        "original": "Fire Lamps III",
+        "translation": "Faroles de fuego III"
+      },
+      "fr": {
+        "original": "Fire Lamps III",
+        "translation": "Lampes de feu III"
+      },
+      "pt": {
+        "original": "Fire Lamps III",
+        "translation": "Lâmpadas de Fogo III"
+      },
+      "ru": {
+        "original": "Fire Lamps III",
+        "translation": "Огненные светильники III"
+      }
+    },
+    "text": "Fire Lamps III"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_trondson_kobold_lamps",
+      "replace_to": "gear_trondson_kobold_lamps_fire_lamps",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

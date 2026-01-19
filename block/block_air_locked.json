@@ -1,0 +1,106 @@
+{
+  "_id": "block_air_locked",
+  "block_id": 59,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Used for filling Spawn Rooms so players cannot build in them.",
+        "translation": "Sie werden genutzt, um Spawnräume zu füllen, damit Spieler in ihnen nicht bauen können."
+      },
+      "es": {
+        "original": "Used for filling Spawn Rooms so players cannot build in them.",
+        "translation": "Se usa para rellenar sectores de reaparición para que los jugadores no puedan construir en ellos."
+      },
+      "fr": {
+        "original": "Used for filling Spawn Rooms so players cannot build in them.",
+        "translation": "Utilisé pour remplir les salles contenant un point d'apparition pour que les joueurs ne puissent rien construire à l'intérieur."
+      },
+      "pt": {
+        "original": "Used for filling Spawn Rooms so players cannot build in them.",
+        "translation": "Usado para preencher Salas de Ressurgimento para que os jogadores não possam construir nelas."
+      },
+      "ru": {
+        "original": "Used for filling Spawn Rooms so players cannot build in them.",
+        "translation": "Заполнитель для комнат возрождения. Просто залей ним все внутри, и никто не сможет там ничего построить."
+      }
+    },
+    "text": "Used for filling Spawn Rooms so players cannot build in them."
+  },
+  "destructible": false,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": false,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "inside_effects": [],
+    "interval": 1,
+    "interval_effect": {
+      "effect": {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": true,
+          "ignore_invincibility": true,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 0,
+          "world_damage": 9999
+        },
+        "type": "damage"
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "trigger_team": "both",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "icon": "block_air_locked",
+    "materials": [
+      "BlockLock"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "No Build Zone!",
+          "translation": "Keine Bauzone!"
+        },
+        "es": {
+          "original": "No Build Zone!",
+          "translation": "NO SE PUEDE CONSTRUIR AQUÍ"
+        },
+        "fr": {
+          "original": "No Build Zone!",
+          "translation": "Zone non constructible !"
+        },
+        "pt": {
+          "original": "No Build Zone!",
+          "translation": "Construção Proibida!"
+        },
+        "ru": {
+          "original": "No Build Zone!",
+          "translation": "Тут нельзя строить!"
+        }
+      },
+      "text": "No Build Zone!"
+    },
+    "type": "lock"
+  }
+}

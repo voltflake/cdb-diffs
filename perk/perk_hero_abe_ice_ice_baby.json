@@ -1,0 +1,94 @@
+{
+  "_id": "perk_hero_abe_ice_ice_baby",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ice Blocks have 100% more health / Ice Blocks have a 0.25 sec construction time",
+        "translation": "+100 % Trefferpunkte für Eisblöcke / 0,25 Sekunden Bauzeit bei Eisblöcken"
+      },
+      "es": {
+        "original": "Ice Blocks have 100% more health / Ice Blocks have a 0.25 sec construction time",
+        "translation": "+100% salud de bloques de hielo / 0,25 seg tiempo de construcción de bloques de hielo"
+      },
+      "fr": {
+        "original": "Ice Blocks have 100% more health / Ice Blocks have a 0.25 sec construction time",
+        "translation": "Bloc de glace – Points de vie : + 100 % / Bloc de glace – Temps de construction : 0,25 sec"
+      },
+      "pt": {
+        "original": "Ice Blocks have 100% more health / Ice Blocks have a 0.25 sec construction time",
+        "translation": "Blocos de Gelo possuem 100% mais pontos de vida / Blocos de Gelo têm um tempo de construção de 0,25 segundo"
+      },
+      "ru": {
+        "original": "Ice Blocks have 100% more health / Ice Blocks have a 0.25 sec construction time",
+        "translation": "Ледяные блоки будут на 100% крепче. / Время постройки ледяных блоков — 0,25 сек."
+      }
+    },
+    "text": "Ice Blocks have 100% more health / Ice Blocks have a 0.25 sec construction time"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_abe",
+  "icon": "shop_perk_hero_engineer_world_builder",
+  "label": "yury_n_ice",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Yury 'n' Ice",
+        "translation": "Yury 'n' Ice"
+      },
+      "es": {
+        "original": "Yury 'n' Ice",
+        "translation": "Hielo inderretible"
+      },
+      "fr": {
+        "original": "Yury 'n' Ice",
+        "translation": "Ice Ice Baby"
+      },
+      "pt": {
+        "original": "Yury 'n' Ice",
+        "translation": "Compressa de Gelo"
+      },
+      "ru": {
+        "original": "Yury 'n' Ice",
+        "translation": "Крепкий лед"
+      }
+    },
+    "text": "Ice Ice Baby"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [
+        "device_block_ice"
+      ],
+      "replace_to": "device_block_ice_ice_ice_baby",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

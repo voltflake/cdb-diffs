@@ -1,0 +1,33 @@
+{
+  "_id": "projectile_doc_eliza_chem_grenade_primary",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "random_torque": false,
+    "stop_on_collision": false,
+    "timeout": 3,
+    "trigger_radius": 0.1,
+    "type": "grenade"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 4,
+    "name": "AttachmentNode_GasGrenade",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "prefab": "Prefabs/Projectiles/AcidGrenade",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 1,
+    "name": "AttachementNode_GasGrenade",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  }
+}

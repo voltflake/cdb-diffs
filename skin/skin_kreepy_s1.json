@@ -1,0 +1,49 @@
+{
+  "_id": "skin_kreepy_s1",
+  "bundle": "character_kreepy",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_kreepy_s1",
+  "fps_prefab": "Prefabs/Player/KreepyPlayerS1",
+  "hero_key": "unit_hero_kreepy",
+  "icon_portrait": "portrait_kreepyS1",
+  "icon_portrait_profile": "shop_kreepy",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "es": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "fr": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "pt": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      },
+      "ru": {
+        "original": "Kreepy the Klown",
+        "translation": "Kreepy the Klown"
+      }
+    },
+    "text": "Kreepy the Klown"
+  },
+  "prefab": "Prefabs/Units/KreepyS1",
+  "scope": "public"
+}

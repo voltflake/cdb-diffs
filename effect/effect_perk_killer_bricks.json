@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_killer_bricks",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "build_speed": -0.1,
+      "kill_resource_bonus": 0.7
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "perk_hero_hunter_tiki_terror",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "+50 % Reichweite von Tiki-Köpfen / +20 % Baukosten bei Tiki-Köpfen"
+      },
+      "es": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "+50% alcance de Cabeza tiki / +20% costo de Cabeza tiki"
+      },
+      "fr": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "Totem tiki – Portée : + 50 % / Totem tiki – Coût de construction : + 20 %"
+      },
+      "pt": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "Alcance da Cabeça Tiki aumentado em 50% / Custo de construção da Cabeça Tiki aumentado em 20%"
+      },
+      "ru": {
+        "original": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%",
+        "translation": "+50% к дальности поражения стреляющей головы. / Стоимость изготовления головы возрастет на 20%."
+      }
+    },
+    "text": "Tiki Head range increased by 50% / Tiki Head build cost increased by 20%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_hunter",
+  "icon": "shop_perk_hero_hunter_tiki_terror",
+  "label": "tiki_terror",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tiki Terror",
+        "translation": "Tiki-Terror"
+      },
+      "es": {
+        "original": "Tiki Terror",
+        "translation": "Terror tiki"
+      },
+      "fr": {
+        "original": "Tiki Terror",
+        "translation": "Terreur tiki"
+      },
+      "pt": {
+        "original": "Tiki Terror",
+        "translation": "Terror Tiki"
+      },
+      "ru": {
+        "original": "Tiki Terror",
+        "translation": "Стреляющая голова ― совсем без ума"
+      }
+    },
+    "text": "Tiki Terror"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [
+        "device_hunter_tiki"
+      ],
+      "replace_to": "device_hunter_tiki_tiki_terror",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

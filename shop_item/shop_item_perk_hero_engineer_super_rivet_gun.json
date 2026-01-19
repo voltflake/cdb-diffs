@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_engineer_super_rivet_gun",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Rivet Gun has 2 extra ammo in the clip / Reloading time increased by 30%",
+        "translation": "Die Bolzenschusswaffe hat 2 Schuss zusätzlich im Magazin / Die Nachladezeit wurde um 30 % erhöht"
+      },
+      "es": {
+        "original": "Rivet Gun has 2 extra ammo in the clip / Reloading time increased by 30%",
+        "translation": "La Pistola de Remaches tiene 2 balas adicionales en el cargador / El tiempo de recarga aumenta un 30%"
+      },
+      "fr": {
+        "original": "Rivet Gun has 2 extra ammo in the clip / Reloading time increased by 30%",
+        "translation": "Le Pistolet à Rivets a 2 munitions supplémentaires dans le chargeur / Le temps de rechargement est augmenté de 30 %"
+      },
+      "pt": {
+        "original": "Rivet Gun has 2 extra ammo in the clip / Reloading time increased by 30%",
+        "translation": "A Pistola de Rebites tem 2 munições extras no carregador / O tempo de recarga foi aumentado em 30%"
+      },
+      "ru": {
+        "original": "Rivet Gun has 2 extra ammo in the clip / Reloading time increased by 30%",
+        "translation": "Риветовка получает 2 дополнительных патрона в магазине / Время перезарядки увеличено на 30%"
+      }
+    },
+    "text": "Rivet Gun has 2 extra ammo in the clip / Reloading time increased by 30%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_engineer_super_rivet_gun",
+  "is_new": false,
+  "items": [
+    "perk_hero_engineer_super_rivet_gun"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Super Rivet Gun III",
+        "translation": "Supernietpistole III"
+      },
+      "es": {
+        "original": "Super Rivet Gun III",
+        "translation": "Superpistola de remaches III"
+      },
+      "fr": {
+        "original": "Super Rivet Gun III",
+        "translation": "Super fusil à rivets III"
+      },
+      "pt": {
+        "original": "Super Rivet Gun III",
+        "translation": "Superpistola de Rebite III"
+      },
+      "ru": {
+        "original": "Super Rivet Gun III",
+        "translation": "Супердробовик III"
+      }
+    },
+    "text": "Super Rivet Gun "
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

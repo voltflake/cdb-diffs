@@ -1,0 +1,91 @@
+{
+  "_id": "perk_hero_sarge_grenade_kobe",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Grenades now explode on impact / Grenade cooldown increased by 30%",
+        "translation": "Granaten explodieren jetzt beim Aufprall / Abklingzeit von Granaten +30 %"
+      },
+      "es": {
+        "original": "Grenades now explode on impact / Grenade cooldown increased by 30%",
+        "translation": "Las granadas ahora explotan al impactar / Tiempo de reutilización de granadas +30 %"
+      },
+      "fr": {
+        "original": "Grenades now explode on impact / Grenade cooldown increased by 30%",
+        "translation": "Les grenades explosent désormais à l’impact / Temps de recharge des grenades +30 %"
+      },
+      "pt": {
+        "original": "Grenades now explode on impact / Grenade cooldown increased by 30%",
+        "translation": "As granadas agora explodem ao impacto / Tempo de recarga das granadas +30 %"
+      },
+      "ru": {
+        "original": "Grenades now explode on impact / Grenade cooldown increased by 30%",
+        "translation": "Гранаты теперь взрываются при попадании / Время перезарядки гранат +30 %"
+      }
+    },
+    "text": "Grenades now explode on impact / Grenade cooldown increased by 30%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_sarge_stone",
+  "icon": "shop_perk_hero_eliza_splashing_damage",
+  "label": "",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Grenade Blast",
+        "translation": "Granateneinschlag"
+      },
+      "es": {
+        "original": "Grenade Blast",
+        "translation": "Esquirlas de granada"
+      },
+      "fr": {
+        "original": "Grenade Blast",
+        "translation": "Explosion contrôlée"
+      },
+      "pt": {
+        "original": "Grenade Blast",
+        "translation": "Granada Explosiva"
+      },
+      "ru": {
+        "original": "Grenade Blast",
+        "translation": "Взрыв гранаты"
+      }
+    },
+    "text": "Kobe"
+  },
+  "perk_mods": [
+    {
+      "replace_ability": "ability_sarge_grenade_kobe",
+      "type": "ability"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

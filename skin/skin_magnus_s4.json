@@ -1,0 +1,49 @@
+{
+  "_id": "skin_magnus_s4",
+  "bundle": "character_magnus",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_magnus_s4",
+  "fps_prefab": "Prefabs/Player/MagnusPlayerS4",
+  "hero_key": "unit_hero_magnus",
+  "icon_portrait": "portrait_magnusS4",
+  "icon_portrait_profile": "shop_magnus_s4",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Alien Disco Ball Vander",
+        "translation": "Alien-Discoball Vander"
+      },
+      "es": {
+        "original": "Alien Disco Ball Vander",
+        "translation": "Extraterrestre disco"
+      },
+      "fr": {
+        "original": "Alien Disco Ball Vander",
+        "translation": "Boule à facettes alien"
+      },
+      "pt": {
+        "original": "Alien Disco Ball Vander",
+        "translation": "Vander Bola de Espelho"
+      },
+      "ru": {
+        "original": "Alien Disco Ball Vander",
+        "translation": "Инопланетный гость Vander"
+      }
+    },
+    "text": "Alien Disco Ball Vander"
+  },
+  "prefab": "Prefabs/Units/MagnusS4",
+  "scope": "public"
+}

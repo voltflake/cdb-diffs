@@ -1,0 +1,49 @@
+{
+  "_id": "skin_ninja_s5",
+  "bundle": "character_ninja",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_ninja"
+  },
+  "fps_bundle": "fps_ninja_s5",
+  "fps_prefab": "Prefabs/Player/NinjaPlayerS5",
+  "hero_key": "unit_hero_ninja",
+  "icon_portrait": "portrait_ninjaS5",
+  "icon_portrait_profile": "shop_ninja_s5",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "ninja_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "ninja_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Juan of the Dead",
+        "translation": "Juan of the Dead"
+      },
+      "es": {
+        "original": "Juan of the Dead",
+        "translation": "Juan de los muertos"
+      },
+      "fr": {
+        "original": "Juan of the Dead",
+        "translation": "Juan of the Dead"
+      },
+      "pt": {
+        "original": "Juan of the Dead",
+        "translation": "Juan dos Mortos"
+      },
+      "ru": {
+        "original": "Juan of the Dead",
+        "translation": "Juan — зомби"
+      }
+    },
+    "text": "Juan of the Dead"
+  },
+  "prefab": "Prefabs/Units/NinjaS5",
+  "scope": "public"
+}

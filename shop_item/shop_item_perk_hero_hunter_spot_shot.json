@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_hunter_spot_shot",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Nellie's shots now spot preys on hit for 5 seconds / Spot Prey charges reduced to 1",
+        "translation": "Nellies Schüsse markieren jetzt Beute beim Treffer / Aufladungen von Beute markieren wurden auf 1 reduziert"
+      },
+      "es": {
+        "original": "Nellie's shots now spot preys on hit for 5 seconds / Spot Prey charges reduced to 1",
+        "translation": "Los disparos de Nellie ahora marcan presas al impactar / Las cargas de Marcar Presa se reducen a 1"
+      },
+      "fr": {
+        "original": "Nellie's shots now spot preys on hit for 5 seconds / Spot Prey charges reduced to 1",
+        "translation": "Les tirs de Nellie marquent désormais les proies à l’impact / Les charges de Marquer la Proie sont réduites à 1"
+      },
+      "pt": {
+        "original": "Nellie's shots now spot preys on hit for 5 seconds / Spot Prey charges reduced to 1",
+        "translation": "Os disparos de Nellie agora marcam presas ao atingir / As cargas de Marcar Presa foram reduzidas para 1"
+      },
+      "ru": {
+        "original": "Nellie's shots now spot preys on hit for 5 seconds / Spot Prey charges reduced to 1",
+        "translation": "Выстрелы Нелли теперь помечают добычу при попадании / Заряды «Отметить добычу» уменьшены до 1"
+      }
+    },
+    "text": "Nellie's shots now spot preys on hit for 5 seconds / Spot Prey charges reduced to 1"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_hunter_high_caliber_rounds",
+  "is_new": false,
+  "items": [
+    "perk_hero_hunter_spot_shot"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "For the Empire! III",
+        "translation": "Für das Imperium! III"
+      },
+      "es": {
+        "original": "For the Empire! III",
+        "translation": "¡Por el nombre de la reina! III"
+      },
+      "fr": {
+        "original": "For the Empire! III",
+        "translation": "Pour l'empire ! III"
+      },
+      "pt": {
+        "original": "For the Empire! III",
+        "translation": "Pelo Império! III"
+      },
+      "ru": {
+        "original": "For the Empire! III",
+        "translation": "За императора! III"
+      }
+    },
+    "text": "Spot Shot"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

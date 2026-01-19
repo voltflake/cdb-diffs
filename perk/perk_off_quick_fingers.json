@@ -1,0 +1,92 @@
+{
+  "_id": "perk_off_quick_fingers",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Reload time for all weapons decreased by 25% / Ammo pool for all weapons decreased by 15%",
+        "translation": "-25 % Nachladezeit bei allen Waffen / -15 % Munitionsvorrat für alle Waffen"
+      },
+      "es": {
+        "original": "Reload time for all weapons decreased by 25% / Ammo pool for all weapons decreased by 15%",
+        "translation": "-25% tiempo de recarga para todas las armas / -15% reserva de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Reload time for all weapons decreased by 25% / Ammo pool for all weapons decreased by 15%",
+        "translation": "Temps de rechargement (toutes armes confondues) : -25 % / Munitions (toutes armes confondues) : -15 %"
+      },
+      "pt": {
+        "original": "Reload time for all weapons decreased by 25% / Ammo pool for all weapons decreased by 15%",
+        "translation": "Tempo de recarregamento para todas as armas reduzido em 25% / Acervo de munição para todas as armas reduzido em 15%"
+      },
+      "ru": {
+        "original": "Reload time for all weapons decreased by 25% / Ammo pool for all weapons decreased by 15%",
+        "translation": "Время перезарядки всего оружия сокращается на 25%. / Количество боеприпасов для всего оружия уменьшается на 15%."
+      }
+    },
+    "text": "Reload time for all weapons decreased by 25% / Ammo pool for all weapons decreased by 15%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_quick_fingers",
+  "label": "quick_fingers",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Quick Fingers",
+        "translation": "Schnellfinger"
+      },
+      "es": {
+        "original": "Quick Fingers",
+        "translation": "Dedos rápidos"
+      },
+      "fr": {
+        "original": "Quick Fingers",
+        "translation": "As de la gâchette"
+      },
+      "pt": {
+        "original": "Quick Fingers",
+        "translation": "Dedos Ágeis"
+      },
+      "ru": {
+        "original": "Quick Fingers",
+        "translation": "Пальцы шулера"
+      }
+    },
+    "text": "Quick Fingers"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_quick_fingers"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "offensive"
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_use_30_ability",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "ability_used",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Use Hero Active Abilities 9 times over any number of matches",
+        "translation": "Verwende aktive Fähigkeiten 9 Mal in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Use Hero Active Abilities 9 times over any number of matches",
+        "translation": "Usa las destrezas activas de los personajes 9 veces en una o más partidas"
+      },
+      "fr": {
+        "original": "Use Hero Active Abilities 9 times over any number of matches",
+        "translation": "Utiliser une capacité active 9 fois, tous héros confondus (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Use Hero Active Abilities 9 times over any number of matches",
+        "translation": "Usar as habilidades ativas do herói 9 vezes num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Use Hero Active Abilities 9 times over any number of matches",
+        "translation": "Используйте активные способности героя 9 раз за любое число матчей"
+      }
+    },
+    "text": "Use Hero Active Abilities 9 times over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "ability",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Stay Active - Multimatch",
+        "translation": "Bleib aktiv! - Multimatch"
+      },
+      "es": {
+        "original": "Stay Active - Multimatch",
+        "translation": "No te desactives"
+      },
+      "fr": {
+        "original": "Stay Active - Multimatch",
+        "translation": "L'activité, c'est le pied (multi)"
+      },
+      "pt": {
+        "original": "Stay Active - Multimatch",
+        "translation": "Atividade É Tudo - Várias Partidas"
+      },
+      "ru": {
+        "original": "Stay Active - Multimatch",
+        "translation": "Не дай себе засохнуть (несколько боев)"
+      }
+    },
+    "text": "Stay Active - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_djinn_lamp": 150
+  },
+  "scope": "public",
+  "total_value_required": 9
+}

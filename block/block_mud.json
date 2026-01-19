@@ -1,0 +1,97 @@
+{
+  "_id": "block_mud",
+  "block_id": 14,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": true,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "inside_screen_effect": "mud",
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": false,
+  "special": {
+    "speed_modifier": 0.3,
+    "type": "slow"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "can_be_passed_by_shot": true,
+    "collider": "trigger",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_mud",
+    "material": "material_mud",
+    "materials": [
+      "BlockMud"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Mud",
+          "translation": "Schlamm"
+        },
+        "es": {
+          "original": "Mud",
+          "translation": "Lodo"
+        },
+        "fr": {
+          "original": "Mud",
+          "translation": "Boue"
+        },
+        "pt": {
+          "original": "Mud",
+          "translation": "Lama"
+        },
+        "ru": {
+          "original": "Mud",
+          "translation": "Грязь"
+        }
+      },
+      "text": "Mud"
+    },
+    "texture_indices": [
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    ],
+    "type": "cropped_cube"
+  }
+}

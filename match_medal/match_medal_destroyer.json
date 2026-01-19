@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_destroyer",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "The world crumbles around your ears and you like it!",
+        "translation": "Die Welt fliegt dir um die Ohren und du stehst drauf!"
+      },
+      "es": {
+        "original": "The world crumbles around your ears and you like it!",
+        "translation": "El mundo se cae a pedazos... ¡y te encanta!"
+      },
+      "fr": {
+        "original": "The world crumbles around your ears and you like it!",
+        "translation": "Le monde s'écroule autour de vous, et ça vous plaît !"
+      },
+      "pt": {
+        "original": "The world crumbles around your ears and you like it!",
+        "translation": "Você adora o som do mundo desmoronando ao seu redor!"
+      },
+      "ru": {
+        "original": "The world crumbles around your ears and you like it!",
+        "translation": "Мир вокруг рушится, а тебе это нравится!"
+      }
+    },
+    "text": "The world crumbles around your ears and you like it!"
+  },
+  "icon": "medal_destroyer",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Destroyer",
+        "translation": "Zerstörer"
+      },
+      "es": {
+        "original": "Destroyer",
+        "translation": "Destructor"
+      },
+      "fr": {
+        "original": "Destroyer",
+        "translation": "Bulldozer"
+      },
+      "pt": {
+        "original": "Destroyer",
+        "translation": "Destruidor"
+      },
+      "ru": {
+        "original": "Destroyer",
+        "translation": "Разрушитель"
+      }
+    },
+    "text": "Destroyer"
+  },
+  "scope": "public",
+  "server_counters": {
+    "blocks_destroyed_resource": 1,
+    "world_destroyed_resource": 1
+  }
+}

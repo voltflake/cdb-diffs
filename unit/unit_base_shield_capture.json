@@ -1,0 +1,103 @@
+{
+  "_id": "unit_base_shield_capture",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": true,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "capture_zone": {
+      "x": 7,
+      "y": 3,
+      "z": 7
+    },
+    "capturer_label": "objective_capturer",
+    "damage_impact": "impact_bullet_common",
+    "damage_per_capturer": {
+      "1": 10,
+      "2": 15,
+      "3": 18,
+      "4": 21,
+      "5": 23
+    },
+    "damage_source": "damage_source_default",
+    "type": "damage_capture",
+    "zone_effects": [
+      "effect_objective_capture"
+    ]
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "forcefield": {
+      "empty_recharge_delay": 15,
+      "hit_recharge_delay": 15,
+      "max_amount": 50,
+      "recharge_rate": 1000
+    },
+    "health": {
+      "health_type": "objective",
+      "max_health": 1500,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "icon_map_editor": "unit_flat_core",
+  "indicator": {
+    "icon": "wsi_core"
+  },
+  "init_effects": [
+    "effect_device_immunity_jinx",
+    "effect_device_immunity_bleed"
+  ],
+  "killscore_icon": "",
+  "labels": [
+    "base",
+    "objective",
+    "line_base"
+  ],
+  "level": 1,
+  "material": "material_base",
+  "minimap_type": "base",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Base",
+        "translation": "Basis"
+      },
+      "es": {
+        "original": "Base",
+        "translation": "Núcleo"
+      },
+      "fr": {
+        "original": "Base",
+        "translation": "Base"
+      },
+      "pt": {
+        "original": "Base",
+        "translation": "Base"
+      },
+      "ru": {
+        "original": "Base",
+        "translation": "База"
+      }
+    },
+    "text": "Base"
+  },
+  "pivot_type": "zero",
+  "prefab": "Prefabs/Objects/FlatCore",
+  "scope": "public",
+  "size": {
+    "x": 7,
+    "y": 1,
+    "z": 7
+  },
+  "treat_hits_as_owner_hits": false
+}

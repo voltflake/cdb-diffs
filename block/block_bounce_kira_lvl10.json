@@ -1,0 +1,89 @@
+{
+  "_id": "block_bounce_kira_lvl10",
+  "base_cost": 20,
+  "block_id": 339,
+  "build_time": 0.2,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 2
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 10,
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "bounce_force": 11.5,
+    "type": "bounce"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_bounce_kira",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Pink Bounce Pad",
+              "translation": "Pinker Sprungblock"
+            },
+            "es": {
+              "original": "Pink Bounce Pad",
+              "translation": "Resorte rosa"
+            },
+            "fr": {
+              "original": "Pink Bounce Pad",
+              "translation": "Bloc à ressort rose"
+            },
+            "pt": {
+              "original": "Pink Bounce Pad",
+              "translation": "Pula-pula Rosa"
+            },
+            "ru": {
+              "original": "Pink Bounce Pad",
+              "translation": "Розовый батут"
+            }
+          },
+          "text": "Pink Bounce Pad"
+        },
+        "prefab": "Prefabs/Blocks/BounceBlockKira"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

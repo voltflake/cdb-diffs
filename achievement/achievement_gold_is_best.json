@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_gold_is_best",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_league_tier": 2
+  },
+  "scope": "public",
+  "steam_tag": "achievement_gold_is_best"
+}

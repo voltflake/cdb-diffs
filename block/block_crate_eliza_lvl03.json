@@ -1,0 +1,93 @@
+{
+  "_id": "block_crate_eliza_lvl03",
+  "base_cost": 3,
+  "block_id": 547,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 52,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 4
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 1,
+    "mining": true,
+    "player_reward": 1
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_crate_eliza",
+    "material": "material_crate",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Chemical Crate",
+          "translation": "Chemische Kiste"
+        },
+        "es": {
+          "original": "Chemical Crate",
+          "translation": "Caja química"
+        },
+        "fr": {
+          "original": "Chemical Crate",
+          "translation": "Caisse chimique"
+        },
+        "pt": {
+          "original": "Chemical Crate",
+          "translation": "Caixote Químico"
+        },
+        "ru": {
+          "original": "Chemical Crate",
+          "translation": "Ящик с химикатами"
+        }
+      },
+      "text": "Chemical Crate"
+    },
+    "texture_indices": [
+      [
+        34,
+        34,
+        47,
+        47,
+        47,
+        47
+      ]
+    ],
+    "type": "cube"
+  }
+}

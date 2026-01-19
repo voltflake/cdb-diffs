@@ -1,0 +1,36 @@
+{
+  "_id": "device_group_generic_fan",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_fan"
+  ],
+  "gold_prices": [
+    40,
+    117,
+    253,
+    489,
+    885,
+    1538,
+    2598,
+    4298,
+    7000
+  ],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_fan",
+  "rubble_prices": [
+    40,
+    123,
+    287,
+    594,
+    1152,
+    2144,
+    3879,
+    6877,
+    12000
+  ],
+  "scope": "public",
+  "upgradable_stats": {
+    "range": "{data.attack_range}"
+  }
+}

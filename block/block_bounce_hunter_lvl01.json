@@ -1,0 +1,89 @@
+{
+  "_id": "block_bounce_hunter_lvl01",
+  "base_cost": 25,
+  "block_id": 315,
+  "build_time": 0.3,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 13,
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "bounce_force": 11,
+    "type": "bounce"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_bounce_hunter",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Barock-Sprungblock"
+            },
+            "es": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Resorte antiguo"
+            },
+            "fr": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Bloc à ressort baroque"
+            },
+            "pt": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Pula-pula Barroco"
+            },
+            "ru": {
+              "original": "Baroque Bounce Pad",
+              "translation": "Старинный батут"
+            }
+          },
+          "text": "Baroque Bounce Pad"
+        },
+        "prefab": "Prefabs/Blocks/BounceBlockHunter"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_win_brawn_5",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "win_brawn",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win as many matches with a Brawn Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Gewinn vor Ablauf der Zeit so viele Matche als Kraftpaket-Held, wie du schaffst (Ziel: 3)."
+      },
+      "es": {
+        "original": "Win as many matches with a Brawn Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Gana 3 partidas con personajes de clase Fuerza antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Win as many matches with a Brawn Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Remporter le plus de parties avec un héros de la classe « Muscles » avant la fin du chrono (objectif : 3 parties)."
+      },
+      "pt": {
+        "original": "Win as many matches with a Brawn Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Ganhar o máximo de partidas com um herói no papel de Força antes do tempo acabar (Objetivo: 3)"
+      },
+      "ru": {
+        "original": "Win as many matches with a Brawn Role Hero as you can before the timer runs out (Goal: 3)",
+        "translation": "Выиграй максимум сражений (минимум 3) героем «Сила» за отведенное время"
+      }
+    },
+    "text": "Win as many matches with a Brawn Role Hero as you can before the timer runs out (Goal: 3)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "brawn",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Move Out - Daily",
+        "translation": "Auf geht‘s! - Täglich"
+      },
+      "es": {
+        "original": "Move Out - Daily",
+        "translation": "Hasta la victoria, con fuerza"
+      },
+      "fr": {
+        "original": "Move Out - Daily",
+        "translation": "Guerre de mouvement (quotidien)"
+      },
+      "pt": {
+        "original": "Move Out - Daily",
+        "translation": "Ofensiva - Diário"
+      },
+      "ru": {
+        "original": "Move Out - Daily",
+        "translation": "В атаку! (24 часа)"
+      }
+    },
+    "text": "Move Out - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_boxer_gravity_well": 300
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

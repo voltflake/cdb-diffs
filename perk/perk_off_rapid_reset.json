@@ -1,0 +1,98 @@
+{
+  "_id": "perk_off_rapid_reset",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Getting a kill with your active ability within 5 s reduces its cooldown by 50 % / Building costs increase by 10%",
+        "translation": "Ein Kill mit deiner aktiven Fähigkeit innerhalb von 5 Sek. verringert die Abklingzeit um 50 % / Baukosten +10 %"
+      },
+      "es": {
+        "original": "Getting a kill with your active ability within 5 s reduces its cooldown by 50 % / Building costs increase by 10%",
+        "translation": "Conseguir una baja con tu habilidad activa en un plazo de 5 s reduce su tiempo de reutilización en un 50 % / Los costes de construcción aumentan un 10 %"
+      },
+      "fr": {
+        "original": "Getting a kill with your active ability within 5 s reduces its cooldown by 50 % / Building costs increase by 10%",
+        "translation": "Éliminer un ennemi avec votre compétence active dans les 5 s réduit son temps de recharge de 50 % / Les coûts de construction augmentent de 10 %"
+      },
+      "pt": {
+        "original": "Getting a kill with your active ability within 5 s reduces its cooldown by 50 % / Building costs increase by 10%",
+        "translation": "Eliminar um inimigo com sua habilidade ativa em até 5 s reduz o tempo de recarga em 50 % / Custos de construção +10 %"
+      },
+      "ru": {
+        "original": "Getting a kill with your active ability within 5 s reduces its cooldown by 50 % / Building costs increase by 10%",
+        "translation": "Убийство с помощью активной способности в течение 5 сек. снижает её время перезарядки на 50 % / Стоимость строительства увеличивается на 10 %"
+      }
+    },
+    "text": "Getting a kill with your active ability within 5 s reduces its cooldown by 50 % / Building costs increased by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_hero_ninja_sneaky_trapper",
+  "label": "rapid_reset",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Sneaky Trapper",
+        "translation": "Fallensteller"
+      },
+      "es": {
+        "original": "Sneaky Trapper",
+        "translation": "Cazador astuto"
+      },
+      "fr": {
+        "original": "Sneaky Trapper",
+        "translation": "Chasseur rusé"
+      },
+      "pt": {
+        "original": "Sneaky Trapper",
+        "translation": "Caçador Furtivo"
+      },
+      "ru": {
+        "original": "Sneaky Trapper",
+        "translation": "Хитрый охотник"
+      }
+    },
+    "text": "Rapid Reset"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_rapid_reset_onkill"
+      ],
+      "type": "effect"
+    },
+    {
+      "constant": [
+        "effect_perk_rapid_reset_negative"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "offensive"
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "unit_device_generic_radar_engineer_lvl06",
+  "allow_underwater": false,
+  "base_cost": 380,
+  "block_binding": "detach",
+  "block_movement": false,
+  "build_time": 3.75,
+  "can_rotate": true,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "device",
+  "enabled_effects": [
+    "effect_device_radar_aura_lvl05"
+  ],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 120,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "enemy_reward": 160,
+      "mining": true,
+      "player_reward": 200
+    }
+  },
+  "icon_map_editor": "block_radar_engineer",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "repairable",
+    "disabled_in_build_phase"
+  ],
+  "level": 1,
+  "material": "material_metal",
+  "minimap_type": "radar",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bolt Radar",
+        "translation": "Bolzenradar"
+      },
+      "es": {
+        "original": "Bolt Radar",
+        "translation": "Radar plástico"
+      },
+      "fr": {
+        "original": "Bolt Radar",
+        "translation": "Radar à boulons"
+      },
+      "pt": {
+        "original": "Bolt Radar",
+        "translation": "Radar Rebitado"
+      },
+      "ru": {
+        "original": "Bolt Radar",
+        "translation": "Винтовой радар"
+      }
+    },
+    "text": "Bolt Radar"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/RadarEngineerS3",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

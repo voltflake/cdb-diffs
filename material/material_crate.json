@@ -1,0 +1,22 @@
+{
+  "_id": "material_crate",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_wood",
+  "block_falling_impact_sound": "Play_wood_impact",
+  "category": "material",
+  "create_sound": {
+    "container_name": "blocks_crate",
+    "event_name": "place"
+  },
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_wood",
+  "destroy_sound": {
+    "container_name": "blocks_crate",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Wood",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_crate",
+  "impact_sound": {
+    "container_name": "blocks_crate",
+    "event_name": "hit"
+  },
+  "scope": "public"
+}

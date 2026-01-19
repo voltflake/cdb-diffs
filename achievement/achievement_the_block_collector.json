@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_the_block_collector",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_player_tutorial_all_tokens_taken": 1
+  },
+  "scope": "public",
+  "steam_tag": "achievement_the_block_collector"
+}

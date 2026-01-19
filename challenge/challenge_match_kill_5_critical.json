@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_kill_5_critical",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "kill_player_critical_by_hero",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Kill 5 enemy Heroes with a headshot",
+        "translation": "[Draft] Töte 5 Gegner durch Headshots."
+      },
+      "es": {
+        "original": "[Draft] Kill 5 enemy Heroes with a headshot",
+        "translation": "[DRAFT] Mata a 5 enemigos mediante disparos a la cabeza"
+      },
+      "fr": {
+        "original": "[Draft] Kill 5 enemy Heroes with a headshot",
+        "translation": "[Draft] Faire 5 victimes d'un tir en pleine tête."
+      },
+      "pt": {
+        "original": "[Draft] Kill 5 enemy Heroes with a headshot",
+        "translation": "[Draft] Matar 5 jogadores inimigos com um tiro na cabeça"
+      },
+      "ru": {
+        "original": "[Draft] Kill 5 enemy Heroes with a headshot",
+        "translation": "[Draft] Убей 5 вражеских героев, попадая в голову"
+      }
+    },
+    "text": "[Draft] Kill 5 enemy Heroes with a headshot"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] Headshots"
+      },
+      "es": {
+        "original": "[Draft] Headshots",
+        "translation": "[DRAFT] Por una cabeza"
+      },
+      "fr": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] En pleine tête"
+      },
+      "pt": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] Tiros na Cabeça"
+      },
+      "ru": {
+        "original": "[Draft] Headshots",
+        "translation": "[Draft] Прямо в голову"
+      }
+    },
+    "text": "[Draft] Headshots"
+  },
+  "random_weight": 80,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_crate": 100
+  },
+  "scope": "public",
+  "total_value_required": 5
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "reward_complete_second_match",
+  "category": "reward",
+  "condition_icon": "",
+  "condition_text": {
+    "data": {},
+    "text": ""
+  },
+  "items": [],
+  "message": {
+    "data": {
+      "de": {
+        "original": "Welcome back! Here's {1} Gold Bars because we're so happy to see you! ",
+        "translation": "Willkommen zurück! Hier sind {1} Goldbarren, weil wir uns so freuen, dich zu sehen!"
+      },
+      "es": {
+        "original": "Welcome back! Here's {1} Gold Bars because we're so happy to see you! ",
+        "translation": "¡Nos alegra volver a verte!\nSe añadieron {1} barras de oro a tu cuenta."
+      },
+      "fr": {
+        "original": "Welcome back! Here's {1} Gold Bars because we're so happy to see you! ",
+        "translation": "Ravis de vous revoir ! En récompense, vous recevez {1} lingots d'or."
+      },
+      "pt": {
+        "original": "Welcome back! Here's {1} Gold Bars because we're so happy to see you! ",
+        "translation": "É bom ter você de volta! Toma {1} barras de ouro por estarmos tão contentes de ver você!"
+      },
+      "ru": {
+        "original": "Welcome back! Here's {1} Gold Bars because we're so happy to see you! ",
+        "translation": "Рады видеть тебя снова! Вот тебе {1} слитков золота."
+      }
+    },
+    "text": "Welcome back! Here's {1} Gold Bars because we're so happy to see you! "
+  },
+  "money": {
+    "virtual": 1
+  },
+  "scope": "public"
+}

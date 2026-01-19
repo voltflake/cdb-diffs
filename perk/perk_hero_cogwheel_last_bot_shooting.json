@@ -1,0 +1,93 @@
+{
+  "_id": "perk_hero_cogwheel_last_bot_shooting",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo capacity for all weapons increased by 30% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "+30 % Munitionskapazität für alle Waffen / -50 % Munition durch Heavy Metal (passive Fähigkeit)"
+      },
+      "es": {
+        "original": "Ammo capacity for all weapons increased by 30% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "+30% capacidad de municiones para todas las armas / -50% municiones ganadas mediante Heavy metal"
+      },
+      "fr": {
+        "original": "Ammo capacity for all weapons increased by 30% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "Capacité en munitions (toutes armes confondues) : +30 % / Munitions récupérées (Recyclage de métal) : -50 %"
+      },
+      "pt": {
+        "original": "Ammo capacity for all weapons increased by 30% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "Capacidade de munição de todas as armas aumentada em 30% / Munição ganha de Artilharia Pesada (Habilidade Passiva) reduzida em 50%"
+      },
+      "ru": {
+        "original": "Ammo capacity for all weapons increased by 30% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%",
+        "translation": "Боекомплект всего оружия будет на 30% больше / Пассивная способность «Тяжелый металл» дает на 50% меньше патронов"
+      }
+    },
+    "text": "Ammo capacity for all weapons increased by 30% / Ammo gained from Heavy Metal (Passive Ability) reduced by 50%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_cogwheel",
+  "icon": "shop_perk_hero_cogwheel_last_bot_shooting",
+  "label": "last_bot_shooting",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Last Bot Shooting",
+        "translation": "Füll die Taschen"
+      },
+      "es": {
+        "original": "Last Bot Shooting",
+        "translation": "Último robot en pie"
+      },
+      "fr": {
+        "original": "Last Bot Shooting",
+        "translation": "Le dernier des bots"
+      },
+      "pt": {
+        "original": "Last Bot Shooting",
+        "translation": "O Último dos Robôs"
+      },
+      "ru": {
+        "original": "Last Bot Shooting",
+        "translation": "Убить всех до единого"
+      }
+    },
+    "text": "Last Bot Shooting"
+  },
+  "perk_mods": [
+    {
+      "replace_effects": [
+        "effect_hero_cogwheel_heavy_metal_last_bot_shooting"
+      ],
+      "type": "passive"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

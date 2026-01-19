@@ -1,0 +1,32 @@
+{
+  "_id": "projectile_kira_katty_launcher_primary",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "no_penetration": true,
+    "timeout": 2,
+    "trigger_radius": 0.05,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 10,
+    "name": "AttachmentNode_LeftHand",
+    "offset": {
+      "x": 0,
+      "y": -0.1,
+      "z": 0.3
+    }
+  },
+  "prefab": "Prefabs/Projectiles/KiraKattyLauncherPrimaryProjectile",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 10,
+    "name": "AttachmentNode_LeftHand",
+    "offset": {
+      "x": -0.398,
+      "y": 0,
+      "z": 0.214
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "device_group_generic_ammo_resupply",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_ammo_resupply",
+    "device_generic_ammo_resupply_djinn",
+    "device_generic_ammo_resupply_djinn_ghost",
+    "device_generic_ammo_resupply_engineer"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_ammo_resupply",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "build_time": "{build_time}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "max_health": "{health.health.max_health}",
+    "resupply_radius": "{enabled_effects[0]->effect.outer_radius}",
+    "worse_opponent_loot_item_ammo": "{loot.loot_item.opponent_item.loot_unit_key->data.take_effect.amount}"
+  }
+}

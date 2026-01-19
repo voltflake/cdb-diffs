@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_outclassed",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "No skill, no class!",
+        "translation": "Überwältigt von zu viel Können ..."
+      },
+      "es": {
+        "original": "No skill, no class!",
+        "translation": "¡Los habilidosos te hicieron morder el polvo!"
+      },
+      "fr": {
+        "original": "No skill, no class!",
+        "translation": "Aucun domaine d'expertise, aucune classe !"
+      },
+      "pt": {
+        "original": "No skill, no class!",
+        "translation": "Habilidades não são o seu forte."
+      },
+      "ru": {
+        "original": "No skill, no class!",
+        "translation": "Ни мастерства, ни класса!"
+      }
+    },
+    "text": "No skill, no class!"
+  },
+  "icon": "medal_skills",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Outclassed!",
+        "translation": "Überwältigt!"
+      },
+      "es": {
+        "original": "Outclassed!",
+        "translation": "Víctima de los diestros"
+      },
+      "fr": {
+        "original": "Outclassed!",
+        "translation": "Manque d'entraînement"
+      },
+      "pt": {
+        "original": "Outclassed!",
+        "translation": "Superado!"
+      },
+      "ru": {
+        "original": "Outclassed!",
+        "translation": "Жертва искусства!"
+      }
+    },
+    "text": "Outclassed!"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damaged_by_skills": 1,
+    "killed_by_skills": 20
+  }
+}

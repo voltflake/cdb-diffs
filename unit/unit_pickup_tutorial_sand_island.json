@@ -1,0 +1,72 @@
+{
+  "_id": "unit_pickup_tutorial_sand_island",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "fall_speed": 10,
+    "pickup_on_use": false,
+    "take_effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_status_regen_health_5s"
+      ],
+      "impact": "impact_pickup_tutorial",
+      "instant": [
+        {
+          "amount": 4,
+          "type": "add_ammo"
+        }
+      ],
+      "type": "bunch"
+    },
+    "type": "pickup"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "tutorial_checkpoint"
+  ],
+  "level": 1,
+  "material": "material_none",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tutorial sand island",
+        "translation": "Einführung - Sandinsel"
+      },
+      "es": {
+        "original": "Tutorial sand island",
+        "translation": "Tutorial isla arena"
+      },
+      "fr": {
+        "original": "Tutorial sand island",
+        "translation": "Didacticiel - Île de sable"
+      },
+      "pt": {
+        "original": "Tutorial sand island",
+        "translation": "Ilha de areia do tutorial"
+      },
+      "ru": {
+        "original": "Tutorial sand island",
+        "translation": "Учебный песчаный остров"
+      }
+    },
+    "text": "Tutorial sand island"
+  },
+  "pivot_type": "point_bottom",
+  "prefab": "Prefabs/Pickups/pickup_tutorial",
+  "scope": "public",
+  "treat_hits_as_owner_hits": false
+}

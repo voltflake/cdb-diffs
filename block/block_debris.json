@@ -1,0 +1,77 @@
+{
+  "_id": "block_debris",
+  "block_id": 28,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": true,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 1,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": true,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "prefabs": [
+      {
+        "icon": "block_debris",
+        "is_back": false,
+        "is_bottom": false,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Debris",
+              "translation": "Schutt"
+            },
+            "es": {
+              "original": "Debris",
+              "translation": "Restos"
+            },
+            "fr": {
+              "original": "Debris",
+              "translation": "Débris"
+            },
+            "pt": {
+              "original": "Debris",
+              "translation": "Escombros"
+            },
+            "ru": {
+              "original": "Debris",
+              "translation": "Обломки"
+            }
+          },
+          "text": "Debris"
+        },
+        "prefab": "Prefabs/Blocks/DebrisPieces"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

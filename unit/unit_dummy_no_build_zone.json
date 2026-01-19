@@ -1,0 +1,59 @@
+{
+  "_id": "unit_dummy_no_build_zone",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "no_build_zone"
+  ],
+  "level": 1,
+  "material": "material_none",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "NO BUILD ZONE",
+        "translation": "KEINE BAUZONE"
+      },
+      "es": {
+        "original": "NO BUILD ZONE",
+        "translation": "NO SE PUEDE CONSTRUIR AQUÍ"
+      },
+      "fr": {
+        "original": "NO BUILD ZONE",
+        "translation": "AUCUNE ZONE DE CONSTRUCTION"
+      },
+      "pt": {
+        "original": "NO BUILD ZONE",
+        "translation": "ZONA DE CONSTRUÇÃO PROIBIDA"
+      },
+      "ru": {
+        "original": "NO BUILD ZONE",
+        "translation": "ЗДЕСЬ НЕЛЬЗЯ СТРОИТЬ"
+      }
+    },
+    "text": "NO BUILD ZONE"
+  },
+  "pivot_type": "zero",
+  "prefab": "",
+  "scope": "public",
+  "size": {
+    "x": 7,
+    "y": 4,
+    "z": 7
+  },
+  "treat_hits_as_owner_hits": false
+}

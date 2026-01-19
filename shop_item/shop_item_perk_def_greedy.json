@@ -1,0 +1,90 @@
+{
+  "_id": "shop_item_perk_def_greedy",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Earn 20% more Bricks (excluding objectives and supply drops) / All build times are 15% longer",
+        "translation": "+20 % Bausteine (außer durch Ziele und Nachschub) / +15 % auf alle Bauzeiten"
+      },
+      "es": {
+        "original": "Earn 20% more Bricks (excluding objectives and supply drops) / All build times are 15% longer",
+        "translation": "+20% cubos (excepto con objetivos y suministros) / +15% tiempo de construcción"
+      },
+      "fr": {
+        "original": "Earn 20% more Bricks (excluding objectives and supply drops) / All build times are 15% longer",
+        "translation": "Briques récupérées : +20 % (sauf objectifs et caisses de matériel) / Temps de construction (tous) : +15 %"
+      },
+      "pt": {
+        "original": "Earn 20% more Bricks (excluding objectives and supply drops) / All build times are 15% longer",
+        "translation": "Ganha 20% mais tijolos (exceto por objetivos e suprimentos de paraquedas) / Todos os tempos de construção aumentam em 15%"
+      },
+      "ru": {
+        "original": "Earn 20% more Bricks (excluding objectives and supply drops) / All build times are 15% longer",
+        "translation": "+20% к объему полученных кирпичей (кроме объектов и ящиков с припасами). / Постройки возводятся на 15% дольше."
+      }
+    },
+    "text": "Earn 25% more Bricks  / All build times are 10% longer"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_def_greedy",
+  "is_new": false,
+  "items": [
+    "perk_def_greedy"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Greedy III",
+        "translation": "Völlerei III"
+      },
+      "es": {
+        "original": "Greedy III",
+        "translation": "Avaricia III"
+      },
+      "fr": {
+        "original": "Greedy III",
+        "translation": "Toujours plus III"
+      },
+      "pt": {
+        "original": "Greedy III",
+        "translation": "Ganância III"
+      },
+      "ru": {
+        "original": "Greedy III",
+        "translation": "Жадность III"
+      }
+    },
+    "text": "Greedy III"
+  },
+  "price_virtual": 0,
+  "release_date": "2026-01-08T19:03:34",
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Defensive",
+        "translation": "Defensive"
+      },
+      "es": {
+        "original": "Defensive",
+        "translation": "De defensa"
+      },
+      "fr": {
+        "original": "Defensive",
+        "translation": "Défensif"
+      },
+      "pt": {
+        "original": "Defensive",
+        "translation": "Defensivas"
+      },
+      "ru": {
+        "original": "Defensive",
+        "translation": "Оборона"
+      }
+    },
+    "text": "Defensive"
+  }
+}

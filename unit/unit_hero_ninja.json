@@ -1,0 +1,503 @@
+{
+  "_id": "unit_hero_ninja",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_ninja_vanish",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_skills",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_brick",
+      "device_generic_caltrops",
+      "device_generic_bomb",
+      "device_block_bounce",
+      "device_block_fast_movement"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_ninja_shuko",
+      "gear_ninja_katana_and_teleport",
+      "gear_ninja_shuriken"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Hinterlässt eine explosive Ninja-Bombe und teleportiert dich zu seinem Ninja-Schrein. Füllt auch etwas Gesundheit und Munition wieder auf."
+            },
+            "es": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Lanza una bomba y se teletransporta al torii más cercano. Repone parcialmente la salud y otorga municiones."
+            },
+            "fr": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Téléportez-vous à votre temple ninja en laissant une bombe ninja explosive derrière vous. Vous récupérerez également des points de vie et des munitions."
+            },
+            "pt": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "Solta uma Bomba Ninja explosiva e se teleporta para o seu Santuário Ninja. Recupera alguns pontos de vida e munição."
+            },
+            "ru": {
+              "original": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition.",
+              "translation": "O.P. исчезает под прикрытием дымовой завесы и телепортируется к своему порталу ниндзя. При этом у него восстанавливается немного здоровья и патронов."
+            }
+          },
+          "text": "Leaves behind an explosive Ninja Bomb and teleports to his Ninja Shrine. Restores some health and ammunition."
+        },
+        "icon": "activeability_icon_vanish",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Vanish",
+              "translation": "Verschwinden"
+            },
+            "es": {
+              "original": "Vanish",
+              "translation": "Desaparecer"
+            },
+            "fr": {
+              "original": "Vanish",
+              "translation": "Disparition"
+            },
+            "pt": {
+              "original": "Vanish",
+              "translation": "Desaparecer"
+            },
+            "ru": {
+              "original": "Vanish",
+              "translation": "Исчезновение"
+            }
+          },
+          "text": "Vanish"
+        }
+      },
+      "construction": 0.7,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          }
+        },
+        "text": "Difficulty: Advanced"
+      },
+      "difficulty": "medium",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Berserker | Distanz | Versorgung"
+          },
+          "es": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Utilidad | Alcance | Exterminio"
+          },
+          "fr": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Dégâts | Portée | Support"
+          },
+          "pt": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Extermínio | Ataque à Distância | Utilitários"
+          },
+          "ru": {
+            "original": "Slayer | Range | Utility",
+            "translation": "Убийца | Дальний бой | Универсальность"
+          }
+        },
+        "text": "Slayer | Range | Utility"
+      },
+      "icon_portrait": "portrait_ninja",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_ninja_sk2",
+      "icon_portrait_profile": "shop_ninja",
+      "learning_video": "hero_op.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Juan ist ein Meister der Bewegung und verfügt über einzigartige Kletter- und Teleportationsfähigkeiten. Man sieht ihn nicht kommen! Kill Bill war gestern, jetzt sind deine Gegner dran! Er ist vielleicht ein Attentäter ohne Gewehr, aber seine Ninja-Sterne sind kein Spielzeug, also aufgepasst!"
+          },
+          "es": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Este asesino silencioso puede escalar muros como una araña y, gracias a sus poderes sobrenaturales, puede teletransportarse dejando una bomba de humo tras su paso."
+          },
+          "fr": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Maître des déplacements, Juan a le pied agile et peut gravir les murs et se téléporter grâce à des pouvoirs surnaturels : il peut surgir de n'importe où ! Il réduira au silence tous les héros qui s'approchent trop près de son katana. O.P. est peut-être un assassin furtif, mais ses shurikens sont des plus tranchants, alors soyez sur vos gardes !"
+          },
+          "pt": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Juan é um mestre do movimento, rápido como uma lebre e com habilidades de escalação e teleporte sobrenaturais: ele aparece do nada! Sua katana é capaz de fatiar qualquer um que se aproxime demais. O.P é um assassino silencioso, e aquelas estrelas ninjas não são de brinquedo! Fique alerta!"
+          },
+          "ru": {
+            "original": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!",
+            "translation": "Juan — мастер передвижения с уникальными возможностями лазания и сверхъестественной телепортации. Он постоянно появляется из ниоткуда! Подобравшись достаточно близко, он может перебить своей катаной целый взвод. O.P. принципиально не использует огнестрельное оружие, но его сюрикены смертельно опасны, так что будьте осторожны!"
+          }
+        },
+        "text": "Juan’s a master of motion, light on his feet with unique climbing and supernatural teleportation skills: he’ll come out of nowhere! His Katana can kill the entire bill if he gets close enough. O.P. may be the no-gun assassin but those Ninja Stars aren’t toys, watch out now!"
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "No-Gun Assassin",
+            "translation": "Attentäter ohne Gewehr"
+          },
+          "es": {
+            "original": "No-Gun Assassin",
+            "translation": "Asesino silencioso"
+          },
+          "fr": {
+            "original": "No-Gun Assassin",
+            "translation": "Assassin furtif"
+          },
+          "pt": {
+            "original": "No-Gun Assassin",
+            "translation": "Assassino Silencioso"
+          },
+          "ru": {
+            "original": "No-Gun Assassin",
+            "translation": "Бесшумный убийца"
+          }
+        },
+        "text": "No-Gun Assassin"
+      },
+      "mobility": 0.8,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "Schwerkraft ist was für Verlierer! Halte die Rennentaste gedrückt und renn auf eine Wand zu, um sie hochzuklettern."
+            },
+            "es": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "¡Desafía las leyes de la gravedad! Trepa muros al correr."
+            },
+            "fr": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "La gravité, c'est pour les nuls ! Maintenez la touche de course enfoncée et courrez vers un mur pour l'escalader."
+            },
+            "pt": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "Gravidade é para os fracos! Segure o botão de arrancada e corra contra uma parede para começar a escalar."
+            },
+            "ru": {
+              "original": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it.",
+              "translation": "Сила тяжести ― это для неудачников! Удерживай кнопку бега и направляйся к стене, чтобы начать взбираться на нее."
+            }
+          },
+          "text": "Gravity is for losers! Hold sprint and head towards a wall to start climbing it."
+        },
+        "icon": "passive_shadow_wallclimb",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Wall Climbing",
+              "translation": "Kletterpartie"
+            },
+            "es": {
+              "original": "Wall Climbing",
+              "translation": "Antigravedad"
+            },
+            "fr": {
+              "original": "Wall Climbing",
+              "translation": "Antigravité"
+            },
+            "pt": {
+              "original": "Wall Climbing",
+              "translation": "Escalar Paredes"
+            },
+            "ru": {
+              "original": "Wall Climbing",
+              "translation": "Стенолаз"
+            }
+          },
+          "text": "Wall Climbing"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.5
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_ninja_wall_climb"
+    ],
+    "run_speed": 4.5,
+    "skins": [
+      "skin_ninja_s2",
+      "skin_ninja_s1",
+      "skin_ninja_s3",
+      "skin_ninja_s4",
+      "skin_ninja_s5",
+      "skin_ninja_s6"
+    ],
+    "special_devices": [
+      "device_ninja_nest"
+    ],
+    "sprint_speed": 8,
+    "swim_speed": 2.25,
+    "swim_sprint_speed": 4,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Shadow"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_shadow"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Bamboo Crate"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_crate_ninja",
+          "badge_icon_ninja_bamboo_crate"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Ninja!"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_ninja"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Shoji Speed Block"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_fast_movement_ninja",
+          "badge_icon_ninja_shoji_speed_block"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Dragon Sash"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_ninja_sash"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Eyes In The Dark"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_ninja_eyes"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Master Assassin"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_master_assassin"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_ninja_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Way Of The Ninja"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_way_of_the_ninja"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Shhh-shhh-shuriken"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_ninja_shinto_shrine"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Vanish"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_ninja_shinto_shrine"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Shadow Warrior"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_ninja_shadow_warrior"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      },
+      "es": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      },
+      "fr": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      },
+      "pt": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. \"Juan\" Shinobi"
+      },
+      "ru": {
+        "original": "O.P. 'Juan' Shinobi ",
+        "translation": "O.P. 'Juan' Shinobi"
+      }
+    },
+    "text": "O.P. 'Juan' Shinobi "
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/Ninja",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "effect_hero_doc_eliza_acid_cloud_on_death",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "impact": "impact_eliza_last_laugh",
+      "type": "unit_spawn",
+      "unit_key": "unit_dummy_eliza_acid_cloud"
+    },
+    "type": "on_death"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

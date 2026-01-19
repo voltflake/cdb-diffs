@@ -1,0 +1,55 @@
+{
+  "_id": "unit_pickup_blockbuster_lite",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "fall_speed": 5,
+    "pickup_on_use": false,
+    "take_effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_blockbuster_lite_buff"
+      ],
+      "impact": "impact_pickup_supply_box",
+      "instant": [],
+      "targeting": {
+        "affected_team": "friendly",
+        "affected_units": [
+          "player"
+        ],
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "all_units_bunch"
+    },
+    "type": "pickup"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "indicator": {
+    "icon": "wsi_blockbuster"
+  },
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "supply_blockbuster"
+  ],
+  "level": 1,
+  "lifetime": 29,
+  "material": "material_supply_pickup",
+  "minimap_type": "supply_blockbuster",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 2,
+    "type": "falling"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Pickups/BlockbusterOpened",
+  "scope": "public",
+  "treat_hits_as_owner_hits": false
+}

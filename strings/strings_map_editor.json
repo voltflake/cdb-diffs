@@ -1,0 +1,4694 @@
+{
+  "_id": "strings_map_editor",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "map_editor_actions": {
+      "data": {
+        "de": {
+          "original": "ACTIONS",
+          "translation": "AKTIONEN"
+        },
+        "es": {
+          "original": "ACTIONS",
+          "translation": "ACCIONES"
+        },
+        "fr": {
+          "original": "ACTIONS",
+          "translation": "ACTIONS"
+        },
+        "pt": {
+          "original": "ACTIONS",
+          "translation": "AÇÕES"
+        },
+        "ru": {
+          "original": "ACTIONS",
+          "translation": "ДЕЙСТВИЯ"
+        }
+      },
+      "text": "ACTIONS"
+    },
+    "map_editor_any": {
+      "data": {
+        "de": {
+          "original": "Any",
+          "translation": "Egal"
+        },
+        "es": {
+          "original": "Any",
+          "translation": "Cualquiera"
+        },
+        "fr": {
+          "original": "Any",
+          "translation": "N'importe lequel"
+        },
+        "pt": {
+          "original": "Any",
+          "translation": "Qualquer"
+        },
+        "ru": {
+          "original": "Any",
+          "translation": "Любой"
+        }
+      },
+      "text": "Any"
+    },
+    "map_editor_apply_mirror": {
+      "data": {
+        "de": {
+          "original": "APPLY MIRROR",
+          "translation": "SPIEGELN"
+        },
+        "es": {
+          "original": "APPLY MIRROR",
+          "translation": "REFLEJAR"
+        },
+        "fr": {
+          "original": "APPLY MIRROR",
+          "translation": "DUPLIQUER"
+        },
+        "pt": {
+          "original": "APPLY MIRROR",
+          "translation": "APLICAR ESPELHO"
+        },
+        "ru": {
+          "original": "APPLY MIRROR",
+          "translation": "ВКЛЮЧИТЬ ЗЕРКАЛО"
+        }
+      },
+      "text": "APPLY MIRROR"
+    },
+    "map_editor_apply_resize": {
+      "data": {
+        "de": {
+          "original": "APPLY RESIZE VALUES",
+          "translation": "GRÖSSE VERÄNDERN"
+        },
+        "es": {
+          "original": "APPLY RESIZE VALUES",
+          "translation": "APLICAR VALORES"
+        },
+        "fr": {
+          "original": "APPLY RESIZE VALUES",
+          "translation": "REDIMENSIONNER"
+        },
+        "pt": {
+          "original": "APPLY RESIZE VALUES",
+          "translation": "APLICAR VALORES"
+        },
+        "ru": {
+          "original": "APPLY RESIZE VALUES",
+          "translation": "ПРИМЕНИТЬ НОВЫЕ РАЗМЕРЫ "
+        }
+      },
+      "text": "APPLY RESIZE VALUES"
+    },
+    "map_editor_beams": {
+      "data": {
+        "de": {
+          "original": "Beams",
+          "translation": "Strahlen"
+        },
+        "es": {
+          "original": "Beams",
+          "translation": "Vigas"
+        },
+        "fr": {
+          "original": "Beams",
+          "translation": "Faisceaux"
+        },
+        "pt": {
+          "original": "Beams",
+          "translation": "Feixes"
+        },
+        "ru": {
+          "original": "Beams",
+          "translation": "Лучи"
+        }
+      },
+      "text": "Beams"
+    },
+    "map_editor_block_layers": {
+      "data": {
+        "de": {
+          "original": "BLOCK LAYERS",
+          "translation": "BLOCKEBENEN"
+        },
+        "es": {
+          "original": "BLOCK LAYERS",
+          "translation": "CAPAS DE BLOQUES"
+        },
+        "fr": {
+          "original": "BLOCK LAYERS",
+          "translation": "COUCHES"
+        },
+        "pt": {
+          "original": "BLOCK LAYERS",
+          "translation": "CAMADAS DE BLOCOS"
+        },
+        "ru": {
+          "original": "BLOCK LAYERS",
+          "translation": "УРОВНИ БЛОКОВ"
+        }
+      },
+      "text": "BLOCK LAYERS"
+    },
+    "map_editor_block_shaper": {
+      "data": {
+        "de": {
+          "original": "DEFORM",
+          "translation": "UMFORMEN"
+        },
+        "es": {
+          "original": "DEFORM",
+          "translation": "DEFORMAR"
+        },
+        "fr": {
+          "original": "DEFORM",
+          "translation": "DÉFORMER"
+        },
+        "pt": {
+          "original": "DEFORM",
+          "translation": "DEFORMAR"
+        },
+        "ru": {
+          "original": "DEFORM",
+          "translation": "ДЕФОРМИРОВАТЬ"
+        }
+      },
+      "text": "DEFORM"
+    },
+    "map_editor_blocks": {
+      "data": {
+        "de": {
+          "original": "BLOCKS PALETTE",
+          "translation": "BLOCKPALETTE"
+        },
+        "es": {
+          "original": "BLOCKS PALETTE",
+          "translation": "PALETA DE BLOQUES"
+        },
+        "fr": {
+          "original": "BLOCKS PALETTE",
+          "translation": "PALETTE DE BLOCS"
+        },
+        "pt": {
+          "original": "BLOCKS PALETTE",
+          "translation": "PALHETA DE BLOCOS"
+        },
+        "ru": {
+          "original": "BLOCKS PALETTE",
+          "translation": "ПАЛИТРА БЛОКОВ"
+        }
+      },
+      "text": "BLOCKS PALETTE"
+    },
+    "map_editor_blocks_x": {
+      "data": {
+        "de": {
+          "original": "Width:",
+          "translation": "Breite:"
+        },
+        "es": {
+          "original": "Width:",
+          "translation": "Ancho:"
+        },
+        "fr": {
+          "original": "Width:",
+          "translation": "Largeur :"
+        },
+        "pt": {
+          "original": "Width:",
+          "translation": "Largura:"
+        },
+        "ru": {
+          "original": "Width:",
+          "translation": "Ширина:"
+        }
+      },
+      "text": "Width:"
+    },
+    "map_editor_blocks_y": {
+      "data": {
+        "de": {
+          "original": "Height:",
+          "translation": "Höhe:"
+        },
+        "es": {
+          "original": "Height:",
+          "translation": "Alto:"
+        },
+        "fr": {
+          "original": "Height:",
+          "translation": "Hauteur :"
+        },
+        "pt": {
+          "original": "Height:",
+          "translation": "Altura:"
+        },
+        "ru": {
+          "original": "Height:",
+          "translation": "Высота:"
+        }
+      },
+      "text": "Height:"
+    },
+    "map_editor_blocks_z": {
+      "data": {
+        "de": {
+          "original": "Length:",
+          "translation": "Länge:"
+        },
+        "es": {
+          "original": "Length:",
+          "translation": "Largo:"
+        },
+        "fr": {
+          "original": "Length:",
+          "translation": "Longueur :"
+        },
+        "pt": {
+          "original": "Length:",
+          "translation": "Comprimento:"
+        },
+        "ru": {
+          "original": "Length:",
+          "translation": "Длина:"
+        }
+      },
+      "text": "Length:"
+    },
+    "map_editor_brush_custom": {
+      "data": {
+        "de": {
+          "original": "CUSTOM BRUSH",
+          "translation": "EIGENER PINSEL"
+        },
+        "es": {
+          "original": "CUSTOM BRUSH",
+          "translation": "PINCEL PERSONALIZADO"
+        },
+        "fr": {
+          "original": "CUSTOM BRUSH",
+          "translation": "Pinceau personnalisé"
+        },
+        "pt": {
+          "original": "CUSTOM BRUSH",
+          "translation": "PINCEL PERSONALIZADO"
+        },
+        "ru": {
+          "original": "CUSTOM BRUSH",
+          "translation": "ЛИЧНАЯ КИСТЬ"
+        }
+      },
+      "text": "CUSTOM BRUSH"
+    },
+    "map_editor_brush_height": {
+      "data": {
+        "de": {
+          "original": "Brush height:",
+          "translation": "Pinselhöhe:"
+        },
+        "es": {
+          "original": "Brush height:",
+          "translation": "Alto de pincel:"
+        },
+        "fr": {
+          "original": "Brush height:",
+          "translation": "Hauteur pinceau :"
+        },
+        "pt": {
+          "original": "Brush height:",
+          "translation": "Altura:"
+        },
+        "ru": {
+          "original": "Brush height:",
+          "translation": "Высота кисти:"
+        }
+      },
+      "text": "Brush height:"
+    },
+    "map_editor_brush_length": {
+      "data": {
+        "de": {
+          "original": "Brush length:",
+          "translation": "Pinsellänge:"
+        },
+        "es": {
+          "original": "Brush length:",
+          "translation": "Largo de pincel:"
+        },
+        "fr": {
+          "original": "Brush length:",
+          "translation": "Longueur pinceau :"
+        },
+        "pt": {
+          "original": "Brush length:",
+          "translation": "Comprimento:"
+        },
+        "ru": {
+          "original": "Brush length:",
+          "translation": "Длина кисти:"
+        }
+      },
+      "text": "Brush length:"
+    },
+    "map_editor_brush_offset_x": {
+      "data": {
+        "de": {
+          "original": "Brush offset (X):",
+          "translation": "Pinseloffset (X):"
+        },
+        "es": {
+          "original": "Brush offset (X):",
+          "translation": "Compensación X:"
+        },
+        "fr": {
+          "original": "Brush offset (X):",
+          "translation": "Décalage (X) :"
+        },
+        "pt": {
+          "original": "Brush offset (X):",
+          "translation": "Deslocamento (X):"
+        },
+        "ru": {
+          "original": "Brush offset (X):",
+          "translation": "Сдвиг кисти (X):"
+        }
+      },
+      "text": "Brush offset (X):"
+    },
+    "map_editor_brush_offset_y": {
+      "data": {
+        "de": {
+          "original": "Brush offset (Y):",
+          "translation": "Pinseloffset (Y):"
+        },
+        "es": {
+          "original": "Brush offset (Y):",
+          "translation": "Compensación Y:"
+        },
+        "fr": {
+          "original": "Brush offset (Y):",
+          "translation": "Décalage (Y) :"
+        },
+        "pt": {
+          "original": "Brush offset (Y):",
+          "translation": "Deslocamento (Y):"
+        },
+        "ru": {
+          "original": "Brush offset (Y):",
+          "translation": "Сдвиг кисти (Y):"
+        }
+      },
+      "text": "Brush offset (Y):"
+    },
+    "map_editor_brush_offset_z": {
+      "data": {
+        "de": {
+          "original": "Brush offset (Z):",
+          "translation": "Pinseloffset (Z):"
+        },
+        "es": {
+          "original": "Brush offset (Z):",
+          "translation": "Compensación Z:"
+        },
+        "fr": {
+          "original": "Brush offset (Z):",
+          "translation": "Décalage (Z) :"
+        },
+        "pt": {
+          "original": "Brush offset (Z):",
+          "translation": "Deslocamento (Z):"
+        },
+        "ru": {
+          "original": "Brush offset (Z):",
+          "translation": "Сдвиг кисти (Z):"
+        }
+      },
+      "text": "Brush offset (Z):"
+    },
+    "map_editor_brush_size": {
+      "data": {
+        "de": {
+          "original": "Brush size:",
+          "translation": "Pinselgröße:"
+        },
+        "es": {
+          "original": "Brush size:",
+          "translation": "Tamaño de pincel:"
+        },
+        "fr": {
+          "original": "Brush size:",
+          "translation": "Taille pinceau :"
+        },
+        "pt": {
+          "original": "Brush size:",
+          "translation": "Tamanho de pincel:"
+        },
+        "ru": {
+          "original": "Brush size:",
+          "translation": "Размер кисти:"
+        }
+      },
+      "text": "Brush size:"
+    },
+    "map_editor_brush_width": {
+      "data": {
+        "de": {
+          "original": "Brush width:",
+          "translation": "Pinselbreite:"
+        },
+        "es": {
+          "original": "Brush width:",
+          "translation": "Ancho de pincel:"
+        },
+        "fr": {
+          "original": "Brush width:",
+          "translation": "Largeur pinceau :"
+        },
+        "pt": {
+          "original": "Brush width:",
+          "translation": "Largura:"
+        },
+        "ru": {
+          "original": "Brush width:",
+          "translation": "Ширина кисти:"
+        }
+      },
+      "text": "Brush width:"
+    },
+    "map_editor_brush2d": {
+      "data": {
+        "de": {
+          "original": "2D BRUSH",
+          "translation": "2D-PINSEL"
+        },
+        "es": {
+          "original": "2D BRUSH",
+          "translation": "PINCEL 2D"
+        },
+        "fr": {
+          "original": "2D BRUSH",
+          "translation": "Pinceau 2D"
+        },
+        "pt": {
+          "original": "2D BRUSH",
+          "translation": "PINCEL 2D"
+        },
+        "ru": {
+          "original": "2D BRUSH",
+          "translation": "2D-КИСТЬ"
+        }
+      },
+      "text": "2D BRUSH"
+    },
+    "map_editor_brush3d": {
+      "data": {
+        "de": {
+          "original": "3D BRUSH",
+          "translation": "3D-PINSEL"
+        },
+        "es": {
+          "original": "3D BRUSH",
+          "translation": "PINCEL 3D"
+        },
+        "fr": {
+          "original": "3D BRUSH",
+          "translation": "Pinceau 3D"
+        },
+        "pt": {
+          "original": "3D BRUSH",
+          "translation": "PINCEL 3D"
+        },
+        "ru": {
+          "original": "3D BRUSH",
+          "translation": "3D-КИСТЬ"
+        }
+      },
+      "text": "3D BRUSH"
+    },
+    "map_editor_camera_position": {
+      "data": {
+        "de": {
+          "original": "Camera position:",
+          "translation": "Kameraposition:"
+        },
+        "es": {
+          "original": "Camera position:",
+          "translation": "Posición:"
+        },
+        "fr": {
+          "original": "Camera position:",
+          "translation": "Caméra (position) :"
+        },
+        "pt": {
+          "original": "Camera position:",
+          "translation": "Posição (câmera):"
+        },
+        "ru": {
+          "original": "Camera position:",
+          "translation": "Положение камеры:"
+        }
+      },
+      "text": "Camera position:"
+    },
+    "map_editor_camera_rotation": {
+      "data": {
+        "de": {
+          "original": "Camera rotation:",
+          "translation": "Kamerarotation:"
+        },
+        "es": {
+          "original": "Camera rotation:",
+          "translation": "Rotación:"
+        },
+        "fr": {
+          "original": "Camera rotation:",
+          "translation": "Caméra (rotation) :"
+        },
+        "pt": {
+          "original": "Camera rotation:",
+          "translation": "Rotação (câmera):"
+        },
+        "ru": {
+          "original": "Camera rotation:",
+          "translation": "Вращение камеры:"
+        }
+      },
+      "text": "Camera rotation:"
+    },
+    "map_editor_camera_sensitivity": {
+      "data": {
+        "de": {
+          "original": "Camera sensitivity:",
+          "translation": "Kameraempfindlichkeit:"
+        },
+        "es": {
+          "original": "Camera sensitivity:",
+          "translation": "Sensibilidad:"
+        },
+        "fr": {
+          "original": "Camera sensitivity:",
+          "translation": "Sensibilité de la caméra :"
+        },
+        "pt": {
+          "original": "Camera sensitivity:",
+          "translation": "Sensibilidade da câmera:"
+        },
+        "ru": {
+          "original": "Camera sensitivity:",
+          "translation": "Чувствительность камеры:"
+        }
+      },
+      "text": "Camera sensitivity:"
+    },
+    "map_editor_camera_settings": {
+      "data": {
+        "de": {
+          "original": "Camera settings:",
+          "translation": "Kameraeinstellungen:"
+        },
+        "es": {
+          "original": "Camera settings:",
+          "translation": "Ajustes de cámara:"
+        },
+        "fr": {
+          "original": "Camera settings:",
+          "translation": "Paramètres de la caméra :"
+        },
+        "pt": {
+          "original": "Camera settings:",
+          "translation": "Configurações de câmera:"
+        },
+        "ru": {
+          "original": "Camera settings:",
+          "translation": "Параметры камеры:"
+        }
+      },
+      "text": "Camera settings:"
+    },
+    "map_editor_camera_speed": {
+      "data": {
+        "de": {
+          "original": "Camera speed:",
+          "translation": "Kameratempo:"
+        },
+        "es": {
+          "original": "Camera speed:",
+          "translation": "Velocidad:"
+        },
+        "fr": {
+          "original": "Camera speed:",
+          "translation": "Vitesse de la caméra :"
+        },
+        "pt": {
+          "original": "Camera speed:",
+          "translation": "Velocidade da câmera:"
+        },
+        "ru": {
+          "original": "Camera speed:",
+          "translation": "Камера (скорость):"
+        }
+      },
+      "text": "Camera speed:"
+    },
+    "map_editor_cancel": {
+      "data": {
+        "de": {
+          "original": "CANCEL",
+          "translation": "ABBRECHEN"
+        },
+        "es": {
+          "original": "CANCEL",
+          "translation": "CANCELAR"
+        },
+        "fr": {
+          "original": "CANCEL",
+          "translation": "ANNULER"
+        },
+        "pt": {
+          "original": "CANCEL",
+          "translation": "CANCELAR"
+        },
+        "ru": {
+          "original": "CANCEL",
+          "translation": "ОТМЕНА"
+        }
+      },
+      "text": "CANCEL"
+    },
+    "map_editor_choose_map_size": {
+      "data": {
+        "de": {
+          "original": "CHOOSE MAP SIZE",
+          "translation": "KARTENGRÖSSE WÄHLEN"
+        },
+        "es": {
+          "original": "CHOOSE MAP SIZE",
+          "translation": "TAMAÑO DEL MAPA"
+        },
+        "fr": {
+          "original": "CHOOSE MAP SIZE",
+          "translation": "TAILLE DE LA CARTE"
+        },
+        "pt": {
+          "original": "CHOOSE MAP SIZE",
+          "translation": "ESCOLHER TAMANHO DE MAPA"
+        },
+        "ru": {
+          "original": "CHOOSE MAP SIZE",
+          "translation": "ВЫБРАТЬ РАЗМЕР КАРТЫ"
+        }
+      },
+      "text": "CHOOSE MAP SIZE"
+    },
+    "map_editor_colour_palette": {
+      "data": {
+        "de": {
+          "original": "Color palette:",
+          "translation": "Farbpalette:"
+        },
+        "es": {
+          "original": "Color palette:",
+          "translation": "Paleta de colores:"
+        },
+        "fr": {
+          "original": "Color palette:",
+          "translation": "Palette de couleurs :"
+        },
+        "pt": {
+          "original": "Color palette:",
+          "translation": "Palheta de cores:"
+        },
+        "ru": {
+          "original": "Color palette:",
+          "translation": "Палитра:"
+        }
+      },
+      "text": "Color palette:"
+    },
+    "map_editor_colour_palette_header": {
+      "data": {
+        "de": {
+          "original": "COLOR PALETTE",
+          "translation": "FARBPALETTE"
+        },
+        "es": {
+          "original": "COLOR PALETTE",
+          "translation": "PALETA DE COLORES:"
+        },
+        "fr": {
+          "original": "COLOR PALETTE",
+          "translation": "PALETTE DE COULEURS"
+        },
+        "pt": {
+          "original": "COLOR PALETTE",
+          "translation": "PALHETA DE CORES"
+        },
+        "ru": {
+          "original": "COLOR PALETTE",
+          "translation": "ПАЛИТРА"
+        }
+      },
+      "text": "COLOR PALETTE"
+    },
+    "map_editor_colour_selection": {
+      "data": {
+        "de": {
+          "original": "Color selection:",
+          "translation": "Farbauswahl:"
+        },
+        "es": {
+          "original": "Color selection:",
+          "translation": "Elegir colores:"
+        },
+        "fr": {
+          "original": "Color selection:",
+          "translation": "Sélection de couleurs :"
+        },
+        "pt": {
+          "original": "Color selection:",
+          "translation": "Seleção de cores:"
+        },
+        "ru": {
+          "original": "Color selection:",
+          "translation": "Выбор цвета:"
+        }
+      },
+      "text": "Color selection:"
+    },
+    "map_editor_continue": {
+      "data": {
+        "de": {
+          "original": "CONTINUE",
+          "translation": "WEITER"
+        },
+        "es": {
+          "original": "CONTINUE",
+          "translation": "CONTINUAR"
+        },
+        "fr": {
+          "original": "CONTINUE",
+          "translation": "CONTINUER"
+        },
+        "pt": {
+          "original": "CONTINUE",
+          "translation": "CONTINUAR"
+        },
+        "ru": {
+          "original": "CONTINUE",
+          "translation": "ПРОДОЛЖИТЬ"
+        }
+      },
+      "text": "CONTINUE"
+    },
+    "map_editor_continue_confirm": {
+      "data": {
+        "de": {
+          "original": "Are you sure you have finished setting up your map?\n\nIt won't be possible to change your layers later.",
+          "translation": "Bist du dir sicher, dass du mit deinen Einstellungen zufrieden bist?\n\nDu kannst deine Ebenen später nicht mehr ändern."
+        },
+        "es": {
+          "original": "Are you sure you have finished setting up your map?\n\nIt won't be possible to change your layers later.",
+          "translation": "¿Quieres terminar de editar tu mapa?\n\nNo podrás modificar las capas más tarde."
+        },
+        "fr": {
+          "original": "Are you sure you have finished setting up your map?\n\nIt won't be possible to change your layers later.",
+          "translation": "Avez-vous vraiment terminé de configurer votre carte ?\n\nVous ne pourrez plus modifier les couches ultérieurement."
+        },
+        "pt": {
+          "original": "Are you sure you have finished setting up your map?\n\nIt won't be possible to change your layers later.",
+          "translation": "Tem certeza de que terminou de configurar seu mapa?\n\nNão será possível alterar as camadas mais tarde."
+        },
+        "ru": {
+          "original": "Are you sure you have finished setting up your map?\n\nIt won't be possible to change your layers later.",
+          "translation": "Точно хочешь завершить создание карты?\n\nТы больше не сможешь вносить изменения."
+        }
+      },
+      "text": "Are you sure you have finished setting up your map?\n\nIt won't be possible to change your layers later."
+    },
+    "map_editor_copy_cut": {
+      "data": {
+        "de": {
+          "original": "COPY/CUT",
+          "translation": "KOPIEREN/AUSSCHNEIDEN"
+        },
+        "es": {
+          "original": "COPY/CUT",
+          "translation": "CORTAR/COPIAR"
+        },
+        "fr": {
+          "original": "COPY/CUT",
+          "translation": "COPIER/COUPER"
+        },
+        "pt": {
+          "original": "COPY/CUT",
+          "translation": "COPIAR/CORTAR"
+        },
+        "ru": {
+          "original": "COPY/CUT",
+          "translation": "КОПИРОВАТЬ/ВЫРЕЗАТЬ"
+        }
+      },
+      "text": "COPY/CUT"
+    },
+    "map_editor_create_map": {
+      "data": {
+        "de": {
+          "original": "CREATE MAP",
+          "translation": "KARTE ERSTELLEN"
+        },
+        "es": {
+          "original": "CREATE MAP",
+          "translation": "CREAR MAPA"
+        },
+        "fr": {
+          "original": "CREATE MAP",
+          "translation": "CRÉER UNE CARTE"
+        },
+        "pt": {
+          "original": "CREATE MAP",
+          "translation": "CRIAR MAPA"
+        },
+        "ru": {
+          "original": "CREATE MAP",
+          "translation": "СОЗДАТЬ КАРТУ"
+        }
+      },
+      "text": "CREATE MAP"
+    },
+    "map_editor_create_map_button": {
+      "data": {
+        "de": {
+          "original": "CREATE A MAP",
+          "translation": "KARTE ERSTELLEN"
+        },
+        "es": {
+          "original": "CREATE A MAP",
+          "translation": "CREAR MAPA"
+        },
+        "fr": {
+          "original": "CREATE A MAP",
+          "translation": "CRÉER UNE CARTE"
+        },
+        "pt": {
+          "original": "CREATE A MAP",
+          "translation": "CRIAR UM MAPA"
+        },
+        "ru": {
+          "original": "CREATE A MAP",
+          "translation": "СОЗДАТЬ КАРТУ"
+        }
+      },
+      "text": "CREATE A MAP"
+    },
+    "map_editor_damage_brush": {
+      "data": {
+        "de": {
+          "original": "DAMAGE",
+          "translation": "SCHADEN"
+        },
+        "es": {
+          "original": "DAMAGE",
+          "translation": "DAÑO"
+        },
+        "fr": {
+          "original": "DAMAGE",
+          "translation": "DÉGÂTS"
+        },
+        "pt": {
+          "original": "DAMAGE",
+          "translation": "DANO"
+        },
+        "ru": {
+          "original": "DAMAGE",
+          "translation": "УРОН"
+        }
+      },
+      "text": "DAMAGE"
+    },
+    "map_editor_delete_button": {
+      "data": {
+        "de": {
+          "original": "DELETE",
+          "translation": "LÖSCHEN"
+        },
+        "es": {
+          "original": "DELETE",
+          "translation": "BORRAR"
+        },
+        "fr": {
+          "original": "DELETE",
+          "translation": "SUPPRIMER"
+        },
+        "pt": {
+          "original": "DELETE",
+          "translation": "EXCLUIR"
+        },
+        "ru": {
+          "original": "DELETE",
+          "translation": "УДАЛИТЬ"
+        }
+      },
+      "text": "DELETE"
+    },
+    "map_editor_dont_save": {
+      "data": {
+        "de": {
+          "original": "DON'T SAVE",
+          "translation": "NICHT SPEICHERN"
+        },
+        "es": {
+          "original": "DON'T SAVE",
+          "translation": "NO GUARDAR"
+        },
+        "fr": {
+          "original": "DON'T SAVE",
+          "translation": "NON"
+        },
+        "pt": {
+          "original": "DON'T SAVE",
+          "translation": "NÃO SALVAR"
+        },
+        "ru": {
+          "original": "DON'T SAVE",
+          "translation": "НЕ СОХРАНЯТЬ"
+        }
+      },
+      "text": "DON'T SAVE"
+    },
+    "map_editor_duplicate_button": {
+      "data": {
+        "de": {
+          "original": "DUPLICATE",
+          "translation": "DUPLIZIEREN"
+        },
+        "es": {
+          "original": "DUPLICATE",
+          "translation": "DUPLICAR"
+        },
+        "fr": {
+          "original": "DUPLICATE",
+          "translation": "DUPLIQUER"
+        },
+        "pt": {
+          "original": "DUPLICATE",
+          "translation": "DUPLICAR"
+        },
+        "ru": {
+          "original": "DUPLICATE",
+          "translation": "ДУБЛИРОВАТЬ"
+        }
+      },
+      "text": "DUPLICATE"
+    },
+    "map_editor_exit": {
+      "data": {
+        "de": {
+          "original": "Exit to Main Menu",
+          "translation": "Zum Hauptmenü"
+        },
+        "es": {
+          "original": "Exit to Main Menu",
+          "translation": "Volver al menú"
+        },
+        "fr": {
+          "original": "Exit to Main Menu",
+          "translation": "Menu principal"
+        },
+        "pt": {
+          "original": "Exit to Main Menu",
+          "translation": "Menu Principal"
+        },
+        "ru": {
+          "original": "Exit to Main Menu",
+          "translation": "В главное меню"
+        }
+      },
+      "text": "Exit to Main Menu"
+    },
+    "map_editor_exit_confirmation": {
+      "data": {
+        "de": {
+          "original": "Do you want to save the changes you have made?\n\nYour changes will be lost if you don't save them.",
+          "translation": "Möchtest du deine Änderungen speichern?\n\nDeine Änderungen gehen sonst verloren."
+        },
+        "es": {
+          "original": "Do you want to save the changes you have made?\n\nYour changes will be lost if you don't save them.",
+          "translation": "¿Quieres guardar los cambios?\n\nDe lo contrario, se perderán."
+        },
+        "fr": {
+          "original": "Do you want to save the changes you have made?\n\nYour changes will be lost if you don't save them.",
+          "translation": "Voulez-vous sauvegarder vos changements ?\n\nVos changements seront perdus si vous ne les sauvegardez pas."
+        },
+        "pt": {
+          "original": "Do you want to save the changes you have made?\n\nYour changes will be lost if you don't save them.",
+          "translation": "Deseja salvar as alterações que você fez?\n\nAs alterações serão perdidas caso não sejam salvas."
+        },
+        "ru": {
+          "original": "Do you want to save the changes you have made?\n\nYour changes will be lost if you don't save them.",
+          "translation": "Сохранить изменения?\n\nВсе несохраненные данные будут потеряны."
+        }
+      },
+      "text": "Do you want to save the changes you have made?\n\nYour changes will be lost if you don't save them."
+    },
+    "map_editor_fog": {
+      "data": {
+        "de": {
+          "original": "Fog",
+          "translation": "Nebel"
+        },
+        "es": {
+          "original": "Fog",
+          "translation": "Niebla"
+        },
+        "fr": {
+          "original": "Fog",
+          "translation": "Brouillard"
+        },
+        "pt": {
+          "original": "Fog",
+          "translation": "Neblina"
+        },
+        "ru": {
+          "original": "Fog",
+          "translation": "Туман"
+        }
+      },
+      "text": "Fog"
+    },
+    "map_editor_force_gate_limit_refusing": {
+      "data": {
+        "de": {
+          "original": "Your arena contains an excessive number of Force Gates and cannot be published to the Steam Workshop.",
+          "translation": "Deine Arena enthält zu viele Kraftfeldblöcke und kann beim Steam Workshop nicht veröffentlicht werden."
+        },
+        "es": {
+          "original": "Your arena contains an excessive number of Force Gates and cannot be published to the Steam Workshop.",
+          "translation": "Este escenario no puede publicarse en Steam porque contiene demasiados bloques de campo de fuerza."
+        },
+        "fr": {
+          "original": "Your arena contains an excessive number of Force Gates and cannot be published to the Steam Workshop.",
+          "translation": "Votre arène contient trop de champs de force et ne peut pas être publiée sur le Steam Workshop."
+        },
+        "pt": {
+          "original": "Your arena contains an excessive number of Force Gates and cannot be published to the Steam Workshop.",
+          "translation": "Sua arena contém Barreiras de Força demais e não pode ser publicada na Oficina do Steam."
+        },
+        "ru": {
+          "original": "Your arena contains an excessive number of Force Gates and cannot be published to the Steam Workshop.",
+          "translation": "Твоя аренда содержит чрезмерное количество силовых полей, поэтому не может быть опубликована в мастерской Steam."
+        }
+      },
+      "text": "Your arena contains an excessive number of Force Gates and cannot be published to the Steam Workshop."
+    },
+    "map_editor_force_gate_limit_warning": {
+      "data": {
+        "de": {
+          "original": "Your arena contains a large number of Force Gates, and you may find this arena experiences poor performance.",
+          "translation": "Deine Arena enthält sehr viele Kraftfeldblöcke, wodurch die Leistung beim Spielen leiden könnte."
+        },
+        "es": {
+          "original": "Your arena contains a large number of Force Gates, and you may find this arena experiences poor performance.",
+          "translation": "Este escenario contiene demasiados bloques de campo de fuerza que pueden afectar el rendimiento del juego."
+        },
+        "fr": {
+          "original": "Your arena contains a large number of Force Gates, and you may find this arena experiences poor performance.",
+          "translation": "Votre arène contient beaucoup de champs de force et les performances en jeu pourront s'en ressentir."
+        },
+        "pt": {
+          "original": "Your arena contains a large number of Force Gates, and you may find this arena experiences poor performance.",
+          "translation": "Sua arena contém muitas Barreiras de Força, o que pode causar baixo desempenho."
+        },
+        "ru": {
+          "original": "Your arena contains a large number of Force Gates, and you may find this arena experiences poor performance.",
+          "translation": "Твоя арена содержит много силовых полей, что может привести к низкой производительности во время игры."
+        }
+      },
+      "text": "Your arena contains a large number of Force Gates, and you may find this arena experiences poor performance."
+    },
+    "map_editor_fov": {
+      "data": {
+        "de": {
+          "original": "Field of view (FOV):",
+          "translation": "Kamerasichtfeld (KSF):"
+        },
+        "es": {
+          "original": "Field of view (FOV):",
+          "translation": "Campo de visión:"
+        },
+        "fr": {
+          "original": "Field of view (FOV):",
+          "translation": "Champ de vue (CDV) :"
+        },
+        "pt": {
+          "original": "Field of view (FOV):",
+          "translation": "Campo de visão (FOV):"
+        },
+        "ru": {
+          "original": "Field of view (FOV):",
+          "translation": "Поле обзора (FOV):"
+        }
+      },
+      "text": "Field of view (FOV):"
+    },
+    "map_editor_game_objects": {
+      "data": {
+        "de": {
+          "original": "GAME OBJECTS",
+          "translation": "SPIELOBJEKTE"
+        },
+        "es": {
+          "original": "GAME OBJECTS",
+          "translation": "OBJETOS DEL JUEGO"
+        },
+        "fr": {
+          "original": "GAME OBJECTS",
+          "translation": "ÉLÉMENTS DE JEU"
+        },
+        "pt": {
+          "original": "GAME OBJECTS",
+          "translation": "OBJETOS DO JOGO"
+        },
+        "ru": {
+          "original": "GAME OBJECTS",
+          "translation": "ИГРОВЫЕ ОБЪЕКТЫ"
+        }
+      },
+      "text": "GAME OBJECTS"
+    },
+    "map_editor_generate_map": {
+      "data": {
+        "de": {
+          "original": "GENERATE MAP",
+          "translation": "GENERIEREN"
+        },
+        "es": {
+          "original": "GENERATE MAP",
+          "translation": "GENERAR MAPA"
+        },
+        "fr": {
+          "original": "GENERATE MAP",
+          "translation": "GÉNÉRER CARTE"
+        },
+        "pt": {
+          "original": "GENERATE MAP",
+          "translation": "GERAR MAPA"
+        },
+        "ru": {
+          "original": "GENERATE MAP",
+          "translation": "СГЕНЕРИРОВАТЬ КАРТУ"
+        }
+      },
+      "text": "GENERATE MAP"
+    },
+    "map_editor_height": {
+      "data": {
+        "de": {
+          "original": "Height (Blocks):",
+          "translation": "Höhe (Blöcke):"
+        },
+        "es": {
+          "original": "Height (Blocks):",
+          "translation": "Alto (bloques)"
+        },
+        "fr": {
+          "original": "Height (Blocks):",
+          "translation": "Hauteur (blocs) :"
+        },
+        "pt": {
+          "original": "Height (Blocks):",
+          "translation": "Altura (Blocos):"
+        },
+        "ru": {
+          "original": "Height (Blocks):",
+          "translation": "Высота (блоки):"
+        }
+      },
+      "text": "Height (Blocks):"
+    },
+    "map_editor_hero_select": {
+      "data": {
+        "de": {
+          "original": "Hero select:",
+          "translation": "Heldauswahl:"
+        },
+        "es": {
+          "original": "Hero select:",
+          "translation": "Personaje:"
+        },
+        "fr": {
+          "original": "Hero select:",
+          "translation": "Héros :"
+        },
+        "pt": {
+          "original": "Hero select:",
+          "translation": "Seleção de herói:"
+        },
+        "ru": {
+          "original": "Hero select:",
+          "translation": "Выбор героя:"
+        }
+      },
+      "text": "Hero select:"
+    },
+    "map_editor_invert_map_selection": {
+      "data": {
+        "de": {
+          "original": "Change map selection",
+          "translation": "Kartenauswahl ändern"
+        },
+        "es": {
+          "original": "Change map selection",
+          "translation": "Cambiar mitad del mapa"
+        },
+        "fr": {
+          "original": "Change map selection",
+          "translation": "Modifier la zone sélectionnée"
+        },
+        "pt": {
+          "original": "Change map selection",
+          "translation": "Alterar seleção do mapa"
+        },
+        "ru": {
+          "original": "Change map selection",
+          "translation": "Выбрать другую карту"
+        }
+      },
+      "text": "Change map selection"
+    },
+    "map_editor_kill_plane_pos": {
+      "data": {
+        "de": {
+          "original": "Kill plane position:",
+          "translation": "Killebenenposition"
+        },
+        "es": {
+          "original": "Kill plane position:",
+          "translation": "Posición del plano al matar:"
+        },
+        "fr": {
+          "original": "Kill plane position:",
+          "translation": "Position de la zone mortelle :"
+        },
+        "pt": {
+          "original": "Kill plane position:",
+          "translation": "Posição do plano de morte:"
+        },
+        "ru": {
+          "original": "Kill plane position:",
+          "translation": "Позиция области уничтожения:"
+        }
+      },
+      "text": "Kill plane position:"
+    },
+    "map_editor_kill_player": {
+      "data": {
+        "de": {
+          "original": "KILL PLAYER",
+          "translation": "SPIELER TÖTEN"
+        },
+        "es": {
+          "original": "KILL PLAYER",
+          "translation": "MATAR JUGADOR"
+        },
+        "fr": {
+          "original": "KILL PLAYER",
+          "translation": "TUER JOUEUR"
+        },
+        "pt": {
+          "original": "KILL PLAYER",
+          "translation": "MATAR JOGADOR"
+        },
+        "ru": {
+          "original": "KILL PLAYER",
+          "translation": "УБИТЬ ИГРОКА"
+        }
+      },
+      "text": "KILL PLAYER"
+    },
+    "map_editor_large": {
+      "data": {
+        "de": {
+          "original": "Large",
+          "translation": "Groß"
+        },
+        "es": {
+          "original": "Large",
+          "translation": "Grande"
+        },
+        "fr": {
+          "original": "Large",
+          "translation": "Grande"
+        },
+        "pt": {
+          "original": "Large",
+          "translation": "Grande"
+        },
+        "ru": {
+          "original": "Large",
+          "translation": "Большой"
+        }
+      },
+      "text": "Large"
+    },
+    "map_editor_large2": {
+      "data": {
+        "de": {
+          "original": "Large (Long)",
+          "translation": "Groß (lang)"
+        },
+        "es": {
+          "original": "Large (Long)",
+          "translation": "Grande (largo)"
+        },
+        "fr": {
+          "original": "Large (Long)",
+          "translation": "Grande (longue)"
+        },
+        "pt": {
+          "original": "Large (Long)",
+          "translation": "Grande (Longo)"
+        },
+        "ru": {
+          "original": "Large (Long)",
+          "translation": "Большой (длинный)"
+        }
+      },
+      "text": "Large (Long)"
+    },
+    "map_editor_leaf_radius": {
+      "data": {
+        "de": {
+          "original": "Leaf radius:",
+          "translation": "Blattradius:"
+        },
+        "es": {
+          "original": "Leaf radius:",
+          "translation": "Radio de hojas:"
+        },
+        "fr": {
+          "original": "Leaf radius:",
+          "translation": "Largeur feuillage :"
+        },
+        "pt": {
+          "original": "Leaf radius:",
+          "translation": "Raio das folhas:"
+        },
+        "ru": {
+          "original": "Leaf radius:",
+          "translation": "Радиус листа:"
+        }
+      },
+      "text": "Leaf radius:"
+    },
+    "map_editor_length": {
+      "data": {
+        "de": {
+          "original": "Length (Blocks):",
+          "translation": "Länge (Blöcke):"
+        },
+        "es": {
+          "original": "Length (Blocks):",
+          "translation": "Largo (bloques)"
+        },
+        "fr": {
+          "original": "Length (Blocks):",
+          "translation": "Longueur (blocs) :"
+        },
+        "pt": {
+          "original": "Length (Blocks):",
+          "translation": "Comprimento (Blocos):"
+        },
+        "ru": {
+          "original": "Length (Blocks):",
+          "translation": "Длина (блоки):"
+        }
+      },
+      "text": "Length (Blocks):"
+    },
+    "map_editor_lighting": {
+      "data": {
+        "de": {
+          "original": "Lighting:",
+          "translation": "Belichtung:"
+        },
+        "es": {
+          "original": "Lighting:",
+          "translation": "Iluminación:"
+        },
+        "fr": {
+          "original": "Lighting:",
+          "translation": "Éclairage :"
+        },
+        "pt": {
+          "original": "Lighting:",
+          "translation": "Iluminação:"
+        },
+        "ru": {
+          "original": "Lighting:",
+          "translation": "Освещение:"
+        }
+      },
+      "text": "Lighting:"
+    },
+    "map_editor_link_plane_pos": {
+      "data": {
+        "de": {
+          "original": "Link plane positions:",
+          "translation": "Ebenen verbinden:"
+        },
+        "es": {
+          "original": "Link plane positions:",
+          "translation": "Sincronizar posiciones:"
+        },
+        "fr": {
+          "original": "Link plane positions:",
+          "translation": "Lier le niveau des zones :"
+        },
+        "pt": {
+          "original": "Link plane positions:",
+          "translation": "Ligar posições de plano:"
+        },
+        "ru": {
+          "original": "Link plane positions:",
+          "translation": "Связать позиции поверхностей:"
+        }
+      },
+      "text": "Link plane positions:"
+    },
+    "map_editor_liquid_plane": {
+      "data": {
+        "de": {
+          "original": "Liquid plane",
+          "translation": "Flüssige Ebene"
+        },
+        "es": {
+          "original": "Liquid plane",
+          "translation": "Plano líquido"
+        },
+        "fr": {
+          "original": "Liquid plane",
+          "translation": "Zone liquide"
+        },
+        "pt": {
+          "original": "Liquid plane",
+          "translation": "Plano líquido"
+        },
+        "ru": {
+          "original": "Liquid plane",
+          "translation": "Водное пространство"
+        }
+      },
+      "text": "Liquid plane"
+    },
+    "map_editor_liquid_plane_pos": {
+      "data": {
+        "de": {
+          "original": "Liquid plane position:",
+          "translation": "Position der flüssigen Ebene:"
+        },
+        "es": {
+          "original": "Liquid plane position:",
+          "translation": "Posición del plano líquido:"
+        },
+        "fr": {
+          "original": "Liquid plane position:",
+          "translation": "Position de la zone liquide :"
+        },
+        "pt": {
+          "original": "Liquid plane position:",
+          "translation": "Posição do plano líquido:"
+        },
+        "ru": {
+          "original": "Liquid plane position:",
+          "translation": "Позиция водного пространства:"
+        }
+      },
+      "text": "Liquid plane position:"
+    },
+    "map_editor_loading_map": {
+      "data": {
+        "de": {
+          "original": "BUILDING MAP",
+          "translation": "BAUKARTE"
+        },
+        "es": {
+          "original": "BUILDING MAP",
+          "translation": "CARGANDO..."
+        },
+        "fr": {
+          "original": "BUILDING MAP",
+          "translation": "CONSTRUCTION DE LA CARTE"
+        },
+        "pt": {
+          "original": "BUILDING MAP",
+          "translation": "CONSTRUINDO MAPA"
+        },
+        "ru": {
+          "original": "BUILDING MAP",
+          "translation": "ПОСТРОЙКА КАРТЫ"
+        }
+      },
+      "text": "BUILDING MAP"
+    },
+    "map_editor_map_audio_ambience": {
+      "data": {
+        "de": {
+          "original": "Map audio ambience:",
+          "translation": "Kartenmusikspuren:"
+        },
+        "es": {
+          "original": "Map audio ambience:",
+          "translation": "Sonido ambiente:"
+        },
+        "fr": {
+          "original": "Map audio ambience:",
+          "translation": "Ambiance audio de la carte :"
+        },
+        "pt": {
+          "original": "Map audio ambience:",
+          "translation": "Som ambiente do mapa:"
+        },
+        "ru": {
+          "original": "Map audio ambience:",
+          "translation": "Звуковой фон карты:"
+        }
+      },
+      "text": "Map audio ambience:"
+    },
+    "map_editor_map_desc": {
+      "data": {
+        "de": {
+          "original": "Map description:",
+          "translation": "Kartenbeschreibung:"
+        },
+        "es": {
+          "original": "Map description:",
+          "translation": "Descripción:"
+        },
+        "fr": {
+          "original": "Map description:",
+          "translation": "Description de la carte :"
+        },
+        "pt": {
+          "original": "Map description:",
+          "translation": "Descrição do mapa:"
+        },
+        "ru": {
+          "original": "Map description:",
+          "translation": "Описание карты:"
+        }
+      },
+      "text": "Map description:"
+    },
+    "map_editor_map_details": {
+      "data": {
+        "de": {
+          "original": "MAP DETAILS",
+          "translation": "KARTENDETAILS"
+        },
+        "es": {
+          "original": "MAP DETAILS",
+          "translation": "DETALLES"
+        },
+        "fr": {
+          "original": "MAP DETAILS",
+          "translation": "DÉTAILS DE LA CARTE"
+        },
+        "pt": {
+          "original": "MAP DETAILS",
+          "translation": "DETALHES DO MAPA"
+        },
+        "ru": {
+          "original": "MAP DETAILS",
+          "translation": "ОПИСАНИЕ КАРТЫ"
+        }
+      },
+      "text": "MAP DETAILS"
+    },
+    "map_editor_map_image": {
+      "data": {
+        "de": {
+          "original": "Map image:",
+          "translation": "Kartenbild:"
+        },
+        "es": {
+          "original": "Map image:",
+          "translation": "Imagen descriptiva:"
+        },
+        "fr": {
+          "original": "Map image:",
+          "translation": "Image d'aperçu :"
+        },
+        "pt": {
+          "original": "Map image:",
+          "translation": "Imagem do mapa:"
+        },
+        "ru": {
+          "original": "Map image:",
+          "translation": "Изображение карты:"
+        }
+      },
+      "text": "Map image:"
+    },
+    "map_editor_map_name": {
+      "data": {
+        "de": {
+          "original": "Map name:",
+          "translation": "Kartenname:"
+        },
+        "es": {
+          "original": "Map name:",
+          "translation": "Nombre:"
+        },
+        "fr": {
+          "original": "Map name:",
+          "translation": "Nom de la carte :"
+        },
+        "pt": {
+          "original": "Map name:",
+          "translation": "Nome do mapa:"
+        },
+        "ru": {
+          "original": "Map name:",
+          "translation": "Название карты:"
+        }
+      },
+      "text": "Map name:"
+    },
+    "map_editor_map_name_column": {
+      "data": {
+        "de": {
+          "original": "MAP NAME",
+          "translation": "KARTENNAME"
+        },
+        "es": {
+          "original": "MAP NAME",
+          "translation": "NOMBRE"
+        },
+        "fr": {
+          "original": "MAP NAME",
+          "translation": "NOM DE LA CARTE"
+        },
+        "pt": {
+          "original": "MAP NAME",
+          "translation": "NOME DO MAPA"
+        },
+        "ru": {
+          "original": "MAP NAME",
+          "translation": "НАЗВАНИЕ КАРТЫ"
+        }
+      },
+      "text": "MAP NAME"
+    },
+    "map_editor_map_name_format": {
+      "data": {
+        "de": {
+          "original": "<color=#d39935ff>{0}</color>",
+          "translation": "<color=#d39935ff>{0}</color>"
+        },
+        "es": {
+          "original": "<color=#d39935ff>{0}</color>",
+          "translation": "<color=#d39935ff>{0}</color>"
+        },
+        "fr": {
+          "original": "<color=#d39935ff>{0}</color>",
+          "translation": "<color=#d39935ff>{0}</color>"
+        },
+        "pt": {
+          "original": "<color=#d39935ff>{0}</color>",
+          "translation": "<color=#d39935ff>{0}</color>"
+        },
+        "ru": {
+          "original": "<color=#d39935ff>{0}</color>",
+          "translation": "<color=#d39935ff>{0}</color>"
+        }
+      },
+      "text": "<color=#d39935ff>{0}</color>"
+    },
+    "map_editor_map_published_column": {
+      "data": {
+        "de": {
+          "original": "PUBLISHED",
+          "translation": "VERÖFFENTLICHT"
+        },
+        "es": {
+          "original": "PUBLISHED",
+          "translation": "¿PUBLICADO?"
+        },
+        "fr": {
+          "original": "PUBLISHED",
+          "translation": "PUBLIÉE"
+        },
+        "pt": {
+          "original": "PUBLISHED",
+          "translation": "PUBLICADO"
+        },
+        "ru": {
+          "original": "PUBLISHED",
+          "translation": "ОПУБЛИКОВАНО"
+        }
+      },
+      "text": "PUBLISHED"
+    },
+    "map_editor_map_segment_title": {
+      "data": {
+        "de": {
+          "original": "Map Segment {size}",
+          "translation": "Kartensegment {size}"
+        },
+        "es": {
+          "original": "Map Segment {size}",
+          "translation": "Segmento del mapa {size}"
+        },
+        "fr": {
+          "original": "Map Segment {size}",
+          "translation": "Segment de carte {size}"
+        },
+        "pt": {
+          "original": "Map Segment {size}",
+          "translation": "Segmento de Mapa {size}"
+        },
+        "ru": {
+          "original": "Map Segment {size}",
+          "translation": "Участок карты {size}"
+        }
+      },
+      "text": "Map Segment {size}"
+    },
+    "map_editor_map_settings": {
+      "data": {
+        "de": {
+          "original": "MAP SETTINGS",
+          "translation": "KARTENEINSTELLUNGEN"
+        },
+        "es": {
+          "original": "MAP SETTINGS",
+          "translation": "AJUSTES DEL MAPA"
+        },
+        "fr": {
+          "original": "MAP SETTINGS",
+          "translation": "PARAMÈTRES DE LA CARTE"
+        },
+        "pt": {
+          "original": "MAP SETTINGS",
+          "translation": "CONFIGURAÇÕES DE MAPA"
+        },
+        "ru": {
+          "original": "MAP SETTINGS",
+          "translation": "НАСТРОЙКИ КАРТЫ"
+        }
+      },
+      "text": "MAP SETTINGS"
+    },
+    "map_editor_material_type": {
+      "data": {
+        "de": {
+          "original": "Material Type:",
+          "translation": "Materialtyp:"
+        },
+        "es": {
+          "original": "Material Type:",
+          "translation": "Tipo de material"
+        },
+        "fr": {
+          "original": "Material Type:",
+          "translation": "Type de matériau :"
+        },
+        "pt": {
+          "original": "Material Type:",
+          "translation": "Tipo de Material:"
+        },
+        "ru": {
+          "original": "Material Type:",
+          "translation": "Тип материала:"
+        }
+      },
+      "text": "Material Type:"
+    },
+    "map_editor_maximum": {
+      "data": {
+        "de": {
+          "original": "Maximum:",
+          "translation": "Maximum:"
+        },
+        "es": {
+          "original": "Maximum:",
+          "translation": "Máximo:"
+        },
+        "fr": {
+          "original": "Maximum:",
+          "translation": "Maximum :"
+        },
+        "pt": {
+          "original": "Maximum:",
+          "translation": "Máximo:"
+        },
+        "ru": {
+          "original": "Maximum:",
+          "translation": "Макс.:"
+        }
+      },
+      "text": "Maximum:"
+    },
+    "map_editor_medium": {
+      "data": {
+        "de": {
+          "original": "Medium",
+          "translation": "Mittel"
+        },
+        "es": {
+          "original": "Medium",
+          "translation": "Mediano"
+        },
+        "fr": {
+          "original": "Medium",
+          "translation": "Moyenne"
+        },
+        "pt": {
+          "original": "Medium",
+          "translation": "Médio"
+        },
+        "ru": {
+          "original": "Medium",
+          "translation": "Средний"
+        }
+      },
+      "text": "Medium"
+    },
+    "map_editor_medium2": {
+      "data": {
+        "de": {
+          "original": "Medium (Long)",
+          "translation": "Mittelgroß (lang)"
+        },
+        "es": {
+          "original": "Medium (Long)",
+          "translation": "Mediano (largo)"
+        },
+        "fr": {
+          "original": "Medium (Long)",
+          "translation": "Moyenne (longue)"
+        },
+        "pt": {
+          "original": "Medium (Long)",
+          "translation": "Médio (Longo)"
+        },
+        "ru": {
+          "original": "Medium (Long)",
+          "translation": "Средний (длинный)"
+        }
+      },
+      "text": "Medium (Long)"
+    },
+    "map_editor_minimum": {
+      "data": {
+        "de": {
+          "original": "Minimum:",
+          "translation": "Minimum:"
+        },
+        "es": {
+          "original": "Minimum:",
+          "translation": "Mínimo:"
+        },
+        "fr": {
+          "original": "Minimum:",
+          "translation": "Minimum :"
+        },
+        "pt": {
+          "original": "Minimum:",
+          "translation": "Mínimo:"
+        },
+        "ru": {
+          "original": "Minimum:",
+          "translation": "Миним.:"
+        }
+      },
+      "text": "Minimum:"
+    },
+    "map_editor_mirror_blocks_only": {
+      "data": {
+        "de": {
+          "original": "Mirror blocks only",
+          "translation": "Nur Blöcke spiegeln"
+        },
+        "es": {
+          "original": "Mirror blocks only",
+          "translation": "Reflejar bloques solamente"
+        },
+        "fr": {
+          "original": "Mirror blocks only",
+          "translation": "Dupliquer les blocs uniq."
+        },
+        "pt": {
+          "original": "Mirror blocks only",
+          "translation": "Espelhar apenas blocos"
+        },
+        "ru": {
+          "original": "Mirror blocks only",
+          "translation": "Вкл. зеркало только для блоков"
+        }
+      },
+      "text": "Mirror blocks only"
+    },
+    "map_editor_mirror_x": {
+      "data": {
+        "de": {
+          "original": "MIRROR ALONG",
+          "translation": "LANGSPIEGELUNG"
+        },
+        "es": {
+          "original": "MIRROR ALONG",
+          "translation": "REFLEJAR A LO LARGO"
+        },
+        "fr": {
+          "original": "MIRROR ALONG",
+          "translation": "MIROIR (LARGEUR)"
+        },
+        "pt": {
+          "original": "MIRROR ALONG",
+          "translation": "ESPELHO Z"
+        },
+        "ru": {
+          "original": "MIRROR ALONG",
+          "translation": "УСТАНОВИТЬ ЗЕРКАЛО ВДОЛЬ"
+        }
+      },
+      "text": "MIRROR ALONG"
+    },
+    "map_editor_mirror_x_cross": {
+      "data": {
+        "de": {
+          "original": "MIRROR ALONG (CROSSED)",
+          "translation": "LANGSPIEGELUNG (GEKREUZT)"
+        },
+        "es": {
+          "original": "MIRROR ALONG (CROSSED)",
+          "translation": "REFLEJAR A LO LARGO (INVERTIDO)"
+        },
+        "fr": {
+          "original": "MIRROR ALONG (CROSSED)",
+          "translation": "MIROIR (LARGEUR CROISÉE)"
+        },
+        "pt": {
+          "original": "MIRROR ALONG (CROSSED)",
+          "translation": "ESPELHO Z (CRUZADO)"
+        },
+        "ru": {
+          "original": "MIRROR ALONG (CROSSED)",
+          "translation": "УСТАНОВИТЬ ЗЕРКАЛО ВДОЛЬ (ПЕРЕКРЕСТНО)"
+        }
+      },
+      "text": "MIRROR ALONG (CROSSED)"
+    },
+    "map_editor_mirror_z": {
+      "data": {
+        "de": {
+          "original": "MIRROR ACROSS",
+          "translation": "QUERSPIEGELUNG"
+        },
+        "es": {
+          "original": "MIRROR ACROSS",
+          "translation": "REFLEJAR A LO ANCHO"
+        },
+        "fr": {
+          "original": "MIRROR ACROSS",
+          "translation": "MIROIR (LONGUEUR)"
+        },
+        "pt": {
+          "original": "MIRROR ACROSS",
+          "translation": "ESPELHO X"
+        },
+        "ru": {
+          "original": "MIRROR ACROSS",
+          "translation": "УСТАНОВИТЬ ЗЕРКАЛО ПОПЕРЕК"
+        }
+      },
+      "text": "MIRROR ACROSS"
+    },
+    "map_editor_native_open_color_pelette_title": {
+      "data": {
+        "de": {
+          "original": "Load Color Palette",
+          "translation": "Farbalette laden"
+        },
+        "es": {
+          "original": "Load Color Palette",
+          "translation": "Cargar paleta de colores"
+        },
+        "fr": {
+          "original": "Load Color Palette",
+          "translation": "Charger une palette de couleurs"
+        },
+        "pt": {
+          "original": "Load Color Palette",
+          "translation": "Carregar Palheta de Cores"
+        },
+        "ru": {
+          "original": "Load Color Palette",
+          "translation": "Загрузить палитру"
+        }
+      },
+      "text": "Load Color Palette"
+    },
+    "map_editor_native_open_map_segment_title": {
+      "data": {
+        "de": {
+          "original": "Load Map Segment",
+          "translation": "Kartensegment laden"
+        },
+        "es": {
+          "original": "Load Map Segment",
+          "translation": "Cargar segmento del mapa"
+        },
+        "fr": {
+          "original": "Load Map Segment",
+          "translation": "Charger le segment de carte"
+        },
+        "pt": {
+          "original": "Load Map Segment",
+          "translation": "Carregar Segmento de Mapa"
+        },
+        "ru": {
+          "original": "Load Map Segment",
+          "translation": "Загрузить участок карты"
+        }
+      },
+      "text": "Load Map Segment"
+    },
+    "map_editor_native_save_color_pelette_title": {
+      "data": {
+        "de": {
+          "original": "Save Color Palette",
+          "translation": "Farbalette speichern"
+        },
+        "es": {
+          "original": "Save Color Palette",
+          "translation": "Guardar paleta de colores"
+        },
+        "fr": {
+          "original": "Save Color Palette",
+          "translation": "Sauvegarder une palette de couleurs"
+        },
+        "pt": {
+          "original": "Save Color Palette",
+          "translation": "Salvar Palheta de Cores"
+        },
+        "ru": {
+          "original": "Save Color Palette",
+          "translation": "Сохранить палитру"
+        }
+      },
+      "text": "Save Color Palette"
+    },
+    "map_editor_native_save_map_segment_title": {
+      "data": {
+        "de": {
+          "original": "Save Map Segment",
+          "translation": "Kartensegment speichern"
+        },
+        "es": {
+          "original": "Save Map Segment",
+          "translation": "Guardar segmento del mapa"
+        },
+        "fr": {
+          "original": "Save Map Segment",
+          "translation": "Sauvegarder le segment de carte"
+        },
+        "pt": {
+          "original": "Save Map Segment",
+          "translation": "Salvar Segmento de Mapa"
+        },
+        "ru": {
+          "original": "Save Map Segment",
+          "translation": "Сохранить участок карты"
+        }
+      },
+      "text": "Save Map Segment"
+    },
+    "map_editor_neutral": {
+      "data": {
+        "de": {
+          "original": "Neutral",
+          "translation": "Neutral"
+        },
+        "es": {
+          "original": "Neutral",
+          "translation": "Neutral"
+        },
+        "fr": {
+          "original": "Neutral",
+          "translation": "Neutre"
+        },
+        "pt": {
+          "original": "Neutral",
+          "translation": "Neutro"
+        },
+        "ru": {
+          "original": "Neutral",
+          "translation": "Нейтральн."
+        }
+      },
+      "text": "Neutral"
+    },
+    "map_editor_new_create_map_descr": {
+      "data": {
+        "de": {
+          "original": "Map names should contain no profanities, blacklisted words, or illegal characters.",
+          "translation": "Kartennamen dürfen keine Obszönitäten, verbotene Worte oder Ähnliches enthalten."
+        },
+        "en": {
+          "original": "Map names should contain no profanities, blacklisted words, or illegal characters.",
+          "translation": "Map names should contain no profanities, blacklisted words, or illegal characters."
+        },
+        "es": {
+          "original": "Map names should contain no profanities, blacklisted words, or illegal characters.",
+          "translation": "Los nombres de los mapas no pueden contener insultos, palabras prohibidas o caracteres no permitidos."
+        },
+        "fr": {
+          "original": "Map names should contain no profanities, blacklisted words, or illegal characters.",
+          "translation": "Les noms de carte ne doivent pas contenir de mots offensifs, de mots interdits ni de caractères illégaux."
+        },
+        "pt": {
+          "original": "Map names should contain no profanities, blacklisted words, or illegal characters.",
+          "translation": "Nomes de mapa não devem conter xingamentos, palavras proibidas ou caracteres inválidos."
+        },
+        "ru": {
+          "original": "Map names should contain no profanities, blacklisted words, or illegal characters.",
+          "translation": "Название карты не должно содержать оскорбительных и нецензурных слов, а также специальных символов."
+        }
+      },
+      "text": "Map names should contain no profanities, blacklisted words, or illegal characters."
+    },
+    "map_editor_new_create_map_header": {
+      "data": {
+        "de": {
+          "original": "CREATE NEW MAP",
+          "translation": "NEUE KARTE ERSTELLEN"
+        },
+        "es": {
+          "original": "CREATE NEW MAP",
+          "translation": "CREAR MAPA"
+        },
+        "fr": {
+          "original": "CREATE NEW MAP",
+          "translation": "CRÉER UNE NOUVELLE CARTE"
+        },
+        "pt": {
+          "original": "CREATE NEW MAP",
+          "translation": "CRIAR NOVO MAPA"
+        },
+        "ru": {
+          "original": "CREATE NEW MAP",
+          "translation": "СОЗДАТЬ НОВУЮ КАРТУ"
+        }
+      },
+      "text": "CREATE NEW MAP"
+    },
+    "map_editor_new_create_map_name": {
+      "data": {
+        "de": {
+          "original": "TYPE YOUR MAP NAME:",
+          "translation": "GIB DEINEN KARTENNAMEN AN:"
+        },
+        "es": {
+          "original": "TYPE YOUR MAP NAME:",
+          "translation": "ESCRIBE EL NOMBRE DEL MAPA:"
+        },
+        "fr": {
+          "original": "TYPE YOUR MAP NAME:",
+          "translation": "Entrez le nom de votre carte :"
+        },
+        "pt": {
+          "original": "TYPE YOUR MAP NAME:",
+          "translation": "DIGITE O NOME DO MAPA:"
+        },
+        "ru": {
+          "original": "TYPE YOUR MAP NAME:",
+          "translation": "ВВЕДИ НАЗВАНИЕ КАРТЫ:"
+        }
+      },
+      "text": "TYPE YOUR MAP NAME:"
+    },
+    "map_editor_new_delete_map_descr": {
+      "data": {
+        "de": {
+          "original": "Are you sure you wish to delete the selected map?",
+          "translation": "Möchtest du die ausgewählte Karte wirklich löschen?"
+        },
+        "es": {
+          "original": "Are you sure you wish to delete the selected map?",
+          "translation": "¿Quieres borrar el mapa elegido?"
+        },
+        "fr": {
+          "original": "Are you sure you wish to delete the selected map?",
+          "translation": "Voulez-vous vraiment supprimer la carte sélectionnée ?"
+        },
+        "pt": {
+          "original": "Are you sure you wish to delete the selected map?",
+          "translation": "Tem certeza de que deseja excluir o mapa selecionado?"
+        },
+        "ru": {
+          "original": "Are you sure you wish to delete the selected map?",
+          "translation": "Точно хочешь удалить эту карту?"
+        }
+      },
+      "text": "Are you sure you wish to delete the selected map?"
+    },
+    "map_editor_new_delete_map_header": {
+      "data": {
+        "de": {
+          "original": "DELETE MAP",
+          "translation": "KARTE LÖSCHEN"
+        },
+        "es": {
+          "original": "DELETE MAP",
+          "translation": "BORRAR MAPA"
+        },
+        "fr": {
+          "original": "DELETE MAP",
+          "translation": "SUPPRIMER LA CARTE"
+        },
+        "pt": {
+          "original": "DELETE MAP",
+          "translation": "EXCLUIR MAPA"
+        },
+        "ru": {
+          "original": "DELETE MAP",
+          "translation": "УДАЛИТЬ КАРТУ"
+        }
+      },
+      "text": "DELETE MAP"
+    },
+    "map_editor_new_delete_succ_map_descr": {
+      "data": {
+        "de": {
+          "original": "Selected map was deleted successfully.",
+          "translation": "Die ausgewählte Karte wurde erfolgreich gelöscht."
+        },
+        "es": {
+          "original": "Selected map was deleted successfully.",
+          "translation": "El mapa elegido fue borrado."
+        },
+        "fr": {
+          "original": "Selected map was deleted successfully.",
+          "translation": "La carte sélectionnée a été supprimée."
+        },
+        "pt": {
+          "original": "Selected map was deleted successfully.",
+          "translation": "O mapa selecionado foi excluído com sucesso."
+        },
+        "ru": {
+          "original": "Selected map was deleted successfully.",
+          "translation": "Выбранная карта удалена."
+        }
+      },
+      "text": "Selected map was deleted successfully."
+    },
+    "map_editor_new_delete_succ_map_header": {
+      "data": {
+        "de": {
+          "original": "DELETE SUCCESSFUL",
+          "translation": "LÖSCHUNG ERFOLGREICH"
+        },
+        "es": {
+          "original": "DELETE SUCCESSFUL",
+          "translation": "BORRAR MAPA"
+        },
+        "fr": {
+          "original": "DELETE SUCCESSFUL",
+          "translation": "CARTE SUPPRIMÉE"
+        },
+        "pt": {
+          "original": "DELETE SUCCESSFUL",
+          "translation": "EXCLUSÃO BEM-SUCEDIDA"
+        },
+        "ru": {
+          "original": "DELETE SUCCESSFUL",
+          "translation": "УДАЛЕНИЕ ВЫПОЛНЕНО"
+        }
+      },
+      "text": "DELETE SUCCESSFUL"
+    },
+    "map_editor_new_duplicate_descr": {
+      "data": {
+        "de": {
+          "original": "Are you sure you wish to duplicate the selected map?",
+          "translation": "Möchtest du die ausgewählte Karte wirklich kopieren?"
+        },
+        "es": {
+          "original": "Are you sure you wish to duplicate the selected map?",
+          "translation": "¿Quieres duplicar el mapa elegido?"
+        },
+        "fr": {
+          "original": "Are you sure you wish to duplicate the selected map?",
+          "translation": "Voulez-vous vraiment dupliquer la carte sélectionnée ?"
+        },
+        "pt": {
+          "original": "Are you sure you wish to duplicate the selected map?",
+          "translation": "Tem certeza de que deseja duplicar o mapa selecionado?"
+        },
+        "ru": {
+          "original": "Are you sure you wish to duplicate the selected map?",
+          "translation": "Точно хочешь продублировать эту карту?"
+        }
+      },
+      "text": "Are you sure you wish to duplicate the selected map?"
+    },
+    "map_editor_new_duplicate_header": {
+      "data": {
+        "de": {
+          "original": "DUPLICATE",
+          "translation": "DUPLIZIEREN"
+        },
+        "es": {
+          "original": "DUPLICATE",
+          "translation": "DUPLICAR MAPA"
+        },
+        "fr": {
+          "original": "DUPLICATE",
+          "translation": "DUPLIQUER"
+        },
+        "pt": {
+          "original": "DUPLICATE",
+          "translation": "DUPLICAR"
+        },
+        "ru": {
+          "original": "DUPLICATE",
+          "translation": "ДУБЛИРОВАТЬ"
+        }
+      },
+      "text": "DUPLICATE"
+    },
+    "map_editor_new_duplicate_succ_map_descr": {
+      "data": {
+        "de": {
+          "original": "Selected map was duplicated successfully.",
+          "translation": "Die ausgewählte Karte wurde erfolgreich kopiert."
+        },
+        "es": {
+          "original": "Selected map was duplicated successfully.",
+          "translation": "El mapa elegido fue duplicado."
+        },
+        "fr": {
+          "original": "Selected map was duplicated successfully.",
+          "translation": "La carte sélectionnée a été dupliquée."
+        },
+        "pt": {
+          "original": "Selected map was duplicated successfully.",
+          "translation": "O mapa selecionado foi duplicado com sucesso."
+        },
+        "ru": {
+          "original": "Selected map was duplicated successfully.",
+          "translation": "Выбранная карта продублирована."
+        }
+      },
+      "text": "Selected map was duplicated successfully."
+    },
+    "map_editor_new_duplicate_succ_map_header": {
+      "data": {
+        "de": {
+          "original": "DUPLICATE SUCCESSFUL",
+          "translation": "KOPIEREN ERFOLGREICH"
+        },
+        "es": {
+          "original": "DUPLICATE SUCCESSFUL",
+          "translation": "DUPLICAR MAPA"
+        },
+        "fr": {
+          "original": "DUPLICATE SUCCESSFUL",
+          "translation": "CARTE DUPLIQUÉE"
+        },
+        "pt": {
+          "original": "DUPLICATE SUCCESSFUL",
+          "translation": "DUPLICAÇÃO BEM-SUCEDIDA"
+        },
+        "ru": {
+          "original": "DUPLICATE SUCCESSFUL",
+          "translation": "ДУБЛИРОВАНИЕ ВЫПОЛНЕНО"
+        }
+      },
+      "text": "DUPLICATE SUCCESSFUL"
+    },
+    "map_editor_new_publish_commiting": {
+      "data": {
+        "de": {
+          "original": "Map uploading to Steam Workshop.\n\nCommitting all changes...",
+          "translation": "Karte wird zum Steam Workshop hochgeladen.\n\nAlle Änderungen werden gespeichert ..."
+        },
+        "es": {
+          "original": "Map uploading to Steam Workshop.\n\nCommitting all changes...",
+          "translation": "Cargando mapa en Steam.\n\nAplicando cambios..."
+        },
+        "fr": {
+          "original": "Map uploading to Steam Workshop.\n\nCommitting all changes...",
+          "translation": "Téléchargement de la carte sur le Steam Workshop.\n\nEnvoi des modifications..."
+        },
+        "pt": {
+          "original": "Map uploading to Steam Workshop.\n\nCommitting all changes...",
+          "translation": "Carregando mapa na Oficina Steam.\n\nConfirmando todas as alterações..."
+        },
+        "ru": {
+          "original": "Map uploading to Steam Workshop.\n\nCommitting all changes...",
+          "translation": "Загрузка карты в мастерскую Steam.\n\nВнесение изменений..."
+        }
+      },
+      "text": "Map uploading to Steam Workshop.\n\nCommitting all changes..."
+    },
+    "map_editor_new_publish_creating_new_worskhop_item": {
+      "data": {
+        "de": {
+          "original": "Map uploading to Steam Workshop.\n\nCreating new workshop item...",
+          "translation": "Karte wird zum Steam Workshop hochgeladen.\n\nNeues Workshopdatei wird erstellt ..."
+        },
+        "es": {
+          "original": "Map uploading to Steam Workshop.\n\nCreating new workshop item...",
+          "translation": "Cargando mapa en Steam.\n\nCreando objeto nuevo..."
+        },
+        "fr": {
+          "original": "Map uploading to Steam Workshop.\n\nCreating new workshop item...",
+          "translation": "Téléchargement de la carte sur le Steam Workshop.\n\nCréation d'un nouvel élément sur le Workshop..."
+        },
+        "pt": {
+          "original": "Map uploading to Steam Workshop.\n\nCreating new workshop item...",
+          "translation": "Carregando mapa na Oficina Steam.\n\nCriando novo item da oficina..."
+        },
+        "ru": {
+          "original": "Map uploading to Steam Workshop.\n\nCreating new workshop item...",
+          "translation": "Загрузка карты в мастерскую Steam.\n\nСоздание нового объекта в мастерской..."
+        }
+      },
+      "text": "Map uploading to Steam Workshop.\n\nCreating new workshop item..."
+    },
+    "map_editor_new_publish_fail": {
+      "data": {
+        "de": {
+          "original": "PUBLISH FAILED!",
+          "translation": "VERÖFFENTLICHUNG FEHLGESCHLAGEN!"
+        },
+        "es": {
+          "original": "PUBLISH FAILED!",
+          "translation": "NO SE PUDO PUBLICAR EL MAPA"
+        },
+        "fr": {
+          "original": "PUBLISH FAILED!",
+          "translation": "ÉCHEC DE LA PUBLICATION !"
+        },
+        "pt": {
+          "original": "PUBLISH FAILED!",
+          "translation": "FALHA NA PUBLICAÇÃO!"
+        },
+        "ru": {
+          "original": "PUBLISH FAILED!",
+          "translation": "ПУБЛИКАЦИЯ НЕ ВЫПОЛНЕНА!"
+        }
+      },
+      "text": "PUBLISH FAILED!"
+    },
+    "map_editor_new_publish_map": {
+      "data": {
+        "de": {
+          "original": "PUBLISH",
+          "translation": "VERÖFFENTLICHEN"
+        },
+        "es": {
+          "original": "PUBLISH",
+          "translation": "PUBLICAR"
+        },
+        "fr": {
+          "original": "PUBLISH",
+          "translation": "PUBLIER"
+        },
+        "pt": {
+          "original": "PUBLISH",
+          "translation": "PUBLICAR"
+        },
+        "ru": {
+          "original": "PUBLISH",
+          "translation": "ОПУБЛИКОВАТЬ"
+        }
+      },
+      "text": "PUBLISH"
+    },
+    "map_editor_new_publish_map_progress": {
+      "data": {},
+      "text": ""
+    },
+    "map_editor_new_publish_processing_conf_data": {
+      "data": {
+        "de": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing configuration data...",
+          "translation": "Karte wird zum Steam Workshop hochgeladen.\n\nKonfigurationsdaten werden verarbeitet ..."
+        },
+        "es": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing configuration data...",
+          "translation": "Cargando mapa en Steam.\n\nProcesando configuración de datos..."
+        },
+        "fr": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing configuration data...",
+          "translation": "Téléchargement de la carte sur le Steam Workshop.\n\nEnvoi des données de configuration..."
+        },
+        "pt": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing configuration data...",
+          "translation": "Carregando mapa na Oficina Steam.\n\nProcessando dados de configuração..."
+        },
+        "ru": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing configuration data...",
+          "translation": "Загрузка карты в мастерскую Steam.\n\nОбработка данных конфигурации..."
+        }
+      },
+      "text": "Map uploading to Steam Workshop.\n\nProcessing configuration data..."
+    },
+    "map_editor_new_publish_processing_content_files": {
+      "data": {
+        "de": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing content files...",
+          "translation": "Karte wird zum Steam Workshop hochgeladen.\n\nDatein werden verarbeitet ..."
+        },
+        "es": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing content files...",
+          "translation": "Cargando mapa en Steam.\n\nProcesando archivos de contenido..."
+        },
+        "fr": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing content files...",
+          "translation": "Téléchargement de la carte sur le Steam Workshop.\n\nTraitement des fichiers..."
+        },
+        "pt": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing content files...",
+          "translation": "Carregando mapa na Oficina Steam.\n\nProcessando arquivos de conteúdo..."
+        },
+        "ru": {
+          "original": "Map uploading to Steam Workshop.\n\nProcessing content files...",
+          "translation": "Загрузка карты в мастерскую Steam.\n\nnОбработка файлов содержимого..."
+        }
+      },
+      "text": "Map uploading to Steam Workshop.\n\nProcessing content files..."
+    },
+    "map_editor_new_publish_signing_map_data": {
+      "data": {
+        "de": {
+          "original": "Map uploading to Steam Workshop.\n\nSigning map data...",
+          "translation": "Karte wird zum Steam Workshop hochgeladen.\n\nKartendaten werden verarbeitet ..."
+        },
+        "es": {
+          "original": "Map uploading to Steam Workshop.\n\nSigning map data...",
+          "translation": "Cargando mapa en Steam.\n\nIngresando datos de mapa..."
+        },
+        "fr": {
+          "original": "Map uploading to Steam Workshop.\n\nSigning map data...",
+          "translation": "Téléchargement de la carte sur le Steam Workshop.\n\nConfirmation des données..."
+        },
+        "pt": {
+          "original": "Map uploading to Steam Workshop.\n\nSigning map data...",
+          "translation": "Carregando mapa na Oficina Steam.\n\nAutenticando dados de mapa..."
+        },
+        "ru": {
+          "original": "Map uploading to Steam Workshop.\n\nSigning map data...",
+          "translation": "Загрузка карты в мастерскую Steam.\n\nПроверка данных карты..."
+        }
+      },
+      "text": "Map uploading to Steam Workshop.\n\nSigning map data..."
+    },
+    "map_editor_new_publish_succ": {
+      "data": {
+        "de": {
+          "original": "PUBLISH SUCCESSFUL!",
+          "translation": "VERÖFFENTLICHUNG ERFOLGREICH!"
+        },
+        "es": {
+          "original": "PUBLISH SUCCESSFUL!",
+          "translation": "SE PUBLICÓ EL MAPA"
+        },
+        "fr": {
+          "original": "PUBLISH SUCCESSFUL!",
+          "translation": "PUBLICATION RÉUSSIE !"
+        },
+        "pt": {
+          "original": "PUBLISH SUCCESSFUL!",
+          "translation": "PUBLICAÇÃO BEM-SUCEDIDA!"
+        },
+        "ru": {
+          "original": "PUBLISH SUCCESSFUL!",
+          "translation": "ПУБЛИКАЦИЯ ВЫПОЛНЕНА!"
+        }
+      },
+      "text": "PUBLISH SUCCESSFUL!"
+    },
+    "map_editor_new_publish_uploading_content": {
+      "data": {
+        "de": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading content changes to Steam...",
+          "translation": "Karte wird zum Steam Workshop hochgeladen.\n\nÄnderungen werden hochgeladen ..."
+        },
+        "es": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading content changes to Steam...",
+          "translation": "Cargando mapa en Steam.\n\nCargando archivos de contenido..."
+        },
+        "fr": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading content changes to Steam...",
+          "translation": "Téléchargement de la carte sur le Steam Workshop.\n\nEnvoi des modifications à Steam..."
+        },
+        "pt": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading content changes to Steam...",
+          "translation": "Carregando mapa na Oficina Steam.\n\nCarregando alterações de conteúdo no Steam..."
+        },
+        "ru": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading content changes to Steam...",
+          "translation": "Загрузка карты в мастерскую Steam.\n\nЗагрузка измененного содержимого в Steam..."
+        }
+      },
+      "text": "Map uploading to Steam Workshop.\n\nUploading content changes to Steam..."
+    },
+    "map_editor_new_publish_uploading_preview": {
+      "data": {
+        "de": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading new preview file image...",
+          "translation": "Karte wird zum Steam Workshop hochgeladen.\n\nNeues Vorschaubild wird hochgeladen ..."
+        },
+        "es": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading new preview file image...",
+          "translation": "Cargando mapa en Steam.\n\nCargando vista previa..."
+        },
+        "fr": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading new preview file image...",
+          "translation": "Téléchargement de la carte sur le Steam Workshop.\n\nEnvoi de l'image d'aperçu..."
+        },
+        "pt": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading new preview file image...",
+          "translation": "Carregando mapa na Oficina Steam.\n\nCarregando nova imagem de arquivo de visualização..."
+        },
+        "ru": {
+          "original": "Map uploading to Steam Workshop.\n\nUploading new preview file image...",
+          "translation": "Загрузка карты в мастерскую Steam.\n\nЗагрузка нового файла изображения в режиме предпросмотра..."
+        }
+      },
+      "text": "Map uploading to Steam Workshop.\n\nUploading new preview file image..."
+    },
+    "map_editor_new_size": {
+      "data": {
+        "de": {
+          "original": "New map size: {0}, {1}, {2}",
+          "translation": "Neue Kartengröße: {0}, {1}, {2}"
+        },
+        "es": {
+          "original": "New map size: {0}, {1}, {2}",
+          "translation": "Nuevo tamaño del mapa: {0}, {1}, {2}"
+        },
+        "fr": {
+          "original": "New map size: {0}, {1}, {2}",
+          "translation": "Nouvelle taille de carte : {0}, {1}, {2}"
+        },
+        "pt": {
+          "original": "New map size: {0}, {1}, {2}",
+          "translation": "Novo tamanho de mapa: {0}, {1}, {2}"
+        },
+        "ru": {
+          "original": "New map size: {0}, {1}, {2}",
+          "translation": "Новый размер карты: {0}, {1}, {2}"
+        }
+      },
+      "text": "New map size: {0}, {1}, {2}"
+    },
+    "map_editor_none": {
+      "data": {
+        "de": {
+          "original": "NONE",
+          "translation": "NICHTS"
+        },
+        "es": {
+          "original": "NONE",
+          "translation": "NINGUNO"
+        },
+        "fr": {
+          "original": "NONE",
+          "translation": "AUCUN"
+        },
+        "pt": {
+          "original": "NONE",
+          "translation": "NENHUM"
+        },
+        "ru": {
+          "original": "NONE",
+          "translation": "НИЧЕГО"
+        }
+      },
+      "text": "NONE"
+    },
+    "map_editor_objectives_header": {
+      "data": {
+        "de": {
+          "original": "OBJECTIVES",
+          "translation": "ZIELE"
+        },
+        "es": {
+          "original": "OBJECTIVES",
+          "translation": "OBJETIVOS"
+        },
+        "fr": {
+          "original": "OBJECTIVES",
+          "translation": "OBJECTIFS"
+        },
+        "pt": {
+          "original": "OBJECTIVES",
+          "translation": "OBJETIVOS"
+        },
+        "ru": {
+          "original": "OBJECTIVES",
+          "translation": "ЗАДАЧИ"
+        }
+      },
+      "text": "OBJECTIVES"
+    },
+    "map_editor_objectives_team1_generator": {
+      "data": {
+        "de": {
+          "original": "Team 1 Base",
+          "translation": "Basis v. Team 1"
+        },
+        "es": {
+          "original": "Team 1 Base",
+          "translation": "Base (1)"
+        },
+        "fr": {
+          "original": "Team 1 Base",
+          "translation": "Base - Équipe 1"
+        },
+        "pt": {
+          "original": "Team 1 Base",
+          "translation": "Base da Equipe 1"
+        },
+        "ru": {
+          "original": "Team 1 Base",
+          "translation": "База команды 1"
+        }
+      },
+      "text": "Team 1 Base"
+    },
+    "map_editor_objectives_team1_spawn_point": {
+      "data": {
+        "de": {
+          "original": "Team 1 Spawn Point",
+          "translation": "Spawnplatz v. Team 1"
+        },
+        "es": {
+          "original": "Team 1 Spawn Point",
+          "translation": "Punto de aparición (1)"
+        },
+        "fr": {
+          "original": "Team 1 Spawn Point",
+          "translation": "Point d'apparition de l'équipe 1"
+        },
+        "pt": {
+          "original": "Team 1 Spawn Point",
+          "translation": "Ponto de Ressurgimento da Equipe 1"
+        },
+        "ru": {
+          "original": "Team 1 Spawn Point",
+          "translation": "Точка возрождения команды 1"
+        }
+      },
+      "text": "Team 1 Spawn Point"
+    },
+    "map_editor_objectives_team2_generator": {
+      "data": {
+        "de": {
+          "original": "Team A Base",
+          "translation": "Basis v. Team A"
+        },
+        "es": {
+          "original": "Team A Base",
+          "translation": "Base (A)"
+        },
+        "fr": {
+          "original": "Team A Base",
+          "translation": "Base - Équipe A"
+        },
+        "pt": {
+          "original": "Team A Base",
+          "translation": "Base da Equipe A"
+        },
+        "ru": {
+          "original": "Team A Base",
+          "translation": "База команды А"
+        }
+      },
+      "text": "Team A Base"
+    },
+    "map_editor_objectives_team2_spawn_point": {
+      "data": {
+        "de": {
+          "original": "Team A Spawn Point",
+          "translation": "Spawnplatz v. Team A"
+        },
+        "es": {
+          "original": "Team A Spawn Point",
+          "translation": "Punto de aparición (A)"
+        },
+        "fr": {
+          "original": "Team A Spawn Point",
+          "translation": "Point d'apparition de l'équipe A"
+        },
+        "pt": {
+          "original": "Team A Spawn Point",
+          "translation": "Ponto de Ressurgimento da Equipe A"
+        },
+        "ru": {
+          "original": "Team A Spawn Point",
+          "translation": "Точка возрождения команда А"
+        }
+      },
+      "text": "Team A Spawn Point"
+    },
+    "map_editor_objects": {
+      "data": {
+        "de": {
+          "original": "OBJECTS",
+          "translation": "OBJEKTE"
+        },
+        "es": {
+          "original": "OBJECTS",
+          "translation": "OBJETOS"
+        },
+        "fr": {
+          "original": "OBJECTS",
+          "translation": "OBJETS"
+        },
+        "pt": {
+          "original": "OBJECTS",
+          "translation": "OBJETOS"
+        },
+        "ru": {
+          "original": "OBJECTS",
+          "translation": "ОБЪЕКТЫ"
+        }
+      },
+      "text": "OBJECTS"
+    },
+    "map_editor_open_button": {
+      "data": {
+        "de": {
+          "original": "OPEN",
+          "translation": "ÖFFNEN"
+        },
+        "es": {
+          "original": "OPEN",
+          "translation": "ABRIR"
+        },
+        "fr": {
+          "original": "OPEN",
+          "translation": "OUVRIR"
+        },
+        "pt": {
+          "original": "OPEN",
+          "translation": "ABRIR"
+        },
+        "ru": {
+          "original": "OPEN",
+          "translation": "ОТКРЫТЬ"
+        }
+      },
+      "text": "OPEN"
+    },
+    "map_editor_paintbrush": {
+      "data": {
+        "de": {
+          "original": "PAINTBRUSH",
+          "translation": "FARBPINSEL"
+        },
+        "es": {
+          "original": "PAINTBRUSH",
+          "translation": "BROCHA"
+        },
+        "fr": {
+          "original": "PAINTBRUSH",
+          "translation": "PINCEAU DE COULEUR"
+        },
+        "pt": {
+          "original": "PAINTBRUSH",
+          "translation": "PINCEL DE TINTA"
+        },
+        "ru": {
+          "original": "PAINTBRUSH",
+          "translation": "КИСТОЧКА"
+        }
+      },
+      "text": "PAINTBRUSH"
+    },
+    "map_editor_paste": {
+      "data": {
+        "de": {
+          "original": "PASTE",
+          "translation": "EINFÜGEN"
+        },
+        "es": {
+          "original": "PASTE",
+          "translation": "PEGAR"
+        },
+        "fr": {
+          "original": "PASTE",
+          "translation": "COLLER"
+        },
+        "pt": {
+          "original": "PASTE",
+          "translation": "COLAR"
+        },
+        "ru": {
+          "original": "PASTE",
+          "translation": "ВСТАВИТЬ"
+        }
+      },
+      "text": "PASTE"
+    },
+    "map_editor_paste_air_blocks": {
+      "data": {
+        "de": {
+          "original": "Paste air blocks",
+          "translation": "Luftblöcke einfügen"
+        },
+        "es": {
+          "original": "Paste air blocks",
+          "translation": "Pegar bloques de aire"
+        },
+        "fr": {
+          "original": "Paste air blocks",
+          "translation": "Coller blocs Air"
+        },
+        "pt": {
+          "original": "Paste air blocks",
+          "translation": "Colar blocos de ar"
+        },
+        "ru": {
+          "original": "Paste air blocks",
+          "translation": "Вставить воздушные блоки "
+        }
+      },
+      "text": "Paste air blocks"
+    },
+    "map_editor_plane_material": {
+      "data": {
+        "de": {
+          "original": "Plane material:",
+          "translation": "Ebenenmaterial:"
+        },
+        "es": {
+          "original": "Plane material:",
+          "translation": "Material del plano:"
+        },
+        "fr": {
+          "original": "Plane material:",
+          "translation": "Matériau de la zone :"
+        },
+        "pt": {
+          "original": "Plane material:",
+          "translation": "Material do plano:"
+        },
+        "ru": {
+          "original": "Plane material:",
+          "translation": "Материал для поверхности:"
+        }
+      },
+      "text": "Plane material:"
+    },
+    "map_editor_play_settings": {
+      "data": {
+        "de": {
+          "original": "PLAY SETTINGS",
+          "translation": "SPIELEINSTELLUNGEN"
+        },
+        "es": {
+          "original": "PLAY SETTINGS",
+          "translation": "AJUSTES DEL JUEGO"
+        },
+        "fr": {
+          "original": "PLAY SETTINGS",
+          "translation": "OPTIONS DE JEU"
+        },
+        "pt": {
+          "original": "PLAY SETTINGS",
+          "translation": "CONFIGURAÇÕES DE JOGO"
+        },
+        "ru": {
+          "original": "PLAY SETTINGS",
+          "translation": "ИГРОВЫЕ НАСТРОЙКИ"
+        }
+      },
+      "text": "PLAY SETTINGS"
+    },
+    "map_editor_popup_merge_color_body": {
+      "data": {
+        "de": {
+          "original": "The map segment contains {count} new colors.\n\nDo you want to add these colors to the map's existing color palette?",
+          "translation": "Das Kartensegment enthält {count} neue Farben.\n\nMöchtest du diese Farben der existierenden Farbpalette der Karte hinzufügen?"
+        },
+        "es": {
+          "original": "The map segment contains {count} new colors.\n\nDo you want to add these colors to the map's existing color palette?",
+          "translation": "El segmento del mapa contiene {count} colores nuevos.\n\n¿Quieres añadir estos colores a la paleta de colores existente?"
+        },
+        "fr": {
+          "original": "The map segment contains {count} new colors.\n\nDo you want to add these colors to the map's existing color palette?",
+          "translation": "Le segment de carte contient {count} nouvelles couleurs.\n\nVoulez-vous ajouter ces couleurs à votre palette de couleurs existante ?"
+        },
+        "pt": {
+          "original": "The map segment contains {count} new colors.\n\nDo you want to add these colors to the map's existing color palette?",
+          "translation": "O segmento de mapa contém {count} cores novas.\n\nDeseja adicionar essas cores à palheta de cores atual do mapa?"
+        },
+        "ru": {
+          "original": "The map segment contains {count} new colors.\n\nDo you want to add these colors to the map's existing color palette?",
+          "translation": "Сегмент карты содержит новые цвета ({count}).\n\nДобавить эти цвета в палитру?"
+        }
+      },
+      "text": "The map segment contains {count} new colors.\n\nDo you want to add these colors to the map's existing color palette?"
+    },
+    "map_editor_popup_merge_color_title": {
+      "data": {
+        "de": {
+          "original": "ADD COLORS",
+          "translation": "FARBEN HINZUFÜGEN"
+        },
+        "es": {
+          "original": "ADD COLORS",
+          "translation": "AÑADIR COLORES"
+        },
+        "fr": {
+          "original": "ADD COLORS",
+          "translation": "AJOUTER DES COULEURS"
+        },
+        "pt": {
+          "original": "ADD COLORS",
+          "translation": "ADICIONAR CORES"
+        },
+        "ru": {
+          "original": "ADD COLORS",
+          "translation": "ДОБАВИТЬ ЦВЕТА"
+        }
+      },
+      "text": "ADD COLORS"
+    },
+    "map_editor_prefab_limit_refusing": {
+      "data": {
+        "de": {
+          "original": "This arena cannot be published to the Steam Workshop as it contains too many decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads). You currently have <PREFAB_BLOCK_COUNT>. The limit is <PREFAB_BLOCK_REFUSING_COUNT>.",
+          "translation": "Diese Arena kann beim Steam Workshop nicht veröffentlicht werden, da sie zu viele Dekoelemente (wie Rohre und Geländergitter) oder Geräte (wie Beschleunigungsblöcke und Sprungblöcke) enthält. Du hast gerade <PREFAB_BLOCK_COUNT>. Das Maximum sind <PREFAB_BLOCK_REFUSING_COUNT>."
+        },
+        "es": {
+          "original": "This arena cannot be published to the Steam Workshop as it contains too many decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads). You currently have <PREFAB_BLOCK_COUNT>. The limit is <PREFAB_BLOCK_REFUSING_COUNT>.",
+          "translation": "Este escenario no puede publicarse en Steam porque contiene demasiados objetos decorativos (como tuberías o barandas) o dispositivos (como aceleradores o resortes). La cantidad actual es <PREFAB_BLOCK_COUNT> y el límite es <PREFAB_BLOCK_REFUSING_COUNT>."
+        },
+        "fr": {
+          "original": "This arena cannot be published to the Steam Workshop as it contains too many decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads). You currently have <PREFAB_BLOCK_COUNT>. The limit is <PREFAB_BLOCK_REFUSING_COUNT>.",
+          "translation": "Cette arène ne peut pas être publiée sur le Steam Workshop car elle contient un trop grand nombre (<PREFAB_BLOCK_COUNT>) d'objets de décor (comme des tuyaux ou des barrières) ou de dispositifs (comme des accélérateurs ou des blocs à ressort). Votre carte comporte actuellement <PREFAB_BLOCK_COUNT> objets et/ou dispositifs. La limite autorisée s'élève à <PREFAB_BLOCK_REFUSING_COUNT>."
+        },
+        "pt": {
+          "original": "This arena cannot be published to the Steam Workshop as it contains too many decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads). You currently have <PREFAB_BLOCK_COUNT>. The limit is <PREFAB_BLOCK_REFUSING_COUNT>.",
+          "translation": "Esta arena não pode ser publicada na Oficina Steam, pois contém um grande número de objetos de decoração (como canos e cercas) ou dispositivos (como placas aceleradoras e pula-pulas), o que pode causar baixo desempenho ao jogar nela. No momento você tem <PREFAB_BLOCK_COUNT>. O limite é <PREFAB_BLOCK_REFUSING_COUNT>."
+        },
+        "ru": {
+          "original": "This arena cannot be published to the Steam Workshop as it contains too many decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads). You currently have <PREFAB_BLOCK_COUNT>. The limit is <PREFAB_BLOCK_REFUSING_COUNT>.",
+          "translation": "Эту арену нельзя опубликовать в мастерской Steam, поскольку на ней находится слишком много предметов декора (таких как трубы или ограда) или устройств (таких как ускорители и батуты). У тебя сейчас <PREFAB_BLOCK_COUNT>. Лимит составляет <PREFAB_BLOCK_REFUSING_COUNT>."
+        }
+      },
+      "text": "This arena cannot be published to the Steam Workshop as it contains too many decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads). You currently have <PREFAB_BLOCK_COUNT>. The limit is <PREFAB_BLOCK_REFUSING_COUNT>."
+    },
+    "map_editor_prefab_limit_warning": {
+      "data": {
+        "de": {
+          "original": "This arena contains a very large number (<PREFAB_BLOCK_COUNT>) of decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads) and you may notice poor performance when playing it.",
+          "translation": "Diese Arena hat sehr viele Dekoelemente (wie Rohre und Geländergitter) oder Geräte (wie Beschleunigungsblöcke und Sprungblöcke), weshalb die Leistung beim Spielen leiden könnte."
+        },
+        "es": {
+          "original": "This arena contains a very large number (<PREFAB_BLOCK_COUNT>) of decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads) and you may notice poor performance when playing it.",
+          "translation": "Este escenario contiene demasiados objetos decorativos (como tuberías o barandas) o dispositivos (como aceleradores o resortes) que pueden afectar el rendimiento del juego. La cantidad actual es <PREFAB_BLOCK_COUNT>."
+        },
+        "fr": {
+          "original": "This arena contains a very large number (<PREFAB_BLOCK_COUNT>) of decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads) and you may notice poor performance when playing it.",
+          "translation": "Cette arène contient un très grand nombre (<PREFAB_BLOCK_COUNT>) d'objets de décor (comme des tuyaux ou des barrières) ou de dispositifs (comme des accélérateurs ou des blocs à ressort), et les performances en jeu pourront s'en ressentir."
+        },
+        "pt": {
+          "original": "This arena contains a very large number (<PREFAB_BLOCK_COUNT>) of decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads) and you may notice poor performance when playing it.",
+          "translation": "Esta arena contém um grande número (<PREFAB_BLOCK_COUNT>) de objetos de decoração (como canos e cercas) ou dispositivos (como placas aceleradoras e pula-pulas), o que pode causar baixo desempenho ao jogar nela."
+        },
+        "ru": {
+          "original": "This arena contains a very large number (<PREFAB_BLOCK_COUNT>) of decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads) and you may notice poor performance when playing it.",
+          "translation": "На этой арене находится очень много (<PREFAB_BLOCK_COUNT>) предметов декора (таких как трубы или ограда) или устройств (таких как ускорители и батуты), поэтому при игре возможно снижение производительности."
+        }
+      },
+      "text": "This arena contains a very large number (<PREFAB_BLOCK_COUNT>) of decor objects (such as Pipes or Railings) or devices (such as Speed Blocks and Bounce Pads) and you may notice poor performance when playing it."
+    },
+    "map_editor_publish_button": {
+      "data": {
+        "de": {
+          "original": "PUBLISH",
+          "translation": "VERÖFFENTLICHEN"
+        },
+        "es": {
+          "original": "PUBLISH",
+          "translation": "PUBLICAR"
+        },
+        "fr": {
+          "original": "PUBLISH",
+          "translation": "PUBLIER"
+        },
+        "pt": {
+          "original": "PUBLISH",
+          "translation": "PUBLICAR"
+        },
+        "ru": {
+          "original": "PUBLISH",
+          "translation": "ОПУБЛИКОВАТЬ"
+        }
+      },
+      "text": "PUBLISH"
+    },
+    "map_editor_publish_confirmation_description": {
+      "data": {
+        "de": {
+          "original": "Are you sure you would like to upload the map to the Steam Workshop?\n",
+          "translation": "Möchtest du die Karte wirklich zum Steam Workshop hochladen?\n"
+        },
+        "es": {
+          "original": "Are you sure you would like to upload the map to the Steam Workshop?\n",
+          "translation": "¿Quieres cargar el mapa en Steam?\n"
+        },
+        "fr": {
+          "original": "Are you sure you would like to upload the map to the Steam Workshop?\n",
+          "translation": "Voulez-vous vraiment envoyer votre carte dans le Steam Workshop ?\n"
+        },
+        "pt": {
+          "original": "Are you sure you would like to upload the map to the Steam Workshop?\n",
+          "translation": "Tem certeza de que deseja fazer o upload na Oficina Steam?\n"
+        },
+        "ru": {
+          "original": "Are you sure you would like to upload the map to the Steam Workshop?\n",
+          "translation": "Точно хочешь загрузить карту в мастерскую Steam?\n"
+        }
+      },
+      "text": "Are you sure you would like to upload the map to the Steam Workshop?\n"
+    },
+    "map_editor_publish_confirmation_description_link": {
+      "data": {},
+      "text": "\nBefore the map can be fully published, you'll first need to agree to the latest version of the:"
+    },
+    "map_editor_publish_confirmation_header": {
+      "data": {
+        "de": {
+          "original": "PUBLISH",
+          "translation": "VERÖFFENTLICHEN"
+        },
+        "es": {
+          "original": "PUBLISH",
+          "translation": "PUBLICAR"
+        },
+        "fr": {
+          "original": "PUBLISH",
+          "translation": "PUBLIER"
+        },
+        "pt": {
+          "original": "PUBLISH",
+          "translation": "PUBLICAR"
+        },
+        "ru": {
+          "original": "PUBLISH",
+          "translation": "ОПУБЛИКОВАТЬ"
+        }
+      },
+      "text": "PUBLISH"
+    },
+    "map_editor_publish_confirmation_link": {
+      "data": {
+        "de": {
+          "original": "Steam Subscriber Agreement",
+          "translation": "Steam-Abonnementvereinbarung"
+        },
+        "es": {
+          "original": "Steam Subscriber Agreement",
+          "translation": "Contrato de suscriptor de Steam"
+        },
+        "fr": {
+          "original": "Steam Subscriber Agreement",
+          "translation": "Accord de souscription Steam"
+        },
+        "pt": {
+          "original": "Steam Subscriber Agreement",
+          "translation": "Acordo de Assinatura do Steam"
+        },
+        "ru": {
+          "original": "Steam Subscriber Agreement",
+          "translation": "Соглашения с подписчиком Steam"
+        }
+      },
+      "text": "Steam Subscriber Agreement"
+    },
+    "map_editor_quit_to_editor": {
+      "data": {
+        "de": {
+          "original": "QUIT TO EDITOR",
+          "translation": "ZUM EDITOR"
+        },
+        "es": {
+          "original": "QUIT TO EDITOR",
+          "translation": "VOLVER AL EDITOR"
+        },
+        "fr": {
+          "original": "QUIT TO EDITOR",
+          "translation": "RETOUR À L'ÉDITEUR"
+        },
+        "pt": {
+          "original": "QUIT TO EDITOR",
+          "translation": "SAIR DO EDITOR"
+        },
+        "ru": {
+          "original": "QUIT TO EDITOR",
+          "translation": "ВЫЙТИ В РЕДАКТОР"
+        }
+      },
+      "text": "QUIT TO EDITOR"
+    },
+    "map_editor_random_leaves": {
+      "data": {
+        "de": {
+          "original": "Random leaves",
+          "translation": "Zufällige Blätter"
+        },
+        "es": {
+          "original": "Random leaves",
+          "translation": "Follaje aleatorio"
+        },
+        "fr": {
+          "original": "Random leaves",
+          "translation": "Feuilles aléatoires"
+        },
+        "pt": {
+          "original": "Random leaves",
+          "translation": "Folhas aleatórias"
+        },
+        "ru": {
+          "original": "Random leaves",
+          "translation": "Любые листья"
+        }
+      },
+      "text": "Random leaves"
+    },
+    "map_editor_replace_tool": {
+      "data": {
+        "de": {
+          "original": "REPLACE",
+          "translation": "ERSETZEN"
+        },
+        "es": {
+          "original": "REPLACE",
+          "translation": "REMPLAZAR"
+        },
+        "fr": {
+          "original": "REPLACE",
+          "translation": "REMPLACER"
+        },
+        "pt": {
+          "original": "REPLACE",
+          "translation": "SUBSTITUIR"
+        },
+        "ru": {
+          "original": "REPLACE",
+          "translation": "ЗАМЕНИТЬ"
+        }
+      },
+      "text": "REPLACE"
+    },
+    "map_editor_replacement_block": {
+      "data": {
+        "de": {
+          "original": "Replacement block:",
+          "translation": "Ersatzblock:"
+        },
+        "es": {
+          "original": "Replacement block:",
+          "translation": "Bloque de remplazo:"
+        },
+        "fr": {
+          "original": "Replacement block:",
+          "translation": "Bloc de remplacement :"
+        },
+        "pt": {
+          "original": "Replacement block:",
+          "translation": "Bloco de substituição:"
+        },
+        "ru": {
+          "original": "Replacement block:",
+          "translation": "Блок-заменитель:"
+        }
+      },
+      "text": "Replacement block:"
+    },
+    "map_editor_reset_cooldowns": {
+      "data": {
+        "de": {
+          "original": "RESET ABILITY COOLDOWN",
+          "translation": "AUFLADEZEIT ZURÜCKSETZEN"
+        },
+        "es": {
+          "original": "RESET ABILITY COOLDOWN",
+          "translation": "RECARGAR DESTREZA ACTIVA"
+        },
+        "fr": {
+          "original": "RESET ABILITY COOLDOWN",
+          "translation": "RÉINITIALISER LE TEMPS DE CHARGEMENT DE LA CAPACITÉ"
+        },
+        "pt": {
+          "original": "RESET ABILITY COOLDOWN",
+          "translation": "ZERAR TEMPO DE ESPERA DE HABILIDADE"
+        },
+        "ru": {
+          "original": "RESET ABILITY COOLDOWN",
+          "translation": "СБРОСИТЬ АКТИВНУЮ СПОСОБНОСТЬ"
+        }
+      },
+      "text": "RESET ABILITY COOLDOWN"
+    },
+    "map_editor_resize": {
+      "data": {
+        "de": {
+          "original": "RESIZE",
+          "translation": "GRÖSSENÄNDERUNG"
+        },
+        "es": {
+          "original": "RESIZE",
+          "translation": "CAMBIAR DE TAMAÑO"
+        },
+        "fr": {
+          "original": "RESIZE",
+          "translation": "Redimensionner"
+        },
+        "pt": {
+          "original": "RESIZE",
+          "translation": "REDIMENSIONAR"
+        },
+        "ru": {
+          "original": "RESIZE",
+          "translation": "ИЗМЕНИТЬ РАЗМЕР"
+        }
+      },
+      "text": "RESIZE"
+    },
+    "map_editor_respawn_now": {
+      "data": {
+        "de": {
+          "original": "RESPAWN NOW",
+          "translation": "JETZT RESPAWNEN"
+        },
+        "es": {
+          "original": "RESPAWN NOW",
+          "translation": "REAPARECER"
+        },
+        "fr": {
+          "original": "RESPAWN NOW",
+          "translation": "RÉAPPARAÎTRE"
+        },
+        "pt": {
+          "original": "RESPAWN NOW",
+          "translation": "RESSURGIR AGORA"
+        },
+        "ru": {
+          "original": "RESPAWN NOW",
+          "translation": "ВОЗРОДИТЬСЯ"
+        }
+      },
+      "text": "RESPAWN NOW"
+    },
+    "map_editor_result_screen_exit_to_editor": {
+      "data": {
+        "de": {
+          "original": "Exit to Editor",
+          "translation": "Zum Editor"
+        },
+        "es": {
+          "original": "Exit to Editor",
+          "translation": "Salir al editor"
+        },
+        "fr": {
+          "original": "Exit to Editor",
+          "translation": "Retour à l'éditeur"
+        },
+        "pt": {
+          "original": "Exit to Editor",
+          "translation": "Sair do Editor"
+        },
+        "ru": {
+          "original": "Exit to Editor",
+          "translation": "Выйти в редактор"
+        }
+      },
+      "text": "Exit to Editor"
+    },
+    "map_editor_save": {
+      "data": {
+        "de": {
+          "original": "SAVE",
+          "translation": "SPEICHERN"
+        },
+        "es": {
+          "original": "SAVE",
+          "translation": "GUARDAR"
+        },
+        "fr": {
+          "original": "SAVE",
+          "translation": "OUI"
+        },
+        "pt": {
+          "original": "SAVE",
+          "translation": "SALVAR"
+        },
+        "ru": {
+          "original": "SAVE",
+          "translation": "СОХРАНИТЬ"
+        }
+      },
+      "text": "SAVE"
+    },
+    "map_editor_screenshot_mode": {
+      "data": {
+        "de": {
+          "original": "SCREENSHOT MODE",
+          "translation": "SCREENSHOTMODUS"
+        },
+        "es": {
+          "original": "SCREENSHOT MODE",
+          "translation": "MODO CAPTURA DE PANTALLA"
+        },
+        "fr": {
+          "original": "SCREENSHOT MODE",
+          "translation": "MODE CAPTURE D'ÉCRAN"
+        },
+        "pt": {
+          "original": "SCREENSHOT MODE",
+          "translation": "MODO DE CAPTURA DE TELA"
+        },
+        "ru": {
+          "original": "SCREENSHOT MODE",
+          "translation": "РЕЖИМ СНИМКА ЭКРАНА"
+        }
+      },
+      "text": "SCREENSHOT MODE"
+    },
+    "map_editor_selective_place": {
+      "data": {
+        "de": {
+          "original": "Selective place/remove",
+          "translation": "Selektives platzieren/entf."
+        },
+        "es": {
+          "original": "Selective place/remove",
+          "translation": "Colocar/quitar selectivamente"
+        },
+        "fr": {
+          "original": "Selective place/remove",
+          "translation": "Plac./Suppr. sélect."
+        },
+        "pt": {
+          "original": "Selective place/remove",
+          "translation": "Colocar/remover seletivo"
+        },
+        "ru": {
+          "original": "Selective place/remove",
+          "translation": "Селективное размещение/удаление"
+        }
+      },
+      "text": "Selective place/remove"
+    },
+    "map_editor_settings": {
+      "data": {
+        "de": {
+          "original": "EDITOR SETTINGS",
+          "translation": "EDITOR-EINSTELLUNGEN"
+        },
+        "es": {
+          "original": "EDITOR SETTINGS",
+          "translation": "AJUSTES DEL EDITOR"
+        },
+        "fr": {
+          "original": "EDITOR SETTINGS",
+          "translation": "PARAMÈTRES DE L'ÉDITEUR"
+        },
+        "pt": {
+          "original": "EDITOR SETTINGS",
+          "translation": "CONFIGURAÇÕES DO EDITOR"
+        },
+        "ru": {
+          "original": "EDITOR SETTINGS",
+          "translation": "НАСТРОЙКИ РЕДАКТОРА"
+        }
+      },
+      "text": "EDITOR SETTINGS"
+    },
+    "map_editor_shield_barriers": {
+      "data": {
+        "de": {
+          "original": "SHIELD BARRIERS",
+          "translation": "BARRIEREN"
+        },
+        "es": {
+          "original": "SHIELD BARRIERS",
+          "translation": "BARRERAS DE PROTECCIÓN"
+        },
+        "fr": {
+          "original": "SHIELD BARRIERS",
+          "translation": "BARRIÈRES"
+        },
+        "pt": {
+          "original": "SHIELD BARRIERS",
+          "translation": "BARREIRAS DE ESCUDO"
+        },
+        "ru": {
+          "original": "SHIELD BARRIERS",
+          "translation": "СИЛОВЫЕ БАРЬЕРЫ"
+        }
+      },
+      "text": "SHIELD BARRIERS"
+    },
+    "map_editor_show_hide": {
+      "data": {
+        "de": {
+          "original": "Show/Hide:",
+          "translation": "De/aktivieren:"
+        },
+        "es": {
+          "original": "Show/Hide:",
+          "translation": "Mostrar/ocultar"
+        },
+        "fr": {
+          "original": "Show/Hide:",
+          "translation": "Afficher/Masquer :"
+        },
+        "pt": {
+          "original": "Show/Hide:",
+          "translation": "Exibir/Ocultar:"
+        },
+        "ru": {
+          "original": "Show/Hide:",
+          "translation": "Показать/скрыть:"
+        }
+      },
+      "text": "Show/Hide:"
+    },
+    "map_editor_show_marker_colours": {
+      "data": {
+        "de": {
+          "original": "Show marker colors",
+          "translation": "Markerfarben anzeigen"
+        },
+        "es": {
+          "original": "Show marker colors",
+          "translation": "Mostrar marcadores de colores"
+        },
+        "fr": {
+          "original": "Show marker colors",
+          "translation": "Afficher les marqueurs de couleur"
+        },
+        "pt": {
+          "original": "Show marker colors",
+          "translation": "Exibir cores de marcador"
+        },
+        "ru": {
+          "original": "Show marker colors",
+          "translation": "Показать цвета маркеров"
+        }
+      },
+      "text": "Show marker colors"
+    },
+    "map_editor_size": {
+      "data": {
+        "de": {
+          "original": "Size:",
+          "translation": "Größe:"
+        },
+        "es": {
+          "original": "Size:",
+          "translation": "Tamaño"
+        },
+        "fr": {
+          "original": "Size:",
+          "translation": "Taille :"
+        },
+        "pt": {
+          "original": "Size:",
+          "translation": "Tamanho:"
+        },
+        "ru": {
+          "original": "Size:",
+          "translation": "Размер:"
+        }
+      },
+      "text": "Size:"
+    },
+    "map_editor_skip_build_phase": {
+      "data": {
+        "de": {
+          "original": "SKIP BUILD PHASE",
+          "translation": "BAUPHASE ÜBERSPRINGEN"
+        },
+        "es": {
+          "original": "SKIP BUILD PHASE",
+          "translation": "OMITIR FASE\nDE CONSTRUCCIÓN"
+        },
+        "fr": {
+          "original": "SKIP BUILD PHASE",
+          "translation": "PASSER LA PHASE DE CONSTRUCTION"
+        },
+        "pt": {
+          "original": "SKIP BUILD PHASE",
+          "translation": "PULAR FASE DE CONSTRUÇÃO"
+        },
+        "ru": {
+          "original": "SKIP BUILD PHASE",
+          "translation": "ПРОПУСТИТЬ ФАЗУ СТРОИТЕЛЬСТВА"
+        }
+      },
+      "text": "SKIP BUILD PHASE"
+    },
+    "map_editor_small": {
+      "data": {
+        "de": {
+          "original": "Small",
+          "translation": "Klein"
+        },
+        "es": {
+          "original": "Small",
+          "translation": "Pequeño"
+        },
+        "fr": {
+          "original": "Small",
+          "translation": "Petite"
+        },
+        "pt": {
+          "original": "Small",
+          "translation": "Pequeno"
+        },
+        "ru": {
+          "original": "Small",
+          "translation": "Маленький"
+        }
+      },
+      "text": "Small"
+    },
+    "map_editor_spawn_blockbuster": {
+      "data": {
+        "de": {
+          "original": "SPAWN BLOCKBUSTER",
+          "translation": "BLOCKBUSTER SPAWNEN"
+        },
+        "es": {
+          "original": "SPAWN BLOCKBUSTER",
+          "translation": "LANZAR PROVISIONES"
+        },
+        "fr": {
+          "original": "SPAWN BLOCKBUSTER",
+          "translation": "LARGUER UN BLOC-XTRA"
+        },
+        "pt": {
+          "original": "SPAWN BLOCKBUSTER",
+          "translation": "SUPERBLOCO"
+        },
+        "ru": {
+          "original": "SPAWN BLOCKBUSTER",
+          "translation": "СБРОС УСИЛЕНИЙ"
+        }
+      },
+      "text": "SPAWN BLOCKBUSTER"
+    },
+    "map_editor_spawn_supply_drop": {
+      "data": {
+        "de": {
+          "original": "SPAWN SUPPLY DROP",
+          "translation": "NACHSCHUB SPAWNEN"
+        },
+        "es": {
+          "original": "SPAWN SUPPLY DROP",
+          "translation": "LANZAR SUMINISTROS"
+        },
+        "fr": {
+          "original": "SPAWN SUPPLY DROP",
+          "translation": "LARGUER DU MATÉRIEL"
+        },
+        "pt": {
+          "original": "SPAWN SUPPLY DROP",
+          "translation": "SUPRIMENTOS DE PARAQUEDAS"
+        },
+        "ru": {
+          "original": "SPAWN SUPPLY DROP",
+          "translation": "СБРОС РЕСУРСОВ"
+        }
+      },
+      "text": "SPAWN SUPPLY DROP"
+    },
+    "map_editor_status_changed": {
+      "data": {
+        "de": {
+          "original": "changed",
+          "translation": "geändert"
+        },
+        "es": {
+          "original": "changed",
+          "translation": "Modificado"
+        },
+        "fr": {
+          "original": "changed",
+          "translation": "modifié"
+        },
+        "pt": {
+          "original": "changed",
+          "translation": "modificado"
+        },
+        "ru": {
+          "original": "changed",
+          "translation": "изменено"
+        }
+      },
+      "text": "changed"
+    },
+    "map_editor_status_cursor": {
+      "data": {
+        "de": {
+          "original": "cursor: {cursor}",
+          "translation": "Cursor: {cursor}"
+        },
+        "es": {
+          "original": "cursor: {cursor}",
+          "translation": "Posición del cursor: {cursor}"
+        },
+        "fr": {
+          "original": "cursor: {cursor}",
+          "translation": "curseur : {cursor}"
+        },
+        "pt": {
+          "original": "cursor: {cursor}",
+          "translation": "cursor: {cursor}"
+        },
+        "ru": {
+          "original": "cursor: {cursor}",
+          "translation": "курсор: {cursor}"
+        }
+      },
+      "text": "cursor: {cursor}"
+    },
+    "map_editor_status_file": {
+      "data": {
+        "de": {
+          "original": "file: {file_name} at {file_date}",
+          "translation": "Datei: {file_name} am {file_date}"
+        },
+        "es": {
+          "original": "file: {file_name} at {file_date}",
+          "translation": "Archivo: {file_name} | Fecha: {file_date}"
+        },
+        "fr": {
+          "original": "file: {file_name} at {file_date}",
+          "translation": "fichier : {file_name} - {file_date}"
+        },
+        "pt": {
+          "original": "file: {file_name} at {file_date}",
+          "translation": "arquivo: {file_name} em {file_date}"
+        },
+        "ru": {
+          "original": "file: {file_name} at {file_date}",
+          "translation": "файл: {file_name}, дата: {file_date}"
+        }
+      },
+      "text": "file: {file_name} at {file_date}"
+    },
+    "map_editor_status_saved": {
+      "data": {
+        "de": {
+          "original": "saved",
+          "translation": "gespeichert"
+        },
+        "es": {
+          "original": "saved",
+          "translation": "Guardado"
+        },
+        "fr": {
+          "original": "saved",
+          "translation": "sauvegardé"
+        },
+        "pt": {
+          "original": "saved",
+          "translation": "salvo"
+        },
+        "ru": {
+          "original": "saved",
+          "translation": "сохранено"
+        }
+      },
+      "text": "saved"
+    },
+    "map_editor_status_selected": {
+      "data": {
+        "de": {
+          "original": "selected: {selected}",
+          "translation": "Ausgewählt: {selected}"
+        },
+        "es": {
+          "original": "selected: {selected}",
+          "translation": "Elegido: {selected}"
+        },
+        "fr": {
+          "original": "selected: {selected}",
+          "translation": "sélectionné : {selected}"
+        },
+        "pt": {
+          "original": "selected: {selected}",
+          "translation": "selecionado: {selected}"
+        },
+        "ru": {
+          "original": "selected: {selected}",
+          "translation": "выбрано: {selected}"
+        }
+      },
+      "text": "selected: {selected}"
+    },
+    "map_editor_status_version": {
+      "data": {
+        "de": {
+          "original": "version: {version}",
+          "translation": "Version: {version}"
+        },
+        "es": {
+          "original": "version: {version}",
+          "translation": "Versión: {version}"
+        },
+        "fr": {
+          "original": "version: {version}",
+          "translation": "version : {version}"
+        },
+        "pt": {
+          "original": "version: {version}",
+          "translation": "versão: {version}"
+        },
+        "ru": {
+          "original": "version: {version}",
+          "translation": "версия: {version}"
+        }
+      },
+      "text": "version: {version}"
+    },
+    "map_editor_subscribe": {
+      "data": {
+        "de": {
+          "original": "WORKSHOP",
+          "translation": "WORKSHOP"
+        },
+        "es": {
+          "original": "WORKSHOP",
+          "translation": "STEAM WORKSHOP"
+        },
+        "fr": {
+          "original": "WORKSHOP",
+          "translation": "WORKSHOP"
+        },
+        "pt": {
+          "original": "WORKSHOP",
+          "translation": "OFICINA"
+        },
+        "ru": {
+          "original": "WORKSHOP",
+          "translation": "МАСТЕРСКАЯ"
+        }
+      },
+      "text": "WORKSHOP"
+    },
+    "map_editor_switch_colours": {
+      "data": {
+        "de": {
+          "original": "Switch colors on mirror",
+          "translation": "Farben austauschen"
+        },
+        "es": {
+          "original": "Switch colors on mirror",
+          "translation": "Invertir colores al reflejar"
+        },
+        "fr": {
+          "original": "Switch colors on mirror",
+          "translation": "Échanger couleurs avec outil Miroir"
+        },
+        "pt": {
+          "original": "Switch colors on mirror",
+          "translation": "Trocar cores no espelho"
+        },
+        "ru": {
+          "original": "Switch colors on mirror",
+          "translation": "Поменять цвета при вкл. зеркала"
+        }
+      },
+      "text": "Switch colors on mirror"
+    },
+    "map_editor_tab_segments": {
+      "data": {
+        "de": {
+          "original": "Segment",
+          "translation": "Segment"
+        },
+        "es": {
+          "original": "Segment",
+          "translation": "Segmento"
+        },
+        "fr": {
+          "original": "Segment",
+          "translation": "Segment"
+        },
+        "pt": {
+          "original": "Segment",
+          "translation": "Segmento"
+        },
+        "ru": {
+          "original": "Segment",
+          "translation": "Участок"
+        }
+      },
+      "text": "Segment"
+    },
+    "map_editor_tab_units": {
+      "data": {
+        "de": {
+          "original": "Units",
+          "translation": "Einheiten"
+        },
+        "es": {
+          "original": "Units",
+          "translation": "Unidades"
+        },
+        "fr": {
+          "original": "Units",
+          "translation": "Éléments"
+        },
+        "pt": {
+          "original": "Units",
+          "translation": "UNIDADES"
+        },
+        "ru": {
+          "original": "Units",
+          "translation": "Предметы"
+        }
+      },
+      "text": "Units"
+    },
+    "map_editor_take_screenshot": {
+      "data": {
+        "de": {
+          "original": "TAKE SCREENSHOT",
+          "translation": "SCREENSHOT MACHEN"
+        },
+        "es": {
+          "original": "TAKE SCREENSHOT",
+          "translation": "CAPTURAR IMÁGENES"
+        },
+        "fr": {
+          "original": "TAKE SCREENSHOT",
+          "translation": "CAPTURE D'ÉCRAN"
+        },
+        "pt": {
+          "original": "TAKE SCREENSHOT",
+          "translation": "TIRAR CAPTURA DE TELA"
+        },
+        "ru": {
+          "original": "TAKE SCREENSHOT",
+          "translation": "СДЕЛАТЬ СНИМОК ЭКРАНА"
+        }
+      },
+      "text": "TAKE SCREENSHOT"
+    },
+    "map_editor_target_block": {
+      "data": {
+        "de": {
+          "original": "Target block:",
+          "translation": "Zielblock:"
+        },
+        "es": {
+          "original": "Target block:",
+          "translation": "Bloque objetivo:"
+        },
+        "fr": {
+          "original": "Target block:",
+          "translation": "Bloc cible :"
+        },
+        "pt": {
+          "original": "Target block:",
+          "translation": "Bloco alvo:"
+        },
+        "ru": {
+          "original": "Target block:",
+          "translation": "Установленный блок:"
+        }
+      },
+      "text": "Target block:"
+    },
+    "map_editor_team": {
+      "data": {
+        "de": {
+          "original": "Team:",
+          "translation": "Team:"
+        },
+        "es": {
+          "original": "Team:",
+          "translation": "Equipo:"
+        },
+        "fr": {
+          "original": "Team:",
+          "translation": "Équipe :"
+        },
+        "pt": {
+          "original": "Team:",
+          "translation": "Equipe:"
+        },
+        "ru": {
+          "original": "Team:",
+          "translation": "Команда:"
+        }
+      },
+      "text": "Team:"
+    },
+    "map_editor_team_1": {
+      "data": {
+        "de": {
+          "original": "Team 1",
+          "translation": "Team 1"
+        },
+        "es": {
+          "original": "Team 1",
+          "translation": "Equipo 1"
+        },
+        "fr": {
+          "original": "Team 1",
+          "translation": "Équipe 1"
+        },
+        "pt": {
+          "original": "Team 1",
+          "translation": "Equipe 1"
+        },
+        "ru": {
+          "original": "Team 1",
+          "translation": "Команда 1"
+        }
+      },
+      "text": "Team 1"
+    },
+    "map_editor_team_1_barrier": {
+      "data": {
+        "de": {
+          "original": "Team 1 barrier",
+          "translation": "Barriere v. Team 1"
+        },
+        "es": {
+          "original": "Team 1 barrier",
+          "translation": "Barrera del equipo 1"
+        },
+        "fr": {
+          "original": "Team 1 barrier",
+          "translation": "Barrière de l'équipe 1"
+        },
+        "pt": {
+          "original": "Team 1 barrier",
+          "translation": "Barreira da Equipe 1"
+        },
+        "ru": {
+          "original": "Team 1 barrier",
+          "translation": "Барьер команды 1"
+        }
+      },
+      "text": "Team 1 barrier"
+    },
+    "map_editor_team_2": {
+      "data": {
+        "de": {
+          "original": "Team A",
+          "translation": "Team A"
+        },
+        "es": {
+          "original": "Team A",
+          "translation": "Equipo A"
+        },
+        "fr": {
+          "original": "Team A",
+          "translation": "Équipe A"
+        },
+        "pt": {
+          "original": "Team A",
+          "translation": "Equipe A"
+        },
+        "ru": {
+          "original": "Team A",
+          "translation": "Команда А"
+        }
+      },
+      "text": "Team A"
+    },
+    "map_editor_team_2_barrier": {
+      "data": {
+        "de": {
+          "original": "Team A barrier",
+          "translation": "Barriere v. Team A"
+        },
+        "es": {
+          "original": "Team A barrier",
+          "translation": "Barrera del equipo A"
+        },
+        "fr": {
+          "original": "Team A barrier",
+          "translation": "Barrière de l'équipe A"
+        },
+        "pt": {
+          "original": "Team A barrier",
+          "translation": "Barreira da Equipe A"
+        },
+        "ru": {
+          "original": "Team A barrier",
+          "translation": "Барьер команды A"
+        }
+      },
+      "text": "Team A barrier"
+    },
+    "map_editor_team_barriers": {
+      "data": {
+        "de": {
+          "original": "Shield barriers",
+          "translation": "Barrieren"
+        },
+        "es": {
+          "original": "Shield barriers",
+          "translation": "Barreras de protección"
+        },
+        "fr": {
+          "original": "Shield barriers",
+          "translation": "Barrières"
+        },
+        "pt": {
+          "original": "Shield barriers",
+          "translation": "Barreiras de escudo"
+        },
+        "ru": {
+          "original": "Shield barriers",
+          "translation": "Силовые барьеры"
+        }
+      },
+      "text": "Shield barriers"
+    },
+    "map_editor_team_select": {
+      "data": {
+        "de": {
+          "original": "Team select:",
+          "translation": "Team auswählen:"
+        },
+        "es": {
+          "original": "Team select:",
+          "translation": "Equipo:"
+        },
+        "fr": {
+          "original": "Team select:",
+          "translation": "Équipe :"
+        },
+        "pt": {
+          "original": "Team select:",
+          "translation": "Seleção de equipe:"
+        },
+        "ru": {
+          "original": "Team select:",
+          "translation": "Выбор команды:"
+        }
+      },
+      "text": "Team select:"
+    },
+    "map_editor_tips_header": {
+      "data": {
+        "de": {
+          "original": "PLACING GAME OBJECTS",
+          "translation": "SPIELOBJEKTE PLATZIEREN"
+        },
+        "es": {
+          "original": "PLACING GAME OBJECTS",
+          "translation": "COLOCAR OBJETOS"
+        },
+        "fr": {
+          "original": "PLACING GAME OBJECTS",
+          "translation": "PLACER DES ÉLÉMENTS"
+        },
+        "pt": {
+          "original": "PLACING GAME OBJECTS",
+          "translation": "COLOCANDO OBJETOS DO JOGO"
+        },
+        "ru": {
+          "original": "PLACING GAME OBJECTS",
+          "translation": "РАЗМЕЩЕНИЕ ИГРОВЫХ ОБЪЕКТОВ"
+        }
+      },
+      "text": "PLACING GAME OBJECTS"
+    },
+    "map_editor_tips_helper": {
+      "data": {
+        "de": {
+          "original": "<color=#ffffff>Press</color> <color=#ffff00>P</color> <color=#ffffff>to see next page of tips\nPress</color> <color=#ffff00>H</color> <color=#ffffff>to minimize or maximize this panel</color>",
+          "translation": "<color=#ffffff>Drück</color> <color=#ffff00>P</color> <color=#ffffff>für den nächsten Tipp,</color> <color=#ffff00>H</color> <color=#ffffff>öffnet/schließt dieses Interface.</color>"
+        },
+        "es": {
+          "original": "<color=#ffffff>Press</color> <color=#ffff00>P</color> <color=#ffffff>to see next page of tips\nPress</color> <color=#ffff00>H</color> <color=#ffffff>to minimize or maximize this panel</color>",
+          "translation": "<color=#ffffff>Oprime</color> <color=#ffff00>P</color> <color=#ffffff>para ver más sugerencias\nOprime</color> <color=#ffff00>H</color> <color=#ffffff>para ocultar este panel</color>"
+        },
+        "fr": {
+          "original": "<color=#ffffff>Press</color> <color=#ffff00>P</color> <color=#ffffff>to see next page of tips\nPress</color> <color=#ffff00>H</color> <color=#ffffff>to minimize or maximize this panel</color>",
+          "translation": "<color=#ffffff>Appuyez sur la touche</color> <color=#ffff00>P</color> <color=#ffffff>pour afficher la page de conseils suivante.\nAppuyez sur la touche</color> <color=#ffff00>H</color> <color=#ffffff>pour réduire ou agrandir cette interface.</color>"
+        },
+        "pt": {
+          "original": "<color=#ffffff>Press</color> <color=#ffff00>P</color> <color=#ffffff>to see next page of tips\nPress</color> <color=#ffff00>H</color> <color=#ffffff>to minimize or maximize this panel</color>",
+          "translation": "<color=#ffffff>Pressione</color> <color=#ffff00>P</color> <color=#ffffff>para ver a próxima página de dicas\nPressione</color> <color=#ffff00>H</color> <color=#ffffff>para minimizar ou maximizar este painel</color>"
+        },
+        "ru": {
+          "original": "<color=#ffffff>Press</color> <color=#ffff00>P</color> <color=#ffffff>to see next page of tips\nPress</color> <color=#ffff00>H</color> <color=#ffffff>to minimize or maximize this panel</color>",
+          "translation": "<color=#ffffff>Нажми</color> <color=#ffff00>P</color><color=#ffffff>, чтобы открыть следующую страницу подсказок\nНажми</color> <color=#ffff00>H</color><color=#ffffff>, чтобы свернуть или развернуть эту панель</color>"
+        }
+      },
+      "text": "<color=#ffffff>Press</color> <color=#ffff00>P</color> <color=#ffffff>to see next page of tips\nPress</color> <color=#ffff00>H</color> <color=#ffffff>to minimize or maximize this panel</color>"
+    },
+    "map_editor_tips_window_header": {
+      "data": {
+        "de": {
+          "original": "TIPS AND TRICKS",
+          "translation": "TIPPS UND TRICKS"
+        },
+        "es": {
+          "original": "TIPS AND TRICKS",
+          "translation": "AYUDA"
+        },
+        "fr": {
+          "original": "TIPS AND TRICKS",
+          "translation": "CONSEILS ET ASTUCES"
+        },
+        "pt": {
+          "original": "TIPS AND TRICKS",
+          "translation": "DICAS E TRUQUES"
+        },
+        "ru": {
+          "original": "TIPS AND TRICKS",
+          "translation": "ПОЛЕЗНЫЕ СОВЕТЫ"
+        }
+      },
+      "text": "TIPS AND TRICKS"
+    },
+    "map_editor_tool_hits_taken": {
+      "data": {
+        "de": {
+          "original": "Tool hits taken:",
+          "translation": "Werkzeugtreffer:"
+        },
+        "es": {
+          "original": "Tool hits taken:",
+          "translation": "Impactos:"
+        },
+        "fr": {
+          "original": "Tool hits taken:",
+          "translation": "Coups d'outil :"
+        },
+        "pt": {
+          "original": "Tool hits taken:",
+          "translation": "Golpes sofridos:"
+        },
+        "ru": {
+          "original": "Tool hits taken:",
+          "translation": "Нанесено ударов:"
+        }
+      },
+      "text": "Tool hits taken:"
+    },
+    "map_editor_tool_mirror": {
+      "data": {
+        "de": {
+          "original": "MIRROR",
+          "translation": "SPIEGELUNG"
+        },
+        "es": {
+          "original": "MIRROR",
+          "translation": "REFLEJAR"
+        },
+        "fr": {
+          "original": "MIRROR",
+          "translation": "MIROIR"
+        },
+        "pt": {
+          "original": "MIRROR",
+          "translation": "ESPELHO"
+        },
+        "ru": {
+          "original": "MIRROR",
+          "translation": "ЗЕРКАЛО"
+        }
+      },
+      "text": "MIRROR"
+    },
+    "map_editor_tool_resize_ask_descr": {
+      "data": {
+        "de": {
+          "original": "Are you sure you want to resize your map?\n\nIt won't be possible to undo a resize later.",
+          "translation": "Willst du die Größe deiner Karte wirklich ändern?\n\nDas kannst du später nicht mehr rückgängig machen."
+        },
+        "es": {
+          "original": "Are you sure you want to resize your map?\n\nIt won't be possible to undo a resize later.",
+          "translation": "¿Quieres cambiar el tamaño del mapa?\n\nNo podrás deshacer esta acción."
+        },
+        "fr": {
+          "original": "Are you sure you want to resize your map?\n\nIt won't be possible to undo a resize later.",
+          "translation": "Voulez-vous vraiment redimensionner votre carte ?\n\nVous ne pourrez pas annuler ce changement plus tard."
+        },
+        "pt": {
+          "original": "Are you sure you want to resize your map?\n\nIt won't be possible to undo a resize later.",
+          "translation": "Tem certeza de que deseja redimensionar o mapa?\n\nNão será possível desfazer essa ação."
+        },
+        "ru": {
+          "original": "Are you sure you want to resize your map?\n\nIt won't be possible to undo a resize later.",
+          "translation": "Точно хочешь изменить размер карты?\n\\Изменения нельзя будет отменить."
+        }
+      },
+      "text": "Are you sure you want to resize your map?\n\nIt won't be possible to undo a resize later."
+    },
+    "map_editor_tool_resize_ask_header": {
+      "data": {
+        "de": {
+          "original": "RESIZE",
+          "translation": "GRÖSSENÄNDERUNG"
+        },
+        "es": {
+          "original": "RESIZE",
+          "translation": "CAMBIAR DE TAMAÑO"
+        },
+        "fr": {
+          "original": "RESIZE",
+          "translation": "REDIMENSIONNER"
+        },
+        "pt": {
+          "original": "RESIZE",
+          "translation": "REDIMENSIONAR"
+        },
+        "ru": {
+          "original": "RESIZE",
+          "translation": "ИЗМЕНИТЬ РАЗМЕР"
+        }
+      },
+      "text": "RESIZE"
+    },
+    "map_editor_tools": {
+      "data": {
+        "de": {
+          "original": "TOOLS",
+          "translation": "WERKZEUGE"
+        },
+        "es": {
+          "original": "TOOLS",
+          "translation": "HERRAMIENTAS"
+        },
+        "fr": {
+          "original": "TOOLS",
+          "translation": "OUTILS"
+        },
+        "pt": {
+          "original": "TOOLS",
+          "translation": "FERRAMENTAS"
+        },
+        "ru": {
+          "original": "TOOLS",
+          "translation": "ИНСТРУМЕНТЫ"
+        }
+      },
+      "text": "TOOLS"
+    },
+    "map_editor_tree_placer": {
+      "data": {
+        "de": {
+          "original": "TREES",
+          "translation": "BÄUME"
+        },
+        "es": {
+          "original": "TREES",
+          "translation": "ÁRBOLES"
+        },
+        "fr": {
+          "original": "TREES",
+          "translation": "ARBRES"
+        },
+        "pt": {
+          "original": "TREES",
+          "translation": "ÁRVORES"
+        },
+        "ru": {
+          "original": "TREES",
+          "translation": "ДЕРЕВЬЯ"
+        }
+      },
+      "text": "TREES"
+    },
+    "map_editor_trunk_height": {
+      "data": {
+        "de": {
+          "original": "Trunk height:",
+          "translation": "Baumstammhöhe:"
+        },
+        "es": {
+          "original": "Trunk height:",
+          "translation": "Altura del tronco:"
+        },
+        "fr": {
+          "original": "Trunk height:",
+          "translation": "Hauteur tronc :"
+        },
+        "pt": {
+          "original": "Trunk height:",
+          "translation": "Altura do tronco:"
+        },
+        "ru": {
+          "original": "Trunk height:",
+          "translation": "Высота ствола:"
+        }
+      },
+      "text": "Trunk height:"
+    },
+    "map_editor_type_block": {
+      "data": {
+        "de": {
+          "original": "Block",
+          "translation": "Block"
+        },
+        "es": {
+          "original": "Block",
+          "translation": "Block"
+        },
+        "fr": {
+          "original": "Block",
+          "translation": "Bloc"
+        },
+        "pt": {
+          "original": "Block",
+          "translation": "Bloco"
+        },
+        "ru": {
+          "original": "Block",
+          "translation": "Блок"
+        }
+      },
+      "text": "Block"
+    },
+    "map_editor_type_unit": {
+      "data": {
+        "de": {
+          "original": "Unit",
+          "translation": "Einheit"
+        },
+        "es": {
+          "original": "Unit",
+          "translation": "Unidad"
+        },
+        "fr": {
+          "original": "Unit",
+          "translation": "Élément"
+        },
+        "pt": {
+          "original": "Unit",
+          "translation": "Unidade"
+        },
+        "ru": {
+          "original": "Unit",
+          "translation": "Предмет"
+        }
+      },
+      "text": "Unit"
+    },
+    "map_editor_units": {
+      "data": {
+        "de": {
+          "original": "UNITS",
+          "translation": "EINHEITEN"
+        },
+        "es": {
+          "original": "UNITS",
+          "translation": "UNIDADES"
+        },
+        "fr": {
+          "original": "UNITS",
+          "translation": "ÉLÉMENTS"
+        },
+        "pt": {
+          "original": "UNITS",
+          "translation": "UNIDADES"
+        },
+        "ru": {
+          "original": "UNITS",
+          "translation": "ПРЕДМЕТЫ"
+        }
+      },
+      "text": "UNITS"
+    },
+    "map_editor_warning": {
+      "data": {
+        "de": {
+          "original": "Map size must be even and between ({0}, {1}, {2}) and ({3}, {4}, {5})",
+          "translation": "Die Zahlenwerte der Kartengröße müssen gerade sein und zwischen ({0}, {1}, {2}) und ({3}, {4}, {5}) liegen."
+        },
+        "es": {
+          "original": "Map size must be even and between ({0}, {1}, {2}) and ({3}, {4}, {5})",
+          "translation": "El tamaño del mapa debe ser un número par entre ({0}, {1}, {2}) y ({3}, {4}, {5})."
+        },
+        "fr": {
+          "original": "Map size must be even and between ({0}, {1}, {2}) and ({3}, {4}, {5})",
+          "translation": "Les dimensions d'une carte doivent être des nombres pairs et compris entre ({0}, {1}, {2}) et ({3}, {4}, {5})."
+        },
+        "pt": {
+          "original": "Map size must be even and between ({0}, {1}, {2}) and ({3}, {4}, {5})",
+          "translation": "O tamanho do mapa deve ser um número par e estar entre ({0}, {1}, {2}) e ({3}, {4}, {5})"
+        },
+        "ru": {
+          "original": "Map size must be even and between ({0}, {1}, {2}) and ({3}, {4}, {5})",
+          "translation": "Размеры карты должны быть четными числами и быть в диапазоне от ({0}, {1}, {2}) до ({3}, {4}, {5})"
+        }
+      },
+      "text": "Map size must be even and between ({0}, {1}, {2}) and ({3}, {4}, {5})"
+    },
+    "map_editor_warning_even": {
+      "data": {
+        "de": {
+          "original": "Map size should be even",
+          "translation": "Die Zahlenwerte der Kartengröße müssen gerade sein."
+        },
+        "es": {
+          "original": "Map size should be even",
+          "translation": "El valor ingresado debe ser un número par."
+        },
+        "fr": {
+          "original": "Map size should be even",
+          "translation": "Les dimensions de la carte doivent être des nombres pairs."
+        },
+        "pt": {
+          "original": "Map size should be even",
+          "translation": "O tamanho do mapa deve ser um número par"
+        },
+        "ru": {
+          "original": "Map size should be even",
+          "translation": "Размеры карты должны быть четными числами"
+        }
+      },
+      "text": "Map size should be even"
+    },
+    "map_editor_warning_volume": {
+      "data": {
+        "de": {
+          "original": "The volume of blocks that will be generated is {0} and must be less than or equal to {1}",
+          "translation": "Das generierte Blockvolumen beträgt {0} und muss weniger als oder genau {1} sein."
+        },
+        "es": {
+          "original": "The volume of blocks that will be generated is {0} and must be less than or equal to {1}",
+          "translation": "El volumen de los bloques que se generará es {0} y debe ser menor o igual a {1}"
+        },
+        "fr": {
+          "original": "The volume of blocks that will be generated is {0} and must be less than or equal to {1}",
+          "translation": "Le volume de blocs généré est de {0} et doit être inférieur ou égal à {1}."
+        },
+        "pt": {
+          "original": "The volume of blocks that will be generated is {0} and must be less than or equal to {1}",
+          "translation": "O volume de blocos que será gerado é {0} e deve ser menor ou igual a {1}"
+        },
+        "ru": {
+          "original": "The volume of blocks that will be generated is {0} and must be less than or equal to {1}",
+          "translation": "Количество сгенерированых блоков равняется {0}. Это значение не должно быть больше {1}."
+        }
+      },
+      "text": "The volume of blocks that will be generated is {0} and must be less than or equal to {1}"
+    },
+    "map_editor_width": {
+      "data": {
+        "de": {
+          "original": "Width (Blocks):",
+          "translation": "Breite (Blöcke):"
+        },
+        "es": {
+          "original": "Width (Blocks):",
+          "translation": "Ancho (bloques)"
+        },
+        "fr": {
+          "original": "Width (Blocks):",
+          "translation": "Largeur (blocs) :"
+        },
+        "pt": {
+          "original": "Width (Blocks):",
+          "translation": "Largura (Blocos):"
+        },
+        "ru": {
+          "original": "Width (Blocks):",
+          "translation": "Ширина (блоки):"
+        }
+      },
+      "text": "Width (Blocks):"
+    },
+    "map_editor_win_match": {
+      "data": {
+        "de": {
+          "original": "WIN MATCH",
+          "translation": "MATCH GEWINNEN"
+        },
+        "es": {
+          "original": "WIN MATCH",
+          "translation": "GANAR PARTIDA"
+        },
+        "fr": {
+          "original": "WIN MATCH",
+          "translation": "REMPORTER LA PARTIE"
+        },
+        "pt": {
+          "original": "WIN MATCH",
+          "translation": "VENCER PARTIDA"
+        },
+        "ru": {
+          "original": "WIN MATCH",
+          "translation": "ВЫИГРАТЬ МАТЧ"
+        }
+      },
+      "text": "WIN MATCH"
+    },
+    "map_editor_your_maps": {
+      "data": {
+        "de": {
+          "original": "YOUR MAPS",
+          "translation": "DEINE KARTEN"
+        },
+        "es": {
+          "original": "YOUR MAPS",
+          "translation": "TUS MAPAS"
+        },
+        "fr": {
+          "original": "YOUR MAPS",
+          "translation": "VOS CARTES"
+        },
+        "pt": {
+          "original": "YOUR MAPS",
+          "translation": "SEUS MAPAS"
+        },
+        "ru": {
+          "original": "YOUR MAPS",
+          "translation": "ТВОИ КАРТЫ"
+        }
+      },
+      "text": "YOUR MAPS"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_player_lvl_300_quatloos_on_the_newcomer",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_player_lvl": 20
+  },
+  "scope": "public",
+  "steam_tag": "achievement_player_lvl_300_quatloos_on_the_newcomer"
+}

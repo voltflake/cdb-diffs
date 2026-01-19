@@ -1,0 +1,90 @@
+{
+  "_id": "block_fast_movement_ninja_lvl04",
+  "base_cost": 25,
+  "block_id": 683,
+  "build_time": 0.2,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": true,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 1
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 13,
+    "mining": false,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "distance": 10.5,
+    "time": 0.7,
+    "type": "fast_movement"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_movement_ninja",
+        "is_back": false,
+        "is_bottom": false,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Shoji Speed Block",
+              "translation": "Shoji-Beschleunigungsblock"
+            },
+            "es": {
+              "original": "Shoji Speed Block",
+              "translation": "Acelerador shoji"
+            },
+            "fr": {
+              "original": "Shoji Speed Block",
+              "translation": "Accélérateur shoji"
+            },
+            "pt": {
+              "original": "Shoji Speed Block",
+              "translation": "Placa Aceleradora Shoji"
+            },
+            "ru": {
+              "original": "Shoji Speed Block",
+              "translation": "Ускоритель седзи"
+            }
+          },
+          "text": "Shoji Speed Block"
+        },
+        "prefab": "Prefabs/Blocks/FastMovementBlockNinja"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_field_marshal",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Supply lines for the win!",
+        "translation": "Du Freund und Helfer!"
+      },
+      "es": {
+        "original": "Supply lines for the win!",
+        "translation": "¡Provisiones para todos y todas!"
+      },
+      "fr": {
+        "original": "Supply lines for the win!",
+        "translation": "Le soutien logistique qui assure la victoire !"
+      },
+      "pt": {
+        "original": "Supply lines for the win!",
+        "translation": "Linhas de suprimentos, FTW!"
+      },
+      "ru": {
+        "original": "Supply lines for the win!",
+        "translation": "Для победы главное — крепкий тыл!"
+      }
+    },
+    "text": "Supply lines for the win!"
+  },
+  "icon": "medal_fieldmarshal",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Field Marshal",
+        "translation": "Feldmarschall"
+      },
+      "es": {
+        "original": "Field Marshal",
+        "translation": "Mariscal de campo"
+      },
+      "fr": {
+        "original": "Field Marshal",
+        "translation": "Général des armées"
+      },
+      "pt": {
+        "original": "Field Marshal",
+        "translation": "Marechal de Campo"
+      },
+      "ru": {
+        "original": "Field Marshal",
+        "translation": "Фельдмаршал"
+      }
+    },
+    "text": "Field Marshal"
+  },
+  "scope": "public",
+  "server_counters": {
+    "buff_player_by_block": 1,
+    "debuff_player_by_block": 1
+  }
+}

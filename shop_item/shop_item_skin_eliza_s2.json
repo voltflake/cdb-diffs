@@ -1,0 +1,91 @@
+{
+  "_id": "shop_item_skin_eliza_s2",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "unit_hero_doc_eliza",
+  "description": {
+    "data": {
+      "de": {
+        "original": "It's not all science with Eliza, it's about that special inter-personal chemistry too! Nothing beats the nurse's personal touch.",
+        "translation": "Bei Eliza geht es nicht nur um Wissenschaft, sondern auch um die Chemie zwischen zwei Personen!"
+      },
+      "es": {
+        "original": "It's not all science with Eliza, it's about that special inter-personal chemistry too! Nothing beats the nurse's personal touch.",
+        "translation": "No todo es ciencia en la vida de Eliza. A veces necesita un poco de química personal. Por eso, nada mejor que una amable enfermera. Aunque pensándolo mejor, no parece muy amable..."
+      },
+      "fr": {
+        "original": "It's not all science with Eliza, it's about that special inter-personal chemistry too! Nothing beats the nurse's personal touch.",
+        "translation": "Eliza sait qu'il n'y a pas que la science dans la vie : qu'on ne vienne pas dire qu'elle n'a pas le sens du contact ! C'est une infirmière d'enfer."
+      },
+      "pt": {
+        "original": "It's not all science with Eliza, it's about that special inter-personal chemistry too! Nothing beats the nurse's personal touch.",
+        "translation": "Eliza não se limita só ciência; ela também se importa com a química interpessoal! Não há nada melhor que o toque pessoal de uma enfermeira. "
+      },
+      "ru": {
+        "original": "It's not all science with Eliza, it's about that special inter-personal chemistry too! Nothing beats the nurse's personal touch.",
+        "translation": "С Eliza дело не только в науке, но еще и в возникающей химии! Ничто не сравнится с прикосновением медсестры."
+      }
+    },
+    "text": "It's not all science with Eliza, it's about that special inter-personal chemistry too! Nothing beats the nurse's personal touch."
+  },
+  "featured_image": "shop_eliza_s2_featured",
+  "free_to_try": false,
+  "image": "shop_eliza_s2",
+  "is_new": false,
+  "items": [
+    "skin_doc_eliza_s2"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nurse Doolally",
+        "translation": "Schwester Doolally"
+      },
+      "es": {
+        "original": "Nurse Doolally",
+        "translation": "Enfermera Doolally"
+      },
+      "fr": {
+        "original": "Nurse Doolally",
+        "translation": "Infirmière Doolaly"
+      },
+      "pt": {
+        "original": "Nurse Doolally",
+        "translation": "Enfermeira Doolally"
+      },
+      "ru": {
+        "original": "Nurse Doolally",
+        "translation": "Сестра Doolally"
+      }
+    },
+    "text": "Nurse Doolally"
+  },
+  "price_virtual": 0,
+  "release_date": "2014-12-20T12:00:00",
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Excellent Skin",
+        "translation": "Superskins"
+      },
+      "es": {
+        "original": "Excellent Skin",
+        "translation": "Aspecto excelente"
+      },
+      "fr": {
+        "original": "Excellent Skin",
+        "translation": "Apparence extra"
+      },
+      "pt": {
+        "original": "Excellent Skin",
+        "translation": "Visual Excelente"
+      },
+      "ru": {
+        "original": "Excellent Skin",
+        "translation": "Идеальная внешность"
+      }
+    },
+    "text": "Excellent Skin"
+  }
+}

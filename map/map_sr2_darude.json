@@ -1,0 +1,216 @@
+{
+  "_id": "map_sr2_darude",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 196,
+        "r": 236
+      },
+      {
+        "a": 255,
+        "b": 64,
+        "g": 132,
+        "r": 205
+      },
+      {
+        "a": 255,
+        "b": 150,
+        "g": 150,
+        "r": 150
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_mountain_express",
+      "barrier_1_team_1": 102.5,
+      "barrier_1_team_2": 129.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 231.5,
+      "kill_position": 0.3,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 0.3,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 232,
+      "y": 64,
+      "z": 50
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 34.5,
+          "y": 17,
+          "z": 25.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 197.5,
+          "y": 17,
+          "z": 24.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 116,
+          "y": 41,
+          "z": 25
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 116,
+          "y": 35,
+          "z": 42
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 116,
+          "y": 35,
+          "z": 7
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 48,
+          "y": 22,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 180,
+          "y": 22,
+          "z": 23
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      }
+    ],
+    "version": 51
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "es": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "fr": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "pt": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      },
+      "ru": {
+        "original": "(DRAFT)",
+        "translation": "(DRAFT)"
+      }
+    },
+    "text": "(DRAFT)"
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/03/Block-Keep.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "(DRAFT) Darude (Insandity)",
+        "translation": "(DRAFT) Darude (Insandity)"
+      },
+      "es": {
+        "original": "(DRAFT) Darude (Insandity)",
+        "translation": "(DRAFT) Darude (Insandity)"
+      },
+      "fr": {
+        "original": "(DRAFT) Darude (Insandity)",
+        "translation": "(DRAFT) Darude (Insandity)"
+      },
+      "pt": {
+        "original": "(DRAFT) Darude (Insandity)",
+        "translation": "(DRAFT) Darude (Insandity)"
+      },
+      "ru": {
+        "original": "(DRAFT) Darude (Insandity)",
+        "translation": "(DRAFT) Darude (Insandity)"
+      }
+    },
+    "text": "(DRAFT) Darude (Insandity)"
+  },
+  "scope": "public"
+}

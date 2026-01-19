@@ -1,0 +1,23 @@
+{
+  "_id": "effect_game_mode_disabled_build_phase",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "disabled": 1
+    },
+    "targeting": {
+      "affected_labels": [
+        "disabled_in_build_phase"
+      ],
+      "affected_team": "both",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

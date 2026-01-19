@@ -1,0 +1,56 @@
+{
+  "_id": "effect_hero_astro_saucer_reload_detonate",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [],
+    "reload_start_effect": {
+      "break_on_effect_fail": false,
+      "constant": [],
+      "instant": [
+        {
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 10,
+            "world_damage": 10
+          },
+          "impact": "impact_explosion_center",
+          "radius": 3,
+          "type": "splash_damage"
+        },
+        {
+          "crit_modifier": 1,
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 5,
+            "world_damage": 5
+          },
+          "type": "damage"
+        }
+      ],
+      "range": 250,
+      "targeting": {
+        "affected_labels": [
+          "astro_disc"
+        ],
+        "affected_team": "friendly",
+        "caster_owned_only": true,
+        "ignore_caster": false
+      },
+      "type": "all_units_bunch"
+    },
+    "type": "on_reload"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

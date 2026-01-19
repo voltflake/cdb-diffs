@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_vae_victis",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_win_matches": 100
+  },
+  "scope": "public",
+  "steam_tag": "achievement_vae_victis"
+}

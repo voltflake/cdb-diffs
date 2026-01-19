@@ -1,0 +1,72 @@
+{
+  "_id": "loot_crate_common",
+  "appear_audio": "loot/common_appear",
+  "category": "loot_crate",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_lootbox_silver",
+  "hit_audio": "loot/hit",
+  "hits_to_open": 1000,
+  "icon": "shop_chest_silver",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_center_lootbox_silver",
+  "loot_entries": [
+    {
+      "max": 0,
+      "min": 0,
+      "type": "gold",
+      "weight": 1
+    }
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Silver Bounty Block",
+        "translation": "Silber-Beute-Block"
+      },
+      "es": {
+        "original": "Silver Bounty Block",
+        "translation": "Regabloque de plata"
+      },
+      "fr": {
+        "original": "Silver Bounty Block",
+        "translation": "Bloc de butin d'argent"
+      },
+      "pt": {
+        "original": "Silver Bounty Block",
+        "translation": "Bloco Premiado Prata"
+      },
+      "ru": {
+        "original": "Silver Bounty Block",
+        "translation": "Серебряный блок наживы"
+      }
+    },
+    "text": "Silver Bounty Block"
+  },
+  "name_plural": {
+    "data": {
+      "de": {
+        "original": "Silver Bounty Blocks",
+        "translation": "Silber-Beute-Blöcke"
+      },
+      "es": {
+        "original": "Silver Bounty Blocks",
+        "translation": "Regabloques de plata"
+      },
+      "fr": {
+        "original": "Silver Bounty Blocks",
+        "translation": "Blocs de butin d'argent"
+      },
+      "pt": {
+        "original": "Silver Bounty Blocks",
+        "translation": "Blocos Premiados Prata"
+      },
+      "ru": {
+        "original": "Silver Bounty Blocks",
+        "translation": "Серебряные блоки наживы"
+      }
+    },
+    "text": "Silver Bounty Blocks"
+  },
+  "open_audio": "loot/common_open",
+  "prefab": "Prefabs/LootBox/LootBox_Silver",
+  "rarity": "common",
+  "scope": "public"
+}

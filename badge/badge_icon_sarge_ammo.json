@@ -1,0 +1,33 @@
+{
+  "_id": "badge_icon_sarge_ammo",
+  "badge_type": "icon",
+  "category": "badge",
+  "icon": "progress_sarge_item1",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ammo Box",
+        "translation": "Munitionsbox"
+      },
+      "es": {
+        "original": "Ammo Box",
+        "translation": "Cartuchera"
+      },
+      "fr": {
+        "original": "Ammo Box",
+        "translation": "Boîte de munitions"
+      },
+      "pt": {
+        "original": "Ammo Box",
+        "translation": "Caixa de Munição"
+      },
+      "ru": {
+        "original": "Ammo Box",
+        "translation": "Коробка с боеприпасами"
+      }
+    },
+    "text": "Ammo Box"
+  },
+  "scope": "public",
+  "visible_in_emblems": true
+}

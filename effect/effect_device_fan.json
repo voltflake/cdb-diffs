@@ -1,0 +1,24 @@
+{
+  "_id": "effect_device_fan",
+  "category": "effect",
+  "effect": {
+    "bind_to_unit": true,
+    "force": -6,
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "pull"
+  },
+  "labels": [
+    "soft_control"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

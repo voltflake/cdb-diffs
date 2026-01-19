@@ -1,0 +1,93 @@
+{
+  "_id": "block_sandbag_sarge",
+  "base_cost": 15,
+  "block_id": 47,
+  "build_time": 1,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 150,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 6
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 8
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_sandbag_seargent",
+    "material": "material_sandbag",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Camo Sandbag",
+          "translation": "Tarnsandsack"
+        },
+        "es": {
+          "original": "Camo Sandbag",
+          "translation": "Arena camuflada"
+        },
+        "fr": {
+          "original": "Camo Sandbag",
+          "translation": "Bloc de sable camouflé"
+        },
+        "pt": {
+          "original": "Camo Sandbag",
+          "translation": "Saco de Areia Camuflado"
+        },
+        "ru": {
+          "original": "Camo Sandbag",
+          "translation": "Камуфляжный мешок с песком"
+        }
+      },
+      "text": "Camo Sandbag"
+    },
+    "texture_indices": [
+      [
+        29,
+        39,
+        28,
+        28,
+        28,
+        28
+      ]
+    ],
+    "type": "cube"
+  }
+}

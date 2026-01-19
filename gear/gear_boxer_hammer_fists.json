@@ -1,0 +1,124 @@
+{
+  "_id": "gear_boxer_hammer_fists",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "Shovel",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Pound away at blocks and objectives with Sweet's handy (get it?) tool. Also for building, of course. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Hämmer mit Sweets handlichem Werkzeug ordentlich auf Blöcke los! Du kannst es natürlich auch zum Bauen verwenden. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "Pound away at blocks and objectives with Sweet's handy (get it?) tool. Also for building, of course. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "Pound away at blocks and objectives with Sweet's handy (get it?) tool. Also for building, of course. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Très pratique pour castagner les blocs et les objectifs. Et pour construire, bien sûr. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "Pound away at blocks and objectives with Sweet's handy (get it?) tool. Also for building, of course. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Saia surrando blocos e objetivos com esta ferramenta de Sweet que é uma mão na roda (sacou?). Também serve para construir, é claro. <BINDING_CAST1> para cavar, <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "Pound away at blocks and objectives with Sweet's handy (get it?) tool. Also for building, of course. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Разбивай блоки ручным «инструментом» Sweet (намек поняли?). Строить с его помощью тоже можно. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "Pound away at blocks and objectives with Sweet's handy (get it?) tool. Also for building, of course. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_sweetscience_tool",
+  "killscore_icon": "icon_killscore_sweetsciencetool",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Hammer Fists",
+        "translation": "Hammerfäuste"
+      },
+      "es": {
+        "original": "Hammer Fists",
+        "translation": "Puños de acero"
+      },
+      "fr": {
+        "original": "Hammer Fists",
+        "translation": "Poings d'acier"
+      },
+      "pt": {
+        "original": "Hammer Fists",
+        "translation": "Punhos de Martelo"
+      },
+      "ru": {
+        "original": "Hammer Fists",
+        "translation": "Руки-молоты"
+      }
+    },
+    "text": "Hammer Fists"
+  },
+  "pickup_time": 0.3,
+  "prefab": "tool",
+  "primary_fire_icon": "sweetscience_icon_tool",
+  "render_fov": 47,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_boxer_punch",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.25,
+        "pre_attack_time": 0.05
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

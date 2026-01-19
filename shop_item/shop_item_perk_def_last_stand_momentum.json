@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_def_last_stand_momentum",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo from Hero loot pickups increased by 30% / Ammo capacity for all weapons reduced by 5%",
+        "translation": "+30 % Munition durch Heldenbeute / -5 % Munitionskapazität für alle Waffen"
+      },
+      "es": {
+        "original": "Ammo from Hero loot pickups increased by 30% / Ammo capacity for all weapons reduced by 5%",
+        "translation": "+30% municiones de botines recolectados / -5% capacidad de municiones para todas las armas"
+      },
+      "fr": {
+        "original": "Ammo from Hero loot pickups increased by 30% / Ammo capacity for all weapons reduced by 5%",
+        "translation": "Munitions récupérées (butins) : +30 % / Capacité en munitions (toutes armes confondues) : -5 %"
+      },
+      "pt": {
+        "original": "Ammo from Hero loot pickups increased by 30% / Ammo capacity for all weapons reduced by 5%",
+        "translation": "Munição coletada de espólios de heróis aumentada em 30% / Capacidade de munição para todas as armas reduzida em 5%"
+      },
+      "ru": {
+        "original": "Ammo from Hero loot pickups increased by 30% / Ammo capacity for all weapons reduced by 5%",
+        "translation": "+30% к количеству боеприпасов, найденных героем. / Боекомплект всего оружия будет на 5% меньше."
+      }
+    },
+    "text": "Ammo capacity for all weapons increased by 10% / Ammo gained from Heavy Metal (Passive Ability) reduced by 40%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_astro_go_go_go",
+  "is_new": false,
+  "items": [
+    "perk_def_last_stand_momentum"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Last Bot Shooting I",
+        "translation": "Füll die Taschen I"
+      },
+      "es": {
+        "original": "Last Bot Shooting I",
+        "translation": "Último robot en pie I"
+      },
+      "fr": {
+        "original": "Last Bot Shooting I",
+        "translation": "Le dernier des bots I"
+      },
+      "pt": {
+        "original": "Last Bot Shooting I",
+        "translation": "O Último dos Robôs I"
+      },
+      "ru": {
+        "original": "Last Bot Shooting I",
+        "translation": "До последнего патрона I"
+      }
+    },
+    "text": "Last Stand Momentum"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

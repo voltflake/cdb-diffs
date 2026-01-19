@@ -1,0 +1,94 @@
+{
+  "_id": "perk_hero_kira_portal_party",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Popstar Portal build time decreased by 75% / Popstar Portal cost increased by 20%",
+        "translation": "-75 % Bauzeit bei Popstarportalen / +20 % Baukosten bei Popstarportalen"
+      },
+      "es": {
+        "original": "Popstar Portal build time decreased by 75% / Popstar Portal cost increased by 20%",
+        "translation": "-75% tiempo de construcción de Portal musical / +20% costo de Portal musical"
+      },
+      "fr": {
+        "original": "Popstar Portal build time decreased by 75% / Popstar Portal cost increased by 20%",
+        "translation": "Portail de popstar – Temps de construction : - 75 % / Portail de popstar – Coût de construction : + 20 %"
+      },
+      "pt": {
+        "original": "Popstar Portal build time decreased by 75% / Popstar Portal cost increased by 20%",
+        "translation": "Tempo de construção do Portal Popstar reduzido em 75% / Custo de construção do Portal Popstar aumentado em 20%"
+      },
+      "ru": {
+        "original": "Popstar Portal build time decreased by 75% / Popstar Portal cost increased by 20%",
+        "translation": "Портал поп-звезды будет строиться на 75% быстрее. / Стоимость строительства возрастет на 20%."
+      }
+    },
+    "text": "Popstar Portal build time decreased by 75% / Popstar Portal cost increased by 20%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_kira",
+  "icon": "shop_perk_hero_kira_portal_party",
+  "label": "portal_party",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Portal Party",
+        "translation": "Portal-Party"
+      },
+      "es": {
+        "original": "Portal Party",
+        "translation": "Fiesta de portales"
+      },
+      "fr": {
+        "original": "Portal Party",
+        "translation": "Portails à gogo"
+      },
+      "pt": {
+        "original": "Portal Party",
+        "translation": "Portais pra todo Lado"
+      },
+      "ru": {
+        "original": "Portal Party",
+        "translation": "Портальная вечеринка"
+      }
+    },
+    "text": "Portal Party"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [
+        "device_kira_portal"
+      ],
+      "replace_to": "device_kira_portal_portal_party",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

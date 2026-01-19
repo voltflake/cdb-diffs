@@ -1,0 +1,86 @@
+{
+  "_id": "unit_device_generic_explosive_barrel",
+  "allow_underwater": false,
+  "block_binding": "detach",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "beep_radius": 0,
+    "hit_on_timeout": false,
+    "trigger_effect": {
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 100,
+        "world_damage": 100
+      },
+      "impact": "impact_explosion_grenade",
+      "radius": 3,
+      "type": "splash_damage"
+    },
+    "trigger_radius": 0,
+    "type": "landmine"
+  },
+  "device_type": "device",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 25,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "init_effects": [],
+  "killscore_icon": "icon_killscore_jackbomb",
+  "labels": [],
+  "level": 1,
+  "material": "material_wood",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Explosive Barrel",
+        "translation": "Sprengstoff-Fass"
+      },
+      "es": {
+        "original": "Explosive Barrel",
+        "translation": "Barril explosivo"
+      },
+      "fr": {
+        "original": "Explosive Barrel",
+        "translation": "Baril explosif"
+      },
+      "pt": {
+        "original": "Explosive Barrel",
+        "translation": "Barril Explosivo"
+      },
+      "ru": {
+        "original": "Explosive Barrel",
+        "translation": "Взрывоопасная бочка"
+      }
+    },
+    "text": "Explosive Barrel"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/JackBombHunter",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

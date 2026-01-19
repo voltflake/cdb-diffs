@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_multimatch_build_15_respawn",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "device": "device_generic_respawn_point_sarge",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_respawn_point",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 9 Respawn Pads over any number of matches",
+        "translation": "Platzier 9 Respawnfelder in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Build 9 Respawn Pads over any number of matches",
+        "translation": "Coloca 9 bloques de reaparición en una o más partidas"
+      },
+      "fr": {
+        "original": "Build 9 Respawn Pads over any number of matches",
+        "translation": "Placer 9 blocs de réapparition (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Build 9 Respawn Pads over any number of matches",
+        "translation": "Construir 9 pontos de ressurgimento num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Build 9 Respawn Pads over any number of matches",
+        "translation": "Установи 9 площадок возрождения за любое число матчей"
+      }
+    },
+    "text": "Build 9 Respawn Pads over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "It's alive, ALIVE! - Multimatch",
+        "translation": "Es lebt, es leeebt! - Multimatch"
+      },
+      "es": {
+        "original": "It's alive, ALIVE! - Multimatch",
+        "translation": "Misión resurrección"
+      },
+      "fr": {
+        "original": "It's alive, ALIVE! - Multimatch",
+        "translation": "Il est vivant ! VIVANT ! (multi)"
+      },
+      "pt": {
+        "original": "It's alive, ALIVE! - Multimatch",
+        "translation": "Está vivo, está VIVO! - Várias Partidas"
+      },
+      "ru": {
+        "original": "It's alive, ALIVE! - Multimatch",
+        "translation": "Жить БУДЕТ! (несколько боев)"
+      }
+    },
+    "text": "It's alive, ALIVE! - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_respawn_point": 200
+  },
+  "scope": "public",
+  "total_value_required": 9
+}

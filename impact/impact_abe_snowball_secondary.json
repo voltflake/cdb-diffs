@@ -1,0 +1,19 @@
+{
+  "_id": "impact_abe_snowball_secondary",
+  "affect_material": false,
+  "category": "impact",
+  "hit_for_player_sound": {
+    "container_name": "abe_snowball",
+    "event_name": "impact_secondary/player"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "abe_snowball",
+    "event_name": "impact_secondary/unit"
+  },
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/AbeSnowballSecondaryHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/AbeSnowballSecondaryHit",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "bullet",
+  "positive": false,
+  "scope": "public"
+}

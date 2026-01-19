@@ -1,0 +1,12 @@
+{
+  "_id": "achievement_getting_in_character",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_set_border": 1,
+    "int_set_icon": 1,
+    "int_set_title": 1
+  },
+  "scope": "public",
+  "steam_tag": "achievement_getting_in_character"
+}

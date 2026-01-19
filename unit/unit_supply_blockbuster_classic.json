@@ -1,0 +1,67 @@
+{
+  "_id": "unit_supply_blockbuster_classic",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "objective",
+      "max_health": 600,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "indicator": {
+    "icon": "wsi_blockbuster"
+  },
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "supply_blockbuster"
+  ],
+  "level": 1,
+  "lifetime": 150,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_blockbuster_classic"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_blockbuster_classic"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": true,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_blockbuster",
+  "minimap_type": "supply_blockbuster",
+  "movement": {
+    "gravity": 0,
+    "start_speed": 60,
+    "type": "falling"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Pickups/BlockbusterClosed",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

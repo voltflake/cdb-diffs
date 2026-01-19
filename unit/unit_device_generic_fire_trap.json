@@ -1,0 +1,107 @@
+{
+  "_id": "unit_device_generic_fire_trap",
+  "allow_underwater": false,
+  "base_cost": 200,
+  "block_binding": "destroy",
+  "block_movement": false,
+  "build_time": 1,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "beep_radius": 4,
+    "hit_on_timeout": false,
+    "trigger_effect": {
+      "break_on_effect_fail": false,
+      "constant": [
+        "effect_status_burning"
+      ],
+      "instant": [
+        {
+          "damage": {
+            "ignore_defences": false,
+            "ignore_invincibility": false,
+            "melee": false,
+            "mining": false,
+            "objective_damage": 0,
+            "player_damage": 30,
+            "world_damage": 10
+          },
+          "impact": "impact_explosion_center",
+          "radius": 3,
+          "type": "splash_damage",
+          "unit_const_effects": [],
+          "unit_inst_effects": []
+        },
+        {
+          "pattern": {
+            "block_key": "block_fire",
+            "fill_rate": 1,
+            "radius": 2,
+            "type": "sphere"
+          },
+          "type": "blocks_spawn"
+        }
+      ],
+      "type": "bunch"
+    },
+    "trigger_radius": 2,
+    "type": "landmine"
+  },
+  "device_type": "device",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "world",
+      "max_health": 1,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    }
+  },
+  "icon_map_editor": "block_coaltrap",
+  "init_effects": [],
+  "killscore_icon": "icon_killscore_mine",
+  "labels": [],
+  "level": 1,
+  "material": "material_metal",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fire Trap",
+        "translation": "Feuerfalle"
+      },
+      "es": {
+        "original": "Fire Trap",
+        "translation": "Trampa ígnea"
+      },
+      "fr": {
+        "original": "Fire Trap",
+        "translation": "Piège incendiaire"
+      },
+      "pt": {
+        "original": "Fire Trap",
+        "translation": "Armadilha de Fogo"
+      },
+      "ru": {
+        "original": "Fire Trap",
+        "translation": "Огненная ловушка"
+      }
+    },
+    "text": "Fire Trap"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/Devices/CoalTrap",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

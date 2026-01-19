@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_headhunter",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You know where to hit heroes where it hurts!",
+        "translation": "Du triffst, wo es am meisten wehtut!"
+      },
+      "es": {
+        "original": "You know where to hit heroes where it hurts!",
+        "translation": "¡Sí que sabes golpear donde duele!"
+      },
+      "fr": {
+        "original": "You know where to hit heroes where it hurts!",
+        "translation": "Vous savez frapper là où ça fait mal !"
+      },
+      "pt": {
+        "original": "You know where to hit heroes where it hurts!",
+        "translation": "Você sabe acertar os outros onde dói!"
+      },
+      "ru": {
+        "original": "You know where to hit heroes where it hurts!",
+        "translation": "Ты знаешь куда стрелять, чтобы было больнее!"
+      }
+    },
+    "text": "You know where to hit heroes where it hurts!"
+  },
+  "icon": "medal_weaponmaster",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Headhunter",
+        "translation": "Headhunter"
+      },
+      "es": {
+        "original": "Headhunter",
+        "translation": "Directo a la cabeza"
+      },
+      "fr": {
+        "original": "Headhunter",
+        "translation": "Chasseur de têtes"
+      },
+      "pt": {
+        "original": "Headhunter",
+        "translation": "Atirador de Elite"
+      },
+      "ru": {
+        "original": "Headhunter",
+        "translation": "Охотник за головами"
+      }
+    },
+    "text": "Headhunter"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damage_player_critical_by_hero": 1,
+    "kill_player_critical_by_hero": 20
+  }
+}

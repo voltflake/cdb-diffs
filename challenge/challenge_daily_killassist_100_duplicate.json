@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_daily_killassist_100_duplicate",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "kills",
+      "type": "score"
+    },
+    {
+      "score": "assists",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Verdien dir vor Ablauf der Zeit so viele Kills und Assists, wie du schaffst (Ziel: 60)."
+      },
+      "es": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Mata a 60 enemigos o brinda 60 asistencias antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Faire le plus de victimes directement et indirectement avant la fin du chrono (objectif : 60 victimes)."
+      },
+      "pt": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Obter o máximo de abates e assistências que conseguir antes do tempo acabar (Objetivo: 60)"
+      },
+      "ru": {
+        "original": "Get as many kills and assists as you can before the timer runs out (Goal: 60)",
+        "translation": "Убей и помоги убить максимум врагов (минимум 60) за отведенное время"
+      }
+    },
+    "text": "Get as many kills and assists as you can before the timer runs out (Goal: 60)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "killassist",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Unterstützungsfeuer - Täglich"
+      },
+      "es": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Fuego contra fuego"
+      },
+      "fr": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Tir de couverture (quotidien)"
+      },
+      "pt": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Fogo Supressor - Diário"
+      },
+      "ru": {
+        "original": "Suppressing Fire - Daily",
+        "translation": "Из всех орудий (24 часа)"
+      }
+    },
+    "text": "Suppressing Fire - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_block_thorn_bush": 400
+  },
+  "scope": "public",
+  "total_value_required": 60
+}

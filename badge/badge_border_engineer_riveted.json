@@ -1,0 +1,33 @@
+{
+  "_id": "badge_border_engineer_riveted",
+  "badge_type": "border",
+  "category": "badge",
+  "icon": "progress_engineer_border1",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Hazardous",
+        "translation": "Gefährlich"
+      },
+      "es": {
+        "original": "Hazardous",
+        "translation": "Cintas de peligro"
+      },
+      "fr": {
+        "original": "Hazardous",
+        "translation": "Attention, chantier"
+      },
+      "pt": {
+        "original": "Hazardous",
+        "translation": "Tóxico"
+      },
+      "ru": {
+        "original": "Hazardous",
+        "translation": "Сама опасность"
+      }
+    },
+    "text": "Hazardous"
+  },
+  "scope": "public",
+  "visible_in_emblems": true
+}

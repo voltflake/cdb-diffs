@@ -1,0 +1,503 @@
+{
+  "_id": "unit_hero_sarge_stone",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_sarge_grenade_blast",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_brawn",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_landmine",
+      "device_generic_respawn_point",
+      "device_generic_radar"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_sarge_stone_shovel",
+      "gear_sarge_stone_m60",
+      "gear_sarge_stone_rocket_launcher"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Wirf eine tödliche Granate. Die Lunte brennt!"
+            },
+            "es": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Lanza una granada letal."
+            },
+            "fr": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Lancez une grenade mortelle. Ça va péter !"
+            },
+            "pt": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Lança uma granada fatal. Fogo!"
+            },
+            "ru": {
+              "original": "Throws a deadly grenade. Fire in the hole! ",
+              "translation": "Герой бросает смертоносную гранату. Всем в укрытие!"
+            }
+          },
+          "text": "Throws a deadly grenade. Fire in the hole! "
+        },
+        "icon": "activeability_icon_grenade",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Frag Grenade",
+              "translation": "Splittergranate"
+            },
+            "es": {
+              "original": "Frag Grenade",
+              "translation": "Granada"
+            },
+            "fr": {
+              "original": "Frag Grenade",
+              "translation": "Grenade à fragmentation"
+            },
+            "pt": {
+              "original": "Frag Grenade",
+              "translation": "Granada de Fragmentação"
+            },
+            "ru": {
+              "original": "Frag Grenade",
+              "translation": "Осколочная граната"
+            }
+          },
+          "text": "Frag Grenade"
+        }
+      },
+      "construction": 0.3,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Starter ",
+            "translation": "Schwierigkeit: Leicht"
+          },
+          "es": {
+            "original": "Difficulty: Starter ",
+            "translation": "Nivel: Básico"
+          },
+          "fr": {
+            "original": "Difficulty: Starter ",
+            "translation": "Difficulté : débutant"
+          },
+          "pt": {
+            "original": "Difficulty: Starter ",
+            "translation": "Dificuldade: Iniciante"
+          },
+          "ru": {
+            "original": "Difficulty: Starter ",
+            "translation": "Сложность: новичок"
+          }
+        },
+        "text": "Difficulty: Starter "
+      },
+      "difficulty": "easy",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Zerstörung | Distanz | Robustheit"
+          },
+          "es": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destrucción | Alcance | Resistencia"
+          },
+          "fr": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destruction | Portée | Résistance"
+          },
+          "pt": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Destruição | Ataque à Distância | Resistência"
+          },
+          "ru": {
+            "original": "Destruction | Range | Resilience",
+            "translation": "Разрушение | Дальний бой | Жизнестойкость"
+          }
+        },
+        "text": "Destruction | Range | Resilience"
+      },
+      "icon_portrait": "portrait_sergeant_freedomfighter",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_sarge_sk1",
+      "icon_portrait_profile": "shop_sarge",
+      "learning_video": "hero_sarge.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Er ist nicht der Hellste, dafür aber definitiv der Härteste. Sarge kann einen ordentlich fertigmachen, wenn man es zulässt. Aber er ist nicht bloß eine staatlich geförderte und kontrollierte Tötungsmaschine, er kann auch Respawnfelder platzieren!"
+          },
+          "es": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Stone siempre está dispuesto a colocarse al frente de las líneas enemigas y arriesgar su vida por la patria y por su equipo. Su arsenal de explosivos no deja nada librado al azar: lanzacohetes, granadas y C4. ¡Si explota, él lo tiene!"
+          },
+          "fr": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Ce n'est pas une lumière, mais c'est l'un des plus costauds. Sarge est une vraie terreur, mais ne vous laissez pas faire. Cette machine à tuer au service du gouvernement peut aussi placer des points d'apparition !"
+          },
+          "pt": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Ele pode não ser o mais astuto, mas é, sem dúvida, o mais durão. Sarge joga sal na ferida, então não deixe ele chegar perto. Além de ser uma máquina mortífera sem igual, ele sabe montar pontos de ressurgimento também!"
+          },
+          "ru": {
+            "original": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!",
+            "translation": "Пусть он не самый умный, зато уж точно самый крутой. Sarge знает толк в увечьях, поэтому не стоит попадаться у него на пути. Кстати, это не просто спонсируемая государством машина для убийств, которой промыли мозги, ведь он умеет также создавать точки возрождения."
+          }
+        },
+        "text": "He ain't the brightest but he sure is the toughest. Sarge adds insults to injuries but don’t let him get to ya’. Not just a state-sponsored, brain-washed killing machine, he can set up spawn points too!"
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Superoffensiver Soldat"
+          },
+          "es": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Soldado despiadado"
+          },
+          "fr": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Va-t-en-guerre"
+          },
+          "pt": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Soldado Ofensivo de Verdade"
+          },
+          "ru": {
+            "original": "Truly Offensive Soldier",
+            "translation": "Солдат до мозга костей"
+          }
+        },
+        "text": "Truly Offensive Soldier"
+      },
+      "mobility": 0.5,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Sarges Gesundheit wird wiederhergestellt, wenn sie zu stark absinkt. Aufstehen und weiterkämpfen, Soldat!"
+            },
+            "es": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Regenera su nivel de salud cuando está bajo."
+            },
+            "fr": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "La santé de Sarge se régénère lorsque son nombre de points de vie est bas. On se relève et on repart au combat, soldat !"
+            },
+            "pt": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Sarge ativa sua função de regeneração quando seus pontos de vida estão baixos. Levante-se e lute, soldado!"
+            },
+            "ru": {
+              "original": "Sarge regenerates health when low on hit points. Get back up and fight soldier!",
+              "translation": "Сержант быстро залечивает раны, когда у него остается мало здоровья. Вставай и возвращайся в бой, солдат!"
+            }
+          },
+          "text": "Sarge regenerates health when low on hit points. Get back up and fight soldier!"
+        },
+        "icon": "passive_longshot_bully",
+        "name": {
+          "data": {
+            "de": {
+              "original": "True Grit ",
+              "translation": "Wahre Hartnäckigkeit"
+            },
+            "es": {
+              "original": "True Grit ",
+              "translation": "Pleno coraje"
+            },
+            "fr": {
+              "original": "True Grit ",
+              "translation": "Second souffle"
+            },
+            "pt": {
+              "original": "True Grit ",
+              "translation": "Coragem Pura"
+            },
+            "ru": {
+              "original": "True Grit ",
+              "translation": "Стойкость"
+            }
+          },
+          "text": "True Grit "
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.75
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_sarge_true_grit"
+    ],
+    "run_speed": 3.25,
+    "skins": [
+      "skin_sarge_stone_s1",
+      "skin_sarge_stone_s2",
+      "skin_sarge_stone_s3",
+      "skin_sarge_stone_s4",
+      "skin_sarge_stone_s5",
+      "skin_sarge_stone_s6"
+    ],
+    "special_devices": [
+      "device_sarge_bomb"
+    ],
+    "sprint_speed": 6.5,
+    "swim_speed": 1.5,
+    "swim_sprint_speed": 3,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Lead Storm"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_leadstorm"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Camo Sandbag"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_sandbag_sarge",
+          "badge_icon_sarge_camo_sandbag"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Patriot"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_patriot"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Beacon Respawn Pad"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_respawn_point_sarge",
+          "badge_icon_sarge_beacon_respawn_pad"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Bandolier"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_sarge_bandolier"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Ammo Box"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_sarge_ammo"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: One Man Army"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_one_man_army"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_sarge_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: In The Army Now"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_in_the_army_now"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Stars & Stripes"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_sarge_stars_and_stripes"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Medal"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_sarge_medal"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Master Sargeant"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_sarge_master_sergeant"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 150,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      },
+      "es": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      },
+      "fr": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      },
+      "pt": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant \"Sarge\" Stone"
+      },
+      "ru": {
+        "original": "Sergeant 'Sarge' Stone",
+        "translation": "Sergeant 'Sarge' Stone"
+      }
+    },
+    "text": "Sergeant 'Sarge' Stone"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/Sergeant",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

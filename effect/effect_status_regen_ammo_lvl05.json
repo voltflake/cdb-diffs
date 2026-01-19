@@ -1,0 +1,31 @@
+{
+  "_id": "effect_status_regen_ammo_lvl05",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "ammo_regen": 1.08333
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_restockammo",
+    "icon_form_type": "square",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericAmmo",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericIconAmmo",
+  "scope": "public",
+  "scores": 15
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_glue",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Slows any hero walking through it.  Use it to trap Heroes in dangerous areas.",
+        "translation": "Verlangsamt ganz schön. Halte damit Gegner in gefährlichen Gebieten gefangen!"
+      },
+      "es": {
+        "original": "Slows any hero walking through it.  Use it to trap Heroes in dangerous areas.",
+        "translation": "Ralentiza a quienes lo pisan. Ideal para atrapar enemigos en áreas peligrosas."
+      },
+      "fr": {
+        "original": "Slows any hero walking through it.  Use it to trap Heroes in dangerous areas.",
+        "translation": "Ralentit tous les héros qui y posent le pied. Permet de piéger des héros dans des zones à risques."
+      },
+      "pt": {
+        "original": "Slows any hero walking through it.  Use it to trap Heroes in dangerous areas.",
+        "translation": "Desacelera qualquer herói que pise nela. Use-a para prender heróis em áreas perigosas."
+      },
+      "ru": {
+        "original": "Slows any hero walking through it.  Use it to trap Heroes in dangerous areas.",
+        "translation": "Замедляет любого проходящего по нему героя. Используй, чтобы заманить противника в ловушку в опасных зонах."
+      }
+    },
+    "text": "Slows any hero walking through it.  Use it to trap Heroes in dangerous areas."
+  },
+  "device_levels": [
+    "block_glue_lvl01",
+    "block_glue_lvl02",
+    "block_glue_lvl03",
+    "block_glue_lvl04",
+    "block_glue_lvl05",
+    "block_glue_lvl06",
+    "block_glue_lvl07",
+    "block_glue_lvl08",
+    "block_glue_lvl09",
+    "block_glue_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_glue",
+  "icon": "block_glue",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Glue",
+        "translation": "Klebstoff"
+      },
+      "es": {
+        "original": "Glue",
+        "translation": "Pegamento"
+      },
+      "fr": {
+        "original": "Glue",
+        "translation": "Bloc adhésif"
+      },
+      "pt": {
+        "original": "Glue",
+        "translation": "Cola"
+      },
+      "ru": {
+        "original": "Glue",
+        "translation": "Клей"
+      }
+    },
+    "text": "Glue"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,124 @@
+{
+  "_id": "gear_sarge_stone_shovel",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "Shovel",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Every soldier's trusty friend, Sarge's tool is for digging, of course, but also building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Er ist der beste Freund eines jeden Soldaten! Nutz Sarges Spaten zum Graben, aber natürlich auch zum Bauen und Zerstören. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "Every soldier's trusty friend, Sarge's tool is for digging, of course, but also building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "Every soldier's trusty friend, Sarge's tool is for digging, of course, but also building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Fidèle allié de tout soldat qui se respecte, l'outil de Sarge vous permet de creuser, construire et attaquer les objectifs. L'action principale (<BINDING_CAST1>) permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "Every soldier's trusty friend, Sarge's tool is for digging, of course, but also building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Companheira fiel de todo soldado, a ferramenta de Sarge serve para cavar, é claro, mas também para construir e destruir objetivos. <BINDING_CAST1> para cavar, <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "Every soldier's trusty friend, Sarge's tool is for digging, of course, but also building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Без саперной лопатки солдат ― не солдат. Есть она и у Sarge. Она нужна ему, чтобы копать, но ей также можно строить и разрушать объекты. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "Every soldier's trusty friend, Sarge's tool is for digging, of course, but also building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_seargent_dig",
+  "killscore_icon": "icon_killscore_trenchtool",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Trench Tool",
+        "translation": "Spaten"
+      },
+      "es": {
+        "original": "Trench Tool",
+        "translation": "Pala"
+      },
+      "fr": {
+        "original": "Trench Tool",
+        "translation": "Truelle"
+      },
+      "pt": {
+        "original": "Trench Tool",
+        "translation": "Pá de Trincheira"
+      },
+      "ru": {
+        "original": "Trench Tool",
+        "translation": "Саперная лопатка"
+      }
+    },
+    "text": "Trench Tool"
+  },
+  "pickup_time": 0.3,
+  "prefab": "trench_tool",
+  "primary_fire_icon": "sargestone_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_melee_common",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.15,
+        "pre_attack_time": 0.15
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "effect_hero_cogwheel_mortar_coal_explosion",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "damage": {
+        "ignore_defences": false,
+        "ignore_invincibility": false,
+        "melee": false,
+        "mining": false,
+        "objective_damage": 0,
+        "player_damage": 80,
+        "world_damage": 80
+      },
+      "impact": "impact_explosion_mortar_block",
+      "radius": 5,
+      "type": "splash_damage"
+    },
+    "type": "on_death"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

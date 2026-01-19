@@ -1,0 +1,72 @@
+{
+  "_id": "loot_crate_uncommon",
+  "appear_audio": "loot/uncommon_appear",
+  "category": "loot_crate",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_lootbox_gold",
+  "hit_audio": "loot/hit",
+  "hits_to_open": 1000,
+  "icon": "shop_chest_gold",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_center_lootbox_gold",
+  "loot_entries": [
+    {
+      "max": 0,
+      "min": 0,
+      "type": "gold",
+      "weight": 1
+    }
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Gold Bounty Block",
+        "translation": "Gold-Beute-Block"
+      },
+      "es": {
+        "original": "Gold Bounty Block",
+        "translation": "Regabloque de oro"
+      },
+      "fr": {
+        "original": "Gold Bounty Block",
+        "translation": "Bloc de butin d'or"
+      },
+      "pt": {
+        "original": "Gold Bounty Block",
+        "translation": "Bloco Premiado Ouro"
+      },
+      "ru": {
+        "original": "Gold Bounty Block",
+        "translation": "Золотой блок наживы"
+      }
+    },
+    "text": "Gold Bounty Block"
+  },
+  "name_plural": {
+    "data": {
+      "de": {
+        "original": "Gold Bounty Blocks",
+        "translation": "Gold-Beute-Blöcke"
+      },
+      "es": {
+        "original": "Gold Bounty Blocks",
+        "translation": "Regabloques de oro"
+      },
+      "fr": {
+        "original": "Gold Bounty Blocks",
+        "translation": "Blocs de butin d'or"
+      },
+      "pt": {
+        "original": "Gold Bounty Blocks",
+        "translation": "Blocos Premiados Ouro"
+      },
+      "ru": {
+        "original": "Gold Bounty Blocks",
+        "translation": "Золотые блоки наживы"
+      }
+    },
+    "text": "Gold Bounty Blocks"
+  },
+  "open_audio": "loot/uncommon_open",
+  "prefab": "Prefabs/LootBox/LootBox_Gold",
+  "rarity": "uncommon",
+  "scope": "public"
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "device_block_crate_mvp",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
+        "translation": "Baublock. Gemacht aus ungehobelten Holzstücken einer alten Scheune, was jedoch nicht bedeutet, dass die Kiste weniger effektiv als die Normalversion ist. Yee Haw!"
+      },
+      "es": {
+        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
+        "translation": "De iguales características que las cajas normales, pese a su aspecto diferente."
+      },
+      "fr": {
+        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
+        "translation": "Bloc de construction. Un bloc brut de décoffrage, fait avec les planches de la grange à foin ! Aussi robuste que les caisses ordinaires. Yee ha !"
+      },
+      "pt": {
+        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
+        "translation": "Bloco de construção. Caixote robusto do bom e velho celeiro. Não parece ser nada pior que os caixotes normais. Iiiiiirrá!"
+      },
+      "ru": {
+        "original": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!",
+        "translation": "Блок. Ящик, сделанный наспех из обшивки со старого сенного амбара. Совершенно нет оснований считать, что он хуже обычных ящиков. Йи-хо!"
+      }
+    },
+    "text": "Building Block. Rough and ready crate made from sidings off the ol’ hay barn. That doesn't seem to have made it any less effective than the normal Crates. Yee haw!"
+  },
+  "device_levels": [
+    "block_crate_mvp"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_crate",
+  "icon": "block_planks_MVP",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Whitewashed Wood Crate",
+        "translation": "Gekalkte Holzkiste"
+      },
+      "es": {
+        "original": "Whitewashed Wood Crate",
+        "translation": "Caja de madera clara"
+      },
+      "fr": {
+        "original": "Whitewashed Wood Crate",
+        "translation": "Caisse en bois blanchi"
+      },
+      "pt": {
+        "original": "Whitewashed Wood Crate",
+        "translation": "Caixote de Madeira Caiada"
+      },
+      "ru": {
+        "original": "Whitewashed Wood Crate",
+        "translation": "Побеленный деревянный ящик"
+      }
+    },
+    "text": "MVP Crate"
+  },
+  "scope": "public"
+}

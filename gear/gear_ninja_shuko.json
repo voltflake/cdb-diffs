@@ -1,0 +1,124 @@
+{
+  "_id": "gear_ninja_shuko",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "NinjaClaws",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Flying fists of fury damage blocks and also build. Use them to take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Diese furios fliegenden Fäuste zerstören Blöcke, können sie jedoch auch errichten. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "Flying fists of fury damage blocks and also build. Use them to take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "Flying fists of fury damage blocks and also build. Use them to take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Des griffes acérées, parfaites pour endommager les blocs mais aussi construire. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "Flying fists of fury damage blocks and also build. Use them to take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Punhos voadores furiosos que causam danos em blocos e também constroem. Use-os para destruir objetivos. <BINDING_CAST1> para cavar, <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "Flying fists of fury damage blocks and also build. Use them to take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Летающие кулаки ярости помогут вам не только разбивать блоки и объекты, но и строить. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "Flying fists of fury damage blocks and also build. Use them to take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_ninja_dig",
+  "killscore_icon": "icon_killscore_ninjaclaws",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Shuko",
+        "translation": "Shuko"
+      },
+      "es": {
+        "original": "Shuko",
+        "translation": "Garras metálicas"
+      },
+      "fr": {
+        "original": "Shuko",
+        "translation": "Griffes shuko"
+      },
+      "pt": {
+        "original": "Shuko",
+        "translation": "Shuko"
+      },
+      "ru": {
+        "original": "Shuko",
+        "translation": "Стальные когти"
+      }
+    },
+    "text": "Shuko"
+  },
+  "pickup_time": 0.3,
+  "prefab": "claws",
+  "primary_fire_icon": "shadow_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_melee_common",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.25,
+        "pre_attack_time": 0.05
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

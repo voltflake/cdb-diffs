@@ -1,0 +1,60 @@
+{
+  "_id": "match_medal_skill_nemesis",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You beat the snobs!",
+        "translation": "Du bist besser als die Snobs!"
+      },
+      "es": {
+        "original": "You beat the snobs!",
+        "translation": "¡Le ganaste a los habilidosos!"
+      },
+      "fr": {
+        "original": "You beat the snobs!",
+        "translation": "Vous avez vaincu les snobs !"
+      },
+      "pt": {
+        "original": "You beat the snobs!",
+        "translation": "Você detonou os esnobes!"
+      },
+      "ru": {
+        "original": "You beat the snobs!",
+        "translation": "Одержана победа над снобами!"
+      }
+    },
+    "text": "You beat the snobs!"
+  },
+  "icon": "medal_skills",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Skill Nemesis",
+        "translation": "Profi-Nemesis"
+      },
+      "es": {
+        "original": "Skill Nemesis",
+        "translation": "Némesis de los diestros"
+      },
+      "fr": {
+        "original": "Skill Nemesis",
+        "translation": "Fléau des experts"
+      },
+      "pt": {
+        "original": "Skill Nemesis",
+        "translation": "Nêmesis de Habilidade"
+      },
+      "ru": {
+        "original": "Skill Nemesis",
+        "translation": "Возмездие ловкачам"
+      }
+    },
+    "text": "Skill Nemesis"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damage_skills": 1,
+    "kill_skills": 20
+  }
+}

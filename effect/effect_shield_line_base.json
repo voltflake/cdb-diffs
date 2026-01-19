@@ -1,0 +1,16 @@
+{
+  "_id": "effect_shield_line_base",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_shield_for_line_base"
+    ],
+    "team": "friendly",
+    "type": "team"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

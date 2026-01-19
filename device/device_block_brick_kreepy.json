@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_brick_kreepy",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. Just as good as the standard Bricks despite the \"krazy\" assortment of colors. ",
+        "translation": "Baublock. So haltbar wie normale Blöcke, jedoch mit ausgefallenen Farben versehen."
+      },
+      "es": {
+        "original": "Building Block. Just as good as the standard Bricks despite the \"krazy\" assortment of colors. ",
+        "translation": "Muy colorido, pero tan duradero y resistente como los ladrillos normales."
+      },
+      "fr": {
+        "original": "Building Block. Just as good as the standard Bricks despite the \"krazy\" assortment of colors. ",
+        "translation": "Bloc de construction. Aussi durable que les briques ordinaires, malgré son côté « de bric et de broc » coloré."
+      },
+      "pt": {
+        "original": "Building Block. Just as good as the standard Bricks despite the \"krazy\" assortment of colors. ",
+        "translation": "Bloco de construção. Tão bom quanto os tijolos padrão, apesar das cores meio \"loukas\"."
+      },
+      "ru": {
+        "original": "Building Block. Just as good as the standard Bricks despite the \"krazy\" assortment of colors. ",
+        "translation": "Блок. Так же хорош, как обычный кирпич, несмотря на безумный подбор цветов. "
+      }
+    },
+    "text": "Building Block. Just as good as the standard Bricks despite the \"krazy\" assortment of colors. "
+  },
+  "device_levels": [
+    "block_brick_kreepy_lvl01",
+    "block_brick_kreepy_lvl02",
+    "block_brick_kreepy_lvl03",
+    "block_brick_kreepy_lvl04",
+    "block_brick_kreepy_lvl05",
+    "block_brick_kreepy_lvl06",
+    "block_brick_kreepy_lvl07",
+    "block_brick_kreepy_lvl08",
+    "block_brick_kreepy_lvl09",
+    "block_brick_kreepy_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_brick",
+  "icon": "block_brick_kreepy",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Multi-Brick",
+        "translation": "Multibausteine"
+      },
+      "es": {
+        "original": "Multi-Brick",
+        "translation": "Ladrillo multicolor"
+      },
+      "fr": {
+        "original": "Multi-Brick",
+        "translation": "Multi-briques"
+      },
+      "pt": {
+        "original": "Multi-Brick",
+        "translation": "Multitijolo"
+      },
+      "ru": {
+        "original": "Multi-Brick",
+        "translation": "Мультикирпич"
+      }
+    },
+    "text": "Multi-Brick"
+  },
+  "scope": "public"
+}

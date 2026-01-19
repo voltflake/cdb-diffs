@@ -1,0 +1,1182 @@
+{
+  "_id": "strings_popup",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "afk_warning_popup": {
+      "data": {
+        "de": {
+          "original": "You have been inactive for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Du warst zu lange inaktiv. Wenn du nicht weiterspielst, wirst du aus dem Match geworfen."
+        },
+        "es": {
+          "original": "You have been inactive for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Te ausentaste demasiado tiempo. Si no vuelves a jugar, te expulsaremos de la partida."
+        },
+        "fr": {
+          "original": "You have been inactive for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Vous êtes inactif depuis trop longtemps. Si vous ne recommencez pas à jouer, vous vous ferez exclure de la partie."
+        },
+        "pt": {
+          "original": "You have been inactive for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Você ficou inativo por tempo demais. Se não voltar a jogar, será removido da partida."
+        },
+        "ru": {
+          "original": "You have been inactive for too long. If you don't resume playing you will be removed from the match.",
+          "translation": "Тебя давно не было видно. Если будешь и дальше сидеть сложа руки, тебя исключат из игры."
+        }
+      },
+      "text": "You have been inactive for too long. If you don't resume playing you will be removed from the match."
+    },
+    "afk_warning_popup_ranked": {
+      "data": {
+        "de": {
+          "original": "You have been inactive for too long. If you don’t resume playing you will be marked as idle and blocked from queueing for matches",
+          "translation": "Du hast zu lange nichts gemacht. Wenn du nicht weiterspielst, wirst du als inaktiv markiert und kannst keiner Warteschleife beitreten."
+        },
+        "es": {
+          "original": "You have been inactive for too long. If you don’t resume playing you will be marked as idle and blocked from queueing for matches",
+          "translation": "Te ausentaste demasiado tiempo. Si no vuelves a jugar, no podrás volver a entrar en futuras listas de espera."
+        },
+        "fr": {
+          "original": "You have been inactive for too long. If you don’t resume playing you will be marked as idle and blocked from queueing for matches",
+          "translation": "Vous êtes inactif depuis trop longtemps. Si vous ne recommencez pas à jouer, vous serez marqué comme inactif et vous ne pourrez plus rejoindre la file d'attente pour participer à d'autres parties."
+        },
+        "pt": {
+          "original": "You have been inactive for too long. If you don’t resume playing you will be marked as idle and blocked from queueing for matches",
+          "translation": "Você ficou inativo por tempo demais. Se não voltar a jogar, será marcado como inativo e bloqueado nas filas para partidas."
+        },
+        "ru": {
+          "original": "You have been inactive for too long. If you don’t resume playing you will be marked as idle and blocked from queueing for matches",
+          "translation": "Ты слишком долго не совершаешь никаких действий. Если ты не возобновишь игру, тебя пометят как бездействующего игрока и лишат возможности становиться в очередь для участия в матчах."
+        }
+      },
+      "text": "You have been inactive for too long. If you don’t resume playing you will be marked as idle and blocked from queueing for matches"
+    },
+    "customgame_backfiller_time_kick": {
+      "data": {
+        "de": {
+          "original": "You were removed from the lobby for as you did not join the match.",
+          "translation": "Du wurdest aus der Lobby entfernt, da du dem Match nicht beigetreten bist."
+        },
+        "es": {
+          "original": "You were removed from the lobby for as you did not join the match.",
+          "translation": "El tiempo para unirte a la partida pasó y debiste abandonar el vestíbulo."
+        },
+        "fr": {
+          "original": "You were removed from the lobby for as you did not join the match.",
+          "translation": "Vous avez été exclu de l'accueil car vous n'avez pas rejoint la partie."
+        },
+        "pt": {
+          "original": "You were removed from the lobby for as you did not join the match.",
+          "translation": "Você foi removido do lobby por não ter entrado na partida."
+        },
+        "ru": {
+          "original": "You were removed from the lobby for as you did not join the match.",
+          "translation": "Тебя удалили из фойе, так как ты не вступаешь в матч."
+        }
+      },
+      "text": "You were removed from the lobby for as you did not join the match."
+    },
+    "customgame_backfiller_time_warning": {
+      "data": {
+        "de": {
+          "original": "You must join the match in the next minute or you will be removed from the lobby. Select your Hero and join the match!",
+          "translation": "Du musst dem Match in der nächsten Minute beitreten, sonst wirst du aus der Lobby entfernt. Wähl deinen Helden und leg los!"
+        },
+        "es": {
+          "original": "You must join the match in the next minute or you will be removed from the lobby. Select your Hero and join the match!",
+          "translation": "¡Tienes un minuto para elegir un personaje y unirte a la partida!"
+        },
+        "fr": {
+          "original": "You must join the match in the next minute or you will be removed from the lobby. Select your Hero and join the match!",
+          "translation": "Si vous ne rejoignez pas la partie dans la prochaine minute, vous allez être exclu de l'accueil. Sélectionnez votre héros et passez à l'attaque !"
+        },
+        "pt": {
+          "original": "You must join the match in the next minute or you will be removed from the lobby. Select your Hero and join the match!",
+          "translation": "Você precisar entrar na partida no próximo minuto para não ser removido do lobby. Selecione seu herói e entre na partida!"
+        },
+        "ru": {
+          "original": "You must join the match in the next minute or you will be removed from the lobby. Select your Hero and join the match!",
+          "translation": "Тебе нужно вступить в игру в течение минуты, или тебе придется покинуть фойе. Выбери героя и вступай в матч!"
+        }
+      },
+      "text": "You must join the match in the next minute or you will be removed from the lobby. Select your Hero and join the match!"
+    },
+    "customgame_returning_to_menu": {
+      "data": {
+        "de": {
+          "original": "Host is creating a new game. Returning to lobby in 5 seconds",
+          "translation": "Ausrichter erstellt neues Match. Rückkehr zur Lobby in 5 Sekunden."
+        },
+        "es": {
+          "original": "Host is creating a new game. Returning to lobby in 5 seconds",
+          "translation": "El anfitrión está creando una partida nueva. Regresarás al vestíbulo en 5 segundos."
+        },
+        "fr": {
+          "original": "Host is creating a new game. Returning to lobby in 5 seconds",
+          "translation": "Création d'une nouvelle partie en cours par l'organisateur. Retour à l'accueil dans 5 secondes."
+        },
+        "pt": {
+          "original": "Host is creating a new game. Returning to lobby in 5 seconds",
+          "translation": "O anfitrião está criando um novo jogo. Retornando ao lobby em 5 segundos."
+        },
+        "ru": {
+          "original": "Host is creating a new game. Returning to lobby in 5 seconds",
+          "translation": "Идет создание новой игры. Возвращение в фойе через 5 секунд"
+        }
+      },
+      "text": "Host is creating a new game. Returning to lobby in 5 seconds"
+    },
+    "customgame_returning_to_menu_owner": {
+      "data": {
+        "de": {
+          "original": "Returning to lobby in 5 seconds",
+          "translation": "Rückkehr zur Lobby in 5 Sekunden"
+        },
+        "es": {
+          "original": "Returning to lobby in 5 seconds",
+          "translation": "Regresarás al vestíbulo en 5 segundos."
+        },
+        "fr": {
+          "original": "Returning to lobby in 5 seconds",
+          "translation": "Retour à l'accueil dans 5 secondes."
+        },
+        "pt": {
+          "original": "Returning to lobby in 5 seconds",
+          "translation": "Retornando ao lobby em 5 segundos."
+        },
+        "ru": {
+          "original": "Returning to lobby in 5 seconds",
+          "translation": "Возвращение в фойе через 5 секунд"
+        }
+      },
+      "text": "Returning to lobby in 5 seconds"
+    },
+    "leaver_first_warning": {
+      "data": {
+        "de": {
+          "original": "It looks like you abandoned the last match you were in, leaving your team-mates to fight on without you at a disadvantage. Playing a match to its conclusion still rewards you with some Gold and XP (even if your team loses). If you continue to abandon matches you may find that your Gold and XP earning drops. If you complete more matches this won't happen.",
+          "translation": "Scheinbar hast du dein letztes Match verfrüht verlassen, weswegen dein Team in Unterzahl einen Nachteil hatte. Beim Abschluss von Matchen erhältst du immer noch Gold und EP (selbst wenn dein Team verliert). Wenn du weiterhin verfrüht Matche verlässt, bekommst du jedoch bald weniger Gold und EP. Schließ Matche ab, um dies zu verhindern."
+        },
+        "es": {
+          "original": "It looks like you abandoned the last match you were in, leaving your team-mates to fight on without you at a disadvantage. Playing a match to its conclusion still rewards you with some Gold and XP (even if your team loses). If you continue to abandon matches you may find that your Gold and XP earning drops. If you complete more matches this won't happen.",
+          "translation": "Abandonaste la última partida y eso perjudicó a tus compañeros porque los dejaste con una persona menos para enfrentar al enemigo. Recuerda que al completar partidas hasta el final ganarás oro y PE, ganes o pierdas. Si sigues abandonando partidas reduciremos esa cantidad de oro y PE que ganes."
+        },
+        "fr": {
+          "original": "It looks like you abandoned the last match you were in, leaving your team-mates to fight on without you at a disadvantage. Playing a match to its conclusion still rewards you with some Gold and XP (even if your team loses). If you continue to abandon matches you may find that your Gold and XP earning drops. If you complete more matches this won't happen.",
+          "translation": "Il semble que vous avez abandonné votre dernière partie et laissé vos coéquipiers se débrouiller sans vous. En terminant une partie, vous recevrez toujours des lingots d'or et de l'XP, même en cas de défaite. Si vous continuez à abandonner des parties, vos gains de lingots et d'XP diminueront. Pour éviter cela, jouez vos parties jusqu'au bout."
+        },
+        "pt": {
+          "original": "It looks like you abandoned the last match you were in, leaving your team-mates to fight on without you at a disadvantage. Playing a match to its conclusion still rewards you with some Gold and XP (even if your team loses). If you continue to abandon matches you may find that your Gold and XP earning drops. If you complete more matches this won't happen.",
+          "translation": "Parece que você abandonou a última partida que jogou, deixando seus companheiros em desvantagem. Jogar uma partida até o fim lhe dá ouro e EXP (mesmo se sua equipe perder). Se continuar a abandonar partidas, seu ganho de ouro e EXP pode cair. Se completar mais partidas, isso não vai acontecer."
+        },
+        "ru": {
+          "original": "It looks like you abandoned the last match you were in, leaving your team-mates to fight on without you at a disadvantage. Playing a match to its conclusion still rewards you with some Gold and XP (even if your team loses). If you continue to abandon matches you may find that your Gold and XP earning drops. If you complete more matches this won't happen.",
+          "translation": "Похоже, ты покинул последний матч, в результате чего твоим товарищам по команде пришлось сражаться без тебя в меньшинстве. Игра в матче до самого конца все равно позволяет заработать золото и опыт (даже если твоя команда проигрывает). Если ты продолжишь покидать матчи, то количество золота и опыта, зарабатываемых тобой, может снизиться. Если ты будешь играть в матчах до конца, этого не случится."
+        }
+      },
+      "text": "It looks like you abandoned the last match you were in, leaving your team-mates to fight on without you at a disadvantage. Playing a match to its conclusion still rewards you with some Gold and XP (even if your team loses). If you continue to abandon matches you may find that your Gold and XP earning drops. If you complete more matches this won't happen."
+    },
+    "leaver_punishment": {
+      "data": {
+        "de": {
+          "original": "You have abandoned too many matches recently. Your Gold and XP earning will be decreased by 50%. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. Successfully completing matches will return your Gold and XP earning to their normal rates.",
+          "translation": "Du hast kürzlich zu viele Matche verlassen und erhältst nun 50 % weniger Gold und EP. Ein Warnsymbol wurde neben deinem Namen unten links auf der Startseite und den Spielfenstern hinzugefügt. Wenn du genug Matche abgeschlossen hast, bekommst du wieder die normale Menge an Gold und EP."
+        },
+        "es": {
+          "original": "You have abandoned too many matches recently. Your Gold and XP earning will be decreased by 50%. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. Successfully completing matches will return your Gold and XP earning to their normal rates.",
+          "translation": "Abandonaste numerosas partidas y a partir de ahora ganarás la mitad del oro y los PE que te correspondan. También añadimos un símbolo de advertencia junto a tu nombre de usuario en la esquina inferior izquierda de la pantalla de inicio. Completa partidas hasta el final para quitar la sanción y volver a ganar el total de oro y PE que te corresponda."
+        },
+        "fr": {
+          "original": "You have abandoned too many matches recently. Your Gold and XP earning will be decreased by 50%. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. Successfully completing matches will return your Gold and XP earning to their normal rates.",
+          "translation": "Vous avez abandonné un trop grand nombre de parties en cours récemment. Vos gains de lingots d'or et d'XP ont été diminués de 50 %. Une icône d'avertissement a été ajoutée à votre pseudo dans le coin inférieur gauche des écrans d'accueil et de jeu. Si vous terminez plusieurs parties sans les quitter, vos gains de lingots et d'XP reviendront à la normale."
+        },
+        "pt": {
+          "original": "You have abandoned too many matches recently. Your Gold and XP earning will be decreased by 50%. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. Successfully completing matches will return your Gold and XP earning to their normal rates.",
+          "translation": "Você abandonou partidas demais recentemente. Seu ganho de ouro e EXP será reduzido em 50%. Um ícone de aviso foi adicionado ao seu Nome de Jogador no canto inferior esquerdo das telas Inicial e Jogar. Se você completar partidas, o seu ganho de ouro e EXP voltará ao normal."
+        },
+        "ru": {
+          "original": "You have abandoned too many matches recently. Your Gold and XP earning will be decreased by 50%. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. Successfully completing matches will return your Gold and XP earning to their normal rates.",
+          "translation": "В последнее время ты покинул слишком много матчей. Зарабатываемые тобой золото и опыт будут снижены на 50%. Рядом с твоим именем игрока в левой нижней части главной страницы и экрана игры добавлен значок предупреждения. Игра в матчах до конца позволит зарабатывать золото и опыт в нормальном объеме."
+        }
+      },
+      "text": "You have abandoned too many matches recently. Your Gold and XP earning will be decreased by 50%. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. Successfully completing matches will return your Gold and XP earning to their normal rates."
+    },
+    "leaver_punishment_removal": {
+      "data": {
+        "de": {
+          "original": "You have now successfully completed enough matches to remove your abandonment penalty. You are once again earning the normal amount of Gold and XP again. Keep it up to avoid being penalised again!",
+          "translation": "Du hast genügend Matche abgeschlossen, damit die Strafe entfernt wird. Du erhältst nun wieder die normale Menge an Gold und EP. Mach so weiter, um die Strafe in Zukunft zu vermeiden!"
+        },
+        "es": {
+          "original": "You have now successfully completed enough matches to remove your abandonment penalty. You are once again earning the normal amount of Gold and XP again. Keep it up to avoid being penalised again!",
+          "translation": "Completaste partidas suficientes para quitar la sanción por abandono de partidas. A partir de ahora volverás a ganar el total de oro y PE que te corresponda. ¡No dejes que te sancionen otra vez!"
+        },
+        "fr": {
+          "original": "You have now successfully completed enough matches to remove your abandonment penalty. You are once again earning the normal amount of Gold and XP again. Keep it up to avoid being penalised again!",
+          "translation": "Comme vous avez terminé un nombre suffisant de parties, votre pénalité d'abandon a été levée. Vos gains de lingots d'or et d'XP sont revenus à la normale. Faites attention à ne pas recevoir un autre avertissement !"
+        },
+        "pt": {
+          "original": "You have now successfully completed enough matches to remove your abandonment penalty. You are once again earning the normal amount of Gold and XP again. Keep it up to avoid being penalised again!",
+          "translation": "Você completou partidas suficientes para remover a penalidade de abandono. Você vai ganhar a quantidade normal de ouro e EXP novamente. Continue assim para evitar outras penalidades!"
+        },
+        "ru": {
+          "original": "You have now successfully completed enough matches to remove your abandonment penalty. You are once again earning the normal amount of Gold and XP again. Keep it up to avoid being penalised again!",
+          "translation": "Благодаря игре до конца в достаточном количестве матчей твой штраф снят. Ты снова будешь зарабатывать золото и опыт в нормальном объеме. Продолжай в том же духе, чтобы не получить штраф еще раз!"
+        }
+      },
+      "text": "You have now successfully completed enough matches to remove your abandonment penalty. You are once again earning the normal amount of Gold and XP again. Keep it up to avoid being penalised again!"
+    },
+    "leaver_warning": {
+      "data": {
+        "de": {
+          "original": "You have abandoned a number of matches recently. If you continue to abandon your team-mates you can end up earning less Gold and XP. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. If you successfully complete matches without abandoning them this warning will be removed.",
+          "translation": "Du hast kürzlich eine Reihe an Matchen verlassen. Wenn du deine Teamkollegen weiterhin im Stich lässt, erhältst du irgendwann weniger Gold und EP. Ein Warnsymbol wurde neben deinem Namen unten links auf der Startseite und den Spielfenstern hinzugefügt. Wenn du genug Matche abschließt, wird die Warnung wieder entfernt."
+        },
+        "es": {
+          "original": "You have abandoned a number of matches recently. If you continue to abandon your team-mates you can end up earning less Gold and XP. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. If you successfully complete matches without abandoning them this warning will be removed.",
+          "translation": "Abandonaste numerosas partidas y eso perjudicó a tus compañeros porque los dejaste con una persona menos para enfrentar al enemigo. Añadimos un símbolo de advertencia junto a tu nombre de usuario en la esquina inferior izquierda de la pantalla de inicio. Completa partidas hasta el final para quitar dicha advertencia."
+        },
+        "fr": {
+          "original": "You have abandoned a number of matches recently. If you continue to abandon your team-mates you can end up earning less Gold and XP. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. If you successfully complete matches without abandoning them this warning will be removed.",
+          "translation": "Vous avez abandonné plusieurs parties en cours récemment. Si vous continuez à abandonner vos coéquipiers, vous gagnerez moins de lingots et d'XP. Une icône d'avertissement a été ajoutée à votre pseudo dans le coin inférieur gauche des écrans d'accueil et de jeu. Si vous terminez plusieurs parties sans les quitter, cette icône disparaîtra."
+        },
+        "pt": {
+          "original": "You have abandoned a number of matches recently. If you continue to abandon your team-mates you can end up earning less Gold and XP. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. If you successfully complete matches without abandoning them this warning will be removed.",
+          "translation": "Você abandonou várias partidas recentemente. Se continuar a abandonar seus companheiros, você pode acabar ganhando menos ouro e EXP. Um ícone de aviso foi adicionado ao seu Nome de Jogador no canto inferior esquerdo das telas Inicial e Jogar. Se completar partidas sem abandoná-las, o aviso será removido."
+        },
+        "ru": {
+          "original": "You have abandoned a number of matches recently. If you continue to abandon your team-mates you can end up earning less Gold and XP. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. If you successfully complete matches without abandoning them this warning will be removed.",
+          "translation": "В последнее время ты покинул несколько матчей. Если ты продолжишь оставлять своих товарищей по команде, то будешь зарабатывать меньше золота и опыта. Рядом с твоим именем игрока в левой нижней части главной страницы и экрана игры добавлен значок предупреждения. Если ты будешь играть в матчах до конца и не покидать их, это предупреждение будет удалено."
+        }
+      },
+      "text": "You have abandoned a number of matches recently. If you continue to abandon your team-mates you can end up earning less Gold and XP. A warning icon has been added next to your Player Name in the lower left of the Home and Play screens. If you successfully complete matches without abandoning them this warning will be removed."
+    },
+    "match_force_closed": {
+      "data": {
+        "de": {
+          "original": "[DRAFT]Time out on loading in to arena.",
+          "translation": "[DRAFT]Time out on loading in to arena."
+        },
+        "es": {
+          "original": "[DRAFT]Time out on loading in to arena.",
+          "translation": "[DRAFT] Se excedió el tiempo de espera al cargar el escenario."
+        },
+        "fr": {
+          "original": "[DRAFT]Time out on loading in to arena.",
+          "translation": "[DRAFT]Expiration du délai de chargement de l'arène."
+        },
+        "pt": {
+          "original": "[DRAFT]Time out on loading in to arena.",
+          "translation": "[DRAFT]Tempo limite atingido ao carregar a arena."
+        },
+        "ru": {
+          "original": "[DRAFT]Time out on loading in to arena.",
+          "translation": "[DRAFT] Задержка при загрузке арены."
+        }
+      },
+      "text": "[DRAFT]Time out on loading in to arena."
+    },
+    "match_kicked_antihack_popup": {
+      "data": {
+        "de": {
+          "original": "You have been removed from the match.",
+          "translation": "Du wurdest aus dem Match geworfen."
+        },
+        "es": {
+          "original": "You have been removed from the match.",
+          "translation": "Te expulsaron de la partida."
+        },
+        "fr": {
+          "original": "You have been removed from the match.",
+          "translation": "Vous vous êtes fait exclure de la partie."
+        },
+        "pt": {
+          "original": "You have been removed from the match.",
+          "translation": "Você foi removido da partida."
+        },
+        "ru": {
+          "original": "You have been removed from the match.",
+          "translation": "Тебя исключили из матча."
+        }
+      },
+      "text": "You have been removed from the match."
+    },
+    "match_kicked_inactivity_popup": {
+      "data": {
+        "de": {
+          "original": "You have been kicked from match for inactivity.",
+          "translation": "Du wurdest wegen Inaktivität aus dem Match geworfen."
+        },
+        "es": {
+          "original": "You have been kicked from match for inactivity.",
+          "translation": "Te expulsaron de la partida por inactividad."
+        },
+        "fr": {
+          "original": "You have been kicked from match for inactivity.",
+          "translation": "Vous vous êtes fait exclure de la partie pour cause d'inactivité."
+        },
+        "pt": {
+          "original": "You have been kicked from match for inactivity.",
+          "translation": "Você foi expulso da partida por inatividade."
+        },
+        "ru": {
+          "original": "You have been kicked from match for inactivity.",
+          "translation": "Тебя исключили из матча за неактивность."
+        }
+      },
+      "text": "You have been kicked from match for inactivity."
+    },
+    "popup_cancel": {
+      "data": {
+        "de": {
+          "original": "Cancel",
+          "translation": "Abbrechen"
+        },
+        "es": {
+          "original": "Cancel",
+          "translation": "Cancelar"
+        },
+        "fr": {
+          "original": "Cancel",
+          "translation": "Annuler"
+        },
+        "pt": {
+          "original": "Cancel",
+          "translation": "Cancelar"
+        },
+        "ru": {
+          "original": "Cancel",
+          "translation": "Отмена"
+        }
+      },
+      "text": "Cancel"
+    },
+    "popup_challenge_daily_beat_friend": {
+      "data": {
+        "de": {
+          "original": "You beat <FRIEND_NAME>!",
+          "translation": "Du hast <FRIEND_NAME> besiegt!"
+        },
+        "es": {
+          "original": "You beat <FRIEND_NAME>!",
+          "translation": "¡Venciste a <FRIEND_NAME>!"
+        },
+        "fr": {
+          "original": "You beat <FRIEND_NAME>!",
+          "translation": "Vous avez battu <FRIEND_NAME> !"
+        },
+        "pt": {
+          "original": "You beat <FRIEND_NAME>!",
+          "translation": "Você derrotou <FRIEND_NAME>!"
+        },
+        "ru": {
+          "original": "You beat <FRIEND_NAME>!",
+          "translation": "<FRIEND_NAME> проиграл тебе!"
+        }
+      },
+      "text": "You beat <FRIEND_NAME>!"
+    },
+    "popup_challenge_daily_complete": {
+      "data": {
+        "de": {
+          "original": "Daily Challenge completed. You earned <REWARD> of a possible <TOTAL_REWARD> Gold Bars and <DUST_REWARD> of a possible <TOTAL_DUST_REWARD> <DUST_NAME> Dust.",
+          "translation": "Tagesherausforderung abgeschlossen! Du hast <REWARD>/<TOTAL_REWARD> der möglichen Goldbarren und <DUST_REWARD>/<TOTAL_DUST_REWARD> <DUST_NAME> erhalten."
+        },
+        "es": {
+          "original": "Daily Challenge completed. You earned <REWARD> of a possible <TOTAL_REWARD> Gold Bars and <DUST_REWARD> of a possible <TOTAL_DUST_REWARD> <DUST_NAME> Dust.",
+          "translation": "Completaste el desafío diario y recibes <REWARD> barras de oro de un total posible de <TOTAL_REWARD> y <DUST_REWARD> partes de polvo de <DUST_NAME> de un total posible de <TOTAL_DUST_REWARD>."
+        },
+        "fr": {
+          "original": "Daily Challenge completed. You earned <REWARD> of a possible <TOTAL_REWARD> Gold Bars and <DUST_REWARD> of a possible <TOTAL_DUST_REWARD> <DUST_NAME> Dust.",
+          "translation": "Défi quotidien accompli ! Vous avez gagné : <REWARD>/<TOTAL_REWARD> lingots d'or et <DUST_REWARD>/<TOTAL_DUST_REWARD> grains de poussière de <DUST_NAME>."
+        },
+        "pt": {
+          "original": "Daily Challenge completed. You earned <REWARD> of a possible <TOTAL_REWARD> Gold Bars and <DUST_REWARD> of a possible <TOTAL_DUST_REWARD> <DUST_NAME> Dust.",
+          "translation": "Desafio Diário concluído. Você ganhou <REWARD> de <TOTAL_REWARD> Barras de Ouro possíveis e <DUST_REWARD> de <TOTAL_DUST_REWARD> unidades possíveis de Poeira de <DUST_NAME>."
+        },
+        "ru": {
+          "original": "Daily Challenge completed. You earned <REWARD> of a possible <TOTAL_REWARD> Gold Bars and <DUST_REWARD> of a possible <TOTAL_DUST_REWARD> <DUST_NAME> Dust.",
+          "translation": "Ежедневное задание выполнено. Награда — <REWARD> из максимально возможных <TOTAL_REWARD> золотых слитков, и <DUST_REWARD> из возможного количества пыли, равного <TOTAL_DUST_REWARD>."
+        }
+      },
+      "text": "Daily Challenge completed. You earned <REWARD> of a possible <TOTAL_REWARD> Gold Bars and <DUST_REWARD> of a possible <TOTAL_DUST_REWARD> <DUST_NAME> Dust."
+    },
+    "popup_challenge_daily_didnt_beat_friend": {
+      "data": {
+        "de": {
+          "original": "You did not beat <FRIEND_NAME>.",
+          "translation": "Du hast <FRIEND_NAME> nicht besiegt."
+        },
+        "es": {
+          "original": "You did not beat <FRIEND_NAME>.",
+          "translation": "No venciste a <FRIEND_NAME>."
+        },
+        "fr": {
+          "original": "You did not beat <FRIEND_NAME>.",
+          "translation": "Vous n'avez pas battu <FRIEND_NAME>."
+        },
+        "pt": {
+          "original": "You did not beat <FRIEND_NAME>.",
+          "translation": "Você não derrotou <FRIEND_NAME>."
+        },
+        "ru": {
+          "original": "You did not beat <FRIEND_NAME>.",
+          "translation": "<FRIEND_NAME> выиграл у тебя."
+        }
+      },
+      "text": "You did not beat <FRIEND_NAME>."
+    },
+    "popup_device_level_reset_migration": {
+      "data": {
+        "de": {
+          "original": "We've made some big changes to the Block Levelling system based on your feedback on how to make the Blocks more interesting as they increase in level. Make sure you go and check it out!\nAs a result of these changes we've refunded Gold or Dust that you had spent on levelling up Blocks so that you can choose which ones to concentrate on.\nWhat are you waiting for? Go and level your Blocks up, then get in to a match with them!",
+          "translation": "Basierend auf Spieler-Feedback haben wir gravierende Änderungen am Block-Hochstufungssystem vorgenommen, um die Blöcke mit steigenden Stufen interessanter zu machen. Schau auf jeden Fall mal rein!\nAufgrund dieser Änderungen haben wir allen Spielern Gold oder Kies zurückerstattet, die zum Hochstufen verwendet wurden, damit sie sich aussuchen können, auf welche Blöcke sie sich konzentrieren wollen.\nWorauf wartest du noch? Stuf deine Blöcke auf und probier sie direkt in einem Match aus!"
+        },
+        "es": {
+          "original": "We've made some big changes to the Block Levelling system based on your feedback on how to make the Blocks more interesting as they increase in level. Make sure you go and check it out!\nAs a result of these changes we've refunded Gold or Dust that you had spent on levelling up Blocks so that you can choose which ones to concentrate on.\nWhat are you waiting for? Go and level your Blocks up, then get in to a match with them!",
+          "translation": "Hemos implementado grandes cambios en el sistema de progreso de bloques tras evaluar las sugerencias que nos enviaron.\nEs por eso que te rembolsamos el oro y polvo que hayas gastado en los bloques para que puedas elegir en cuáles prefieres concentrarte.\n¿Qué estás esperando? ¡Sube de nivel tus bloques y úsalos en las partidas!"
+        },
+        "fr": {
+          "original": "We've made some big changes to the Block Levelling system based on your feedback on how to make the Blocks more interesting as they increase in level. Make sure you go and check it out!\nAs a result of these changes we've refunded Gold or Dust that you had spent on levelling up Blocks so that you can choose which ones to concentrate on.\nWhat are you waiting for? Go and level your Blocks up, then get in to a match with them!",
+          "translation": "Suite à vos commentaires, nous avons implémenté d'importants changements au système d'amélioration des blocs afin de les rendre plus intéressants à mesure qu'ils gagnent en niveaux. Allez vite y jeter un œil !\nEn raison de ces changements, nous allons vous rendre les lingots d'or et les grains de poussière dépensés pour améliorer vos blocs pour que vous puissiez vous concentrez sur vos blocs favoris.\n.Qu'est-ce que vous attendez ? Filez améliorer vos blocs et foncez jouer une partie !"
+        },
+        "pt": {
+          "original": "We've made some big changes to the Block Levelling system based on your feedback on how to make the Blocks more interesting as they increase in level. Make sure you go and check it out!\nAs a result of these changes we've refunded Gold or Dust that you had spent on levelling up Blocks so that you can choose which ones to concentrate on.\nWhat are you waiting for? Go and level your Blocks up, then get in to a match with them!",
+          "translation": "Fizemos grandes mudanças no sistema de Nível de Blocos com base no feedback recebido sobre como tornar os Blocos mais interessantes conforme eles aumentam de nível. Não se esqueça de conferir!\nComo resultado dessas mudanças, nós reembolsamos todo o Ouro e toda a Poeira gastos para subir seus Blocos de nível, para que você decida em quais Blocos deseja se concentrar.\nO que você está esperando? Aumente seus Blocos de nível e entre em uma partida!"
+        },
+        "ru": {
+          "original": "We've made some big changes to the Block Levelling system based on your feedback on how to make the Blocks more interesting as they increase in level. Make sure you go and check it out!\nAs a result of these changes we've refunded Gold or Dust that you had spent on levelling up Blocks so that you can choose which ones to concentrate on.\nWhat are you waiting for? Go and level your Blocks up, then get in to a match with them!",
+          "translation": "Благодаря вашим отзывам мы серьезно изменили систему повышения уровней блоков. Теперь блоки будут становиться интереснее с каждым новым уровнем. Убедитесь в этом сами!\nПри этом мы возвращаем вам пыль и золото, потраченные на повышение уровней ваших блоков, чтобы вы могли заново вложить их в любимые блоки.\nТак чего же вы ждете? Повышайте уровни блоков и берите их с собой в матчи!"
+        }
+      },
+      "text": "We've made some big changes to the Block Levelling system based on your feedback on how to make the Blocks more interesting as they increase in level. Make sure you go and check it out!\nAs a result of these changes we've refunded Gold or Dust that you had spent on levelling up Blocks so that you can choose which ones to concentrate on.\nWhat are you waiting for? Go and level your Blocks up, then get in to a match with them!"
+    },
+    "popup_dont_ask_again": {
+      "data": {
+        "de": {
+          "original": "Don't ask me about this again.",
+          "translation": "Ich möchte nicht erneut gefragt werden."
+        },
+        "es": {
+          "original": "Don't ask me about this again.",
+          "translation": "No me vuelvan a preguntar."
+        },
+        "fr": {
+          "original": "Don't ask me about this again.",
+          "translation": "Ne plus me le demander."
+        },
+        "pt": {
+          "original": "Don't ask me about this again.",
+          "translation": "Não perguntar novamente."
+        },
+        "ru": {
+          "original": "Don't ask me about this again.",
+          "translation": "Не задавайте больше этот вопрос."
+        }
+      },
+      "text": "Don't ask me about this again."
+    },
+    "popup_game_mode_closed_ranked": {
+      "data": {
+        "de": {
+          "original": "Ranked mode is not currently available and you have been removed from the queue. Ranked mode is only enabled during peak times.",
+          "translation": "Die Liga ist momentan nicht verfügbar. Du wurdest aus der Warteschleife entfernt. Die Liga läuft nur zu Hauptzeiten."
+        },
+        "es": {
+          "original": "Ranked mode is not currently available and you have been removed from the queue. Ranked mode is only enabled during peak times.",
+          "translation": "El modo clasificatorio no está disponible en este momento y saliste de la lista de espera. El modo clasificatorio sólo está disponible durante la hora pico."
+        },
+        "fr": {
+          "original": "Ranked mode is not currently available and you have been removed from the queue. Ranked mode is only enabled during peak times.",
+          "translation": "Le mode classé n'est pas disponible pour le moment et vous avez donc été enlevé de la file d'attente. Le mode classé n'est disponible qu'à certaines heures."
+        },
+        "pt": {
+          "original": "Ranked mode is not currently available and you have been removed from the queue. Ranked mode is only enabled during peak times.",
+          "translation": "O Modo Classificatório não está disponível no momento, e você foi retirado da fila. O Modo Classificatório só fica ativado nos horários de pico."
+        },
+        "ru": {
+          "original": "Ranked mode is not currently available and you have been removed from the queue. Ranked mode is only enabled during peak times.",
+          "translation": "Ранговый матч сейчас недоступен, поэтому тебя удалили из очереди. Ранговый режим активируется только в пиковое время."
+        }
+      },
+      "text": "Ranked mode is not currently available and you have been removed from the queue. Ranked mode is only enabled during peak times."
+    },
+    "popup_hero_switch_warning": {
+      "data": {
+        "de": {
+          "original": "If you switch Heroes, all your Role and Hero Blocks will be destroyed",
+          "translation": "Beim Heldenwechsel werden alle deine Heldenblöcke und Spezialblöcke zerstört."
+        },
+        "es": {
+          "original": "If you switch Heroes, all your Role and Hero Blocks will be destroyed",
+          "translation": "Si cambias de personaje, perderás todos los bloques propios de tu personaje y tu rol."
+        },
+        "fr": {
+          "original": "If you switch Heroes, all your Role and Hero Blocks will be destroyed",
+          "translation": "Si vous changez de héros, tous les blocs spéciaux et uniques posés seront détruits."
+        },
+        "pt": {
+          "original": "If you switch Heroes, all your Role and Hero Blocks will be destroyed",
+          "translation": "Se você trocar de herói, todos os seus blocos de função e de herói serão destruídos"
+        },
+        "ru": {
+          "original": "If you switch Heroes, all your Role and Hero Blocks will be destroyed",
+          "translation": "Если поменяешь героя, все твои специальные и особые блоки будут уничтожены."
+        }
+      },
+      "text": "If you switch Heroes, all your Role and Hero Blocks will be destroyed"
+    },
+    "popup_join_game_in_progress": {
+      "data": {
+        "de": {
+          "original": "Do you want to join games in progress? You will receive a \"Reinforcement Bonus\" at the end of the match if you do so.",
+          "translation": "Möchtest du bereits laufenden Matchen beitreten? Am Ende des Matches erhältst du dafür einen 'Verstärkungsbonus'."
+        },
+        "es": {
+          "original": "Do you want to join games in progress? You will receive a \"Reinforcement Bonus\" at the end of the match if you do so.",
+          "translation": "¿Quieres unirte a otras partidas en curso? Si lo haces, recibirás una bonificación al final de la partida."
+        },
+        "fr": {
+          "original": "Do you want to join games in progress? You will receive a \"Reinforcement Bonus\" at the end of the match if you do so.",
+          "translation": "Voulez-vous rejoindre des parties en cours ? Vous recevrez un bonus du renfort à la fin de la partie si vous acceptez."
+        },
+        "pt": {
+          "original": "Do you want to join games in progress? You will receive a \"Reinforcement Bonus\" at the end of the match if you do so.",
+          "translation": "Você quer entrar em partidas em andamento? Você receberá um \"Bônus de Reforço\" no final da partida se fizer isso."
+        },
+        "ru": {
+          "original": "Do you want to join games in progress? You will receive a \"Reinforcement Bonus\" at the end of the match if you do so.",
+          "translation": "Хочешь присоединяться к текущим играм? При этом в конце матча ты получишь «Бонус подкрепления»."
+        }
+      },
+      "text": "Do you want to join games in progress? You will receive a \"Reinforcement Bonus\" at the end of the match if you do so."
+    },
+    "popup_league_from": {
+      "data": {
+        "de": {
+          "original": "You have moved from:",
+          "translation": "Dein Rang ändert sich von:"
+        },
+        "es": {
+          "original": "You have moved from:",
+          "translation": "Tu puesto anterior y tu puesto actual:"
+        },
+        "fr": {
+          "original": "You have moved from:",
+          "translation": "Vous passez du rang :"
+        },
+        "pt": {
+          "original": "You have moved from:",
+          "translation": "Você passou de:"
+        },
+        "ru": {
+          "original": "You have moved from:",
+          "translation": "Осуществлен переход:"
+        }
+      },
+      "text": "You have moved from:"
+    },
+    "popup_league_joined": {
+      "data": {
+        "de": {
+          "original": "Congratulations on reaching Bronze Tier. After each match earn League Points (LP) and move up the ranks! How high can you climb? ",
+          "translation": "Glückwunsch zum Bronzerang. Nach jedem Match bekommst du Ligapunkte (LP) und steigst in den Rängen hoch! Wie weit nach oben schaffst du es?"
+        },
+        "es": {
+          "original": "Congratulations on reaching Bronze Tier. After each match earn League Points (LP) and move up the ranks! How high can you climb? ",
+          "translation": "¡Bien hecho! ¡Alcanzaste la categoría bronce! Luego de cada partida ganarás puntos de liga que te permitirán trepar a lo más alto de la tabla de posiciones. ¡Sigue avanzando!"
+        },
+        "fr": {
+          "original": "Congratulations on reaching Bronze Tier. After each match earn League Points (LP) and move up the ranks! How high can you climb? ",
+          "translation": "Félicitations, vous avez atteint le rang Bronze ! Après chaque partie, remportez des points de ligue (LP) et grimpez les échelons ! Jusqu'où irez-vous ?"
+        },
+        "pt": {
+          "original": "Congratulations on reaching Bronze Tier. After each match earn League Points (LP) and move up the ranks! How high can you climb? ",
+          "translation": "Parabéns por chegar ao Escalão Bronze. Ganhe Pontos de Liga (PL) a cada partida e melhore sua classificação! Até onde você conseguirá chegar?"
+        },
+        "ru": {
+          "original": "Congratulations on reaching Bronze Tier. After each match earn League Points (LP) and move up the ranks! How high can you climb? ",
+          "translation": "Ты уже на бронзовом уровне — поздравляем! После каждого матча зарабатывай очки лиги (LP) и повышай ранг! Как высоко ты сможешь добраться? "
+        }
+      },
+      "text": "Congratulations on reaching Bronze Tier. After each match earn League Points (LP) and move up the ranks! How high can you climb? "
+    },
+    "popup_league_rank_down": {
+      "data": {
+        "de": {
+          "original": "RANK DOWN!",
+          "translation": "ABGESTIEGEN!"
+        },
+        "es": {
+          "original": "RANK DOWN!",
+          "translation": "¡BAJASTE DE NIVEL!"
+        },
+        "fr": {
+          "original": "RANK DOWN!",
+          "translation": "RANG INFÉRIEUR"
+        },
+        "pt": {
+          "original": "RANK DOWN!",
+          "translation": "REBAIXADO!"
+        },
+        "ru": {
+          "original": "RANK DOWN!",
+          "translation": "РАНГ ПОНИЖЕН!"
+        }
+      },
+      "text": "RANK DOWN!"
+    },
+    "popup_league_rank_up": {
+      "data": {
+        "de": {
+          "original": "RANK UP!",
+          "translation": "AUFGESTIEGEN!"
+        },
+        "es": {
+          "original": "RANK UP!",
+          "translation": "¡SUBISTE DE NIVEL!"
+        },
+        "fr": {
+          "original": "RANK UP!",
+          "translation": "RANG SUPÉRIEUR !"
+        },
+        "pt": {
+          "original": "RANK UP!",
+          "translation": "PROMOVIDO!"
+        },
+        "ru": {
+          "original": "RANK UP!",
+          "translation": "РАНГ ПОВЫШЕН!"
+        }
+      },
+      "text": "RANK UP!"
+    },
+    "popup_league_reached_gold": {
+      "data": {
+        "de": {
+          "original": "Congratulations on reaching Gold Tier! You can both gain and lose League Points (LP), but you can never move down a tier! Are you ready to go Pro?",
+          "translation": "Glückwunsch zum Goldrang! Du kannst beim Spielen Ligapunkte (LP) gewinnen und verlieren, jedoch wirst du nie im Rang heruntergestuft! Schaffst du es zum Pro?"
+        },
+        "es": {
+          "original": "Congratulations on reaching Gold Tier! You can both gain and lose League Points (LP), but you can never move down a tier! Are you ready to go Pro?",
+          "translation": "¡Bien hecho! ¡Alcanzaste la categoría oro! A partir de ahora ganarás o perderás puntos de liga de acuerdo con tus resultados pero no descenderás de categoría. ¡Sigue avanzando!"
+        },
+        "fr": {
+          "original": "Congratulations on reaching Gold Tier! You can both gain and lose League Points (LP), but you can never move down a tier! Are you ready to go Pro?",
+          "translation": "Félicitations, vous avez atteint le rang Or ! Vous pouvez remporter ou perdre des points de ligue (LP), mais ne pourrez plus passer au rang inférieur ! Prêt à passer au rang Pro ?"
+        },
+        "pt": {
+          "original": "Congratulations on reaching Gold Tier! You can both gain and lose League Points (LP), but you can never move down a tier! Are you ready to go Pro?",
+          "translation": "Parabéns por chegar ao Escalão Ouro! Você pode ganhar e perder Pontos de Liga (PL), mas não pode ser rebaixado para um escalão inferior! Está pronto para virar Profissional?"
+        },
+        "ru": {
+          "original": "Congratulations on reaching Gold Tier! You can both gain and lose League Points (LP), but you can never move down a tier! Are you ready to go Pro?",
+          "translation": "Ты уже на золотом уровне — поздравляем! Здесь всё по-взрослому: очки не только прибавляются, но и отнимаются. Не волнуйся, твой уровень останется прежним, так что вперед — пора становиться профи."
+        }
+      },
+      "text": "Congratulations on reaching Gold Tier! You can both gain and lose League Points (LP), but you can never move down a tier! Are you ready to go Pro?"
+    },
+    "popup_league_reached_pro": {
+      "data": {
+        "de": {
+          "original": "Congratulations on reaching Pro! You are among the best Block N Load players around! You can still gain and lose League Points (LP) but you can't get knocked out of Pro. Can you make it to the top?",
+          "translation": "Glückwunsch, du bist ein voller Pro! Du bist einer der besten Spieler von Block N Load überhaupt! Du kannst Ligapunkte (LP) immer noch gewinnen und verlieren, deinen Status als Pro verlierst du dabei jedoch nicht. Schaffst du es ganz an die Spitze?"
+        },
+        "es": {
+          "original": "Congratulations on reaching Pro! You are among the best Block N Load players around! You can still gain and lose League Points (LP) but you can't get knocked out of Pro. Can you make it to the top?",
+          "translation": "¡Bien hecho! ¡Alcanzaste la categoría Pro! ¡Ya estás entre los mejores jugadores del mundo! Seguirás ganando y perdiendo puntos de liga, pero ya no descenderás de esta categoría. ¡La meta es llegar a la cima de la tabla!"
+        },
+        "fr": {
+          "original": "Congratulations on reaching Pro! You are among the best Block N Load players around! You can still gain and lose League Points (LP) but you can't get knocked out of Pro. Can you make it to the top?",
+          "translation": "Félicitations, vous avez atteint le rang Pro ! Vous faites partie des meilleurs joueurs de Block N Load ! Vous pouvez toujours gagner ou perdre des points de ligue (PL) mais vous ne pourrez pas être déchu du rang Pro. Parviendrez-vous à atteindre la première place ?"
+        },
+        "pt": {
+          "original": "Congratulations on reaching Pro! You are among the best Block N Load players around! You can still gain and lose League Points (LP) but you can't get knocked out of Pro. Can you make it to the top?",
+          "translation": "Parabéns por se tornar Profissional! Agora você está entre os melhores jogadores do Block N Load! Você ainda pode ganhar e perder Pontos de Liga (PL), mas não pode ser retirado do Profissional. Será que você consegue chegar ao topo?"
+        },
+        "ru": {
+          "original": "Congratulations on reaching Pro! You are among the best Block N Load players around! You can still gain and lose League Points (LP) but you can't get knocked out of Pro. Can you make it to the top?",
+          "translation": "Ты уже в суперлиге, на уровне профи, — поздравляем! Теперь ты среди лучших. Здесь всё по-взрослому: очки не только прибавляются, но и отнимаются. Не волнуйся, твой уровень останется прежним, так что вперед. Сможешь стать лучшим из лучших?"
+        }
+      },
+      "text": "Congratulations on reaching Pro! You are among the best Block N Load players around! You can still gain and lose League Points (LP) but you can't get knocked out of Pro. Can you make it to the top?"
+    },
+    "popup_league_reached_silver": {
+      "data": {
+        "de": {
+          "original": "Congratulations on reaching Silver Tier! From now on you earn League Points (LP) only for winning matches. Can you make it to Gold?",
+          "translation": "Glückwunsch zum Silberrang! Ab jetzt erhältst du Ligapunkte (LP) nur noch, wenn du das Match gewinnst. Schaffst du es bis zum Goldrang?"
+        },
+        "es": {
+          "original": "Congratulations on reaching Silver Tier! From now on you earn League Points (LP) only for winning matches. Can you make it to Gold?",
+          "translation": "¡Bien hecho! ¡Alcanzaste la categoría plata! A partir de ahora ganarás puntos de liga solamente al ganar partidas. ¡Sigue avanzando!"
+        },
+        "fr": {
+          "original": "Congratulations on reaching Silver Tier! From now on you earn League Points (LP) only for winning matches. Can you make it to Gold?",
+          "translation": "Félicitations, vous avez atteint le rang Argent ! À partir de maintenant, vous remporterez des points de ligue (LP) uniquement en cas de victoire. Parviendrez-vous à grimper jusqu'au rang Or ?"
+        },
+        "pt": {
+          "original": "Congratulations on reaching Silver Tier! From now on you earn League Points (LP) only for winning matches. Can you make it to Gold?",
+          "translation": "Parabéns por chegar ao Escalão Prata! A partir de agora, você só vai ganhar Pontos de Liga (PL) se vencer as partidas. Será que você consegue chegar ao Escalão Ouro?"
+        },
+        "ru": {
+          "original": "Congratulations on reaching Silver Tier! From now on you earn League Points (LP) only for winning matches. Can you make it to Gold?",
+          "translation": "Ты уже на серебряном уровне — поздравляем! Теперь ты будешь получать очки только за победу. Идешь на золото?"
+        }
+      },
+      "text": "Congratulations on reaching Silver Tier! From now on you earn League Points (LP) only for winning matches. Can you make it to Gold?"
+    },
+    "popup_league_to": {
+      "data": {
+        "de": {
+          "original": "to",
+          "translation": "zu"
+        },
+        "es": {
+          "original": "to",
+          "translation": "Tu puesto actual:"
+        },
+        "fr": {
+          "original": "to",
+          "translation": "au rang :"
+        },
+        "pt": {
+          "original": "to",
+          "translation": "para"
+        },
+        "ru": {
+          "original": "to",
+          "translation": "—"
+        }
+      },
+      "text": "to"
+    },
+    "popup_match_inactivity_demerit": {
+      "data": {
+        "de": {
+          "original": "You have been inactive for too long",
+          "translation": "Du warst zu lange inaktiv."
+        },
+        "es": {
+          "original": "You have been inactive for too long",
+          "translation": "Pasaste demasiado tiempo sin actividad."
+        },
+        "fr": {
+          "original": "You have been inactive for too long",
+          "translation": "Vous êtes resté inactif trop longtemps."
+        },
+        "pt": {
+          "original": "You have been inactive for too long",
+          "translation": "Você ficou inativo por tempo demais."
+        },
+        "ru": {
+          "original": "You have been inactive for too long",
+          "translation": "От тебя слишком долго не исходило никакой активности."
+        }
+      },
+      "text": "You have been inactive for too long"
+    },
+    "popup_match_inactivity_demerit_friendly": {
+      "data": {
+        "de": {
+          "original": "You were kicked from the match due to deserting your team-mates by being inactive for too long.",
+          "translation": "Du wurdest aus dem Match geworfen, weil du deine Teamkollegen mit zu langer Inaktivität im Stich gelassen hast."
+        },
+        "es": {
+          "original": "You were kicked from the match due to deserting your team-mates by being inactive for too long.",
+          "translation": "Te expulsaron de la partida porque te ausentaste demasiado tiempo."
+        },
+        "fr": {
+          "original": "You were kicked from the match due to deserting your team-mates by being inactive for too long.",
+          "translation": "Vous avez été exclu de la partie car vous êtes resté inactif trop longtemps et avez abandonné vos coéquipiers."
+        },
+        "pt": {
+          "original": "You were kicked from the match due to deserting your team-mates by being inactive for too long.",
+          "translation": "Você foi expulso da partida por abandonar seus companheiros e ficar inativo por muito tempo."
+        },
+        "ru": {
+          "original": "You were kicked from the match due to deserting your team-mates by being inactive for too long.",
+          "translation": "Тебя исключили из матча за слишком долгое бездействие."
+        }
+      },
+      "text": "You were kicked from the match due to deserting your team-mates by being inactive for too long."
+    },
+    "popup_need_squad_to_play": {
+      "data": {
+        "de": {
+          "original": "You have to be in a squad to play this game mode",
+          "translation": "Für diesen Spielmodus musst du in einem Team sein."
+        },
+        "es": {
+          "original": "You have to be in a squad to play this game mode",
+          "translation": "Para participar en este modo debes pertenecer a un equipo."
+        },
+        "fr": {
+          "original": "You have to be in a squad to play this game mode",
+          "translation": "Vous devez faire partie d'une équipe pour jouer dans ce mode."
+        },
+        "pt": {
+          "original": "You have to be in a squad to play this game mode",
+          "translation": "Você precisa fazer parte de um esquadrão para este modo de jogo"
+        },
+        "ru": {
+          "original": "You have to be in a squad to play this game mode",
+          "translation": "В этом режиме нельзя играть в одиночку. Тебе нужен отряд."
+        }
+      },
+      "text": "You have to be in a squad to play this game mode"
+    },
+    "popup_new_hero_league_protection": {
+      "data": {
+        "de": {
+          "original": "Playing with Heroes that are below level 10 will not affect your rank status or reward League Points.\nThis is to give you space to learn the new Hero.",
+          "translation": "Helden unter Stufe 10 haben keine Auswirkung auf deinen Rang oder deine Ligapunkte.\nDadurch kannst du neue Helden zunächst erlernen."
+        },
+        "es": {
+          "original": "Playing with Heroes that are below level 10 will not affect your rank status or reward League Points.\nThis is to give you space to learn the new Hero.",
+          "translation": "Jugar con personajes de nivel inferior a 10 no afectará tu posición ni los puntos de liga que recibas.\nEsto te ayudará a aprender a usar nuevos personajes."
+        },
+        "fr": {
+          "original": "Playing with Heroes that are below level 10 will not affect your rank status or reward League Points.\nThis is to give you space to learn the new Hero.",
+          "translation": "Si vous jouez avec des héros qui n'ont pas encore atteint le niveau 10, cela n'affectera pas votre rang ni vos gains de points de ligue.\nCette option vous permet d'apprendre à jouer avec un nouveau héros."
+        },
+        "pt": {
+          "original": "Playing with Heroes that are below level 10 will not affect your rank status or reward League Points.\nThis is to give you space to learn the new Hero.",
+          "translation": "Jogar com heróis abaixo do nível 10 não afeta a sua classificação nem dá Pontos de Liga.\nAssim, você terá tempo para aprender a jogar com o novo herói."
+        },
+        "ru": {
+          "original": "Playing with Heroes that are below level 10 will not affect your rank status or reward League Points.\nThis is to give you space to learn the new Hero.",
+          "translation": "Твой рейтинг и количество бонусных очков не меняется, когда ты играешь героем ниже 10-го уровня.\nТак ты сможешь быстрее обучаться со своим новым протеже."
+        }
+      },
+      "text": "Playing with Heroes that are below level 10 will not affect your rank status or reward League Points.\nThis is to give you space to learn the new Hero."
+    },
+    "popup_no": {
+      "data": {
+        "de": {
+          "original": "NO",
+          "translation": "NEIN"
+        },
+        "es": {
+          "original": "NO",
+          "translation": "NO"
+        },
+        "fr": {
+          "original": "NO",
+          "translation": "NON"
+        },
+        "pt": {
+          "original": "NO",
+          "translation": "NÃO"
+        },
+        "ru": {
+          "original": "NO",
+          "translation": "НЕТ"
+        }
+      },
+      "text": "NO"
+    },
+    "popup_ok": {
+      "data": {
+        "de": {
+          "original": "OK",
+          "translation": "OK"
+        },
+        "es": {
+          "original": "OK",
+          "translation": "Aceptar"
+        },
+        "fr": {
+          "original": "OK",
+          "translation": "OK"
+        },
+        "pt": {
+          "original": "OK",
+          "translation": "OK"
+        },
+        "ru": {
+          "original": "OK",
+          "translation": "OK"
+        }
+      },
+      "text": "OK"
+    },
+    "popup_perk_refund_migration": {
+      "data": {
+        "de": {
+          "original": "A number of Hero Perks that were not compatible with the Block Levelling system have been removed from Block N Load. As you had previously purchased at least one of these Perks the Gold Bars you used ({1}) have been returned to your account. New Perks to replace the ones that have been removed are available in the Shop.",
+          "translation": "Eine Reihe an Heldenboni, die nicht mit dem Levellingsystem von Block N Load kompatibel waren, wurden aus Block N Load entfernt. Da du mindestens einen dieser Boni gekauft hattest, wurden die Goldbarren ({1}) deinem Konto wieder gutgeschrieben. Neue Boni, die die alten ersetzen, sind nun im Shop verfügbar."
+        },
+        "es": {
+          "original": "A number of Hero Perks that were not compatible with the Block Levelling system have been removed from Block N Load. As you had previously purchased at least one of these Perks the Gold Bars you used ({1}) have been returned to your account. New Perks to replace the ones that have been removed are available in the Shop.",
+          "translation": "Algunos extras que no eran compatibles con el sistema de progreso de bloques fueron quitados de Block N Load. Como habías comprado al menos uno de dichos extras, las barras de oro que habías usado ({1}) regresaron a tu cuenta. Hay nuevos extras en la tienda que remplazan los que quitamos."
+        },
+        "fr": {
+          "original": "A number of Hero Perks that were not compatible with the Block Levelling system have been removed from Block N Load. As you had previously purchased at least one of these Perks the Gold Bars you used ({1}) have been returned to your account. New Perks to replace the ones that have been removed are available in the Shop.",
+          "translation": "Plusieurs atouts de héros qui n'étaient pas compatibles avec le système d'amélioration des blocs ont été supprimés de Block N Load. Comme vous aviez acheté au moins l'un d'eux, les lingots d'or que vous avez dépensés ({1}) ont été crédités à nouveau sur votre compte. Les atouts supprimés ont été remplacés par de nouveaux, disponibles dans le magasin."
+        },
+        "pt": {
+          "original": "A number of Hero Perks that were not compatible with the Block Levelling system have been removed from Block N Load. As you had previously purchased at least one of these Perks the Gold Bars you used ({1}) have been returned to your account. New Perks to replace the ones that have been removed are available in the Shop.",
+          "translation": "Várias Vantagens de Heróis que não eram compatíveis com o sistema de Nível de Blocos foram removidas do Block N Load. Como você havia adquirido ao menos uma dessas vantagens, as Barras de Ouro utilizadas ({1}) foram devolvidas para sua conta. Novas Vantagens estão disponíveis na Loja para substituir as que foram removidas."
+        },
+        "ru": {
+          "original": "A number of Hero Perks that were not compatible with the Block Levelling system have been removed from Block N Load. As you had previously purchased at least one of these Perks the Gold Bars you used ({1}) have been returned to your account. New Perks to replace the ones that have been removed are available in the Shop.",
+          "translation": "Из игры Block N Load был удален ряд особых навыков, несовместимых с системой повышения уровней блоков. Поскольку уже куплен как минимум один из таких навыков, использованные золотые слитки ({1} шт.) возвращены на твою учетную запись. В магазине доступны новые особые навыки взамен удаленных."
+        }
+      },
+      "text": "A number of Hero Perks that were not compatible with the Block Levelling system have been removed from Block N Load. As you had previously purchased at least one of these Perks the Gold Bars you used ({1}) have been returned to your account. New Perks to replace the ones that have been removed are available in the Shop."
+    },
+    "popup_squad_exit_match": {
+      "data": {
+        "de": {
+          "original": "Squad leader is getting your squad out of match...",
+          "translation": "Der Teamleiter holt euer Team aus dem Match raus ..."
+        },
+        "es": {
+          "original": "Squad leader is getting your squad out of match...",
+          "translation": "El líder del equipo está quitando a tu equipo de la partida."
+        },
+        "fr": {
+          "original": "Squad leader is getting your squad out of match...",
+          "translation": "Le leader de votre équipe vous a fait quitter la partie..."
+        },
+        "pt": {
+          "original": "Squad leader is getting your squad out of match...",
+          "translation": "O líder do esquadrão está removendo sua equipe da partida..."
+        },
+        "ru": {
+          "original": "Squad leader is getting your squad out of match...",
+          "translation": "Лидер отряда выводит ваш отряд из матча..."
+        }
+      },
+      "text": "Squad leader is getting your squad out of match..."
+    },
+    "popup_squad_exit_match_leader": {
+      "data": {
+        "de": {
+          "original": "Leaving match...",
+          "translation": "Match wird verlassen ..."
+        },
+        "es": {
+          "original": "Leaving match...",
+          "translation": "Abandonando partida..."
+        },
+        "fr": {
+          "original": "Leaving match...",
+          "translation": "Abandon de la partie..."
+        },
+        "pt": {
+          "original": "Leaving match...",
+          "translation": "Saindo da partida..."
+        },
+        "ru": {
+          "original": "Leaving match...",
+          "translation": "Покидаем матч..."
+        }
+      },
+      "text": "Leaving match..."
+    },
+    "popup_squad_not_enough_players": {
+      "data": {
+        "de": {
+          "original": "Not enough players in your squad for this game mode",
+          "translation": "Für diesen Spielmodus sind zu wenig Spieler in deinem Team."
+        },
+        "es": {
+          "original": "Not enough players in your squad for this game mode",
+          "translation": "No hay suficientes jugadores en tu equipo para este modo."
+        },
+        "fr": {
+          "original": "Not enough players in your squad for this game mode",
+          "translation": "Votre équipe ne compte pas assez de joueurs pour ce mode de jeu."
+        },
+        "pt": {
+          "original": "Not enough players in your squad for this game mode",
+          "translation": "Não há jogadores suficientes no seu esquadrão para este modo de jogo"
+        },
+        "ru": {
+          "original": "Not enough players in your squad for this game mode",
+          "translation": "Недостаточно игроков в отряде для этого мода"
+        }
+      },
+      "text": "Not enough players in your squad for this game mode"
+    },
+    "popup_squad_requeue": {
+      "data": {
+        "de": {
+          "original": "Squad leader is requeueing your squad...",
+          "translation": "Der Teamleiter reiht euer Team wieder ein ..."
+        },
+        "es": {
+          "original": "Squad leader is requeueing your squad...",
+          "translation": "El líder del equipo está volviendo a colocar a tu equipo en la lista de espera."
+        },
+        "fr": {
+          "original": "Squad leader is requeueing your squad...",
+          "translation": "Le leader de votre équipe vous a fait rejoindre la file..."
+        },
+        "pt": {
+          "original": "Squad leader is requeueing your squad...",
+          "translation": "O líder do esquadrão está colocando sua equipe de volta na fila..."
+        },
+        "ru": {
+          "original": "Squad leader is requeueing your squad...",
+          "translation": "Лидер отряда ставит ваш отряд в очередь..."
+        }
+      },
+      "text": "Squad leader is requeueing your squad..."
+    },
+    "popup_squad_requeue_leader": {
+      "data": {
+        "de": {
+          "original": "Requeueing...",
+          "translation": "Wiedereinreihung ..."
+        },
+        "es": {
+          "original": "Requeueing...",
+          "translation": "Volviendo a la lista de espera..."
+        },
+        "fr": {
+          "original": "Requeueing...",
+          "translation": "Retour à la file d'attente..."
+        },
+        "pt": {
+          "original": "Requeueing...",
+          "translation": "Entrando na fila novamente..."
+        },
+        "ru": {
+          "original": "Requeueing...",
+          "translation": "Встаем в очередь..."
+        }
+      },
+      "text": "Requeueing..."
+    },
+    "popup_squad_too_many_players": {
+      "data": {
+        "de": {
+          "original": "Too many players in your squad for this game mode",
+          "translation": "Für diesen Spielmodus sind zu viele Spieler in deinem Team."
+        },
+        "es": {
+          "original": "Too many players in your squad for this game mode",
+          "translation": "Hay demasiados jugadores en tu equipo para este modo."
+        },
+        "fr": {
+          "original": "Too many players in your squad for this game mode",
+          "translation": "Votre équipe compte trop de joueurs pour ce mode de jeu."
+        },
+        "pt": {
+          "original": "Too many players in your squad for this game mode",
+          "translation": "Há jogadores demais no seu esquadrão para este modo de jogo"
+        },
+        "ru": {
+          "original": "Too many players in your squad for this game mode",
+          "translation": "Слишком много игроков в отряде для этого мода"
+        }
+      },
+      "text": "Too many players in your squad for this game mode"
+    },
+    "popup_steam_shop": {
+      "data": {
+        "de": {
+          "original": "Thank you for your payment.\n{0} Platinum has been added to your account.",
+          "translation": "Vielen Dank!\n{0} Platin-Barren wurden deinem Konto hinzugefügt."
+        },
+        "es": {
+          "original": "Thank you for your payment.\n{0} Platinum has been added to your account.",
+          "translation": "Gracias por tu compra.\n{0} Se agregó platino a tu cuenta."
+        },
+        "fr": {
+          "original": "Thank you for your payment.\n{0} Platinum has been added to your account.",
+          "translation": "Merci pour votre achat.\n{0} Les lingots de platine ont été ajoutés à votre compte."
+        },
+        "pt": {
+          "original": "Thank you for your payment.\n{0} Platinum has been added to your account.",
+          "translation": "Obrigado pelo pagamento.\n{0} Platina foi adicionada à sua conta."
+        },
+        "ru": {
+          "original": "Thank you for your payment.\n{0} Platinum has been added to your account.",
+          "translation": "Спасибо за покупку.\n{0} Мы пополнили ваши запасы платины."
+        }
+      },
+      "text": "Thank you for your payment.\n{0} Platinum has been added to your account."
+    },
+    "popup_steam_shop_refund": {
+      "data": {
+        "de": {
+          "original": "Due to a refund or chargeback {0} Platinum Bars have been deducted from your account. Please contact us at https://www.blocknload.com/contact/ for more information.",
+          "translation": "Aufgrund einer Rückzahlung oder Ausgleichsbuchung wurden deinem Konto {0} Platinbarren abgezogen. Bitte kontaktiere uns über https://www.blocknload.com/contact/, falls du mehr Infos haben möchtest."
+        },
+        "es": {
+          "original": "Due to a refund or chargeback {0} Platinum Bars have been deducted from your account. Please contact us at https://www.blocknload.com/contact/ for more information.",
+          "translation": "Quitamos {0} barras de platino de tu cuenta debido a rembolsos o devoluciones de cobros indebidos. Para más información, visita https://www.blocknload.com/contact/ y ponte en contacto con nosotros."
+        },
+        "fr": {
+          "original": "Due to a refund or chargeback {0} Platinum Bars have been deducted from your account. Please contact us at https://www.blocknload.com/contact/ for more information.",
+          "translation": "Suite à un remboursement ou une rétrofacturation, {0} lingots de platine ont été retirés de votre compte. Contactez-nous sur https://www.blocknload.com/contact/ pour en savoir plus."
+        },
+        "pt": {
+          "original": "Due to a refund or chargeback {0} Platinum Bars have been deducted from your account. Please contact us at https://www.blocknload.com/contact/ for more information.",
+          "translation": "Devido a um reembolso ou estorno, {0} barras de platina foram retiradas da sua conta. Entre em contato através do site https://www.blocknload.com/contact/ para obter mais informações."
+        },
+        "ru": {
+          "original": "Due to a refund or chargeback {0} Platinum Bars have been deducted from your account. Please contact us at https://www.blocknload.com/contact/ for more information.",
+          "translation": "Платиновые слитки ({0}) были списаны с вашей учетной записи и возвращены в магазин из-за возврата средств. Для получения дополнительной информации свяжитесь с нами по ссылке: https://www.blocknload.com/contact/"
+        }
+      },
+      "text": "Due to a refund or chargeback {0} Platinum Bars have been deducted from your account. Please contact us at https://www.blocknload.com/contact/ for more information."
+    },
+    "popup_yes": {
+      "data": {
+        "de": {
+          "original": "YES",
+          "translation": "JA"
+        },
+        "es": {
+          "original": "YES",
+          "translation": "SÍ"
+        },
+        "fr": {
+          "original": "YES",
+          "translation": "OUI"
+        },
+        "pt": {
+          "original": "YES",
+          "translation": "SIM"
+        },
+        "ru": {
+          "original": "YES",
+          "translation": "ДА"
+        }
+      },
+      "text": "YES"
+    },
+    "squad_cant_join": {
+      "data": {
+        "de": {
+          "original": "Sorry, you cannot join this squad",
+          "translation": "Diesem Team kannst du leider nicht beitreten."
+        },
+        "es": {
+          "original": "Sorry, you cannot join this squad",
+          "translation": "No puedes unirte a este equipo."
+        },
+        "fr": {
+          "original": "Sorry, you cannot join this squad",
+          "translation": "Vous ne pouvez pas rejoindre cette équipe."
+        },
+        "pt": {
+          "original": "Sorry, you cannot join this squad",
+          "translation": "Você não pode fazer parte deste esquadrão."
+        },
+        "ru": {
+          "original": "Sorry, you cannot join this squad",
+          "translation": "К сожалению, ты не можешь присоединиться к этому отряду"
+        }
+      },
+      "text": "Sorry, you cannot join this squad"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "device_group_generic_bomb",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_bomb",
+    "device_generic_bomb_boxer",
+    "device_generic_bomb_roly"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_bomb",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "blast_radius": "{data.trigger_effect.instant[0].radius}",
+    "build_time": "{build_time}",
+    "enemy_reward": "{health.kill_reward.enemy_reward}",
+    "max_health": "{health.health.max_health}",
+    "splash_damage": "{data.trigger_effect.instant[0].damage.player_damage}",
+    "timeout": "{data.timeout}"
+  }
+}

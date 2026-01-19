@@ -1,0 +1,2045 @@
+{
+  "_id": "vibration_logic",
+  "category": "vibration_logic",
+  "explosion_vibrations": {
+    "base_explosion": {
+      "inner_radius": 5,
+      "outer_radius": 10,
+      "vibrations": [
+        {
+          "pulses": {
+            "motors": {
+              "duration": 3000,
+              "max_end_value": 1,
+              "max_start_value": 0,
+              "min_end_value": 1,
+              "min_start_value": 0
+            }
+          },
+          "time": 0
+        },
+        {
+          "pulses": {
+            "all": {
+              "duration": 200,
+              "max_end_value": 1,
+              "max_start_value": 1,
+              "min_end_value": 1,
+              "min_start_value": 1
+            }
+          },
+          "time": 3000
+        }
+      ]
+    },
+    "shield_generator_explosion": {
+      "inner_radius": 10,
+      "outer_radius": 15,
+      "vibrations": [
+        {
+          "pulses": {
+            "custom": {
+              "duration": 600,
+              "max_end_value": 1,
+              "max_start_value": 1,
+              "min_end_value": 0,
+              "min_start_value": 0
+            }
+          },
+          "time": 0
+        }
+      ]
+    }
+  },
+  "scope": "public",
+  "vibrations": {
+    "acid_grenade_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 300
+      }
+    ],
+    "acid_grenade_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 0
+      }
+    ],
+    "acid_grenade_player_tool_0_start_hold": [
+      {
+        "break_events": [
+          "acid_grenade_player_tool_0_end_hold"
+        ],
+        "pulses": {
+          "triggers": {
+            "duration": 1000,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      }
+    ],
+    "acid_grenade_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.4,
+            "start_value": 0.4
+          }
+        },
+        "time": 0
+      }
+    ],
+    "acid_spray_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "astro_raygun_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "astro_raygun_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1500
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 800
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 400
+      }
+    ],
+    "astro_raygun_player_tool_0_aim_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 50,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "astro_raygun_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 50,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "astro_saucer_launcher_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "astro_saucer_launcher_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 600,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 500
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2000
+      }
+    ],
+    "astro_saucer_launcher_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 100,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "astro_saucer_launcher_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 100,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "astro_sonic_drill_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "barrier_disappear": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 1500,
+            "end_value": 0,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "blocks_gravity_trap_start_pull": [
+      {
+        "break_events": [
+          "blocks_gravity_trap_end_pull"
+        ],
+        "pulses": {
+          "motors": {
+            "duration": 15000,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      }
+    ],
+    "caulk_gun_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "caulk_gun_player_tool_0_start_fire_loop": [
+      {
+        "break_events": [
+          "caulk_gun_player_tool_0_end_fire_loop"
+        ],
+        "pulses": {
+          "right_trigger": {
+            "duration": 10000,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 0
+      }
+    ],
+    "caulk_gun_player_tool_1_start_fire_loop": [
+      {
+        "break_events": [
+          "caulk_gun_player_tool_1_end_fire_loop"
+        ],
+        "pulses": {
+          "triggers": {
+            "duration": 10000,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_astrogirl_double_jump": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_astrogirl_speed_boost_loop_start": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_astrogirl_use_ability": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_cogwheel_use_ability": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_cyrus_use_ability": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_djinn_ability_projectile_loop_end": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_djinn_ability_projectile_loop_start": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_eliza_use_ability": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_longshot_use_ability": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_ninja_use_ability": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_sweetscience_player_tool_1_dash_charge_start": [
+      {
+        "break_events": [
+          "character_sfx_sweetscience_player_tool_1_dash_charge_end"
+        ],
+        "pulses": {
+          "motors": {
+            "duration": 1000,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      }
+    ],
+    "character_sfx_sweetscience_use_ability": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "claws_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "cogwheel_tool_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "djinn_orbs_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "djinn_orbs_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 400
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 1400
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2000
+      }
+    ],
+    "djinn_orbs_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 0
+      }
+    ],
+    "djinn_orbs_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 0
+      }
+    ],
+    "djinn_spikes_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "djinn_spikes_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 400
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 800
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1000
+      }
+    ],
+    "djinn_spikes_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 0
+      }
+    ],
+    "djinn_spikes_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 0
+      }
+    ],
+    "djinn_tool_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "gattling_gun_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "gattling_gun_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 0
+      }
+    ],
+    "gattling_gun_player_tool_0_start_fire_loop": [
+      {
+        "break_events": [
+          "gattling_gun_player_tool_0_end_fire_loop"
+        ],
+        "pulses": {
+          "left_motor": {
+            "duration": 1000,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [
+          "gattling_gun_player_tool_0_end_fire_loop"
+        ],
+        "pulses": {
+          "right_motor": {
+            "duration": 1000,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      }
+    ],
+    "gattling_gun_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 0
+      }
+    ],
+    "gattling_gun_player_tool_1_start_fire_loop": [
+      {
+        "break_events": [
+          "gattling_gun_player_tool_1_end_fire_loop"
+        ],
+        "pulses": {
+          "left_motor": {
+            "duration": 1000,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [
+          "gattling_gun_player_tool_1_end_fire_loop"
+        ],
+        "pulses": {
+          "right_motor": {
+            "duration": 1000,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      }
+    ],
+    "globe_launcher_player_end_partial_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 300
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 400
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 600
+      }
+    ],
+    "globe_launcher_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "globe_launcher_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 500
+      }
+    ],
+    "globe_launcher_player_start_partial_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 100
+      }
+    ],
+    "globe_launcher_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 0
+      }
+    ],
+    "globe_launcher_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.6,
+            "start_value": 0.6
+          }
+        },
+        "time": 0
+      }
+    ],
+    "jackhammer_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "katana_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "katana_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1000
+      }
+    ],
+    "katana_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 400,
+            "end_value": 0.1,
+            "start_value": 0.1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "katana_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "left_trigger": {
+            "duration": 100,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 0
+      }
+    ],
+    "knife_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "m60_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "m60_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 350
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 350
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2400
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2400
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 3100
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 3100
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_trigger": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 3100
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 3100
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 4000
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 4000
+      }
+    ],
+    "m60_player_tool_0_aim_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 150,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 150,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "m60_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 150,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "mainmenu_matchfound": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 1000,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "mortar_fire": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "mortar_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "mortar_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.9,
+            "start_value": 0.9
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "mortar_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "left_trigger": {
+            "duration": 100,
+            "end_value": 0.9,
+            "start_value": 0.9
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.9,
+            "start_value": 0.9
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "nail_gun_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "nail_gun_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 1200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2000
+      }
+    ],
+    "nail_gun_player_tool_0_aim_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "nail_gun_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "player_death": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 2000,
+            "end_value": 0,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "player_recall_recall_end": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "player_recall_recall_start": [
+      {
+        "break_events": [
+          "recall_recall_cancel"
+        ],
+        "pulses": {
+          "motors": {
+            "duration": 15000,
+            "end_value": 1,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      }
+    ],
+    "player_supply_blockbuster": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 500,
+            "end_value": 0.5,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "player_use_bounce_pad": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "player_use_speed_block": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "revolver_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "revolver_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 600
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 900
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 400,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2000
+      }
+    ],
+    "revolver_player_tool_0_aim_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.9,
+            "start_value": 0.9
+          }
+        },
+        "time": 0
+      }
+    ],
+    "revolver_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 0
+      }
+    ],
+    "rocket_launcher_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1000
+      }
+    ],
+    "rocket_launcher_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 250,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 800
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 250,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 800
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2000
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "left_motor": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 2000
+      }
+    ],
+    "rocket_launcher_player_tool_0_aim_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 200,
+            "end_value": 0.9,
+            "start_value": 0.9
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "rocket_launcher_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 200,
+            "end_value": 0.9,
+            "start_value": 0.9
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "right_motor": {
+            "duration": 200,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "shuriken_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "shuriken_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "shuriken_player_tool_1_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 100,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "sniper_rifle_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1000
+      }
+    ],
+    "sniper_rifle_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.7,
+            "start_value": 0.7
+          }
+        },
+        "time": 700
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1500
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 500,
+            "end_value": 0.8,
+            "start_value": 0.4
+          }
+        },
+        "time": 2200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 3000
+      }
+    ],
+    "sniper_rifle_player_tool_0_aim_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ],
+    "sniper_rifle_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.5,
+            "start_value": 0.5
+          }
+        },
+        "time": 0
+      }
+    ],
+    "ss_blitz_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "ss_blitz_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 600
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1500
+      }
+    ],
+    "ss_blitz_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "right_trigger": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 0.3,
+            "start_value": 0.3
+          }
+        },
+        "time": 0
+      }
+    ],
+    "ss_blitz_player_tool_1_cast": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 300,
+            "end_value": 0.4,
+            "start_value": 0.4
+          }
+        },
+        "time": 100
+      }
+    ],
+    "ss_graviton_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "ss_graviton_player_reload": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 600
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1200
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 1500
+      }
+    ],
+    "ss_graviton_player_tool_0_shot": [
+      {
+        "break_events": [],
+        "pulses": {
+          "triggers": {
+            "duration": 100,
+            "end_value": 0.8,
+            "start_value": 0.8
+          }
+        },
+        "time": 0
+      }
+    ],
+    "ss_graviton_player_tool_1_cast": [
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 400,
+            "end_value": 0.7,
+            "start_value": 0
+          }
+        },
+        "time": 0
+      },
+      {
+        "break_events": [],
+        "pulses": {
+          "all": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 400
+      }
+    ],
+    "ss_hammer_fists_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "trench_tool_player_equip": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 500
+      }
+    ],
+    "turret_fire": [
+      {
+        "break_events": [],
+        "pulses": {
+          "motors": {
+            "duration": 100,
+            "end_value": 1,
+            "start_value": 1
+          }
+        },
+        "time": 0
+      }
+    ]
+  }
+}

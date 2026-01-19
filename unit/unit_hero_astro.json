@@ -1,0 +1,529 @@
+{
+  "_id": "unit_hero_astro",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_astro_boost",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_skills",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_brick",
+      "device_block_glue",
+      "device_generic_bear_trap",
+      "device_block_fast_movement",
+      "device_block_bounce"
+    ],
+    "double_jump_height": 1.1,
+    "drown_damage": 20,
+    "force_fall": {
+      "min_height": 1.6,
+      "speed": 10
+    },
+    "gears": [
+      "gear_astro_tool",
+      "gear_astro_raygun_auto",
+      "gear_astro_saucer_launcher"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Briefly grants Astarella and nearby teammates increased movement speed and jump height.",
+              "translation": "Erhöht für kurze Zeit die Geschwindigkeit und Sprungkraft von Astarella und Teammitgliedern in der Nähe."
+            },
+            "es": {
+              "original": "Briefly grants Astarella and nearby teammates increased movement speed and jump height.",
+              "translation": "Acelera el movimiento de Astarella y de sus aliados cercanos y aumenta la altura de sus saltos."
+            },
+            "fr": {
+              "original": "Briefly grants Astarella and nearby teammates increased movement speed and jump height.",
+              "translation": "Améliore temporairement la vitesse de déplacement et la hauteur de saut d'Astarella et de ses coéquipiers à proximité."
+            },
+            "pt": {
+              "original": "Briefly grants Astarella and nearby teammates increased movement speed and jump height.",
+              "translation": "Por tempo limitado, proporciona à Astarella e aos companheiros de equipe próximos maior velocidade de movimento e maior altura de salto."
+            },
+            "ru": {
+              "original": "Briefly grants Astarella and nearby teammates increased movement speed and jump height.",
+              "translation": "Дает на краткое время Astarella и находящимся рядом товарищам по команде возможность передвигаться быстрее и прыгать выше."
+            }
+          },
+          "text": "Briefly grants Astarella and nearby teammates increased movement speed and jump height."
+        },
+        "icon": "activeability_icon_astro",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Rocket Boost",
+              "translation": "Raketenboost"
+            },
+            "es": {
+              "original": "Rocket Boost",
+              "translation": "Impulso meteórico"
+            },
+            "fr": {
+              "original": "Rocket Boost",
+              "translation": "Bonus fusée"
+            },
+            "pt": {
+              "original": "Rocket Boost",
+              "translation": "Propulsão Foguete"
+            },
+            "ru": {
+              "original": "Rocket Boost",
+              "translation": "Реактивное ускорение"
+            }
+          },
+          "text": "Rocket Boost"
+        }
+      },
+      "construction": 0.5,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Starter",
+            "translation": "Schwierigkeit: Leicht"
+          },
+          "es": {
+            "original": "Difficulty: Starter",
+            "translation": "Nivel: Básico"
+          },
+          "fr": {
+            "original": "Difficulty: Starter",
+            "translation": "Difficulté : débutant"
+          },
+          "pt": {
+            "original": "Difficulty: Starter",
+            "translation": "Dificuldade: Iniciante"
+          },
+          "ru": {
+            "original": "Difficulty: Starter",
+            "translation": "Сложность: новичок"
+          }
+        },
+        "text": "Difficulty: Starter"
+      },
+      "difficulty": "medium",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Mobility | Destruction | Range",
+            "translation": "Mobilität | Zerstörung| Distanz"
+          },
+          "es": {
+            "original": "Mobility | Destruction | Range",
+            "translation": "Movilidad | Destrucción | Alcance"
+          },
+          "fr": {
+            "original": "Mobility | Destruction | Range",
+            "translation": "Mobilité | Destruction | Portée"
+          },
+          "pt": {
+            "original": "Mobility | Destruction | Range",
+            "translation": "Mobilidade| Destruição | Ataque à Distância"
+          },
+          "ru": {
+            "original": "Mobility | Destruction | Range",
+            "translation": "Мобильность | Разрушение | Дальний бой"
+          }
+        },
+        "text": "Mobility | Destruction | Range"
+      },
+      "icon_portrait": "portrait_astrogirl",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_astro_sk1",
+      "icon_portrait_profile": "shop_astarella",
+      "learning_video": "hero_astro.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Astro Girl Long Desc",
+            "translation": "Astro Girl Long Desc"
+          },
+          "es": {
+            "original": "Astro Girl Long Desc",
+            "translation": "Princesa intergaláctica"
+          },
+          "fr": {
+            "original": "Astro Girl Long Desc",
+            "translation": "La fille de l'espace - Longue description"
+          },
+          "pt": {
+            "original": "Astro Girl Long Desc",
+            "translation": "Astro Girl Long Desc"
+          },
+          "ru": {
+            "original": "Astro Girl Long Desc",
+            "translation": "Звездная девушка (длинное описание)"
+          }
+        },
+        "text": "Astro Girl Long Desc"
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Back from the Future",
+            "translation": "Zurück aus der Zukunft"
+          },
+          "es": {
+            "original": "Back from the Future",
+            "translation": "Princesa intergaláctica"
+          },
+          "fr": {
+            "original": "Back from the Future",
+            "translation": "En direct du futur"
+          },
+          "pt": {
+            "original": "Back from the Future",
+            "translation": "De Volta do Futuro"
+          },
+          "ru": {
+            "original": "Back from the Future",
+            "translation": "Назад из будущего"
+          }
+        },
+        "text": "Back from the Future"
+      },
+      "mobility": 0.7,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Astarella can double jump by pressing jump again. She can also land quickly by pressing crouch mid-air, causing damage when done from height.",
+              "translation": "Astarella kann einen Doppelsprung auszuführen, wenn man zweimal auf Springen drückt, und mit Ducken in der Luft eine schnelle Landung hinlegen und aus der Höhe Schaden anrichten."
+            },
+            "es": {
+              "original": "Astarella can double jump by pressing jump again. She can also land quickly by pressing crouch mid-air, causing damage when done from height.",
+              "translation": "Cuando Astarella está en el aire, presiona nuevamente el botón de saltar para ejecutar un salto doble o el botón de agacharse para caer rápidamente y dañar lo que esté a sus pies."
+            },
+            "fr": {
+              "original": "Astarella can double jump by pressing jump again. She can also land quickly by pressing crouch mid-air, causing damage when done from height.",
+              "translation": "Astarella peut effectuer un double saut en appuyant à nouveau sur la touche de saut, ou atterrir rapidement en appuyant sur la touche d'accroupissement en vol, ce qui causera des dégâts si elle tombe de haut."
+            },
+            "pt": {
+              "original": "Astarella can double jump by pressing jump again. She can also land quickly by pressing crouch mid-air, causing damage when done from height.",
+              "translation": "Astarella pode dar um salto duplo pressionando o botão de pular duas vezes. Ela também pode pousar rapidamente pressionando o botão de agachar quando está no ar, causando dano se estiver bem no alto."
+            },
+            "ru": {
+              "original": "Astarella can double jump by pressing jump again. She can also land quickly by pressing crouch mid-air, causing damage when done from height.",
+              "translation": "Astarella может выполнить двойной прыжок, если повторно нажать кнопку прыжка. Она также может быстро приземлиться, если нажать в воздухе кнопку приседания. При выполнении приземления с большой высоты наносится урон."
+            }
+          },
+          "text": "Astarella can double jump by pressing jump again. She can also land quickly by pressing crouch mid-air, causing damage when done from height."
+        },
+        "icon": "passive_astro_astrodoublejump",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Rocket Boots",
+              "translation": "Raketenstiefel"
+            },
+            "es": {
+              "original": "Rocket Boots",
+              "translation": "Botas cohete"
+            },
+            "fr": {
+              "original": "Rocket Boots",
+              "translation": "Bottes fusées"
+            },
+            "pt": {
+              "original": "Rocket Boots",
+              "translation": "Botas-Foguete"
+            },
+            "ru": {
+              "original": "Rocket Boots",
+              "translation": "Реактивные ботинки"
+            }
+          },
+          "text": "Rocket Boots"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.4
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 4,
+    "passive": [
+      "effect_hero_astro_stomp"
+    ],
+    "run_speed": 3.5,
+    "skins": [
+      "skin_astro_s1",
+      "skin_astro_s2",
+      "skin_astro_s3",
+      "skin_astro_s4",
+      "skin_astro_s5",
+      "skin_astro_s6"
+    ],
+    "special_devices": [
+      "device_astro_orbital_beacon"
+    ],
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Pew Pew Pew"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_astro_ppp"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Silver Bricks"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_astro",
+          "badge_icon_astro_silver_bricks"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Space Cadet"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_astro_space_cadet"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Electro Lazer Beartrap"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_bear_trap_astro",
+          "badge_icon_astro_electro_lazer_trap"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: It's Full Of Stars"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_astro_1"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Bubble Helmet"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_astro_helmet"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: FAB"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_astro_fab"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Gold Bars: 200",
+              "translation": "200 Goldbarren"
+            },
+            "es": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de oro: 200"
+            },
+            "fr": {
+              "original": "Gold Bars: 200",
+              "translation": "Lingots d'or : 200"
+            },
+            "pt": {
+              "original": "Gold Bars: 200",
+              "translation": "Barras de Ouro: 200"
+            },
+            "ru": {
+              "original": "Gold Bars: 200",
+              "translation": "Бонус золота: 200"
+            }
+          },
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_astro_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Ignition Sequence Start"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_astro_ignition_sequence_start"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Rocket Girl"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_astro_2"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Astro Rocket"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_astro_rocket"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Mission Commander"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_astro_mission_commander"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Astarella",
+        "translation": "Astarella"
+      },
+      "es": {
+        "original": "Astarella",
+        "translation": "Astarella"
+      },
+      "fr": {
+        "original": "Astarella",
+        "translation": "Astarella"
+      },
+      "pt": {
+        "original": "Astarella",
+        "translation": "Astarella"
+      },
+      "ru": {
+        "original": "Astarella",
+        "translation": "Astarella"
+      }
+    },
+    "text": "Astarella"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/AstroGirlS1",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

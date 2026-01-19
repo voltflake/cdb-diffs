@@ -1,0 +1,49 @@
+{
+  "_id": "skin_abe_s1",
+  "bundle": "character_abe",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_abe_s1",
+  "fps_prefab": "Prefabs/Player/AbePlayerS1",
+  "hero_key": "unit_hero_abe",
+  "icon_portrait": "portrait_abeS1",
+  "icon_portrait_profile": "shop_abe",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Yury the Mountaineer",
+        "translation": "Bergsteiger Yury"
+      },
+      "es": {
+        "original": "Yury the Mountaineer",
+        "translation": "Yury alpinista"
+      },
+      "fr": {
+        "original": "Yury the Mountaineer",
+        "translation": "Yury des montagnes"
+      },
+      "pt": {
+        "original": "Yury the Mountaineer",
+        "translation": "Yury o Alpinista"
+      },
+      "ru": {
+        "original": "Yury the Mountaineer",
+        "translation": "Альпинист Yury"
+      }
+    },
+    "text": "Yury the Mountaineer"
+  },
+  "prefab": "Prefabs/Units/AbeS1",
+  "scope": "public"
+}

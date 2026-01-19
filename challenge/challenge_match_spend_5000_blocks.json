@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_spend_5000_blocks",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "blocks_built_resource",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Spend 500 Bricks on Building Blocks in a single match",
+        "translation": "Verwende in einem Match 500 Bausteine auf Baublöcke."
+      },
+      "es": {
+        "original": "Spend 500 Bricks on Building Blocks in a single match",
+        "translation": "Gasta 500 cubos en bloques de construcción en una partida"
+      },
+      "fr": {
+        "original": "Spend 500 Bricks on Building Blocks in a single match",
+        "translation": "Dépenser 500 briques en blocs de construction en une partie."
+      },
+      "pt": {
+        "original": "Spend 500 Bricks on Building Blocks in a single match",
+        "translation": "Gastar 500 tijolos em blocos de construção em uma única partida"
+      },
+      "ru": {
+        "original": "Spend 500 Bricks on Building Blocks in a single match",
+        "translation": "Потрать 500 кирпичей в одном матче на строительные блоки"
+      }
+    },
+    "text": "Spend 500 Bricks on Building Blocks in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "spend",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bricklayer",
+        "translation": "Bausteinfan"
+      },
+      "es": {
+        "original": "Bricklayer",
+        "translation": "Constructor excelso"
+      },
+      "fr": {
+        "original": "Bricklayer",
+        "translation": "Maçon"
+      },
+      "pt": {
+        "original": "Bricklayer",
+        "translation": "Pedreiro"
+      },
+      "ru": {
+        "original": "Bricklayer",
+        "translation": "Кирпичных дел мастер"
+      }
+    },
+    "text": "Bricklayer"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_sandbag": 100
+  },
+  "scope": "public",
+  "total_value_required": 500
+}

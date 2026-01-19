@@ -1,0 +1,187 @@
+{
+  "_id": "gear_djinn_orbs_speed_ball",
+  "ammo": [
+    {
+      "mag_size": 4,
+      "pool": {
+        "base_regen": 1,
+        "pool_size": 24
+      }
+    }
+  ],
+  "animation_tag": "EarthOrb",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -0.5,
+    "jump_mod": 0,
+    "max_bloom": 0,
+    "move_mod": 0,
+    "reset_delay": 1,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Explode your enemies with magic orbs! <BINDING_CAST1> to fire fast orbs, <BINDING_CAST2> to launch the heavy orb.",
+        "translation": "Magische Kugeln bringen deine Gegner zum Explodieren! Nutz die <BINDING_CAST1> für schnelle Kugeln und die <BINDING_CAST2> für eine größere."
+      },
+      "es": {
+        "original": "Explode your enemies with magic orbs! <BINDING_CAST1> to fire fast orbs, <BINDING_CAST2> to launch the heavy orb.",
+        "translation": "Orbes mágicos explosivos. <BINDING_CAST1> para arrojarlos de a uno. <BINDING_CAST2> para lanzar un orbe de gran tamaño y potencia."
+      },
+      "fr": {
+        "original": "Explode your enemies with magic orbs! <BINDING_CAST1> to fire fast orbs, <BINDING_CAST2> to launch the heavy orb.",
+        "translation": "Faites exploser vos ennemis grâce à des orbes magiques ! L'action principale (<BINDING_CAST1>) permet de lancer des orbes en succession rapide, l'action secondaire (<BINDING_CAST2>), de lancer l'orbe plus lourd."
+      },
+      "pt": {
+        "original": "Explode your enemies with magic orbs! <BINDING_CAST1> to fire fast orbs, <BINDING_CAST2> to launch the heavy orb.",
+        "translation": "Exploda seus inimigos com orbes mágicos! Aperte <BINDING_CAST1> para disparar orbes rápidos, ou <BINDING_CAST2> para disparar o orbe pesado."
+      },
+      "ru": {
+        "original": "Explode your enemies with magic orbs! <BINDING_CAST1> to fire fast orbs, <BINDING_CAST2> to launch the heavy orb.",
+        "translation": "Взрывай врагов при помощи магических сфер! <BINDING_CAST1> позволяет стрелять быстро летящими сферами, а <BINDING_CAST2> запускает одну тяжелую сферу."
+      }
+    },
+    "text": "Explode your enemies with magic orbs! <BINDING_CAST1> to fire fast orbs, <BINDING_CAST2> to launch the heavy orb."
+  },
+  "drop_time": 0,
+  "equip_effects": [],
+  "icon": "weaponicon_djinn_W2",
+  "killscore_icon": "icon_killscore_orbs",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Ifrit's Grudge",
+        "translation": "Ifrits Rache"
+      },
+      "es": {
+        "original": "Ifrit's Grudge",
+        "translation": "Venganza del ifrit"
+      },
+      "fr": {
+        "original": "Ifrit's Grudge",
+        "translation": "Rancune d'ifrit"
+      },
+      "pt": {
+        "original": "Ifrit's Grudge",
+        "translation": "Rancor de Ifrit"
+      },
+      "ru": {
+        "original": "Ifrit's Grudge",
+        "translation": "Гнев ифрита"
+      }
+    },
+    "text": "Ifrit's Grudge"
+  },
+  "pickup_time": 0.5,
+  "prefab": "orbs",
+  "primary_fire_icon": "djinn_icon_W2_orbs",
+  "reload": {
+    "reload_time": 1.5,
+    "type": "full_clip"
+  },
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 40,
+      "preview_max_range": 20,
+      "show_in_ads": true,
+      "type": "broken_circle"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 2,
+      "bullet": {
+        "min_speed": 50,
+        "projectile_key": "projectile_djinn_orbs_rocket",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "impact": "impact_explosion_djinn_orbs_primary",
+        "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 15,
+              "world_damage": 20
+            },
+            "impact": "impact_bullet_common",
+            "type": "damage"
+          },
+          {
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 25,
+              "world_damage": 20
+            },
+            "impact": "impact_explosion_rocket",
+            "radius": 2,
+            "type": "splash_damage",
+            "unit_const_effects": [],
+            "unit_inst_effects": []
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": true,
+      "range": 40,
+      "timing": {
+        "attack_time": 0.9,
+        "pre_attack_time": 0.1
+      },
+      "type": "shot"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 4,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 10,
+      "bullet": {
+        "min_speed": 4,
+        "type": "unit_projectile",
+        "unit_projectile_key": "unit_projectile_djinn_heavy_orb_speed_ball"
+      },
+      "hit_on_out_of_range": true,
+      "range": 40,
+      "timing": {
+        "attack_time": 0.9,
+        "pre_attack_time": 0.1
+      },
+      "type": "shot"
+    }
+  ]
+}

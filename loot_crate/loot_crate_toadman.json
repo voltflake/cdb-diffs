@@ -1,0 +1,81 @@
+{
+  "_id": "loot_crate_toadman",
+  "appear_audio": "loot/common_appear",
+  "category": "loot_crate",
+  "custom_item_count": 1,
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_lootbox_toadman",
+  "hit_audio": "loot/hit",
+  "hits_to_open": 1000,
+  "icon": "shop_chest_diamond",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_center_lootbox_toadman",
+  "loot_entries": [
+    {
+      "max": 0,
+      "min": 0,
+      "type": "gold",
+      "weight": 1
+    }
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Toadman Bounty Block",
+        "translation": "\"Toadman\" Beute-Blöcke"
+      },
+      "en": {
+        "original": "Toadman Bounty Block",
+        "translation": "Toadman Bounty Block"
+      },
+      "es": {
+        "original": "Toadman Bounty Block",
+        "translation": "Regabloque \"Toadman\""
+      },
+      "fr": {
+        "original": "Toadman Bounty Block",
+        "translation": "Bloc de butin \"Toadman\""
+      },
+      "pt": {
+        "original": "Toadman Bounty Block",
+        "translation": "Bloco \"Toadman\" Prata"
+      },
+      "ru": {
+        "original": "Toadman Bounty Block",
+        "translation": "Блок наживы \"Toadman\""
+      }
+    },
+    "text": "Toadman Bounty Block"
+  },
+  "name_plural": {
+    "data": {
+      "de": {
+        "original": "Toadman Bounty Blocks",
+        "translation": "\"Toadman\" Beute-Blöcke"
+      },
+      "en": {
+        "original": "Toadman Bounty Block",
+        "translation": "Toadman Bounty Block"
+      },
+      "es": {
+        "original": "Toadman Bounty Blocks",
+        "translation": "Regabloques \"Toadman\""
+      },
+      "fr": {
+        "original": "Toadman Bounty Blocks",
+        "translation": "Blocs de butin \"Toadman\""
+      },
+      "pt": {
+        "original": "Toadman Bounty Blocks",
+        "translation": "Blocos \"Toadman\" Prata"
+      },
+      "ru": {
+        "original": "Toadman Bounty Blocks",
+        "translation": "Блоки наживы \"Toadman\""
+      }
+    },
+    "text": "Toadman Bounty Blocks"
+  },
+  "open_audio": "loot/common_open",
+  "prefab": "Prefabs/LootBox/LootBox_Toadman",
+  "rarity": "toadman",
+  "scope": "public"
+}

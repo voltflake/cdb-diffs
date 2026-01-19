@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_attack",
+  "category": "notification",
+  "minimap_notify_prefab": "Offensive",
+  "player_notify_sound": "command_going_offensive",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> wants to attack",
+        "translation": "<PLAYER> möchte angreifen"
+      },
+      "es": {
+        "original": "<PLAYER> wants to attack",
+        "translation": "<PLAYER> va a atacar"
+      },
+      "fr": {
+        "original": "<PLAYER> wants to attack",
+        "translation": "<PLAYER> veut attaquer"
+      },
+      "pt": {
+        "original": "<PLAYER> wants to attack",
+        "translation": "<PLAYER> quer atacar"
+      },
+      "ru": {
+        "original": "<PLAYER> wants to attack",
+        "translation": "<PLAYER> хочет идти в атаку"
+      }
+    },
+    "text": "<PLAYER> wants to attack"
+  },
+  "world_notify_icon": "wsi_offensive"
+}

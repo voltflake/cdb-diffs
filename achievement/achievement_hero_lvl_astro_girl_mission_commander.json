@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_hero_lvl_astro_girl_mission_commander",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_astro": 100
+  },
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_astro_girl_mission_commander"
+}

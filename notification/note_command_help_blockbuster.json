@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_help_blockbuster",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER>: Help get the BlockBuster",
+        "translation": "<PLAYER>: Helft beim Blockbuster!"
+      },
+      "es": {
+        "original": "<PLAYER>: Help get the BlockBuster",
+        "translation": "<PLAYER>: ¡Ayuden a obtener las provisiones!"
+      },
+      "fr": {
+        "original": "<PLAYER>: Help get the BlockBuster",
+        "translation": "<PLAYER> : aidez-moi à récupérer le Bloc-Xtra"
+      },
+      "pt": {
+        "original": "<PLAYER>: Help get the BlockBuster",
+        "translation": "<PLAYER>: Ajude a pegar o superbloco"
+      },
+      "ru": {
+        "original": "<PLAYER>: Help get the BlockBuster",
+        "translation": "<PLAYER>: Помогите взять Суперблок"
+      }
+    },
+    "text": "<PLAYER>: Help get the BlockBuster"
+  },
+  "world_notify_icon": "wsi_help"
+}

@@ -1,0 +1,18 @@
+{
+  "_id": "material_practice_base",
+  "block_center_effect": "",
+  "block_falling_impact_sound": "",
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/CommonCoreDestroy",
+  "destroy_sound": {
+    "container_name": "base_sfx",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Metal",
+  "impact_prefab": "Prefabs/Effects/Instant/CommonCoreHit",
+  "impact_sound": {
+    "container_name": "base_sfx",
+    "event_name": "hit"
+  },
+  "scope": "public"
+}

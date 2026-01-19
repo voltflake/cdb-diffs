@@ -1,0 +1,31 @@
+{
+  "_id": "note_enemy_base_under_attack",
+  "category": "notification",
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "Enemy base is under attack!",
+        "translation": "Die gegnerische Basis wird angegriffen!"
+      },
+      "es": {
+        "original": "Enemy base is under attack!",
+        "translation": "¡Están atacando el núcleo enemigo!"
+      },
+      "fr": {
+        "original": "Enemy base is under attack!",
+        "translation": "La base ennemie est attaquée !"
+      },
+      "pt": {
+        "original": "Enemy base is under attack!",
+        "translation": "A base do inimigo está sendo atacada!"
+      },
+      "ru": {
+        "original": "Enemy base is under attack!",
+        "translation": "База противника атакована!"
+      }
+    },
+    "text": "Enemy base is under attack!"
+  }
+}

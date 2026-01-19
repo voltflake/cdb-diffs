@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_boxer_dashing_gentleman",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Blitz Stance reload time reduced by 30% / Blitz Stance ammo reduced by 2",
+        "translation": "-30 % Nachladezeit von Kobrahaltung / -2 Munition für Kobrahaltung"
+      },
+      "es": {
+        "original": "Blitz Stance reload time reduced by 30% / Blitz Stance ammo reduced by 2",
+        "translation": "-30% tiempo de recarga de Puños de mármol / -2 municiones de Puños de mármol"
+      },
+      "fr": {
+        "original": "Blitz Stance reload time reduced by 30% / Blitz Stance ammo reduced by 2",
+        "translation": "Combat éclair – Temps de rechargement : -30 % / Combat éclair – Munitions : -2"
+      },
+      "pt": {
+        "original": "Blitz Stance reload time reduced by 30% / Blitz Stance ammo reduced by 2",
+        "translation": "Tempo de recarregamento de Postura Relâmpago reduzido em 30% / Munição de Postura Relâmpago reduzida em 2"
+      },
+      "ru": {
+        "original": "Blitz Stance reload time reduced by 30% / Blitz Stance ammo reduced by 2",
+        "translation": "Время ожидания повторной активации стойки «Молния» снижается на 30%. / Количество зарядов уменьшается на 2."
+      }
+    },
+    "text": "Blitz Stance reload time reduced by 30% / Blitz Stance ammo reduced by 2"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_boxer",
+  "icon": "shop_perk_hero_boxer_dashing_gentleman",
+  "label": "dashing_gentleman",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Dashing Gentleman",
+        "translation": "Alarm für Kobra BNL"
+      },
+      "es": {
+        "original": "Dashing Gentleman",
+        "translation": "Caballero veloz"
+      },
+      "fr": {
+        "original": "Dashing Gentleman",
+        "translation": "Gentleman cogneur"
+      },
+      "pt": {
+        "original": "Dashing Gentleman",
+        "translation": "Cavalheiro Arrojado"
+      },
+      "ru": {
+        "original": "Dashing Gentleman",
+        "translation": "Занятой джентльмен"
+      }
+    },
+    "text": "Dashing Gentleman"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_boxer_blitz_stance",
+      "replace_to": "gear_boxer_blitz_stance_dashing_gentleman",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

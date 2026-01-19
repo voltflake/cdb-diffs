@@ -1,0 +1,106 @@
+{
+  "_id": "block_thorn_bush_lvl07",
+  "base_cost": 48,
+  "block_id": 947,
+  "build_time": 0.2,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": false,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 55,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 3
+  },
+  "inside_screen_effect": "water",
+  "killscore_icon": "icon_killscore_poison_bush",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 15,
+    "mining": true,
+    "player_reward": 25
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "special": {
+    "interval": 0.5,
+    "interval_effect": {
+      "effect": {
+        "break_on_effect_fail": false,
+        "constant": [
+          "effect_status_poison_thorn_bush_lvl05"
+        ],
+        "instant": [
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 5,
+              "world_damage": 0
+            },
+            "targeting": {
+              "affected_team": "opponent",
+              "affected_units": [
+                "player"
+              ],
+              "caster_owned_only": false,
+              "ignore_caster": false
+            },
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "trigger_team": "opponent",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "can_be_passed_by_shot": true,
+    "collider": "none",
+    "face_align": true,
+    "icon": "block_thorn_bush",
+    "material": "material_thornbush",
+    "prefabs": [
+      {
+        "icon": "",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {},
+          "text": ""
+        },
+        "prefab": "Prefabs/Blocks/PoisonThornBush"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

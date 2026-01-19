@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_sandbag_kira",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. As durable as the normal Sandbag Block. It's not clear what terrain this camouflage is for, but Kira seems to like it.",
+        "translation": "Baublock. So hart wie ein Sandsack-Block. Es ist nicht ganz klar, für welche Umgebung diese Camouflage gedacht war, aber Kira scheint es zu gefallen."
+      },
+      "es": {
+        "original": "Building Block. As durable as the normal Sandbag Block. It's not clear what terrain this camouflage is for, but Kira seems to like it.",
+        "translation": "Tan duradero como el bloque de arena normal pero camuflado para escenarios que sólo Kira conoce."
+      },
+      "fr": {
+        "original": "Building Block. As durable as the normal Sandbag Block. It's not clear what terrain this camouflage is for, but Kira seems to like it.",
+        "translation": "Bloc de construction. Aussi résistant que le bloc de sable ordinaire. On ignore la raison de ce choix de coloris, mais ça a l'air de plaire à Kira."
+      },
+      "pt": {
+        "original": "Building Block. As durable as the normal Sandbag Block. It's not clear what terrain this camouflage is for, but Kira seems to like it.",
+        "translation": "Bloco de construção. Tão resistente quanto o saco de areia normal. Não está claro para qual terreno a camuflagem foi feita, mas Kira gostou dela."
+      },
+      "ru": {
+        "original": "Building Block. As durable as the normal Sandbag Block. It's not clear what terrain this camouflage is for, but Kira seems to like it.",
+        "translation": "Блок. По прочности не уступает обычному кирпичу. Непонятно, для какой местности предназначен этот камуфляж, но Kira он, похоже нравится."
+      }
+    },
+    "text": "Building Block. As durable as the normal Sandbag Block. It's not clear what terrain this camouflage is for, but Kira seems to like it."
+  },
+  "device_levels": [
+    "block_sandbag_kira_lvl01",
+    "block_sandbag_kira_lvl02",
+    "block_sandbag_kira_lvl03",
+    "block_sandbag_kira_lvl04",
+    "block_sandbag_kira_lvl05",
+    "block_sandbag_kira_lvl06",
+    "block_sandbag_kira_lvl07",
+    "block_sandbag_kira_lvl08",
+    "block_sandbag_kira_lvl09",
+    "block_sandbag_kira_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_sandbag",
+  "icon": "block_sandbag_kira",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Pink Camo Sandbag",
+        "translation": "Pinker Tarnsandsack"
+      },
+      "es": {
+        "original": "Pink Camo Sandbag",
+        "translation": "Arena camuflada rosa"
+      },
+      "fr": {
+        "original": "Pink Camo Sandbag",
+        "translation": "Bloc de sable camouflé rose"
+      },
+      "pt": {
+        "original": "Pink Camo Sandbag",
+        "translation": "Saco de Areia Camuflado Rosa"
+      },
+      "ru": {
+        "original": "Pink Camo Sandbag",
+        "translation": "Розовый камуфляжный мешок с песком"
+      }
+    },
+    "text": "Pink Camo Sandbag"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,92 @@
+{
+  "_id": "perk_off_bags_of_bullets",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "+25 % Munitionsvorrat für alle Waffen / +10 % Nachladezeit bei allen Waffen"
+      },
+      "es": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "+25% reserva de municiones para todas las armas / +10% tiempo de recarga para todas las armas"
+      },
+      "fr": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "Munitions (toutes armes confondues) : +25 % / Temps de rechargement (toutes armes confondues) : +10 %"
+      },
+      "pt": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "Acervo de munição para todas as armas aumentado em 25% / Tempo de recarregamento de todas as armas aumentado em 10%"
+      },
+      "ru": {
+        "original": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%",
+        "translation": "+25% к общему количеству боеприпасов для всего оружия. / 10% ко времени перезарядки всего оружия."
+      }
+    },
+    "text": "Ammo pool for all weapons increased by 25% / Reload time for all weapons increased by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_bags_off_bullets",
+  "label": "bags_of_bullets",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bags of Bullets",
+        "translation": "Kugelregen"
+      },
+      "es": {
+        "original": "Bags of Bullets",
+        "translation": "Montón de balas"
+      },
+      "fr": {
+        "original": "Bags of Bullets",
+        "translation": "Cartouchière en bandoulière"
+      },
+      "pt": {
+        "original": "Bags of Bullets",
+        "translation": "Saco de Balas"
+      },
+      "ru": {
+        "original": "Bags of Bullets",
+        "translation": "Куча патронов"
+      }
+    },
+    "text": "Bags of Bullets"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_bags_of_bullets"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "offensive"
+}

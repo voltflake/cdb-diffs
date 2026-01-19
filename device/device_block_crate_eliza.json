@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_crate_eliza",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. This once contained a delivery of dangerous chemicals for Eliza. Emptied of its contents it's still as good as the standard Crates.",
+        "translation": "Baublock. Enthielt ursprünglich einer Lieferung gefährlicher Chemikalien für Eliza. Leer sind sie genauso nützlich wie die gemeine Standardkiste."
+      },
+      "es": {
+        "original": "Building Block. This once contained a delivery of dangerous chemicals for Eliza. Emptied of its contents it's still as good as the standard Crates.",
+        "translation": "Está vacía, así que no hay nada de qué preocuparse. De iguales características que las cajas normales."
+      },
+      "fr": {
+        "original": "Building Block. This once contained a delivery of dangerous chemicals for Eliza. Emptied of its contents it's still as good as the standard Crates.",
+        "translation": "Bloc de construction. Il a servi à livrer les dangereux produits chimiques d'Eliza. Vidé de son contenu, il fera aussi bien l'affaire que les caisses ordinaires."
+      },
+      "pt": {
+        "original": "Building Block. This once contained a delivery of dangerous chemicals for Eliza. Emptied of its contents it's still as good as the standard Crates.",
+        "translation": "Bloco de construção. Já conteve os perigosos produtos químicos de Eliza. Agora vazios, ainda são tão úteis quanto os caixotes padrão."
+      },
+      "ru": {
+        "original": "Building Block. This once contained a delivery of dangerous chemicals for Eliza. Emptied of its contents it's still as good as the standard Crates.",
+        "translation": "Блок. В нем когда-то лежали опасные химикаты, доставленные Eliza. Без своего содержимого он ни в чем не уступает обычному ящику."
+      }
+    },
+    "text": "Building Block. This once contained a delivery of dangerous chemicals for Eliza. Emptied of its contents it's still as good as the standard Crates."
+  },
+  "device_levels": [
+    "block_crate_eliza_lvl01",
+    "block_crate_eliza_lvl02",
+    "block_crate_eliza_lvl03",
+    "block_crate_eliza_lvl04",
+    "block_crate_eliza_lvl05",
+    "block_crate_eliza_lvl06",
+    "block_crate_eliza_lvl07",
+    "block_crate_eliza_lvl08",
+    "block_crate_eliza_lvl09",
+    "block_crate_eliza_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_crate",
+  "icon": "block_crate_eliza",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Chemical Crate",
+        "translation": "Chemische Kiste"
+      },
+      "es": {
+        "original": "Chemical Crate",
+        "translation": "Caja química"
+      },
+      "fr": {
+        "original": "Chemical Crate",
+        "translation": "Caisse chimique"
+      },
+      "pt": {
+        "original": "Chemical Crate",
+        "translation": "Caixote Químico"
+      },
+      "ru": {
+        "original": "Chemical Crate",
+        "translation": "Ящик с химикатами"
+      }
+    },
+    "text": "Chemical Crate"
+  },
+  "scope": "public"
+}

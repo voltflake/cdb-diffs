@@ -1,0 +1,13 @@
+{
+  "_id": "projectile_common_empty_bullet",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": false,
+    "timeout": 1,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/EmptyRocket",
+  "scope": "public"
+}

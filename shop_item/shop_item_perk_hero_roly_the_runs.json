@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_roly_the_runs",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build cost of Bear Traps, Caltrops and Fake Blocks reduced by 75% / Weapon switch time increased by 30%",
+        "translation": "-75 % Baukosten bei Bärenfallen, Krähenfüßen und Blockattrappen / +30 % Waffenwechselzeit"
+      },
+      "es": {
+        "original": "Build cost of Bear Traps, Caltrops and Fake Blocks reduced by 75% / Weapon switch time increased by 30%",
+        "translation": "-75% costo de trampas metálicas, abrojos y bloques falsos / -30% velocidad de cambio de arma"
+      },
+      "fr": {
+        "original": "Build cost of Bear Traps, Caltrops and Fake Blocks reduced by 75% / Weapon switch time increased by 30%",
+        "translation": "Pièges à ours, Chausse-trapes, Blocs factices – Coût de construction : - 75 % / Temps de changement d'arme : + 30 %"
+      },
+      "pt": {
+        "original": "Build cost of Bear Traps, Caltrops and Fake Blocks reduced by 75% / Weapon switch time increased by 30%",
+        "translation": "Custo de construção de Armadilhas para Ursos, Estrepes e Blocos Falsos reduzidos em 75% / Tempo de troca de armas aumentado em 30%"
+      },
+      "ru": {
+        "original": "Build cost of Bear Traps, Caltrops and Fake Blocks reduced by 75% / Weapon switch time increased by 30%",
+        "translation": "Изготовление медвежьих капканов, ловушек с шипами и блоков-обманок станет на 75% дешевле. / +30% ко времени переключения оружия."
+      }
+    },
+    "text": ""
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_roly_the_runs",
+  "is_new": false,
+  "items": [
+    "perk_hero_roly_the_runs"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "The Runs III",
+        "translation": "Giftattentat III"
+      },
+      "es": {
+        "original": "The Runs III",
+        "translation": "Flujo incontenible III"
+      },
+      "fr": {
+        "original": "The Runs III",
+        "translation": "Vapeurs fétides III"
+      },
+      "pt": {
+        "original": "The Runs III",
+        "translation": "Lixão III"
+      },
+      "ru": {
+        "original": "The Runs III",
+        "translation": "Ядолей III"
+      }
+    },
+    "text": "The Runs"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

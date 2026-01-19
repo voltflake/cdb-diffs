@@ -1,0 +1,92 @@
+{
+  "_id": "perk_def_fast_restock",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "20% increased healing and ammo regeneration / Brick income reduced by 10%",
+        "translation": "20 % erhöhte Heilung und Munitionsregeneration / Ziegel-Einkommen um 10 % reduziert"
+      },
+      "es": {
+        "original": "20% increased healing and ammo regeneration / Brick income reduced by 10%",
+        "translation": "Aumento del 20 % en la curación y la regeneración de munición / Ingresos de ladrillos reducidos en un 10 %"
+      },
+      "fr": {
+        "original": "20% increased healing and ammo regeneration / Brick income reduced by 10%",
+        "translation": "Augmentation de 20 % des soins et de la régénération de munitions / Revenus de briques réduits de 10 %"
+      },
+      "pt": {
+        "original": "20% increased healing and ammo regeneration / Brick income reduced by 10%",
+        "translation": "Aumento de 20 % na cura e regeneração de munição / Rendimento de tijolos reduzido em 10 %"
+      },
+      "ru": {
+        "original": "20% increased healing and ammo regeneration / Brick income reduced by 10%",
+        "translation": "Увеличение лечения и восстановления боеприпасов на 20 % / Доход кирпичей снижен на 10 %"
+      }
+    },
+    "text": "20% increased healing and ammo regeneration / Brick income reduced by 10%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_off_fast_restock",
+  "label": "fast_restock",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Fast Restock ",
+        "translation": "Blitzlader"
+      },
+      "es": {
+        "original": "Fast Restock ",
+        "translation": "Reabastecimiento rápido"
+      },
+      "fr": {
+        "original": "Fast Restock ",
+        "translation": "Ravitaillement express"
+      },
+      "pt": {
+        "original": "Fast Restock ",
+        "translation": "Reabastecimento Rápido"
+      },
+      "ru": {
+        "original": "Fast Restock ",
+        "translation": "Снова в бой"
+      }
+    },
+    "text": "Fast Restock "
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_fast_restock"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

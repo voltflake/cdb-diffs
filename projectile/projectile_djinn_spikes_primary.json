@@ -1,0 +1,31 @@
+{
+  "_id": "projectile_djinn_spikes_primary",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "timeout": 0.133,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 5,
+    "name": "AttachmentNode_IceSpike",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "prefab": "Prefabs/Projectiles/DjinnSpikesPrimaryProjectile",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 4,
+    "name": "AttachmentNode_IceSpikes",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  }
+}

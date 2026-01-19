@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_kill_30",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "kills",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Kill 15 enemy Heroes over any number of matches",
+        "translation": "Töte 15 Gegner in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Kill 15 enemy Heroes over any number of matches",
+        "translation": "Mata a 15 enemigos en una o más partidas"
+      },
+      "fr": {
+        "original": "Kill 15 enemy Heroes over any number of matches",
+        "translation": "Faire 15 victimes (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Kill 15 enemy Heroes over any number of matches",
+        "translation": "Matar 15 heróis inimigos num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Kill 15 enemy Heroes over any number of matches",
+        "translation": "Убей 15 вражеских героев за любое число матчей"
+      }
+    },
+    "text": "Kill 15 enemy Heroes over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "kill",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Instinct - Multimatch",
+        "translation": "Killerinstinkt - Multimatch"
+      },
+      "es": {
+        "original": "Killer Instinct - Multimatch",
+        "translation": "Instinto asesino"
+      },
+      "fr": {
+        "original": "Killer Instinct - Multimatch",
+        "translation": "Instinct de tueur (multi)"
+      },
+      "pt": {
+        "original": "Killer Instinct - Multimatch",
+        "translation": "Instinto Assassino - Várias Partidas"
+      },
+      "ru": {
+        "original": "Killer Instinct - Multimatch",
+        "translation": "Прирожденный убийца (несколько боев)"
+      }
+    },
+    "text": "Killer Instinct - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_brick": 200
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

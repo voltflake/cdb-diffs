@@ -1,0 +1,39 @@
+{
+  "_id": "reward_play_tutorial_video",
+  "category": "reward",
+  "condition_icon": "",
+  "condition_text": {
+    "data": {},
+    "text": ""
+  },
+  "items": [],
+  "message": {
+    "data": {
+      "de": {
+        "original": "Thanks for watching the tutorial video. Here's a one-off reward of {1} Gold Bars! \n\nYou can also enter the Practice Grounds tutorial arena to learn more about playing Block N Load.",
+        "translation": "Danke, dass du dir das Einführungsvideo angeguckt hast. Hier sind {1} Goldbarren als einmalige Belohnung! \n\nBeim Übungsgelände kannst du noch mehr darüber lernen, wie man Block N Load spielt."
+      },
+      "es": {
+        "original": "Thanks for watching the tutorial video. Here's a one-off reward of {1} Gold Bars! \n\nYou can also enter the Practice Grounds tutorial arena to learn more about playing Block N Load.",
+        "translation": "¡Gracias por mirar el video explicativo!\nSe añadieron {1} barras de oro a tu cuenta.\nTambién puedes entrar en el tutorial para aprender más a medida que juegas."
+      },
+      "fr": {
+        "original": "Thanks for watching the tutorial video. Here's a one-off reward of {1} Gold Bars! \n\nYou can also enter the Practice Grounds tutorial arena to learn more about playing Block N Load.",
+        "translation": "Merci d'avoir regardé la vidéo de présentation ! En récompense, vous recevez {1} lingots d'or !\n\nVous pouvez aussi entrer sur le terrain d'entraînement pour découvrir comment jouer à Block N Load."
+      },
+      "pt": {
+        "original": "Thanks for watching the tutorial video. Here's a one-off reward of {1} Gold Bars! \n\nYou can also enter the Practice Grounds tutorial arena to learn more about playing Block N Load.",
+        "translation": "Obrigado por assistir ao vídeo tutorial. Aqui vai uma recompensa única de {1} barras de ouro!\n\nVocê também pode entrar no tutorial da Área de Treinamento para aprender mais como jogar Block N Load."
+      },
+      "ru": {
+        "original": "Thanks for watching the tutorial video. Here's a one-off reward of {1} Gold Bars! \n\nYou can also enter the Practice Grounds tutorial arena to learn more about playing Block N Load.",
+        "translation": "Просмотр обучающего видео завершен. Спасибо за внимание. Вот твоя награда — золотые слитки ({1})! \n\nТеперь ты можешь зайти на тренировочную арену, расположенную на учебной площадке, и узнать больше об игре в Block N Load."
+      }
+    },
+    "text": "Thanks for watching the tutorial video. Here's a one-off reward of {1} Gold Bars! \n\nYou can also enter the Practice Grounds tutorial arena to learn more about playing Block N Load."
+  },
+  "money": {
+    "virtual": 1
+  },
+  "scope": "public"
+}

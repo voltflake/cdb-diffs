@@ -1,0 +1,114 @@
+{
+  "_id": "gear_test",
+  "animation_tag": "Revolver",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "The short range duelist's choice. Object of forum flame wars. Alt-Fire for better accuracy.",
+        "translation": "Die erste Wahl für Duelle auf kurze Distanz, nicht nur im wilden Westen! Erhöhte Genauigkeit beim Schießen mit Rechtsklick."
+      },
+      "es": {
+        "original": "The short range duelist's choice. Object of forum flame wars. Alt-Fire for better accuracy.",
+        "translation": "Arma de corto alcance. Haz clic derecho para apuntar con precisión."
+      },
+      "fr": {
+        "original": "The short range duelist's choice. Object of forum flame wars. Alt-Fire for better accuracy.",
+        "translation": "L'arme de courte portée idéale pour les amateurs de duels. Elle a fait l'objet de débats enflammés. Son action secondaire permet une meilleure précision."
+      },
+      "pt": {
+        "original": "The short range duelist's choice. Object of forum flame wars. Alt-Fire for better accuracy.",
+        "translation": "A escolha de curto alcance do duelista. Objeto de discussões acaloradas em fóruns. Use o tiro secundário para maior precisão."
+      },
+      "ru": {
+        "original": "The short range duelist's choice. Object of forum flame wars. Alt-Fire for better accuracy.",
+        "translation": "Любимое оружие дуэлянтов, но из-за малой дальности является объектом ожесточенных споров на форумах. Нажимай ПКМ для большей точности."
+      }
+    },
+    "text": "The short range duelist's choice. Object of forum flame wars. Alt-Fire for better accuracy."
+  },
+  "drop_time": 0.5,
+  "equip_effects": [],
+  "icon": "weapon_icon_revolver",
+  "killscore_icon": "killscroll_revolver_icon",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Revolver",
+        "translation": "Revolver"
+      },
+      "es": {
+        "original": "Revolver",
+        "translation": "Revólver"
+      },
+      "fr": {
+        "original": "Revolver",
+        "translation": "Revolver"
+      },
+      "pt": {
+        "original": "Revolver",
+        "translation": "Revólver"
+      },
+      "ru": {
+        "original": "Revolver",
+        "translation": "Револьвер"
+      }
+    },
+    "text": "Revolver"
+  },
+  "pickup_time": 0.5,
+  "prefab": "Prefabs/Gears/Unit/Revolver",
+  "primary_fire_icon": "",
+  "render_fov": 30,
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": false,
+      "auto_switch": true,
+      "bullet": {
+        "min_speed": 20,
+        "projectile_key": "projectile_doc_eliza_bubble_gun_grenade",
+        "type": "projectile"
+      },
+      "bullets": {
+        "angle": 30,
+        "count": 5
+      },
+      "hit_effect": {
+        "impact": "impact_bullet_common",
+        "pattern": {
+          "block_key": "block_wood",
+          "fill_rate": 1,
+          "radius": 2,
+          "type": "sphere"
+        },
+        "type": "blocks_spawn"
+      },
+      "hit_on_out_of_range": false,
+      "range": 30,
+      "timing": {
+        "attack_time": 0.2
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "hold_interval": 1,
+        "max_speed": 20,
+        "min_speed": 10,
+        "projectile_key": "projectile_doc_eliza_bubble_gun_grenade",
+        "type": "projectile"
+      },
+      "cast_on_release": true,
+      "lock": "movement",
+      "range": 50,
+      "show_ghost": false,
+      "timing": {
+        "attack_time": 0.5
+      },
+      "type": "build"
+    }
+  ]
+}

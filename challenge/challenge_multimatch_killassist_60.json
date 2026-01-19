@@ -1,0 +1,76 @@
+{
+  "_id": "challenge_multimatch_killassist_60",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "kills",
+      "type": "score"
+    },
+    {
+      "score": "assists",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Erreiche 30 Kills oder Assists in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Mata a 30 jugadores o brinda 30 asistencias en una o más partidas"
+      },
+      "fr": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Faire 30 victimes directement ou indirectement (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Obter 30 abates ou assistências contra heróis inimigos num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Get 30 kills or assists against enemy Heroes over any number of matches",
+        "translation": "Убей или помоги убить 30 вражеских героев за любое число матчей"
+      }
+    },
+    "text": "Get 30 kills or assists against enemy Heroes over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "killassist",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Unterstützungsfeuer - Multimatch"
+      },
+      "es": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Fuego contra fuego"
+      },
+      "fr": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Tir de couverture (multi)"
+      },
+      "pt": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Fogo Supressor - Várias Partidas"
+      },
+      "ru": {
+        "original": "Suppressing Fire - Multimatch",
+        "translation": "Из всех орудий (несколько боев)"
+      }
+    },
+    "text": "Suppressing Fire - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_crate": 200
+  },
+  "scope": "public",
+  "total_value_required": 30
+}

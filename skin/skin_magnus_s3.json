@@ -1,0 +1,49 @@
+{
+  "_id": "skin_magnus_s3",
+  "bundle": "character_magnus",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_magnus_s3",
+  "fps_prefab": "Prefabs/Player/MagnusPlayerS3",
+  "hero_key": "unit_hero_magnus",
+  "icon_portrait": "portrait_magnusS3",
+  "icon_portrait_profile": "shop_magnus_s3",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "es": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "fr": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "pt": {
+        "original": "Vander Golf",
+        "translation": "Vander Golf"
+      },
+      "ru": {
+        "original": "Vander Golf",
+        "translation": "Vander ― фанат гольфа"
+      }
+    },
+    "text": "Vander Golf"
+  },
+  "prefab": "Prefabs/Units/MagnusS3",
+  "scope": "public"
+}

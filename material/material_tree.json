@@ -1,0 +1,18 @@
+{
+  "_id": "material_tree",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_tree",
+  "block_falling_impact_sound": "Play_tree_impact",
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_tree",
+  "destroy_sound": {
+    "container_name": "blocks_tree",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Tree",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_tree",
+  "impact_sound": {
+    "container_name": "blocks_tree",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

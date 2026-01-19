@@ -1,0 +1,33 @@
+{
+  "_id": "badge_icon_cogwheel_trophy",
+  "badge_type": "icon",
+  "category": "badge",
+  "icon": "progress_cogwheel_item2",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Trophy",
+        "translation": "Trophäe"
+      },
+      "es": {
+        "original": "Trophy",
+        "translation": "Trofeo"
+      },
+      "fr": {
+        "original": "Trophy",
+        "translation": "Trophée"
+      },
+      "pt": {
+        "original": "Trophy",
+        "translation": "Troféu"
+      },
+      "ru": {
+        "original": "Trophy",
+        "translation": "Трофей"
+      }
+    },
+    "text": "Trophy"
+  },
+  "scope": "public",
+  "visible_in_emblems": true
+}

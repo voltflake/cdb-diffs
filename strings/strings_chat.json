@@ -1,0 +1,1057 @@
+{
+  "_id": "strings_chat",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "chat_ban_reason_abusive_language": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for abusive language",
+          "translation": "Du wurdest wegen Beleidigungen aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for abusive language",
+          "translation": "Te expulsaron del chat por lenguaje inadecuado."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for abusive language",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de langage injurieux."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for abusive language",
+          "translation": "Você foi expulso do bate-papo por linguagem ofensiva"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for abusive language",
+          "translation": "Тебя исключили из чата за оскорбительные выражения"
+        }
+      },
+      "text": "You've been banned from the chat for abusive language"
+    },
+    "chat_ban_reason_bullying": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for bullying",
+          "translation": "Du wurdest wegen Mobbing aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for bullying",
+          "translation": "Te expulsaron del chat por hostigamiento."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for bullying",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause d'intimidation."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for bullying",
+          "translation": "Você foi expulso do bate-papo por praticar bullying"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for bullying",
+          "translation": "Тебя исключили из чата за агрессию"
+        }
+      },
+      "text": "You've been banned from the chat for bullying"
+    },
+    "chat_ban_reason_claiming_a_false_identity": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for claiming a false identity",
+          "translation": "Du wurdest aus dem Chat verbannt, weil du anderen eine falsche Identität vorgespielt hast."
+        },
+        "es": {
+          "original": "You've been banned from the chat for claiming a false identity",
+          "translation": "Te expulsaron del chat por hacerte pasar por otra persona."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for claiming a false identity",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause d'usurpation d'identité."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for claiming a false identity",
+          "translation": "Você foi expulso do bate-papo por alegar uma identidade falsa"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for claiming a false identity",
+          "translation": "Тебя исключили из чата за попытку выдачи себя за другого человека"
+        }
+      },
+      "text": "You've been banned from the chat for claiming a false identity"
+    },
+    "chat_ban_reason_discrimination": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for discrimination",
+          "translation": "Du wurdest wegen Diskriminierung aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for discrimination",
+          "translation": "Te expulsaron del chat por discriminación."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for discrimination",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de discrimination."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for discrimination",
+          "translation": "Você foi expulso do bate-papo por discriminação"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for discrimination",
+          "translation": "Тебя исключили из чата за дискриминацию"
+        }
+      },
+      "text": "You've been banned from the chat for discrimination"
+    },
+    "chat_ban_reason_discussion_of_cheating": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for discussion of cheating, hacking, or game exploits",
+          "translation": "Du wurdest aus dem Chat verbannt, da du Cheaten, Hacken oder Fehlerausnutzungen diskutiert hast."
+        },
+        "es": {
+          "original": "You've been banned from the chat for discussion of cheating, hacking, or game exploits",
+          "translation": "Te expulsaron del chat por fomentar métodos para hacer trampa, hackear el juego o explotar sus posibles vulnerabilidades."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for discussion of cheating, hacking, or game exploits",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de triche, de piratage, ou d'exploitation de bugs."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for discussion of cheating, hacking, or game exploits",
+          "translation": "Você foi expulso do bate-papo por falar sobre trapaça, uso de hacks ou abuso do jogo"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for discussion of cheating, hacking, or game exploits",
+          "translation": "Тебя исключили из чата за обсуждение читов, взломов или уязвимостей игры"
+        }
+      },
+      "text": "You've been banned from the chat for discussion of cheating, hacking, or game exploits"
+    },
+    "chat_ban_reason_discussion_of_piracy": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for discussion of piracy",
+          "translation": "Du wurdest aus dem Chat verbannt, weil du über Datendiebstahl geredet hast."
+        },
+        "es": {
+          "original": "You've been banned from the chat for discussion of piracy",
+          "translation": "Te expulsaron del chat por fomentar la piratería."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for discussion of piracy",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de conversations liées à des activités relatives au piratage."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for discussion of piracy",
+          "translation": "Você foi expulso do bate-papo por falar sobre pirataria"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for discussion of piracy",
+          "translation": "Тебя исключили из чата за обсуждение пиратства"
+        }
+      },
+      "text": "You've been banned from the chat for discussion of piracy"
+    },
+    "chat_ban_reason_drugs_or_alcohol": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for discussion of drugs and/or alcohol",
+          "translation": "Du wurdest aus dem Chat verbannt, weil du über Drogen und/oder Alkohol geredet hast."
+        },
+        "es": {
+          "original": "You've been banned from the chat for discussion of drugs and/or alcohol",
+          "translation": "Te expulsaron del chat por fomentar el consumo de drogas o alcohol."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for discussion of drugs and/or alcohol",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de conversations liées à la drogue et/ou l'alcool."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for discussion of drugs and/or alcohol",
+          "translation": "Você foi expulso do bate-papo por falar sobre drogas e/ou álcool"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for discussion of drugs and/or alcohol",
+          "translation": "Тебя исключили из чата за обсуждение наркотиков и/или алкоголя"
+        }
+      },
+      "text": "You've been banned from the chat for discussion of drugs and/or alcohol"
+    },
+    "chat_ban_reason_generic": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat.",
+          "translation": "Du wurdest aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat.",
+          "translation": "Te expulsaron del chat."
+        },
+        "fr": {
+          "original": "You've been banned from the chat.",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions."
+        },
+        "pt": {
+          "original": "You've been banned from the chat.",
+          "translation": "Você foi expulso do bate-papo."
+        },
+        "ru": {
+          "original": "You've been banned from the chat.",
+          "translation": "Тебя исключили из чата."
+        }
+      },
+      "text": "You've been banned from the chat."
+    },
+    "chat_ban_reason_graveyard": {
+      "data": {
+        "de": {
+          "original": "You're currently banned. Chat is disabled",
+          "translation": "Du bist momentan verbannt. Der Chat wurde deaktiviert."
+        },
+        "es": {
+          "original": "You're currently banned. Chat is disabled",
+          "translation": "Te expulsaron del juego. El chat está desactivado."
+        },
+        "fr": {
+          "original": "You're currently banned. Chat is disabled",
+          "translation": "Vous faites actuellement l'objet d'une exclusion. Les discussions sont désactivées."
+        },
+        "pt": {
+          "original": "You're currently banned. Chat is disabled",
+          "translation": "Você está banido no momento. Bate-papo desativado."
+        },
+        "ru": {
+          "original": "You're currently banned. Chat is disabled",
+          "translation": "Ты теперь на кладбище. Чат отключен."
+        }
+      },
+      "text": "You're currently banned. Chat is disabled"
+    },
+    "chat_ban_reason_harassment": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for harassment",
+          "translation": "Du wurdest wegen Belästigung aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for harassment",
+          "translation": "Te expulsaron del chat por acoso."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for harassment",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de harcèlement."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for harassment",
+          "translation": "Você foi expulso do bate-papo por assédio"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for harassment",
+          "translation": "Тебя исключили из чата за домогательства"
+        }
+      },
+      "text": "You've been banned from the chat for harassment"
+    },
+    "chat_ban_reason_inappropriate_behaviour": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for inappropriate or offensive behaviour",
+          "translation": "Du wurdest wegen unangebrachten oder beleidigenden Verhaltens aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for inappropriate or offensive behaviour",
+          "translation": "Te expulsaron del chat por conducta ofensiva o inapropiada."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for inappropriate or offensive behaviour",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de comportement inapproprié ou outrancier."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for inappropriate or offensive behaviour",
+          "translation": "Você foi expulso do bate-papo por comportamento inapropriado ou ofensivo"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for inappropriate or offensive behaviour",
+          "translation": "Тебя исключили из чата за неподобающее или хамское поведение"
+        }
+      },
+      "text": "You've been banned from the chat for inappropriate or offensive behaviour"
+    },
+    "chat_ban_reason_racism": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for racism",
+          "translation": "Du wurdest wegen rassistischer Bemerkungen aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for racism",
+          "translation": "Te expulsaron del chat por racismo."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for racism",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de racisme."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for racism",
+          "translation": "Você foi expulso do bate-papo por racismo"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for racism",
+          "translation": "Тебя исключили из чата за расизм"
+        }
+      },
+      "text": "You've been banned from the chat for racism"
+    },
+    "chat_ban_reason_soliciting": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for soliciting",
+          "translation": "Du wurdest wegen unangebrachter Kontaktanbahnung aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for soliciting",
+          "translation": "Te expulsaron del chat por fomentar la prostitución."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for soliciting",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de sollicitation."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for soliciting",
+          "translation": "Você foi expulso do bate-papo por aliciamento"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for soliciting",
+          "translation": "Тебя исключили из чата за попрошайничество"
+        }
+      },
+      "text": "You've been banned from the chat for soliciting"
+    },
+    "chat_ban_reason_spamming": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for advertising or referral spam",
+          "translation": "Du wurdest wegen Werbung oder Spam aus dem Chat verbannt."
+        },
+        "es": {
+          "original": "You've been banned from the chat for advertising or referral spam",
+          "translation": "Te expulsaron del chat por publicar anuncios o publicidades."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for advertising or referral spam",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de publicité ou de spam publicitaire."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for advertising or referral spam",
+          "translation": "Você foi expulso do bate-papo por fazer propaganda ou spam de outros serviços"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for advertising or referral spam",
+          "translation": "Тебя исключили из чата за рекламу или спам"
+        }
+      },
+      "text": "You've been banned from the chat for advertising or referral spam"
+    },
+    "chat_ban_reason_threats_of_violence": {
+      "data": {
+        "de": {
+          "original": "You've been banned from the chat for threats of violence",
+          "translation": "Du wurdest aus dem Chat verbannt, weil du anderen mit Gewalt gedroht hast."
+        },
+        "es": {
+          "original": "You've been banned from the chat for threats of violence",
+          "translation": "Te expulsaron del chat por amenazas violentas."
+        },
+        "fr": {
+          "original": "You've been banned from the chat for threats of violence",
+          "translation": "Vous avez fait l'objet d'une exclusion des discussions pour cause de menaces de violence."
+        },
+        "pt": {
+          "original": "You've been banned from the chat for threats of violence",
+          "translation": "Você foi expulso do bate-papo por fazer ameaças de violência"
+        },
+        "ru": {
+          "original": "You've been banned from the chat for threats of violence",
+          "translation": "Тебя исключили из чата за угрозы применения насилия"
+        }
+      },
+      "text": "You've been banned from the chat for threats of violence"
+    },
+    "chat_input_box": {
+      "data": {
+        "de": {
+          "original": "Press Enter to chat...",
+          "translation": "Drück 'Enter' zum Chatten ..."
+        },
+        "es": {
+          "original": "Press Enter to chat...",
+          "translation": "Oprime Enter para chatear"
+        },
+        "fr": {
+          "original": "Press Enter to chat...",
+          "translation": "Appuyez sur Entrée pour discuter..."
+        },
+        "pt": {
+          "original": "Press Enter to chat...",
+          "translation": "Pressione Enter para bater papo"
+        },
+        "ru": {
+          "original": "Press Enter to chat...",
+          "translation": "Нажми «Enter» для общения в чате..."
+        }
+      },
+      "text": "Press Enter to chat..."
+    },
+    "chat_private_fail_ignor": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> is ignoring you",
+          "translation": "<PLAYER> ignoriert dich"
+        },
+        "es": {
+          "original": "<PLAYER> is ignoring you",
+          "translation": "<PLAYER> te está ignorando"
+        },
+        "fr": {
+          "original": "<PLAYER> is ignoring you",
+          "translation": "<PLAYER> vous ignore."
+        },
+        "pt": {
+          "original": "<PLAYER> is ignoring you",
+          "translation": "<PLAYER> está ignorando você"
+        },
+        "ru": {
+          "original": "<PLAYER> is ignoring you",
+          "translation": "<PLAYER> игнорирует тебя"
+        }
+      },
+      "text": "<PLAYER> is ignoring you"
+    },
+    "chat_private_fail_match": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> is in a match",
+          "translation": "<PLAYER> ist bereits in einem Match"
+        },
+        "es": {
+          "original": "<PLAYER> is in a match",
+          "translation": "<PLAYER> está en una partida"
+        },
+        "fr": {
+          "original": "<PLAYER> is in a match",
+          "translation": "<PLAYER> est en pleine partie."
+        },
+        "pt": {
+          "original": "<PLAYER> is in a match",
+          "translation": "<PLAYER> está numa partida"
+        },
+        "ru": {
+          "original": "<PLAYER> is in a match",
+          "translation": "<PLAYER> участвует в матче"
+        }
+      },
+      "text": "<PLAYER> is in a match"
+    },
+    "chat_private_fail_offline": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> is offline",
+          "translation": "<PLAYER> ist offline"
+        },
+        "es": {
+          "original": "<PLAYER> is offline",
+          "translation": "<PLAYER> está desconectado"
+        },
+        "fr": {
+          "original": "<PLAYER> is offline",
+          "translation": "<PLAYER> est hors ligne."
+        },
+        "pt": {
+          "original": "<PLAYER> is offline",
+          "translation": "<PLAYER> está off-line"
+        },
+        "ru": {
+          "original": "<PLAYER> is offline",
+          "translation": "<PLAYER> не в сети"
+        }
+      },
+      "text": "<PLAYER> is offline"
+    },
+    "chat_room_all": {
+      "data": {
+        "de": {
+          "original": "all",
+          "translation": "Alle"
+        },
+        "es": {
+          "original": "all",
+          "translation": "todos"
+        },
+        "fr": {
+          "original": "all",
+          "translation": "tous"
+        },
+        "pt": {
+          "original": "all",
+          "translation": "todos"
+        },
+        "ru": {
+          "original": "all",
+          "translation": "все"
+        }
+      },
+      "text": "all"
+    },
+    "chat_room_team": {
+      "data": {
+        "de": {
+          "original": "team",
+          "translation": "Team"
+        },
+        "es": {
+          "original": "team",
+          "translation": "equipo"
+        },
+        "fr": {
+          "original": "team",
+          "translation": "équipe"
+        },
+        "pt": {
+          "original": "team",
+          "translation": "equipe"
+        },
+        "ru": {
+          "original": "team",
+          "translation": "команда"
+        }
+      },
+      "text": "team"
+    },
+    "chat_spam_error": {
+      "data": {
+        "de": {
+          "original": "You have sent too many chat messages Please wait a little while before sending more.",
+          "translation": "Du hast zu viele Chatnachrichten gesendet. Bitte warte etwas, bevor du weitere verschickst."
+        },
+        "es": {
+          "original": "You have sent too many chat messages Please wait a little while before sending more.",
+          "translation": "Enviaste demasiados mensajes. Espera un momento antes de seguir enviando."
+        },
+        "fr": {
+          "original": "You have sent too many chat messages Please wait a little while before sending more.",
+          "translation": "Vous avez envoyé trop de messages dans le canal de discussion. Patientez un moment avant d'en envoyer d'autres."
+        },
+        "pt": {
+          "original": "You have sent too many chat messages Please wait a little while before sending more.",
+          "translation": "Você enviou mensagens de bate-papo demais. Aguarde um momento antes de enviar mais mensagens."
+        },
+        "ru": {
+          "original": "You have sent too many chat messages Please wait a little while before sending more.",
+          "translation": "Отправлено слишком много сообщений в чате. Немного подожди, прежде чем отправлять что-то еще."
+        }
+      },
+      "text": "You have sent too many chat messages Please wait a little while before sending more."
+    },
+    "hud_chat_player_disconnected": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> has disconnected",
+          "translation": "<PLAYER> hat sich ausgeloggt"
+        },
+        "es": {
+          "original": "<PLAYER> has disconnected",
+          "translation": "<PLAYER> abandonó el chat."
+        },
+        "fr": {
+          "original": "<PLAYER> has disconnected",
+          "translation": "<PLAYER> vient de se déconnecter."
+        },
+        "pt": {
+          "original": "<PLAYER> has disconnected",
+          "translation": "<PLAYER> se desconectou"
+        },
+        "ru": {
+          "original": "<PLAYER> has disconnected",
+          "translation": "Игрок <PLAYER> отключился"
+        }
+      },
+      "text": "<PLAYER> has disconnected"
+    },
+    "hud_chat_player_joined": {
+      "data": {
+        "de": {
+          "original": "Player <PLAYER> joined",
+          "translation": "<PLAYER> ist beigetreten"
+        },
+        "es": {
+          "original": "Player <PLAYER> joined",
+          "translation": "<PLAYER> entró al chat."
+        },
+        "fr": {
+          "original": "Player <PLAYER> joined",
+          "translation": "<PLAYER> a rejoint le canal de discussion."
+        },
+        "pt": {
+          "original": "Player <PLAYER> joined",
+          "translation": "O jogador <PLAYER> entrou"
+        },
+        "ru": {
+          "original": "Player <PLAYER> joined",
+          "translation": "<PLAYER>вступает в ваш отряд"
+        }
+      },
+      "text": "Player <PLAYER> joined"
+    },
+    "hud_player_alert_building": {
+      "data": {
+        "de": {
+          "original": "BUILDING",
+          "translation": "AM BAUEN"
+        },
+        "es": {
+          "original": "BUILDING",
+          "translation": "CONSTRUYENDO"
+        },
+        "fr": {
+          "original": "BUILDING",
+          "translation": "EN PLEINE CONSTRUCTION !"
+        },
+        "pt": {
+          "original": "BUILDING",
+          "translation": "CONSTRUINDO"
+        },
+        "ru": {
+          "original": "BUILDING",
+          "translation": "СТРОИТЕЛЬСТВО"
+        }
+      },
+      "text": "BUILDING"
+    },
+    "hud_player_alert_building_chat": {
+      "data": {
+        "de": {
+          "original": "BUILDING",
+          "translation": "AM BAUEN"
+        },
+        "es": {
+          "original": "BUILDING",
+          "translation": "CONSTRUYENDO"
+        },
+        "fr": {
+          "original": "BUILDING",
+          "translation": "EN PLEINE CONSTRUCTION !"
+        },
+        "pt": {
+          "original": "BUILDING",
+          "translation": "CONSTRUINDO"
+        },
+        "ru": {
+          "original": "BUILDING",
+          "translation": "СТРОИТЕЛЬСТВО"
+        }
+      },
+      "text": "BUILDING"
+    },
+    "hud_player_alert_follow_me": {
+      "data": {
+        "de": {
+          "original": "FOLLOW ME",
+          "translation": "MIR NACH!"
+        },
+        "es": {
+          "original": "FOLLOW ME",
+          "translation": "SÍGANME"
+        },
+        "fr": {
+          "original": "FOLLOW ME",
+          "translation": "SUIVEZ-MOI !"
+        },
+        "pt": {
+          "original": "FOLLOW ME",
+          "translation": "SIGA-ME"
+        },
+        "ru": {
+          "original": "FOLLOW ME",
+          "translation": "ЗА МНОЙ"
+        }
+      },
+      "text": "FOLLOW ME"
+    },
+    "hud_player_alert_follow_me_chat": {
+      "data": {
+        "de": {
+          "original": "FOLLOW ME",
+          "translation": "MIR NACH!"
+        },
+        "es": {
+          "original": "FOLLOW ME",
+          "translation": "SÍGANME"
+        },
+        "fr": {
+          "original": "FOLLOW ME",
+          "translation": "SUIVEZ-MOI !"
+        },
+        "pt": {
+          "original": "FOLLOW ME",
+          "translation": "SIGA-ME"
+        },
+        "ru": {
+          "original": "FOLLOW ME",
+          "translation": "ЗА МНОЙ"
+        }
+      },
+      "text": "FOLLOW ME"
+    },
+    "hud_player_alert_going_defensive": {
+      "data": {
+        "de": {
+          "original": "GOING DEFENSIVE",
+          "translation": "ICH GEHE IN DIE DEFENSIVE"
+        },
+        "es": {
+          "original": "GOING DEFENSIVE",
+          "translation": "A LA DEFENSIVA"
+        },
+        "fr": {
+          "original": "GOING DEFENSIVE",
+          "translation": "JE PASSE EN MODE DÉFENSIF !"
+        },
+        "pt": {
+          "original": "GOING DEFENSIVE",
+          "translation": "NA DEFENSIVA"
+        },
+        "ru": {
+          "original": "GOING DEFENSIVE",
+          "translation": "ОБОРОНА"
+        }
+      },
+      "text": "GOING DEFENSIVE"
+    },
+    "hud_player_alert_going_defensive_chat": {
+      "data": {
+        "de": {
+          "original": "IS GOING DEFENSIVE",
+          "translation": "GEHT IN DIE DEFENSIVE"
+        },
+        "es": {
+          "original": "IS GOING DEFENSIVE",
+          "translation": "VA A DEFENDER"
+        },
+        "fr": {
+          "original": "IS GOING DEFENSIVE",
+          "translation": "PASSE EN MODE DÉFENSIF !"
+        },
+        "pt": {
+          "original": "IS GOING DEFENSIVE",
+          "translation": "ESTÁ NA DEFENSIVA"
+        },
+        "ru": {
+          "original": "IS GOING DEFENSIVE",
+          "translation": "ОБОРОНЯЕТСЯ"
+        }
+      },
+      "text": "IS GOING DEFENSIVE"
+    },
+    "hud_player_alert_going_offensive": {
+      "data": {
+        "de": {
+          "original": "GOING OFFENSIVE",
+          "translation": "ICH GEHE IN DIE OFFENSIVE"
+        },
+        "es": {
+          "original": "GOING OFFENSIVE",
+          "translation": "AL ATAQUE"
+        },
+        "fr": {
+          "original": "GOING OFFENSIVE",
+          "translation": "JE PASSE EN MODE OFFENSIF !"
+        },
+        "pt": {
+          "original": "GOING OFFENSIVE",
+          "translation": "NA OFENSIVA"
+        },
+        "ru": {
+          "original": "GOING OFFENSIVE",
+          "translation": "НАСТУПЛЕНИЕ"
+        }
+      },
+      "text": "GOING OFFENSIVE"
+    },
+    "hud_player_alert_going_offensive_chat": {
+      "data": {
+        "de": {
+          "original": "IS GOING OFFENSIVE",
+          "translation": "GEHT IN DIE OFFENSIVE"
+        },
+        "es": {
+          "original": "IS GOING OFFENSIVE",
+          "translation": "VA A ATACAR"
+        },
+        "fr": {
+          "original": "IS GOING OFFENSIVE",
+          "translation": "PASSE EN MODE OFFENSIF !"
+        },
+        "pt": {
+          "original": "IS GOING OFFENSIVE",
+          "translation": "ESTÁ NA OFENSIVA"
+        },
+        "ru": {
+          "original": "IS GOING OFFENSIVE",
+          "translation": "ИДЕТ В НАСТУПЛЕНИЕ"
+        }
+      },
+      "text": "IS GOING OFFENSIVE"
+    },
+    "hud_player_alert_needs_help": {
+      "data": {
+        "de": {
+          "original": "NEEDS HELP",
+          "translation": "BRAUCHT HILFE!"
+        },
+        "es": {
+          "original": "NEEDS HELP",
+          "translation": "NECESITA AYUDA"
+        },
+        "fr": {
+          "original": "NEEDS HELP",
+          "translation": "A BESOIN D'AIDE !"
+        },
+        "pt": {
+          "original": "NEEDS HELP",
+          "translation": "PRECISA DE AJUDA"
+        },
+        "ru": {
+          "original": "NEEDS HELP",
+          "translation": "НУЖДАЕТСЯ В ПОМОЩИ"
+        }
+      },
+      "text": "NEEDS HELP"
+    },
+    "hud_player_alert_needs_help_chat": {
+      "data": {
+        "de": {
+          "original": "NEEDS HELP",
+          "translation": "BRAUCHT HILFE!"
+        },
+        "es": {
+          "original": "NEEDS HELP",
+          "translation": "NECESITA AYUDA"
+        },
+        "fr": {
+          "original": "NEEDS HELP",
+          "translation": "A BESOIN D'AIDE !"
+        },
+        "pt": {
+          "original": "NEEDS HELP",
+          "translation": "PRECISA DE AJUDA"
+        },
+        "ru": {
+          "original": "NEEDS HELP",
+          "translation": "НУЖДАЕТСЯ В ПОМОЩИ"
+        }
+      },
+      "text": "NEEDS HELP"
+    },
+    "hud_player_alert_warning": {
+      "data": {
+        "de": {
+          "original": "you can't do that yet",
+          "translation": "Das kannst du noch nicht tun."
+        },
+        "es": {
+          "original": "you can't do that yet",
+          "translation": "No puedes hacer eso todavía"
+        },
+        "fr": {
+          "original": "you can't do that yet",
+          "translation": "Vous ne pouvez pas encore faire cela."
+        },
+        "pt": {
+          "original": "you can't do that yet",
+          "translation": "você ainda não pode fazer isso"
+        },
+        "ru": {
+          "original": "you can't do that yet",
+          "translation": "пока что нельзя"
+        }
+      },
+      "text": "you can't do that yet"
+    },
+    "lobby_chat": {
+      "data": {
+        "de": {
+          "original": "Lobby Chat",
+          "translation": "Lobby-Chat"
+        },
+        "es": {
+          "original": "Lobby Chat",
+          "translation": "Chat"
+        },
+        "fr": {
+          "original": "Lobby Chat",
+          "translation": "Discussion de l'écran d'accueil"
+        },
+        "pt": {
+          "original": "Lobby Chat",
+          "translation": "Bate-papo do Lobby"
+        },
+        "ru": {
+          "original": "Lobby Chat",
+          "translation": "Чат в фойе"
+        }
+      },
+      "text": "Lobby Chat"
+    },
+    "match_kicked_antihack_chat": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> has been kicked from the match",
+          "translation": "<PLAYER> wurde aus dem Match geworfen"
+        },
+        "es": {
+          "original": "<PLAYER> has been kicked from the match",
+          "translation": "<PLAYER> fue expulsado de la partida."
+        },
+        "fr": {
+          "original": "<PLAYER> has been kicked from the match",
+          "translation": "<PLAYER> s'est fait exclure de la partie."
+        },
+        "pt": {
+          "original": "<PLAYER> has been kicked from the match",
+          "translation": "<PLAYER> foi expulso da partida"
+        },
+        "ru": {
+          "original": "<PLAYER> has been kicked from the match",
+          "translation": "Игрок <PLAYER> исключен из матча"
+        }
+      },
+      "text": "<PLAYER> has been kicked from the match"
+    },
+    "match_kicked_inactivity_chat": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> has been kicked from the match for inactivity",
+          "translation": "<PLAYER> wurde wegen Inaktivität aus dem Match geworfen"
+        },
+        "es": {
+          "original": "<PLAYER> has been kicked from the match for inactivity",
+          "translation": "<PLAYER> fue expulsado de la partida por inactividad."
+        },
+        "fr": {
+          "original": "<PLAYER> has been kicked from the match for inactivity",
+          "translation": "<PLAYER> s'est fait exclure de la partie pour cause d'inactivité."
+        },
+        "pt": {
+          "original": "<PLAYER> has been kicked from the match for inactivity",
+          "translation": "<PLAYER> foi expulso da partida por inatividade"
+        },
+        "ru": {
+          "original": "<PLAYER> has been kicked from the match for inactivity",
+          "translation": "Игрок <PLAYER> исключен из матча за неактивность"
+        }
+      },
+      "text": "<PLAYER> has been kicked from the match for inactivity"
+    },
+    "match_kicked_quit_chat": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> has quit the match",
+          "translation": "<PLAYER> hat das Match verlassen"
+        },
+        "es": {
+          "original": "<PLAYER> has quit the match",
+          "translation": "<PLAYER> abandonó la partida."
+        },
+        "fr": {
+          "original": "<PLAYER> has quit the match",
+          "translation": "<PLAYER> a quitté la partie."
+        },
+        "pt": {
+          "original": "<PLAYER> has quit the match",
+          "translation": "<PLAYER> desistiu da partida"
+        },
+        "ru": {
+          "original": "<PLAYER> has quit the match",
+          "translation": "<PLAYER> покидает матч"
+        }
+      },
+      "text": "<PLAYER> has quit the match"
+    },
+    "press_enter_to_chat": {
+      "data": {
+        "de": {
+          "original": "Press Enter to chat",
+          "translation": "Drück 'Enter' zum Chatten."
+        },
+        "es": {
+          "original": "Press Enter to chat",
+          "translation": "Oprime Enter para chatear"
+        },
+        "fr": {
+          "original": "Press Enter to chat",
+          "translation": "Appuyez sur Entrée pour discuter."
+        },
+        "pt": {
+          "original": "Press Enter to chat",
+          "translation": "Pressione Enter para bater papo"
+        },
+        "ru": {
+          "original": "Press Enter to chat",
+          "translation": "«Enter» Общение в чате"
+        }
+      },
+      "text": "Press Enter to chat"
+    },
+    "result_screen_chat_player_left": {
+      "data": {
+        "de": {
+          "original": "<PLAYER> has left the match",
+          "translation": "<PLAYER> hat das Match verlassen"
+        },
+        "es": {
+          "original": "<PLAYER> has left the match",
+          "translation": "<PLAYER> abandonó la partida."
+        },
+        "fr": {
+          "original": "<PLAYER> has left the match",
+          "translation": "<PLAYER> a quitté la partie."
+        },
+        "pt": {
+          "original": "<PLAYER> has left the match",
+          "translation": "<PLAYER> saiu da partida"
+        },
+        "ru": {
+          "original": "<PLAYER> has left the match",
+          "translation": "<PLAYER> покидает матч"
+        }
+      },
+      "text": "<PLAYER> has left the match"
+    },
+    "welcome_to_the_chat": {
+      "data": {
+        "de": {
+          "original": "Welcome to the chat",
+          "translation": "Willkommen beim Chat."
+        },
+        "es": {
+          "original": "Welcome to the chat",
+          "translation": "Bienvenidos al chat."
+        },
+        "fr": {
+          "original": "Welcome to the chat",
+          "translation": "Bienvenue dans le canal de discussion."
+        },
+        "pt": {
+          "original": "Welcome to the chat",
+          "translation": "Boas-vindas ao bate-papo"
+        },
+        "ru": {
+          "original": "Welcome to the chat",
+          "translation": "Добро пожаловать в чат!"
+        }
+      },
+      "text": "Welcome to the chat"
+    }
+  }
+}

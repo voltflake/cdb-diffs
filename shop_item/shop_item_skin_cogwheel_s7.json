@@ -1,0 +1,91 @@
+{
+  "_id": "shop_item_skin_cogwheel_s7",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "dependency": "unit_hero_cogwheel",
+  "description": {
+    "data": {
+      "de": {
+        "original": "We all know that Cog can sometimes blow a fuse but we all still love our soldered soldier!",
+        "translation": "Wir wissen ja alle, dass Cog gerne mal die Sicherung durchbrennt, aber trotzdem haben wir unseren super gelöteten Soldaten noch gern."
+      },
+      "es": {
+        "original": "We all know that Cog can sometimes blow a fuse but we all still love our soldered soldier!",
+        "translation": "El autómata más famoso del juego cambia de piel. Acero reforzado, soldaduras y remaches lo convierten en un acorazado."
+      },
+      "fr": {
+        "original": "We all know that Cog can sometimes blow a fuse but we all still love our soldered soldier!",
+        "translation": "Ce n'est un secret pour personne, Cog pète parfois les plombs, mais on l'aime quand même !"
+      },
+      "pt": {
+        "original": "We all know that Cog can sometimes blow a fuse but we all still love our soldered soldier!",
+        "translation": "Todos nós sabemos que Cog pode queimar um fusível de vez em quando, mas ainda adoramos nosso soldado com solda!"
+      },
+      "ru": {
+        "original": "We all know that Cog can sometimes blow a fuse but we all still love our soldered soldier!",
+        "translation": "Да, иногда у Cog срывает крышу, но мы любим нашего оловянного солдатика таким, какой он есть."
+      }
+    },
+    "text": "We all know that Cog can sometimes blow a fuse but we all still love our soldered soldier!"
+  },
+  "featured_image": "shop_cogwheel_s7_featured",
+  "free_to_try": false,
+  "image": "shop_cogwheel_s7",
+  "is_new": false,
+  "items": [
+    "skin_cogwheel_s7"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Soldered Cog",
+        "translation": "Gut gelöteter Cog"
+      },
+      "es": {
+        "original": "Soldered Cog",
+        "translation": "Tanque de acero"
+      },
+      "fr": {
+        "original": "Soldered Cog",
+        "translation": "Cog à souder"
+      },
+      "pt": {
+        "original": "Soldered Cog",
+        "translation": "Cog Soldado"
+      },
+      "ru": {
+        "original": "Soldered Cog",
+        "translation": "Оловянный Cog"
+      }
+    },
+    "text": "Soldered Cog"
+  },
+  "price_virtual": 0,
+  "release_date": "2015-10-13T17:00:00",
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Awesome Skin",
+        "translation": "Hammer Skin"
+      },
+      "es": {
+        "original": "Awesome Skin",
+        "translation": "Aspecto asombroso"
+      },
+      "fr": {
+        "original": "Awesome Skin",
+        "translation": "Apparence sensass"
+      },
+      "pt": {
+        "original": "Awesome Skin",
+        "translation": "Visual Incrível"
+      },
+      "ru": {
+        "original": "Awesome Skin",
+        "translation": "Отпадная внешность"
+      }
+    },
+    "text": "Awesome Skin"
+  }
+}

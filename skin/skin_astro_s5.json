@@ -1,0 +1,49 @@
+{
+  "_id": "skin_astro_s5",
+  "bundle": "character_astrogirl",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_astrogirl"
+  },
+  "fps_bundle": "fps_astrogirl_s5",
+  "fps_prefab": "Prefabs/Player/AstroGirlPlayerS5",
+  "hero_key": "unit_hero_astro",
+  "icon_portrait": "portrait_astrogirlS5",
+  "icon_portrait_profile": "shop_astarella_s5",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "astro_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "astro_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "5x5-arella",
+        "translation": "5x5-arella"
+      },
+      "es": {
+        "original": "5x5-arella",
+        "translation": "Espía secreta"
+      },
+      "fr": {
+        "original": "5x5-arella",
+        "translation": "Reçu 5 sur 5 !"
+      },
+      "pt": {
+        "original": "5x5-arella",
+        "translation": "Topastarella"
+      },
+      "ru": {
+        "original": "5x5-arella",
+        "translation": "5x5-arella"
+      }
+    },
+    "text": "5x5-arella"
+  },
+  "prefab": "Prefabs/Units/AstroGirlS5",
+  "scope": "public"
+}

@@ -1,0 +1,119 @@
+{
+  "_id": "block_lava",
+  "block_id": 4,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Durability: Indestructible",
+        "translation": "Belastbarkeit: Unzerstörbar"
+      },
+      "es": {
+        "original": "Durability: Indestructible",
+        "translation": "Durabilidad: indestructible."
+      },
+      "fr": {
+        "original": "Durability: Indestructible",
+        "translation": "Résistance : indestructible"
+      },
+      "pt": {
+        "original": "Durability: Indestructible",
+        "translation": "Durabilidade: Indestrutível"
+      },
+      "ru": {
+        "original": "Durability: Indestructible",
+        "translation": "Степень прочности: неразрушимый"
+      }
+    },
+    "text": "Durability: Indestructible"
+  },
+  "destructible": false,
+  "device_type": "none",
+  "grounded": true,
+  "has_team": false,
+  "inside_screen_effect": "lava",
+  "killscore_icon": "icon_killscore_skull",
+  "level": 1,
+  "light_fade": 0,
+  "light_transparent": false,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": false,
+  "scope": "public",
+  "self_light": 10,
+  "skylight_transparent": false,
+  "solid": false,
+  "special": {
+    "inside_effects": [],
+    "interval": 0.3,
+    "interval_effect": {
+      "effect": {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 30,
+          "world_damage": 30
+        },
+        "impact": "impact_lava",
+        "type": "damage"
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "trigger_team": "both",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "trigger",
+    "icon": "block_lava",
+    "material": "material_lava",
+    "materials": [
+      "BlockLava"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Lava",
+          "translation": "Lava"
+        },
+        "es": {
+          "original": "Lava",
+          "translation": "Lava"
+        },
+        "fr": {
+          "original": "Lava",
+          "translation": "Lave"
+        },
+        "pt": {
+          "original": "Lava",
+          "translation": "Lava"
+        },
+        "ru": {
+          "original": "Lava",
+          "translation": "Лава"
+        }
+      },
+      "text": "Lava"
+    },
+    "texture_indices": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "type": "cropped_cube"
+  }
+}

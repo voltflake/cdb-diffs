@@ -1,0 +1,89 @@
+{
+  "_id": "shop_item_perk_hero_eliza_wasnt_me",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Miasma Mine area of effect increased by 20% / Miasma Mine cost increased by 20%",
+        "translation": "+20 % Miasma-Minen- Flächenwirkung / +20 % Baukosten bei Miasma-Minen"
+      },
+      "es": {
+        "original": "Miasma Mine area of effect increased by 20% / Miasma Mine cost increased by 20%",
+        "translation": "+20% área de efecto de Mina de miasma / +20% costo de Mina de miasma"
+      },
+      "fr": {
+        "original": "Miasma Mine area of effect increased by 20% / Miasma Mine cost increased by 20%",
+        "translation": "Mine toxique – Zone d'effet : + 20 % / Mine toxique – Coût de construction : + 20 %"
+      },
+      "pt": {
+        "original": "Miasma Mine area of effect increased by 20% / Miasma Mine cost increased by 20%",
+        "translation": "Área de efeito para a Mina de Miasma aumentada em 20% / Custo da Mina de Miasma aumentado em 20%"
+      },
+      "ru": {
+        "original": "Miasma Mine area of effect increased by 20% / Miasma Mine cost increased by 20%",
+        "translation": "+20% к дальности поражения при взрыве газовой мины. / Стоимость газовых мин возрастет на 20%."
+      }
+    },
+    "text": "Miasma Mine area of effect increased by 20% / Miasma Mine cost increased by 20%"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_perk_hero_eliza_wasnt_me",
+  "is_new": false,
+  "items": [
+    "perk_hero_eliza_wasnt_me"
+  ],
+  "name": {
+    "data": {
+      "de": {
+        "original": "Wasn't Me III",
+        "translation": "Ich war's nicht! III"
+      },
+      "es": {
+        "original": "Wasn't Me III",
+        "translation": "Yo no fui III"
+      },
+      "fr": {
+        "original": "Wasn't Me III",
+        "translation": "C'est pas moi III"
+      },
+      "pt": {
+        "original": "Wasn't Me III",
+        "translation": "Não Fui Eu III"
+      },
+      "ru": {
+        "original": "Wasn't Me III",
+        "translation": "Это не я III"
+      }
+    },
+    "text": "Wasn't Me III"
+  },
+  "price_virtual": 0,
+  "scope": "public",
+  "short_description": {
+    "data": {
+      "de": {
+        "original": "Hero",
+        "translation": "Held"
+      },
+      "es": {
+        "original": "Hero",
+        "translation": "De personaje"
+      },
+      "fr": {
+        "original": "Hero",
+        "translation": "Héros "
+      },
+      "pt": {
+        "original": "Hero",
+        "translation": "Herói"
+      },
+      "ru": {
+        "original": "Hero",
+        "translation": "Герой"
+      }
+    },
+    "text": "Hero"
+  }
+}

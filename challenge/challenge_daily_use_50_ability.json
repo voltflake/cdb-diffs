@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_daily_use_50_ability",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "score": "ability_used",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Use Hero Active Abilities as many times as you can before the timer runs out (Goal: 15)",
+        "translation": "Verwende vor Ablauf der Zeit so oft aktive Fähigkeiten, wie du schaffst (Ziel: 15)."
+      },
+      "es": {
+        "original": "Use Hero Active Abilities as many times as you can before the timer runs out (Goal: 15)",
+        "translation": "Usa las destrezas activas 15 veces antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Use Hero Active Abilities as many times as you can before the timer runs out (Goal: 15)",
+        "translation": "Utiliser le plus de capacités actives de héros avant la fin du chrono (objectif : 15 capacités)."
+      },
+      "pt": {
+        "original": "Use Hero Active Abilities as many times as you can before the timer runs out (Goal: 15)",
+        "translation": "Usar as habilidades ativas do herói o máximo de vezes que conseguir antes do tempo acabar (Objetivo: 15)"
+      },
+      "ru": {
+        "original": "Use Hero Active Abilities as many times as you can before the timer runs out (Goal: 15)",
+        "translation": "Задействуй активные способности героя максим раз (минимум 15) за отведенное время"
+      }
+    },
+    "text": "Use Hero Active Abilities as many times as you can before the timer runs out (Goal: 15)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "ability",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Stay Active - Daily",
+        "translation": "Bleib aktiv! - Täglich"
+      },
+      "es": {
+        "original": "Stay Active - Daily",
+        "translation": "No te desactives"
+      },
+      "fr": {
+        "original": "Stay Active - Daily",
+        "translation": "L'activité, c'est le pied (quotidien)"
+      },
+      "pt": {
+        "original": "Stay Active - Daily",
+        "translation": "Atividade É Tudo - Diário"
+      },
+      "ru": {
+        "original": "Stay Active - Daily",
+        "translation": "Не дай себе засохнуть (24 часа)"
+      }
+    },
+    "text": "Stay Active - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_djinn_lamp": 300
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

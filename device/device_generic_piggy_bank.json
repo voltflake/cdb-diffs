@@ -1,0 +1,50 @@
+{
+  "_id": "device_generic_piggy_bank",
+  "attach_ceiling": false,
+  "attach_floor": true,
+  "attach_walls": false,
+  "category": "device",
+  "description": {
+    "data": {
+      "en": {
+        "original": "Device Block. The Piggy Bank stocks bricks over time. When you feel like it, destroy the Piggy bank and share the resources among your team. But if an opponent destroys it, they win the jackpot!",
+        "translation": "Device Block. The Piggy Bank stocks bricks over time. When you feel like it, destroy the Piggy bank and share the resources among your team. But if an opponent destroys it, they win the jackpot!"
+      },
+      "ru": {
+        "original": "Device Block. The Piggy Bank stocks bricks over time. When you feel like it, destroy the Piggy bank and share the resources among your team. But if an opponent destroys it, they win the jackpot!",
+        "translation": "Устройство. Копилка запасает кирпичи с течением времени. Когда вам захочется, уничтожьте Копилку и поделитесь ресурсами со своей командой. Но если противник уничтожит его, он выиграет джекпот!"
+      }
+    },
+    "text": "Device Block. The Piggy Bank stocks bricks over time. When you feel like it, destroy the Piggy bank and share the resources among your team. But if an opponent destroys it, they win the jackpot!"
+  },
+  "device_levels": [
+    "unit_device_generic_piggy_bank_lvl01",
+    "unit_device_generic_piggy_bank_lvl02",
+    "unit_device_generic_piggy_bank_lvl03",
+    "unit_device_generic_piggy_bank_lvl04",
+    "unit_device_generic_piggy_bank_lvl05",
+    "unit_device_generic_piggy_bank_lvl06",
+    "unit_device_generic_piggy_bank_lvl07",
+    "unit_device_generic_piggy_bank_lvl08",
+    "unit_device_generic_piggy_bank_lvl09",
+    "unit_device_generic_piggy_bank_lvl10"
+  ],
+  "full_block": false,
+  "group_key": "device_group_generic_piggy_bank",
+  "icon": "piggy_bank",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "en": {
+        "original": "Piggy Bank",
+        "translation": "Piggy Bank"
+      },
+      "ru": {
+        "original": "Piggy Bank",
+        "translation": "Копилка"
+      }
+    },
+    "text": "Piggy Bank"
+  },
+  "scope": "public"
+}

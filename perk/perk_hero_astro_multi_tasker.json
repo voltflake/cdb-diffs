@@ -1,0 +1,94 @@
+{
+  "_id": "perk_hero_astro_multi_tasker",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Orbital Strike Beacon standard cost reduced by 25% / Orbital Strike Beacon construction time increased by 25%",
+        "translation": "-25 % Standard-Kosten beim Orbit-Leuchtstrahl  / +25 % Bauzeit beim Orbit-Leuchtstrahl"
+      },
+      "es": {
+        "original": "Orbital Strike Beacon standard cost reduced by 25% / Orbital Strike Beacon construction time increased by 25%",
+        "translation": "-25% costo base de Fanal orbital / +25% tiempo de construcción de Fanal orbital"
+      },
+      "fr": {
+        "original": "Orbital Strike Beacon standard cost reduced by 25% / Orbital Strike Beacon construction time increased by 25%",
+        "translation": "Dispositif de frappe orbital – Coût de base : - 25 % / Dispositif de frappe orbital – Temps de construction : + 25 %"
+      },
+      "pt": {
+        "original": "Orbital Strike Beacon standard cost reduced by 25% / Orbital Strike Beacon construction time increased by 25%",
+        "translation": "Custo padrão do Sinalizador Orbital reduzido em 25% / Tempo de construção do Sinalizador Orbital aumentado em 25%"
+      },
+      "ru": {
+        "original": "Orbital Strike Beacon standard cost reduced by 25% / Orbital Strike Beacon construction time increased by 25%",
+        "translation": "Стандартная цена маяка для орбитального удара снижена на 25% / Время постройки маяка для орбитального удара увеличено на 25%"
+      }
+    },
+    "text": "Orbital Strike Beacon standard cost reduced by 25% / Orbital Strike Beacon construction time increased by 25%"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_astro",
+  "icon": "shop_perk_hero_astro_multi_tasker",
+  "label": "multi_tasker",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Multi Tasker",
+        "translation": "Multitasker"
+      },
+      "es": {
+        "original": "Multi Tasker",
+        "translation": "Multitarea"
+      },
+      "fr": {
+        "original": "Multi Tasker",
+        "translation": "Multitâche"
+      },
+      "pt": {
+        "original": "Multi Tasker",
+        "translation": "Multitarefas"
+      },
+      "ru": {
+        "original": "Multi Tasker",
+        "translation": "Мастер на все руки"
+      }
+    },
+    "text": "Multi Tasker"
+  },
+  "perk_mods": [
+    {
+      "replace_from": [
+        "device_astro_orbital_beacon"
+      ],
+      "replace_to": "device_astro_orbital_beacon_multi_tasker",
+      "type": "device"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

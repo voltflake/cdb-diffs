@@ -1,0 +1,18 @@
+{
+  "_id": "effect_status_mad_mode_damage",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "ability_cooldown_reduction": 0.5,
+      "build_speed": 1,
+      "player_damage": 0.25,
+      "world_damage": 1
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

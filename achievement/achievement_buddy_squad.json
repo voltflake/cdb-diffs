@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_buddy_squad",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_match_start_with_full_squad": 1
+  },
+  "scope": "public",
+  "steam_tag": "achievement_buddy_squad"
+}

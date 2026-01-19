@@ -1,0 +1,39 @@
+{
+  "_id": "steam_dlc_starter_pack",
+  "category": "steam_dlc_item",
+  "dlc_id": 400840,
+  "items": [
+    "unit_hero_sarge_stone",
+    "unit_hero_engineer",
+    "unit_hero_hunter"
+  ],
+  "message": {
+    "data": {
+      "de": {
+        "original": "3 starter heroes (Sarge, Tony, and Nigel) and 400 Platinum Bars have been added to your inventory!",
+        "translation": "Du hast 3 Anfangshelden (Sarge, Tony, Nigel) und 400 Platinbarren erhalten!"
+      },
+      "es": {
+        "original": "3 starter heroes (Sarge, Tony, and Nigel) and 400 Platinum Bars have been added to your inventory!",
+        "translation": "Se añadieron a tu cuenta tres personajes iniciales (Sarge, Tony y Nigel) y 400 barras de platino."
+      },
+      "fr": {
+        "original": "3 starter heroes (Sarge, Tony, and Nigel) and 400 Platinum Bars have been added to your inventory!",
+        "translation": "3 héros (Sarge, Tony et Nigel) et 400 lingots de platine ont été ajoutés à votre inventaire !"
+      },
+      "pt": {
+        "original": "3 starter heroes (Sarge, Tony, and Nigel) and 400 Platinum Bars have been added to your inventory!",
+        "translation": "3 heróis iniciais (Sarge, Tony e Nigel) e 400 barras de platina foram adicionadas ao seu inventário!"
+      },
+      "ru": {
+        "original": "3 starter heroes (Sarge, Tony, and Nigel) and 400 Platinum Bars have been added to your inventory!",
+        "translation": "В ваш инвентарь добавлены 3 основных героя (Sarge, Tony и Nigel) и 400 слитков платины!"
+      }
+    },
+    "text": "3 starter heroes (Sarge, Tony, and Nigel) and 400 Platinum Bars have been added to your inventory!"
+  },
+  "money": {
+    "real": 400
+  },
+  "scope": "public"
+}

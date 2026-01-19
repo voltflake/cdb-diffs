@@ -1,0 +1,496 @@
+{
+  "_id": "unit_hero_trondson",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_trondson_heigh_ho",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_brains",
+    "crouch_speed": 3,
+    "default_devices": [
+      "device_block_brick",
+      "device_block_sandbag",
+      "device_generic_fire_trap",
+      "device_generic_heal_station",
+      "device_generic_ammo_resupply"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_trondson_vibro_shovel",
+      "gear_trondson_sonic_staff",
+      "gear_trondson_kobold_lamps"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson und nahe Teamkollegen richten mehr Schaden an, wenn sie sich durch Blöcke graben."
+            },
+            "es": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson y sus compañeros de equipo cercanos provocan más daño al romper cubos."
+            },
+            "fr": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson et ses coéquipiers à proximité infligent davantage de dégâts lorsqu'ils détruisent des blocs."
+            },
+            "pt": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson e companheiros de equipe por perto causam mais dano ao escavar blocos."
+            },
+            "ru": {
+              "original": "Trondson and nearby teammates deal more damage when digging through Blocks.",
+              "translation": "Trondson и участники команды рядом с ним наносят больше урона, когда копают сквозь блоки."
+            }
+          },
+          "text": "Trondson and nearby teammates deal more damage when digging through Blocks."
+        },
+        "icon": "activeability_icon_trondson",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Heigh-Ho!",
+              "translation": "Heigh-Ho!"
+            },
+            "es": {
+              "original": "Heigh-Ho!",
+              "translation": "¡Hey, ho!"
+            },
+            "fr": {
+              "original": "Heigh-Ho!",
+              "translation": "Appel de la mine"
+            },
+            "pt": {
+              "original": "Heigh-Ho!",
+              "translation": "Escavando e Cantando!"
+            },
+            "ru": {
+              "original": "Heigh-Ho!",
+              "translation": "Хей-хо!"
+            }
+          },
+          "text": "Heigh-Ho!"
+        }
+      },
+      "construction": 0.7,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Schwierigkeit: Mittel"
+          },
+          "es": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Nivel: Intermedio"
+          },
+          "fr": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Difficulté : intermédiaire"
+          },
+          "pt": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Dificuldade: Intermediária"
+          },
+          "ru": {
+            "original": "Difficulty: Intermediate",
+            "translation": "Сложность: любитель"
+          }
+        },
+        "text": "Difficulty: Intermediate"
+      },
+      "difficulty": "medium",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Aufbau | Versorgung | Zerstörung"
+          },
+          "es": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Construcción | Utilidad | Destrucción"
+          },
+          "fr": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Construction | Support | Destruction"
+          },
+          "pt": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Construção | Utilitários | Destruição"
+          },
+          "ru": {
+            "original": "Construction | Utility | Destruction",
+            "translation": "Строительство | Универсальность | Разрушение"
+          }
+        },
+        "text": "Construction | Utility | Destruction"
+      },
+      "icon_portrait": "portrait_trondsonS1",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_trondson_sk1",
+      "icon_portrait_profile": "shop_trondson_s1",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Als unwürdiger Erbfolger des Throns ist Trondson schon seit 50 Jahren Anwerber der Bikergang Sons of Law & Order und lernt, wie man ein richtiger Zwerg wird. Trondson glänzt vor allem mit Präzision und Handwerkswissen. Er baut seine eigenen Werkzeuge und Waffen und hat ein paar unerwartete Tricks für die Offensive und Defensive auf Lager."
+          },
+          "es": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Trondson es el miembro más joven de una dinastía de enanos vikingos motoqueros. Se especializa en trabajos mecánicos y de precisión y puede resultar un gran aliado tanto en ataque como en defensa."
+          },
+          "fr": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Héritier écarté du trône, Trondson est un membre emblématique du club de bikers Sons of Law & Order depuis 50 ans : c'est là qu'il apprend ce que c'est d'être un nain, un vrai. Trondson excelle dans le travail de précision et en mécanique. Il a conçu ses propres outils et armes, et a plus d'un tour dans son sac en attaque et défense."
+          },
+          "pt": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Um herdeiro inadequado para o trono, Trondson tem tentado fazer parte da gangue de motoqueiros Filhos da Lei e da Ordem há 50 anos, aprendendo os truques do ofício de um anão de verdade. Trondson é um expert em trabalhos de alta precisão e mecânica. Ele até mesmo constrói suas próprias ferramentas de escavação e armas, oferecendo truques inesperados tanto para ofensiva quanto defensiva."
+          },
+          "ru": {
+            "original": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense.",
+            "translation": "Trondson, неугодный наследник трона, полвека был надеждой банды байкеров «Сыновья закона и порядка», и во всех подробностях изучил, что значит быть настоящим гномом. Trondson превосходен в работе, которая требует точности, и в механике. Он сам делает инструменты и оружие, изобретая неожиданные трюки, связанные как с атакой, так и с защитой."
+          }
+        },
+        "text": "Unfit heir to the Throne, Trondson has been a Sons of Law & Order biker prospect for 50 years, learning the ropes of becoming a real dwarf. Trondson excels at mechanics and high precision work. He even builds his own digging tools and weapons, offering unexpected tricks on both offense and defense."
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Hier geht es Schlag auf Schlag!"
+          },
+          "es": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Enano megalómano"
+          },
+          "fr": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Qui c'est les plus forts ? Les nains !"
+          },
+          "pt": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Quem governa o mundo? Anões!"
+          },
+          "ru": {
+            "original": "Who runs the world? Dwarves!",
+            "translation": "Кто правит миром? Гномы!"
+          }
+        },
+        "text": "Who runs the world? Dwarves!"
+      },
+      "mobility": 0.5,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Trondson kriecht schneller als alle anderen Helden, wenn er sich duckt."
+            },
+            "es": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Al agacharse, Trondson avanza más rápido que los demás personajes."
+            },
+            "fr": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Trondson se déplace plus rapidement que tous les autres héros lorsqu'il rampe."
+            },
+            "pt": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "Trondson engatinha mais rápido do que os outros heróis quando se agacha."
+            },
+            "ru": {
+              "original": "Trondson crawls more quickly than other Heroes when he's crouched.",
+              "translation": "В приседе Trondson ползает быстрее прочих героев."
+            }
+          },
+          "text": "Trondson crawls more quickly than other Heroes when he's crouched."
+        },
+        "icon": "passive_trondson_tunnel_rat",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Tunnel Rat",
+              "translation": "Tunnelratte"
+            },
+            "es": {
+              "original": "Tunnel Rat",
+              "translation": "Rata de túnel"
+            },
+            "fr": {
+              "original": "Tunnel Rat",
+              "translation": "Rat de tunnel"
+            },
+            "pt": {
+              "original": "Tunnel Rat",
+              "translation": "Rato de Túnel"
+            },
+            "ru": {
+              "original": "Tunnel Rat",
+              "translation": "Тоннельная крыса"
+            }
+          },
+          "text": "Tunnel Rat"
+        }
+      },
+      "toughness": 0.3
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [],
+    "run_speed": 3.5,
+    "skins": [
+      "skin_trondson_s1",
+      "skin_trondson_s2",
+      "skin_trondson_s3"
+    ],
+    "special_devices": [
+      "device_trondson_torpedo"
+    ],
+    "sprint_speed": 7,
+    "swim_speed": 1.75,
+    "swim_sprint_speed": 3.5,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Tunnel Rat"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_tunnel_rat"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Mossy Bricks"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_brick_trondson",
+          "badge_icon_trondson_brick"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Norse Force"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_norse_force"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Brass Heal Station"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_heal_station_trondson",
+          "badge_icon_trondson_heal"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Leather"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_trondson_1"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Kobold Lamp"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_trondson_lamp"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Heigh-ho!"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_heigh_ho"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_trondson_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Digging Deep"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_digging_deep"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Tunnel"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_trondson_2"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Tunneling Torpedo"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_trondson_torpedo"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Dwarven Prince"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_trondson_dwarven_prince"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 100,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "es": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "fr": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "pt": {
+        "original": "Trondson",
+        "translation": "Trondson"
+      },
+      "ru": {
+        "original": "Trondson",
+        "translation": "Трондсон"
+      }
+    },
+    "text": "Trondson"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/Trondson",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

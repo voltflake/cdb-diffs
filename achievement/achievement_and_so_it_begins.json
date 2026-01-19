@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_and_so_it_begins",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_max_hero_level": 2
+  },
+  "scope": "public",
+  "steam_tag": "achievement_and_so_it_begins"
+}

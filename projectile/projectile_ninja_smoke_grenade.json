@@ -1,0 +1,24 @@
+{
+  "_id": "projectile_ninja_smoke_grenade",
+  "behaviour": {
+    "collide_with": "both",
+    "gravity": 10,
+    "hit_on_timeout": true,
+    "no_penetration": true,
+    "timeout": 0.3,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/MortarBullet",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 3,
+    "name": "Ninja_LeftHand",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  }
+}

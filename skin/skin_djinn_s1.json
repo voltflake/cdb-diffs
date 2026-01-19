@@ -1,0 +1,49 @@
+{
+  "_id": "skin_djinn_s1",
+  "bundle": "character_djinn",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_farah"
+  },
+  "fps_bundle": "fps_djinn_s1",
+  "fps_prefab": "Prefabs/Player/DjinnPlayerS1",
+  "hero_key": "unit_hero_djinn",
+  "icon_portrait": "portrait_djinnS1",
+  "icon_portrait_profile": "shop_genie",
+  "learning_music": {
+    "container_name": "music_main_menu",
+    "event_name": "farah_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "farah_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Lady of the Lamp",
+        "translation": "Lady der Lampe"
+      },
+      "es": {
+        "original": "Lady of the Lamp",
+        "translation": "La dama de la lámpara"
+      },
+      "fr": {
+        "original": "Lady of the Lamp",
+        "translation": "Dame de la lampe"
+      },
+      "pt": {
+        "original": "Lady of the Lamp",
+        "translation": "Senhora da Lâmpada"
+      },
+      "ru": {
+        "original": "Lady of the Lamp",
+        "translation": "Королева волшебных ламп"
+      }
+    },
+    "text": "Lady of the Lamp"
+  },
+  "prefab": "Prefabs/Units/DjinnS1",
+  "scope": "public"
+}

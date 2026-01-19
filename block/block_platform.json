@@ -1,0 +1,154 @@
+{
+  "_id": "block_platform",
+  "block_id": 42,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 10
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 2,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 25
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_platform",
+        "is_back": true,
+        "is_bottom": false,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Catwalk Lattice",
+              "translation": "Laufsteg-Gitter"
+            },
+            "es": {
+              "original": "Catwalk Lattice",
+              "translation": "Pasarela metálica"
+            },
+            "fr": {
+              "original": "Catwalk Lattice",
+              "translation": "Plancher en caillebotis"
+            },
+            "pt": {
+              "original": "Catwalk Lattice",
+              "translation": "Grade de Passarela"
+            },
+            "ru": {
+              "original": "Catwalk Lattice",
+              "translation": "Подиум"
+            }
+          },
+          "text": "Catwalk Lattice"
+        },
+        "prefab": "Prefabs/Blocks/Platform"
+      },
+      {
+        "icon": "block_platform_1",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "mirror_l",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Catwalk Stair (Left)",
+              "translation": "Laufsteg-Treppe (links)"
+            },
+            "es": {
+              "original": "Catwalk Stair (Left)",
+              "translation": "Escalera (izquierda)"
+            },
+            "fr": {
+              "original": "Catwalk Stair (Left)",
+              "translation": "Escalier en caillebotis (gauche)"
+            },
+            "pt": {
+              "original": "Catwalk Stair (Left)",
+              "translation": "Escada de Passarela (Esquerda)"
+            },
+            "ru": {
+              "original": "Catwalk Stair (Left)",
+              "translation": "Ступенька подиума (левая)"
+            }
+          },
+          "text": "Catwalk Stair (Left)"
+        },
+        "prefab": "Prefabs/Blocks/PlatformStairLeft"
+      },
+      {
+        "icon": "block_platform_2",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "mirror_r",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Catwalk Stair (Right)",
+              "translation": "Laufsteg-Treppe (rechts)"
+            },
+            "es": {
+              "original": "Catwalk Stair (Right)",
+              "translation": "Escalera (derecha)"
+            },
+            "fr": {
+              "original": "Catwalk Stair (Right)",
+              "translation": "Escalier en caillebotis (droite)"
+            },
+            "pt": {
+              "original": "Catwalk Stair (Right)",
+              "translation": "Escada de Passarela (Direita)"
+            },
+            "ru": {
+              "original": "Catwalk Stair (Right)",
+              "translation": "Ступенька подиума (правая)"
+            }
+          },
+          "text": "Catwalk Stair (Right)"
+        },
+        "prefab": "Prefabs/Blocks/PlatformStairRight"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

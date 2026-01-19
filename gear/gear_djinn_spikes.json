@@ -1,0 +1,186 @@
+{
+  "_id": "gear_djinn_spikes",
+  "ammo": [
+    {
+      "mag_size": 5,
+      "pool": {
+        "base_regen": 5,
+        "pool_size": 80
+      }
+    }
+  ],
+  "animation_tag": "RockSpikes",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 2,
+    "crouch_mod": -2,
+    "jump_mod": 12,
+    "max_bloom": 10,
+    "move_mod": 3,
+    "reset_delay": 0.33,
+    "reset_speed": 15
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Shish kebab your enemies with energy spikes! Left-click to rapid fire spikes, right-click to shoot them all at once.",
+        "translation": "Verarbeite deine Gegner mit Energiezacken zu Schaschlik! Linksklick zum schnellen Abfeuern, Rechtsklick zur Vollentladung."
+      },
+      "es": {
+        "original": "Shish kebab your enemies with energy spikes! Left-click to rapid fire spikes, right-click to shoot them all at once.",
+        "translation": "Cristales energéticos puntiagudos. Haz clic para arrojarlos de a uno o clic derecho para lanzarlos todos juntos."
+      },
+      "fr": {
+        "original": "Shish kebab your enemies with energy spikes! Left-click to rapid fire spikes, right-click to shoot them all at once.",
+        "translation": "Transformez vos ennemis en brochettes grâce à ces pointes d'énergie ! Un clic gauche permet de lancer les pointes en succession rapide, un clic droit, de les lancer toutes en même temps."
+      },
+      "pt": {
+        "original": "Shish kebab your enemies with energy spikes! Left-click to rapid fire spikes, right-click to shoot them all at once.",
+        "translation": "Ataque seus inimigos com estacas de energia! Clique com o botão esquerdo para disparar estacas rapidamente, ou com o botão direito para atirar todas de uma só vez."
+      },
+      "ru": {
+        "original": "Shish kebab your enemies with energy spikes! Left-click to rapid fire spikes, right-click to shoot them all at once.",
+        "translation": "Нанизывай врагов на энергетические шипы как шашлык! Нажми ЛКМ для скорострельного огня шипами один за другим или ПКМ, если хочешь выстрелить всеми одновременно."
+      }
+    },
+    "text": "Shish kebab your enemies with energy spikes! Left-click to rapid fire spikes, right-click to shoot them all at once."
+  },
+  "drop_time": 0,
+  "equip_effects": [],
+  "icon": "weaponicon_djinn_W1",
+  "killscore_icon": "icon_killscore_spikes",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Hand of Nur",
+        "translation": "Die Hand von Nur"
+      },
+      "es": {
+        "original": "Hand of Nur",
+        "translation": "Mano de nur"
+      },
+      "fr": {
+        "original": "Hand of Nur",
+        "translation": "Main de Noor"
+      },
+      "pt": {
+        "original": "Hand of Nur",
+        "translation": "Mão de Nur"
+      },
+      "ru": {
+        "original": "Hand of Nur",
+        "translation": "Рука Нура"
+      }
+    },
+    "text": "Hand of Nur"
+  },
+  "pickup_time": 0.5,
+  "prefab": "spikes",
+  "primary_fire_icon": "djinn_icon_W1_spikes",
+  "reload": {
+    "reload_time": 1,
+    "type": "full_clip"
+  },
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 20,
+      "preview_max_range": 10,
+      "show_in_ads": true,
+      "type": "broken_circle"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 0.4,
+      "bullet": {
+        "min_speed": 150,
+        "projectile_key": "projectile_djinn_spikes_primary",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 10,
+          "world_damage": 10
+        },
+        "falloff": {
+          "max_damage_range": 15,
+          "max_range": 20,
+          "min_damage_range": 20,
+          "reduction_coeff": 0.7
+        },
+        "impact": "impact_djinn_spikes_primary",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 20,
+      "timing": {
+        "attack_time": 0.25
+      },
+      "type": "shot"
+    },
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": false,
+        "low_ammo_bullets_count": 0,
+        "rate": 5,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": true,
+      "auto_switch": true,
+      "bloom": 10,
+      "bullet": {
+        "min_speed": 150,
+        "projectile_key": "projectile_djinn_spikes_secondary",
+        "type": "projectile"
+      },
+      "bullets": {
+        "angle": 15,
+        "count": 5
+      },
+      "hit_effect": {
+        "crit_modifier": 1.25,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 10,
+          "world_damage": 10
+        },
+        "impact": "impact_djinn_spikes_secondary",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": true,
+      "range": 10,
+      "timing": {
+        "attack_time": 0.9,
+        "pre_attack_time": 0.1
+      },
+      "type": "shot"
+    }
+  ]
+}

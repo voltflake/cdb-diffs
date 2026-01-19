@@ -1,0 +1,27 @@
+{
+  "_id": "effect_device_gravity_well_outer",
+  "category": "effect",
+  "effect": {
+    "bind_to_unit": true,
+    "force": 3,
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "pull"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_slow",
+    "icon_form_type": "square",
+    "icon_pos_type": "negative"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

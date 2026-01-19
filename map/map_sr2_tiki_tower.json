@@ -1,0 +1,540 @@
+{
+  "_id": "map_sr2_tiki_tower",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 235,
+        "g": 209,
+        "r": 96
+      },
+      {
+        "a": 255,
+        "b": 55,
+        "g": 55,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 125,
+        "g": 255,
+        "r": 255
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_the_last_bastion",
+      "barrier_1_team_1": 79.5,
+      "barrier_1_team_2": 86.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 0,
+      "kill_position": 6.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 6.5,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 166,
+      "y": 38,
+      "z": 116
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 14.5,
+          "y": 18,
+          "z": 58.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 151.5,
+          "y": 18,
+          "z": 58.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 29,
+          "y": 25,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 27,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 17.5,
+          "y": 22.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 50.5,
+          "y": 17.5,
+          "z": 76.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 19.5,
+          "z": 96.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 19.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 27.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 71,
+          "y": 11,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 15.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 71.5,
+          "y": 15.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 37.5,
+          "y": 27.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 31,
+          "z": 38
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 31,
+          "z": 78.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 29,
+          "z": 11.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 29,
+          "z": 10
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 29,
+          "z": 104.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 29,
+          "z": 106
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 133,
+          "y": 25,
+          "z": 56
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 148.5,
+          "y": 22.5,
+          "z": 44.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 115.5,
+          "y": 17.5,
+          "z": 76.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 97.5,
+          "y": 19.5,
+          "z": 96.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 97.5,
+          "y": 19.5,
+          "z": 19.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 128.5,
+          "y": 27.5,
+          "z": 57.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 93,
+          "y": 11,
+          "z": 57
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 94.5,
+          "y": 15.5,
+          "z": 65.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 94.5,
+          "y": 15.5,
+          "z": 50.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 128.5,
+          "y": 27.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 81.5,
+          "y": 32.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_extra_world_damage"
+      },
+      {
+        "position": {
+          "x": 84.5,
+          "y": 32.5,
+          "z": 32.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_extra_world_damage"
+      }
+    ],
+    "version": 89
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Defenses can be sacrificial. Cut down bridges, dig, and prepare layers of defences. One Cube and a Base.",
+        "translation": "Sprengt Brücken, grabt und baut euch eine gute Verteidigung auf. Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Defenses can be sacrificial. Cut down bridges, dig, and prepare layers of defences. One Cube and a Base.",
+        "translation": "Deberás sacrificar las defensas para avanzar.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Defenses can be sacrificial. Cut down bridges, dig, and prepare layers of defences. One Cube and a Base.",
+        "translation": "Passez en mode défense sacrificielle. Détruisez les ponts, creusez et enterrez des lignes et des lignes de défense. Un cube et une base."
+      },
+      "pt": {
+        "original": "Defenses can be sacrificial. Cut down bridges, dig, and prepare layers of defences. One Cube and a Base.",
+        "translation": "As defesas podem ser sacrificiais. Derrube pontes, cave e prepare várias camadas de defesas. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Defenses can be sacrificial. Cut down bridges, dig, and prepare layers of defences. One Cube and a Base.",
+        "translation": "Иногда надо идти на жертвы. Рушь мосты, рой рвы, в общем — делай всё, чтобы враг не прорвал оборону. Один куб и база."
+      }
+    },
+    "text": "Defenses can be sacrificial. Cut down bridges, dig, and prepare layers of defences. One Cube and a Base."
+  },
+  "image": "",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tiki Tower",
+        "translation": "Tiki Tower"
+      },
+      "es": {
+        "original": "Tiki Tower",
+        "translation": "Tiki Tower"
+      },
+      "fr": {
+        "original": "Tiki Tower",
+        "translation": "Tiki Tower"
+      },
+      "pt": {
+        "original": "Tiki Tower",
+        "translation": "Tiki Tower"
+      },
+      "ru": {
+        "original": "Tiki Tower",
+        "translation": "Tiki Tower"
+      }
+    },
+    "text": "Tiki Tower"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "impact_djinn_tool_build",
+  "affect_material": false,
+  "category": "impact",
+  "hit_for_player_sound": {
+    "container_name": "djinn_tool",
+    "event_name": "projectile/impact_player"
+  },
+  "hit_for_unit_sound": {
+    "container_name": "djinn_tool",
+    "event_name": "projectile/impact_unit"
+  },
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/DjinnToolSecondaryHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/DjinnToolSecondaryHit",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "none",
+  "positive": true,
+  "scope": "public"
+}

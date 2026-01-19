@@ -1,0 +1,474 @@
+{
+  "_id": "map_sr2_kreepys_circus",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 234,
+        "g": 209,
+        "r": 96
+      },
+      {
+        "a": 255,
+        "b": 55,
+        "g": 55,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 221,
+        "g": 221,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 236,
+        "r": 236
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 192,
+        "g": 192,
+        "r": 192
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 210,
+        "r": 210
+      },
+      {
+        "a": 255,
+        "b": 1,
+        "g": 216,
+        "r": 254
+      },
+      {
+        "a": 255,
+        "b": 128,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 0,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 119,
+        "r": 119
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 128,
+        "g": 128,
+        "r": 128
+      },
+      {
+        "a": 255,
+        "b": 69,
+        "g": 69,
+        "r": 69
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 66,
+        "g": 66,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 70,
+        "r": 70
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      {
+        "a": 255,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_circus",
+      "barrier_1_team_1": 85.5,
+      "barrier_1_team_2": 132.5,
+      "barrier_2_team_1": 85.5,
+      "barrier_2_team_2": 119.5,
+      "kill_position": 4.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "AcidPlane",
+      "plane_position": 4.5,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 218,
+      "y": 48,
+      "z": 70
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 4.5,
+          "y": 19,
+          "z": 34.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 213.5,
+          "y": 19,
+          "z": 35.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 109,
+          "y": 13,
+          "z": 35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 16,
+          "z": 35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 16,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 19,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 19,
+          "z": 35
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 19,
+          "z": 15
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 109,
+          "y": 16,
+          "z": 15
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 33,
+          "y": 22,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 71,
+          "y": 15,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base"
+      },
+      {
+        "position": {
+          "x": 181,
+          "y": 22,
+          "z": 33
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 145,
+          "y": 15,
+          "z": 34
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base"
+      }
+    ],
+    "version": 125
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge from the big top at the circus? One Cube and a Base.",
+        "translation": "Welche Helden und Schurken werden siegen, wenn die Sonne über dem Zirkus untergeht? Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge from the big top at the circus? One Cube and a Base.",
+        "translation": "Todo listo para que empiece la función.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge from the big top at the circus? One Cube and a Base.",
+        "translation": "Le soleil se couche, l'obscurité descend : qui des héros et des méchants va émerger du chapiteau ? Un cube et une base."
+      },
+      "pt": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge from the big top at the circus? One Cube and a Base.",
+        "translation": "Quando o sol começar a se pôr e as luzes se desvanecerem, quais heróis e vilões surgirão na grande tenda do circo? Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge from the big top at the circus? One Cube and a Base.",
+        "translation": "Солнце начинает заходить, и свет тускнеет. Какие же герои и злодеи появятся из палатки цирка? Один куб и база."
+      }
+    },
+    "text": "As the sun begins to set and the light begins to fade, which heroes and villains will emerge from the big top at the circus? One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2016/02/arena-kreepys-circus-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2016/02/arena-kreepys-circus-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Kreepy's Circus",
+        "translation": "Kreepy's Circus"
+      },
+      "es": {
+        "original": "Kreepy's Circus",
+        "translation": "Kreepy's Circus"
+      },
+      "fr": {
+        "original": "Kreepy's Circus",
+        "translation": "Kreepy's Circus"
+      },
+      "pt": {
+        "original": "Kreepy's Circus",
+        "translation": "Kreepy's Circus"
+      },
+      "ru": {
+        "original": "Kreepy's Circus",
+        "translation": "Kreepy's Circus"
+      }
+    },
+    "text": "Kreepy's Circus"
+  },
+  "scope": "public"
+}

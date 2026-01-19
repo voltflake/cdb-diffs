@@ -1,0 +1,14 @@
+{
+  "_id": "projectile_cogwheel_volley_marker",
+  "behaviour": {
+    "collide_with": "both",
+    "gravity": 10,
+    "hit_on_timeout": true,
+    "timeout": 3,
+    "trigger_radius": 0.1,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/CogwheelVolleyMarkerProjectile",
+  "scope": "public"
+}

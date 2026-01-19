@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_killer_shield_50",
+  "category": "effect",
+  "duration": 1,
+  "effect": {
+    "buffs": {
+      "shield": 0.5
+    },
+    "type": "buff"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericShield",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericShield",
+  "scope": "public"
+}

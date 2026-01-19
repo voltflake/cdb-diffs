@@ -1,0 +1,65 @@
+{
+  "_id": "block_highgrass",
+  "block_id": 6,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": true,
+  "has_team": false,
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": true,
+  "replaceable": true,
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "icon": "block_highgrass",
+    "material": "material_highgrass",
+    "materials": [
+      "BlockGrass"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Long Grass",
+          "translation": "Langes Gras"
+        },
+        "es": {
+          "original": "Long Grass",
+          "translation": "Césped largo"
+        },
+        "fr": {
+          "original": "Long Grass",
+          "translation": "Herbe haute"
+        },
+        "pt": {
+          "original": "Long Grass",
+          "translation": "Grama Alta"
+        },
+        "ru": {
+          "original": "Long Grass",
+          "translation": "Высокая трава"
+        }
+      },
+      "text": "Long Grass"
+    },
+    "texture_indices": [
+      [
+        1,
+        2
+      ]
+    ],
+    "type": "highgrass"
+  }
+}

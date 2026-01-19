@@ -1,0 +1,14 @@
+{
+  "_id": "material_blockbuster",
+  "block_center_effect": "",
+  "block_falling_impact_sound": "",
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/BlockbusterBreak",
+  "footstep_surface_name": "",
+  "impact_prefab": "Prefabs/Effects/Instant/BlockbusterHitPos",
+  "impact_sound": {
+    "container_name": "pickups_supply_blockbuster",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

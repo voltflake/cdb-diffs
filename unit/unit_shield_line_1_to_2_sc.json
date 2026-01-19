@@ -1,0 +1,112 @@
+{
+  "_id": "unit_shield_line_1_to_2_sc",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": true,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "capture_zone": {
+      "x": 7,
+      "y": 3,
+      "z": 7
+    },
+    "capturer_label": "objective_capturer",
+    "damage_impact": "impact_bullet_common",
+    "damage_per_capturer": {
+      "1": 10,
+      "2": 15,
+      "3": 18,
+      "4": 21,
+      "5": 23
+    },
+    "damage_source": "damage_source_default",
+    "type": "damage_capture",
+    "zone_effects": [
+      "effect_objective_capture"
+    ]
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "health": {
+    "forcefield": {
+      "empty_recharge_delay": 15,
+      "hit_recharge_delay": 15,
+      "max_amount": 50,
+      "recharge_rate": 1000
+    },
+    "health": {
+      "health_type": "objective",
+      "max_health": 500,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 1000,
+      "team_reward": 1000
+    }
+  },
+  "icon_map_editor": "unit_flat_cube",
+  "indicator": {
+    "display_range": 10,
+    "icon": "wsi_shieldgen"
+  },
+  "init_effects": [
+    "effect_shield_line_2",
+    "effect_device_immunity_jinx",
+    "effect_shield_debris_spawn_sc",
+    "effect_device_immunity_bleed"
+  ],
+  "killscore_icon": "",
+  "labels": [
+    "shield_generator",
+    "objective",
+    "line_1",
+    "srv2_objective_1"
+  ],
+  "level": 1,
+  "material": "material_shield_gen",
+  "minimap_type": "shield_generator",
+  "movement": {
+    "type": "static"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Cube 2",
+        "translation": "Generator 2"
+      },
+      "es": {
+        "original": "Cube 2",
+        "translation": "Generador 2"
+      },
+      "fr": {
+        "original": "Cube 2",
+        "translation": "Cube 2"
+      },
+      "pt": {
+        "original": "Cube 2",
+        "translation": "Cubo 2"
+      },
+      "ru": {
+        "original": "Cube 2",
+        "translation": "Куб 2"
+      }
+    },
+    "text": "Cube 2"
+  },
+  "pivot_type": "zero",
+  "prefab": "Prefabs/Objects/FlatCube",
+  "scope": "public",
+  "size": {
+    "x": 7,
+    "y": 1,
+    "z": 7
+  },
+  "treat_hits_as_owner_hits": false
+}

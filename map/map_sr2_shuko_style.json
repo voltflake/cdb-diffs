@@ -1,0 +1,410 @@
+{
+  "_id": "map_sr2_shuko_style",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 3,
+        "g": 12,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 41,
+        "g": 172,
+        "r": 235
+      },
+      {
+        "a": 255,
+        "b": 117,
+        "g": 124,
+        "r": 134
+      },
+      {
+        "a": 255,
+        "b": 104,
+        "g": 201,
+        "r": 230
+      },
+      {
+        "a": 255,
+        "b": 231,
+        "g": 206,
+        "r": 255
+      },
+      {
+        "a": 255,
+        "b": 251,
+        "g": 202,
+        "r": 250
+      },
+      {
+        "a": 255,
+        "b": 69,
+        "g": 69,
+        "r": 69
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 15,
+        "g": 15,
+        "r": 15
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_shuko_style",
+      "barrier_1_team_1": 115.5,
+      "barrier_1_team_2": 136.5,
+      "barrier_2_team_1": 43.5,
+      "barrier_2_team_2": 208.5,
+      "kill_position": 0.5,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "WaterPlane",
+      "plane_position": 4.5,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 252,
+      "y": 48,
+      "z": 140
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 15.5,
+          "y": 16,
+          "z": 54.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 236.5,
+          "y": 16,
+          "z": 54.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [
+      {
+        "labels": [
+          "audio"
+        ],
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "size": {
+          "x": 300,
+          "y": 96,
+          "z": 140
+        },
+        "tag": "new_box",
+        "type": "box"
+      }
+    ],
+    "units": [
+      {
+        "position": {
+          "x": 90,
+          "y": 11,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 52,
+          "y": 15,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 10,
+          "z": 50
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 101,
+          "y": 5,
+          "z": 119.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 151,
+          "y": 5,
+          "z": 119.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 23,
+          "z": 92
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 7,
+          "z": 7
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 13,
+          "z": 69
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 126,
+          "y": 13,
+          "z": 31
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 31,
+          "y": 17,
+          "z": 111
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 160,
+          "y": 11,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_2"
+      },
+      {
+        "position": {
+          "x": 198,
+          "y": 15,
+          "z": 49
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_2_to_base"
+      },
+      {
+        "position": {
+          "x": 217,
+          "y": 17,
+          "z": 111
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 125.5,
+          "y": 7.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_extra_world_damage"
+      },
+      {
+        "position": {
+          "x": 126.5,
+          "y": 7.5,
+          "z": 26.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_extra_world_damage"
+      }
+    ],
+    "version": 100
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Defend your honor and Cubes in this arena.  Two Cubes and a Base. ",
+        "translation": "Verteidigt eure Ehre (und Generatoren) in dieser Arena. Zwei Generatoren und eine Basis."
+      },
+      "es": {
+        "original": "Defend your honor and Cubes in this arena.  Two Cubes and a Base. ",
+        "translation": "Defiende tu honor en este mapa de estilo oriental.\nDos generadores y un núcleo."
+      },
+      "fr": {
+        "original": "Defend your honor and Cubes in this arena.  Two Cubes and a Base. ",
+        "translation": "Défendez votre honneur et vos cubes dans cette arène. Deux cubes et une base."
+      },
+      "pt": {
+        "original": "Defend your honor and Cubes in this arena.  Two Cubes and a Base. ",
+        "translation": "Defenda sua honra e seus Cubos nesta arena. Dois Cubos e uma Base."
+      },
+      "ru": {
+        "original": "Defend your honor and Cubes in this arena.  Two Cubes and a Base. ",
+        "translation": "Защищай свою честь и кубы. Два куба и база."
+      }
+    },
+    "text": "Defend your honor and Cubes in this arena.  Two Cubes and a Base. "
+  },
+  "image": "https://bnl.danyil.cc/maps/arena-shuko-style-water-thumb.jpg",
+  "large_image": "https://bnl.danyil.cc/maps/arena-shuko-style-water-thumb.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Shuko Style",
+        "translation": "Shuko Style"
+      },
+      "es": {
+        "original": "Shuko Style",
+        "translation": "Shuko Style"
+      },
+      "fr": {
+        "original": "Shuko Style",
+        "translation": "Shuko Style"
+      },
+      "pt": {
+        "original": "Shuko Style",
+        "translation": "Shuko Style"
+      },
+      "ru": {
+        "original": "Shuko Style",
+        "translation": "Shuko Style"
+      }
+    },
+    "text": "Shuko Style"
+  },
+  "scope": "public"
+}

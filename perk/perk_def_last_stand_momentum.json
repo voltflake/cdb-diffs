@@ -1,0 +1,93 @@
+{
+  "_id": "perk_def_last_stand_momentum",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "+25% movement speed when under 40% HP / –20% healing from all sources",
+        "translation": "+25% Bewegungsgeschwindigkeit unter 40 % HP / –20 % Heilung aus allen Quellen"
+      },
+      "es": {
+        "original": "+25% movement speed when under 40% HP / –20% healing from all sources",
+        "translation": "+25% de velocidad de movimiento cuando tienes menos del 40% de vida / –20% de curación de todas las fuentes"
+      },
+      "fr": {
+        "original": "+25% movement speed when under 40% HP / –20% healing from all sources",
+        "translation": "+25 % de vitesse de déplacement en dessous de 40 % de PV / –20 % de soins provenant de toutes les sources"
+      },
+      "pt": {
+        "original": "+25% movement speed when under 40% HP / –20% healing from all sources",
+        "translation": "+25% de velocidade de movimento quando abaixo de 40% de HP / –20% de cura de todas as fontes"
+      },
+      "ru": {
+        "original": "+25% movement speed when under 40% HP / –20% healing from all sources",
+        "translation": "+25% к скорости передвижения при уровне здоровья ниже 40% / –20% к лечению из всех источников"
+      }
+    },
+    "text": "+25% movement speed when under 40% HP / –20% healing from all sources"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_hero_astro_go_go_go",
+  "label": "healthy",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Healthy",
+        "translation": "Voll gesund"
+      },
+      "es": {
+        "original": "Healthy",
+        "translation": "Salud"
+      },
+      "fr": {
+        "original": "Healthy",
+        "translation": "Bon pied, bon œil"
+      },
+      "pt": {
+        "original": "Healthy",
+        "translation": "Que Saúde"
+      },
+      "ru": {
+        "original": "Healthy",
+        "translation": "Здоров как бык"
+      }
+    },
+    "text": "Last Stand Momentum"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_last_stand_momentum_low_health",
+        "effect_perk_last_stand_momentum"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

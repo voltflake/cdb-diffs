@@ -1,0 +1,501 @@
+{
+  "_id": "unit_hero_abe",
+  "allow_underwater": true,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "active_ability_key": "ability_abe_avalanche",
+    "aim_assist_ads_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "aim_assist_center": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "aim_assist_crouch_ads_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_crouch_center": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "aim_assist_crouch_size": {
+      "x": 2,
+      "y": 1,
+      "z": 2
+    },
+    "aim_assist_size": {
+      "x": 2,
+      "y": 2,
+      "z": 2
+    },
+    "class": "hero_class_brawn",
+    "crouch_speed": 1,
+    "default_devices": [
+      "device_block_sandbag",
+      "device_generic_landmine",
+      "device_generic_bomb",
+      "device_generic_respawn_point",
+      "device_generic_radar"
+    ],
+    "drown_damage": 20,
+    "gears": [
+      "gear_abe_ice_axe",
+      "gear_abe_snowball",
+      "gear_abe_snow_thrower"
+    ],
+    "ground_acceleration_mod": 1,
+    "gui_info": {
+      "active_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Yury throws a marker and summons an avalanche at its location, temporarily blocking vision and covering the area with Snow Blocks.",
+              "translation": "Yury platziert eine Markierung und löst an der Stelle eine Lawine aus, die für kurze Zeit die Sicht beeinträchtigt und das Gebiet mit Schneeblöcken abdeckt."
+            },
+            "es": {
+              "original": "Yury throws a marker and summons an avalanche at its location, temporarily blocking vision and covering the area with Snow Blocks.",
+              "translation": "Yury lanza un marcador y provoca una avalancha en esa posición que impide la visión y cubre la zona con bloques de nieve."
+            },
+            "fr": {
+              "original": "Yury throws a marker and summons an avalanche at its location, temporarily blocking vision and covering the area with Snow Blocks.",
+              "translation": "Yury lance un repère et déclenche une avalanche à son emplacement, bloquant ainsi temporairement l'horizon et recouvrant la zone de blocs de neige."
+            },
+            "pt": {
+              "original": "Yury throws a marker and summons an avalanche at its location, temporarily blocking vision and covering the area with Snow Blocks.",
+              "translation": "Yury lança um marcador e invoca uma avalanche para esse local, temporariamente bloqueando a visão e cobrindo a área com blocos de neve."
+            },
+            "ru": {
+              "original": "Yury throws a marker and summons an avalanche at its location, temporarily blocking vision and covering the area with Snow Blocks.",
+              "translation": "Yury ставит маркер, а затем обрушивает на это место лавину, временно лишая врагов способности вести наблюдение и покрывая весь этот участок слоем снега."
+            }
+          },
+          "text": "Yury throws a marker and summons an avalanche at its location, temporarily blocking vision and covering the area with Snow Blocks."
+        },
+        "icon": "activeability_icon_abe",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Avalanche",
+              "translation": "Lawine"
+            },
+            "es": {
+              "original": "Avalanche",
+              "translation": "Avalancha"
+            },
+            "fr": {
+              "original": "Avalanche",
+              "translation": "Avalanche"
+            },
+            "pt": {
+              "original": "Avalanche",
+              "translation": "Avalanche"
+            },
+            "ru": {
+              "original": "Avalanche",
+              "translation": "Лавина"
+            }
+          },
+          "text": "Avalanche"
+        }
+      },
+      "construction": 0.7,
+      "description": {
+        "data": {
+          "de": {
+            "original": "Difficulty: Advanced",
+            "translation": "Schwierigkeit: Fortgeschritten"
+          },
+          "es": {
+            "original": "Difficulty: Advanced",
+            "translation": "Nivel: Avanzado"
+          },
+          "fr": {
+            "original": "Difficulty: Advanced",
+            "translation": "Difficulté : avancé"
+          },
+          "pt": {
+            "original": "Difficulty: Advanced",
+            "translation": "Dificuldade: Avançada"
+          },
+          "ru": {
+            "original": "Difficulty: Advanced",
+            "translation": "Сложность: эксперт"
+          }
+        },
+        "text": "Difficulty: Advanced"
+      },
+      "difficulty": "hard",
+      "focus": {
+        "data": {
+          "de": {
+            "original": "Utility | Resilience | Construction",
+            "translation": "Versorgung | Robustheit | Bauen"
+          },
+          "es": {
+            "original": "Utility | Resilience | Construction",
+            "translation": "Utilidad | Resistencia | Construcción"
+          },
+          "fr": {
+            "original": "Utility | Resilience | Construction",
+            "translation": "Support | Résistance | Construction"
+          },
+          "pt": {
+            "original": "Utility | Resilience | Construction",
+            "translation": "Utilitários | Resistência | Construção"
+          },
+          "ru": {
+            "original": "Utility | Resilience | Construction",
+            "translation": "Универсальность | Жизнестойкость | Строительство"
+          }
+        },
+        "text": "Utility | Resilience | Construction"
+      },
+      "icon_portrait": "portrait_abeS1",
+      "icon_portrait_background": "",
+      "icon_portrait_levelup": "levelup_abe_sk1",
+      "icon_portrait_profile": "shop_abe",
+      "learning_video": "hero_abe.ogg",
+      "long_description": {
+        "data": {
+          "de": {
+            "original": "Hailing from the frozen wastes of Siberia, Yury combines ancient Yeti fighting arts and modern technology to transform the battlefield and dominate his foes.",
+            "translation": "Yury kommt aus den eisigen Einöden Sibiriens und kombiniert uralte Yeti-Kampfkünste mit moderner Technologie, um das Schlachtfeld zu verändern und seine Gegner zu vernichten."
+          },
+          "es": {
+            "original": "Hailing from the frozen wastes of Siberia, Yury combines ancient Yeti fighting arts and modern technology to transform the battlefield and dominate his foes.",
+            "translation": "Desde los helados bosques siberianos, esta bestia llega pisando fuerte... ¡literalmente! Este yeti domina las ancestrales técnicas de combate en la nieve y las combina con las nuevas tecnologías del alpinismo moderno."
+          },
+          "fr": {
+            "original": "Hailing from the frozen wastes of Siberia, Yury combines ancient Yeti fighting arts and modern technology to transform the battlefield and dominate his foes.",
+            "translation": "Originaire des plaines gelées de Sibérie, Yury associe techniques de combat ancestrales de l'abominable peuple des neiges et technologies modernes pour transformer le champ de bataille et dominer ses adversaires."
+          },
+          "pt": {
+            "original": "Hailing from the frozen wastes of Siberia, Yury combines ancient Yeti fighting arts and modern technology to transform the battlefield and dominate his foes.",
+            "translation": "Vindo das terras gélidas da Sibéria, Yury combina a antiga arte de combate Yeti com tecnologias modernas para transformar o campo de batalha e dominar seus adversários."
+          },
+          "ru": {
+            "original": "Hailing from the frozen wastes of Siberia, Yury combines ancient Yeti fighting arts and modern technology to transform the battlefield and dominate his foes.",
+            "translation": "Дитя суровой Сибири Yury в бою полагается как на древнюю технику зимнего боя, отточенную многими поколениями Йети, так и на последние технические разработки. Он делает поле боя ареной для своих игрищ, где все враги — просто игрушки в его руках."
+          }
+        },
+        "text": "Hailing from the frozen wastes of Siberia, Yury combines ancient Yeti fighting arts and modern technology to transform the battlefield and dominate his foes."
+      },
+      "message": {
+        "data": {
+          "de": {
+            "original": "Yeti Warrior and Deep Thinker",
+            "translation": "Yeti-Krieger und brillanter Denker"
+          },
+          "es": {
+            "original": "Yeti Warrior and Deep Thinker",
+            "translation": "Guerrero yeti"
+          },
+          "fr": {
+            "original": "Yeti Warrior and Deep Thinker",
+            "translation": "Guerrier yéti méditatif"
+          },
+          "pt": {
+            "original": "Yeti Warrior and Deep Thinker",
+            "translation": "Guerreiro Yeti e Pensador"
+          },
+          "ru": {
+            "original": "Yeti Warrior and Deep Thinker",
+            "translation": "Йети — воин и философ"
+          }
+        },
+        "text": "Yeti Warrior and Deep Thinker"
+      },
+      "mobility": 0.4,
+      "passive_ability": {
+        "description": {
+          "data": {
+            "de": {
+              "original": "Yetis thrive in cold conditions. When close to Snow or Ice Blocks, Yury gains infinite ammo and slowly regenerates health. He can also move on Ice Blocks without slipping.",
+              "translation": "Yetis mögen es eiskalt! In der Nähe von Schnee- oder Eisblöcken erhält Yury unbegrenzte Munitionsvorräte und regeneriert mit der Zeit seine Gesundheit. Zudem kann er auf Eisblöcken laufen ohne auszurutschen."
+            },
+            "es": {
+              "original": "Yetis thrive in cold conditions. When close to Snow or Ice Blocks, Yury gains infinite ammo and slowly regenerates health. He can also move on Ice Blocks without slipping.",
+              "translation": "A los yetis les encanta el frío. Cuando está cerca de bloques de hielo o nieve, Yury gana municiones infinitas y regenera su salud lentamente. También puede moverse sobre el hielo sin resbalarse."
+            },
+            "fr": {
+              "original": "Yetis thrive in cold conditions. When close to Snow or Ice Blocks, Yury gains infinite ammo and slowly regenerates health. He can also move on Ice Blocks without slipping.",
+              "translation": "Les yétis adorent le froid. Lorsqu'il se trouve près d'un bloc de neige ou de glace, Yury bénéficie de munitions illimitées et régénère lentement des points de vie. Il peut aussi se déplacer sur les blocs de glace sans glisser."
+            },
+            "pt": {
+              "original": "Yetis thrive in cold conditions. When close to Snow or Ice Blocks, Yury gains infinite ammo and slowly regenerates health. He can also move on Ice Blocks without slipping.",
+              "translation": "Os Yetis prosperam em ambientes frios. Quando estiver próximo de blocos de neve ou gelo, Yury ganha munição infinita e regenera os pontos de vida lentamente. Ele também consegue se mover pelos blocos de gelo sem escorregar."
+            },
+            "ru": {
+              "original": "Yetis thrive in cold conditions. When close to Snow or Ice Blocks, Yury gains infinite ammo and slowly regenerates health. He can also move on Ice Blocks without slipping.",
+              "translation": "Чем холоднее на улице, тем лучше для Йети. Если рядом есть снег или лед, его раны начинают затягиваться сами, пусть и медленно. А еще это неиссякаемый источник боеприпасов. На льду Йети чувствует себя как рыба в воде."
+            }
+          },
+          "text": "Yetis thrive in cold conditions. When close to Snow or Ice Blocks, Yury gains infinite ammo and slowly regenerates health. He can also move on Ice Blocks without slipping."
+        },
+        "icon": "passive_abe_subzero",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Chilling Out",
+              "translation": "Chilling Out"
+            },
+            "es": {
+              "original": "Chilling Out",
+              "translation": "Frío invernal"
+            },
+            "fr": {
+              "original": "Chilling Out",
+              "translation": "Yéti-tude"
+            },
+            "pt": {
+              "original": "Chilling Out",
+              "translation": "Fica Frio"
+            },
+            "ru": {
+              "original": "Chilling Out",
+              "translation": "Отдых"
+            }
+          },
+          "text": "Chilling Out"
+        }
+      },
+      "steam_guide_link": "https://steamcommunity.com/app/299360/guides/?searchText=&browsefilter=toprated&browsesort=creationorder&requiredtags%5B%5D=-1&requiredtags%5B%5D=-1&requiredtags%5B%5D=Heroes",
+      "toughness": 0.8
+    },
+    "init_resource_bonus": 1,
+    "jump_height": 1.1,
+    "jump_speed": 2,
+    "passive": [
+      "effect_hero_abe_chilling_out"
+    ],
+    "run_speed": 3.25,
+    "skins": [
+      "skin_abe_s1",
+      "skin_abe_s2",
+      "skin_abe_s3",
+      "skin_abe_s4"
+    ],
+    "special_devices": [
+      "device_block_ice"
+    ],
+    "sprint_speed": 6.5,
+    "swim_speed": 1.5,
+    "swim_sprint_speed": 3,
+    "type": "player",
+    "unlockables": {
+      "3": {
+        "description": {
+          "data": {},
+          "text": "Title: Stoic"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_abe_stoic"
+        ]
+      },
+      "5": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Winter Camo Sandbag"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_block_sandbag_abe",
+          "badge_icon_abe_winter_camo_sandbag"
+        ]
+      },
+      "10": {
+        "description": {
+          "data": {},
+          "text": "Title: Chilled"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_abe_chilled"
+        ]
+      },
+      "15": {
+        "description": {
+          "data": {},
+          "text": "Block Skin: Nyet-256 Landmine"
+        },
+        "device_scope": "all",
+        "items": [
+          "device_generic_landmine_abe",
+          "badge_icon_abe_256landmine"
+        ]
+      },
+      "25": {
+        "description": {
+          "data": {},
+          "text": "Border: Ice Ice Baby"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_abe_1"
+        ]
+      },
+      "50": {
+        "description": {
+          "data": {},
+          "text": "Badge: Snowman"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_abe_snowman"
+        ]
+      },
+      "75": {
+        "description": {
+          "data": {},
+          "text": "Title: Abominable"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_abe_abominable"
+        ]
+      },
+      "100": {
+        "description": {
+          "data": {},
+          "text": "Badge: Hero"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_abe_100"
+        ]
+      },
+      "150": {
+        "description": {
+          "data": {},
+          "text": "Title: Letting It Snow"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_abe_letting_it_snow"
+        ]
+      },
+      "200": {
+        "description": {
+          "data": {},
+          "text": "Border: Snow Joke"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_border_abe_2"
+        ]
+      },
+      "250": {
+        "description": {
+          "data": {},
+          "text": "Badge: Balalaika"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_icon_abe_balalaika"
+        ]
+      },
+      "500": {
+        "description": {
+          "data": {},
+          "text": "Title: Iceman"
+        },
+        "device_scope": "all",
+        "items": [
+          "badge_title_abe_iceman"
+        ]
+      }
+    }
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 1,
+  "ground_only": true,
+  "health": {
+    "health": {
+      "health_type": "player",
+      "max_health": 150,
+      "melee_only": false,
+      "mining_only": false,
+      "shield": 0,
+      "toughness": 0
+    },
+    "kill_reward": {
+      "mining": false,
+      "player_reward": 50,
+      "team_reward": 50
+    }
+  },
+  "icon_map_editor": "player_select_seargent",
+  "init_effects": [],
+  "killscore_icon": "",
+  "labels": [
+    "destroy_on_match_end",
+    "objective_capturer"
+  ],
+  "level": 1,
+  "loot": {
+    "loot_item": {
+      "item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "opponent_item": {
+        "killer_relative_loot_team": "both",
+        "loot_unit_key": "unit_pickup_hero_loot"
+      },
+      "type": "common"
+    },
+    "spawn_on_enemy_kill": true,
+    "spawn_on_friendly_kill": false,
+    "spawn_on_undefined_kill": true
+  },
+  "material": "material_flesh",
+  "minimap_type": "player",
+  "movement": {
+    "type": "custom"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Yury the Yeti",
+        "translation": "Yury the Yeti"
+      },
+      "es": {
+        "original": "Yury the Yeti",
+        "translation": "Yury the Yeti"
+      },
+      "fr": {
+        "original": "Yury the Yeti",
+        "translation": "Yury the Yeti"
+      },
+      "pt": {
+        "original": "Yury the Yeti",
+        "translation": "Yury the Yeti"
+      },
+      "ru": {
+        "original": "Yury the Yeti",
+        "translation": "Yury the Yeti"
+      }
+    },
+    "text": "Yury the Yeti"
+  },
+  "pivot_type": "center_bottom",
+  "prefab": "Prefabs/Units/AbeS1",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

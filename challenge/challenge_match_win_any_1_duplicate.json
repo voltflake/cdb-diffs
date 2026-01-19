@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_match_win_any_1_duplicate",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "win_brains",
+      "type": "score"
+    },
+    {
+      "score": "win_skills",
+      "type": "score"
+    },
+    {
+      "score": "win_brawn",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win a match with any Hero",
+        "translation": "Gewinn ein Match mit einem beliebigen Helden."
+      },
+      "es": {
+        "original": "Win a match with any Hero",
+        "translation": "Gana una partida con cualquier personaje"
+      },
+      "fr": {
+        "original": "Win a match with any Hero",
+        "translation": "Remporter une partie avec n'importe quel héros."
+      },
+      "pt": {
+        "original": "Win a match with any Hero",
+        "translation": "Vencer uma partida com qualquer herói"
+      },
+      "ru": {
+        "original": "Win a match with any Hero",
+        "translation": "Выиграй сражение любым героем"
+      }
+    },
+    "text": "Win a match with any Hero"
+  },
+  "friend_challenge_allowed": false,
+  "label": "win",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Victorious",
+        "translation": "Siegreich"
+      },
+      "es": {
+        "original": "Victorious",
+        "translation": "Hasta la victoria, siempre"
+      },
+      "fr": {
+        "original": "Victorious",
+        "translation": "Victoire !"
+      },
+      "pt": {
+        "original": "Victorious",
+        "translation": "Vitorioso"
+      },
+      "ru": {
+        "original": "Victorious",
+        "translation": "Победитель"
+      }
+    },
+    "text": "Victorious"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_block_fast_movement": 100
+  },
+  "scope": "public",
+  "total_value_required": 1
+}

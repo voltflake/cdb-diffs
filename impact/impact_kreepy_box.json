@@ -1,0 +1,15 @@
+{
+  "_id": "impact_kreepy_box",
+  "affect_material": false,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/KreepyBoxHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/KreepyBoxHit",
+  "hit_sound": {
+    "container_name": "blocks_kreepy_box",
+    "event_name": "impact"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "bullet",
+  "positive": false,
+  "scope": "public"
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_win_skills_3",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "win_skills",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win 2 matches with Skill Role Heroes",
+        "translation": "Gewinne 2 Matche mit Profi-Helden."
+      },
+      "es": {
+        "original": "Win 2 matches with Skill Role Heroes",
+        "translation": "Gana 2 partidas con personajes de la clase Destreza"
+      },
+      "fr": {
+        "original": "Win 2 matches with Skill Role Heroes",
+        "translation": "Remporter 2 parties avec un héros de la classe « Experts »."
+      },
+      "pt": {
+        "original": "Win 2 matches with Skill Role Heroes",
+        "translation": "Vencer 2 partidas com heróis no papel de Habilidade"
+      },
+      "ru": {
+        "original": "Win 2 matches with Skill Role Heroes",
+        "translation": "Выиграй 2 сражения героем «Умение»"
+      }
+    },
+    "text": "Win 2 matches with Skill Role Heroes"
+  },
+  "friend_challenge_allowed": false,
+  "label": "skills",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Stay Agile - Multimatch",
+        "translation": "Bleib aktiv! - Multimatch"
+      },
+      "es": {
+        "original": "Stay Agile - Multimatch",
+        "translation": "Hasta la victoria, con destreza"
+      },
+      "fr": {
+        "original": "Stay Agile - Multimatch",
+        "translation": "Agile comme un chat (multi)"
+      },
+      "pt": {
+        "original": "Stay Agile - Multimatch",
+        "translation": "Agilidade em Primeiro Lugar - Várias Partidas"
+      },
+      "ru": {
+        "original": "Stay Agile - Multimatch",
+        "translation": "Не сиди на месте (несколько боев)"
+      }
+    },
+    "text": "Stay Agile - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_astro_orbital_beacon": 150
+  },
+  "scope": "public",
+  "total_value_required": 2
+}

@@ -1,0 +1,18 @@
+{
+  "_id": "effect_device_turret_wear",
+  "category": "effect",
+  "duration": 0.5,
+  "effect": {
+    "buffs": {
+      "bleeding": 4
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "dot_mechanic"
+  ],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

@@ -1,0 +1,88 @@
+{
+  "_id": "effect_hero_magnus_lightning_cage_hitting",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "poisoned": 1.5
+    },
+    "targeting": {
+      "affected_team": "opponent",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "description": {
+      "data": {
+        "de": {
+          "original": "Lightning Cage",
+          "translation": "Blitzkäfig"
+        },
+        "es": {
+          "original": "Lightning Cage",
+          "translation": "Domo electromagnético"
+        },
+        "fr": {
+          "original": "Lightning Cage",
+          "translation": "Cage électrique"
+        },
+        "pt": {
+          "original": "Lightning Cage",
+          "translation": "Jaula Lampejante"
+        },
+        "ru": {
+          "original": "Lightning Cage",
+          "translation": "Энергетическая сетка"
+        }
+      },
+      "text": "Lightning Cage"
+    },
+    "icon": "gameplayeffects_electrification",
+    "icon_form_type": "round",
+    "icon_pos_type": "negative",
+    "name": {
+      "data": {
+        "de": {
+          "original": "Lightning Cage",
+          "translation": "Blitzkäfig"
+        },
+        "es": {
+          "original": "Lightning Cage",
+          "translation": "Domo electromagnético"
+        },
+        "fr": {
+          "original": "Lightning Cage",
+          "translation": "Cage électrique"
+        },
+        "pt": {
+          "original": "Lightning Cage",
+          "translation": "Jaula Lampejante"
+        },
+        "ru": {
+          "original": "Lightning Cage",
+          "translation": "Энергетическая сетка"
+        }
+      },
+      "text": "Lightning Cage"
+    }
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "Prefabs/Effects/Constant/Unit/MagnusLightningCageHit",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/MagnusLightningCageHit",
+  "scope": "public",
+  "sound_for_player": {
+    "container_name": "character_sfx_vander",
+    "end_event_name": "",
+    "start_event_name": "ability_impact"
+  },
+  "sound_for_unit": {
+    "container_name": "character_sfx_vander",
+    "end_event_name": "",
+    "start_event_name": "ability_impact"
+  }
+}

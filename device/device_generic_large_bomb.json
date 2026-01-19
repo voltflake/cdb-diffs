@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_large_bomb",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Costly, but powerful.",
+        "translation": "Geräteblock. Explodiert nach einem Countdown. Zerstör sie vorher mit deinem Werkzeug. Kostspielig, dafür aber mächtig."
+      },
+      "es": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Costly, but powerful.",
+        "translation": "Explota tras una cuenta regresiva. Si cambias de parecer, puedes destruirla con tu herramienta antes de la detonación."
+      },
+      "fr": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Costly, but powerful.",
+        "translation": "Dispositif. Explose après un certain temps. À détruire à coups d'outil avant détonation. Onéreuse, mais puissante."
+      },
+      "pt": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Costly, but powerful.",
+        "translation": "Bloco de dispositivo. Explode depois de uma contagem regressiva. Destrua-a com sua ferramenta antes de ser detonada. Cara, mas poderosa."
+      },
+      "ru": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Costly, but powerful.",
+        "translation": "Устройство. Взрывается по таймеру. Можно уничтожить инструментом еще до взрыва. Дорогая, но мощная штука."
+      }
+    },
+    "text": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Costly, but powerful."
+  },
+  "device_levels": [
+    "unit_device_generic_large_bomb_lvl01",
+    "unit_device_generic_large_bomb_lvl02",
+    "unit_device_generic_large_bomb_lvl03",
+    "unit_device_generic_large_bomb_lvl04",
+    "unit_device_generic_large_bomb_lvl05",
+    "unit_device_generic_large_bomb_lvl06",
+    "unit_device_generic_large_bomb_lvl07",
+    "unit_device_generic_large_bomb_lvl08",
+    "unit_device_generic_large_bomb_lvl09",
+    "unit_device_generic_large_bomb_lvl10"
+  ],
+  "full_block": true,
+  "ghost_radius": 4,
+  "group_key": "device_group_generic_large_bomb",
+  "icon": "block_jackbomb",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Large Bomb",
+        "translation": "Große Bombe"
+      },
+      "es": {
+        "original": "Large Bomb",
+        "translation": "Bomba"
+      },
+      "fr": {
+        "original": "Large Bomb",
+        "translation": "Bombe"
+      },
+      "pt": {
+        "original": "Large Bomb",
+        "translation": "Bomba Grande"
+      },
+      "ru": {
+        "original": "Large Bomb",
+        "translation": "Большая бомба"
+      }
+    },
+    "text": "Large Bomb"
+  },
+  "scope": "public"
+}

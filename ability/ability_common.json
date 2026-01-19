@@ -1,0 +1,31 @@
+{
+  "_id": "ability_common",
+  "behavior": {
+    "application": {
+      "include_self_unit": true,
+      "type": "self"
+    },
+    "hit_effect": {
+      "forcefield_amount": 0,
+      "objective_heal": 0,
+      "player_heal": 0,
+      "targeting": {
+        "affected_team": "friendly",
+        "caster_owned_only": false,
+        "ignore_caster": false
+      },
+      "type": "heal",
+      "world_heal": 0
+    },
+    "type": "cast"
+  },
+  "category": "ability",
+  "charges": {
+    "charge_cooldown": 1,
+    "max_charges": 1
+  },
+  "icon": "",
+  "killscore_icon": "",
+  "prefab": "",
+  "scope": "public"
+}

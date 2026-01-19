@@ -1,0 +1,22 @@
+{
+  "_id": "effect_device_rebuild_aura",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [],
+    "interval": 1,
+    "interval_effects": [
+      {
+        "heal_amount": 25,
+        "range": 5,
+        "type": "heal_blocks"
+      }
+    ],
+    "outer_radius": 5,
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "match_medal_happy_camper",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Just one step away from AFK!",
+        "translation": "So gut wie AFK!"
+      },
+      "es": {
+        "original": "Just one step away from AFK!",
+        "translation": "¡Sólo un paso te separa de los desertores!"
+      },
+      "fr": {
+        "original": "Just one step away from AFK!",
+        "translation": "On a presque cru que vous preniez racine !"
+      },
+      "pt": {
+        "original": "Just one step away from AFK!",
+        "translation": "Foi ali e já volta?"
+      },
+      "ru": {
+        "original": "Just one step away from AFK!",
+        "translation": "От клавиатуры ни на шаг... а на полшага!"
+      }
+    },
+    "text": "Just one step away from AFK!"
+  },
+  "icon": "medal_fieldleader",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Happy Camper",
+        "translation": "Happy Camper"
+      },
+      "es": {
+        "original": "Happy Camper",
+        "translation": "Sin preocupaciones"
+      },
+      "fr": {
+        "original": "Happy Camper",
+        "translation": "Campeur invétéré"
+      },
+      "pt": {
+        "original": "Happy Camper",
+        "translation": "Tranquilão"
+      },
+      "ru": {
+        "original": "Happy Camper",
+        "translation": "Отличная засада"
+      }
+    },
+    "text": "Happy Camper"
+  },
+  "scope": "public",
+  "server_counters": {
+    "stand_still_time": 1
+  }
+}

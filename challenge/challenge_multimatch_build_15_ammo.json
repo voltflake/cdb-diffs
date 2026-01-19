@@ -1,0 +1,84 @@
+{
+  "_id": "challenge_multimatch_build_15_ammo",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "device": "device_generic_ammo_resupply",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_engineer",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_djinn",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_djinn_ghost",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 9 Ammo Crates over any number of matches",
+        "translation": "Platzier 9 Munitionskisten in egal wie vielen Matchen."
+      },
+      "es": {
+        "original": "Build 9 Ammo Crates over any number of matches",
+        "translation": "Coloca 9 cajas de municiones en una o más partidas"
+      },
+      "fr": {
+        "original": "Build 9 Ammo Crates over any number of matches",
+        "translation": "Placer 9 caisses de munitions (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Build 9 Ammo Crates over any number of matches",
+        "translation": "Construir 9 caixotes de munição num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Build 9 Ammo Crates over any number of matches",
+        "translation": "Установи 9 ящиков с боеприпасами за любое число матчей"
+      }
+    },
+    "text": "Build 9 Ammo Crates over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Amore For Ammo - Multimatch",
+        "translation": "Mehr Munition! - Multimatch"
+      },
+      "es": {
+        "original": "Amore For Ammo - Multimatch",
+        "translation": "Munidos de muchas municiones"
+      },
+      "fr": {
+        "original": "Amore For Ammo - Multimatch",
+        "translation": "Des munitions ou rien (multi)"
+      },
+      "pt": {
+        "original": "Amore For Ammo - Multimatch",
+        "translation": "Amor por Munição - Várias Partidas"
+      },
+      "ru": {
+        "original": "Amore For Ammo - Multimatch",
+        "translation": "Любовь к оружию (несколько боев)"
+      }
+    },
+    "text": "Amore For Ammo - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_ammo_resupply": 200
+  },
+  "scope": "public",
+  "total_value_required": 9
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "challenge_daily_build_25_ammo",
+  "category": "challenge",
+  "challenge_type": "daily",
+  "counters": [
+    {
+      "device": "device_generic_ammo_resupply",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_engineer",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_djinn",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_ammo_resupply_djinn_ghost",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build as many Ammo Crate Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Platzier vor Ablauf der Zeit so viele Munitionskisten, wie du schaffst (Ziel: 15)."
+      },
+      "es": {
+        "original": "Build as many Ammo Crate Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Coloca 15 cajas de municiones antes de que se acabe el tiempo"
+      },
+      "fr": {
+        "original": "Build as many Ammo Crate Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Placer le plus de caisses de munitions avant la fin du chrono (objectif : 15 caisses)."
+      },
+      "pt": {
+        "original": "Build as many Ammo Crate Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Construir o máximo de blocos de caixote de munição que conseguir antes do tempo acabar (Objetivo: 15)"
+      },
+      "ru": {
+        "original": "Build as many Ammo Crate Blocks as you can before the timer runs out (Goal: 15)",
+        "translation": "Сооруди максимум ящиков с боеприпасами (минимум 15) за отведенное время"
+      }
+    },
+    "text": "Build as many Ammo Crate Blocks as you can before the timer runs out (Goal: 15)"
+  },
+  "friend_challenge_allowed": true,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Amore For Ammo - Daily",
+        "translation": "Mehr Munition! - Täglich"
+      },
+      "es": {
+        "original": "Amore For Ammo - Daily",
+        "translation": "Munidos de muchas municiones"
+      },
+      "fr": {
+        "original": "Amore For Ammo - Daily",
+        "translation": "Des munitions ou rien (quotidien)"
+      },
+      "pt": {
+        "original": "Amore For Ammo - Daily",
+        "translation": "Amor por Munição - Diário"
+      },
+      "ru": {
+        "original": "Amore For Ammo - Daily",
+        "translation": "Любовь к оружию (24 часа)"
+      }
+    },
+    "text": "Amore For Ammo - Daily"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1500
+  },
+  "rubble_rewards": {
+    "rubble_generic_ammo_resupply": 400
+  },
+  "scope": "public",
+  "total_value_required": 15
+}

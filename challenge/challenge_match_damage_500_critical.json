@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_match_damage_500_critical",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "score": "damage_player_critical_by_hero",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Richte in einem Match 100 Schadenspunkte bei Gegnern durch Headshots an."
+      },
+      "es": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Causa 100 puntos de daño mediante disparos a la cabeza en una partida"
+      },
+      "fr": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Infliger 100 points de dégâts aux héros ennemis par tirs en pleine tête en une partie."
+      },
+      "pt": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Causar 100 de dano em heróis inimigos com tiros na cabeça em uma única partida"
+      },
+      "ru": {
+        "original": "Deal 100 damage to enemy Heroes with headshots in a single match",
+        "translation": "Нанеси 100 ед. урона вражеским героям в одном сражении. Стреляй только в голову."
+      }
+    },
+    "text": "Deal 100 damage to enemy Heroes with headshots in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "damage",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Tin Head",
+        "translation": "Blechkopf"
+      },
+      "es": {
+        "original": "Tin Head",
+        "translation": "Cabeza de metal"
+      },
+      "fr": {
+        "original": "Tin Head",
+        "translation": "Du plomb dans la tête"
+      },
+      "pt": {
+        "original": "Tin Head",
+        "translation": "Cabeça de Lata"
+      },
+      "ru": {
+        "original": "Tin Head",
+        "translation": "Целься в голову"
+      }
+    },
+    "text": "Tin Head"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_hunter_tiki": 75
+  },
+  "scope": "public",
+  "total_value_required": 100
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "block_white",
+  "block_id": 68,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 2
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 18.75
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "icon_killscore_fall",
+    "material": "material_dirt",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "White",
+          "translation": "Weiß"
+        },
+        "es": {
+          "original": "White",
+          "translation": "Blanco"
+        },
+        "fr": {
+          "original": "White",
+          "translation": "Blanc"
+        },
+        "pt": {
+          "original": "White",
+          "translation": "Branco"
+        },
+        "ru": {
+          "original": "White",
+          "translation": "Белый"
+        }
+      },
+      "text": "White"
+    },
+    "texture_indices": [
+      [
+        42,
+        42,
+        42,
+        42,
+        42,
+        42
+      ]
+    ],
+    "type": "slope"
+  }
+}

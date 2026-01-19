@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_nuke_bomb",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Very costly, but the biggest of the bombs.",
+        "translation": "Geräteblock. Explodiert nach einem Countdown. Zerstör sie vorher mit deinem Werkzeug. Sehr kostspielig, dafür aber die größte Bombe."
+      },
+      "es": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Very costly, but the biggest of the bombs.",
+        "translation": "Explota tras una cuenta regresiva. Si cambias de parecer, puedes destruirla con tu herramienta antes de la detonación. Cara, pero la más poderosa."
+      },
+      "fr": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Very costly, but the biggest of the bombs.",
+        "translation": "Dispositif. Explose après un certain temps. À détruire à coups d'outil avant détonation. Très onéreuse, mais à la puissance inégalée."
+      },
+      "pt": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Very costly, but the biggest of the bombs.",
+        "translation": "Bloco de dispositivo. Explode depois de uma contagem regressiva. Destrua-a com sua ferramenta antes de ser detonada. Custa muito caro, mas é a maior das bombas."
+      },
+      "ru": {
+        "original": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Very costly, but the biggest of the bombs.",
+        "translation": "Устройство. Взрывается по таймеру. Можно уничтожить инструментом еще до взрыва. Очень дорогая штука, но зато это самая большая бомба."
+      }
+    },
+    "text": "Device Block. Explodes after a countdown. Destroy it with your tool before detonation. Very costly, but the biggest of the bombs."
+  },
+  "device_levels": [
+    "unit_device_generic_nuke_bomb_lvl01",
+    "unit_device_generic_nuke_bomb_lvl02",
+    "unit_device_generic_nuke_bomb_lvl03",
+    "unit_device_generic_nuke_bomb_lvl04",
+    "unit_device_generic_nuke_bomb_lvl05",
+    "unit_device_generic_nuke_bomb_lvl06",
+    "unit_device_generic_nuke_bomb_lvl07",
+    "unit_device_generic_nuke_bomb_lvl08",
+    "unit_device_generic_nuke_bomb_lvl09",
+    "unit_device_generic_nuke_bomb_lvl10"
+  ],
+  "full_block": true,
+  "ghost_radius": 4,
+  "group_key": "device_group_generic_nuke_bomb",
+  "icon": "block_nuke_bomb",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Nuke",
+        "translation": "Atombombe"
+      },
+      "es": {
+        "original": "Nuke",
+        "translation": "Bomba nuclear"
+      },
+      "fr": {
+        "original": "Nuke",
+        "translation": "Bombe nucléaire"
+      },
+      "pt": {
+        "original": "Nuke",
+        "translation": "Bomba Nuclear"
+      },
+      "ru": {
+        "original": "Nuke",
+        "translation": "Ядерный удар"
+      }
+    },
+    "text": "Nuke"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "match_medal_respawn_enthusiast",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Respawn counters are awesome!",
+        "translation": "Je mehr Respawns, desto besser!"
+      },
+      "es": {
+        "original": "Respawn counters are awesome!",
+        "translation": "¡Te encantan los contadores de reaparición!"
+      },
+      "fr": {
+        "original": "Respawn counters are awesome!",
+        "translation": "Les comptes à rebours avant réapparition, c'est génial !"
+      },
+      "pt": {
+        "original": "Respawn counters are awesome!",
+        "translation": "Ressurgimento é o que há!"
+      },
+      "ru": {
+        "original": "Respawn counters are awesome!",
+        "translation": "Возрождениям нет числа!"
+      }
+    },
+    "text": "Respawn counters are awesome!"
+  },
+  "icon": "medal_kamikaze",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Respawn Enthusiast",
+        "translation": "Respawnfan"
+      },
+      "es": {
+        "original": "Respawn Enthusiast",
+        "translation": "Entusiasta de las reapariciones"
+      },
+      "fr": {
+        "original": "Respawn Enthusiast",
+        "translation": "Patience à toute épreuve"
+      },
+      "pt": {
+        "original": "Respawn Enthusiast",
+        "translation": "Paixão por Ressurgimento"
+      },
+      "ru": {
+        "original": "Respawn Enthusiast",
+        "translation": "Любитель возрождений"
+      }
+    },
+    "text": "Respawn Enthusiast"
+  },
+  "scope": "public",
+  "server_counters": {
+    "respawn_time": 1
+  }
+}

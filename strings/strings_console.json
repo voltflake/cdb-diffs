@@ -1,0 +1,2686 @@
+{
+  "_id": "strings_console",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "console_options_aim_assist_rotation": {
+      "data": {
+        "de": {
+          "original": "AIM ASSIST ROTATION",
+          "translation": "ZIELHILFEN-WECHSEL"
+        },
+        "es": {
+          "original": "AIM ASSIST ROTATION",
+          "translation": "ASISTENCIA AL APUNTAR - ROTACIÓN"
+        },
+        "fr": {
+          "original": "AIM ASSIST ROTATION",
+          "translation": "AIDE À LA VISÉE ROTATIVE"
+        },
+        "pt": {
+          "original": "AIM ASSIST ROTATION",
+          "translation": "ROTAÇÃO DO AUXÍLIO DE MIRA"
+        },
+        "ru": {
+          "original": "AIM ASSIST ROTATION",
+          "translation": "АВТОПОВОРОТ ПРИ ПРИЦЕЛИВАНИИ"
+        }
+      },
+      "text": "AIM ASSIST ROTATION"
+    },
+    "console_options_aim_assist_slowdown": {
+      "data": {
+        "de": {
+          "original": "AIM ASSIST SLOWDOWN",
+          "translation": "ZIELHILFEN-VERLANGSAMUNG"
+        },
+        "es": {
+          "original": "AIM ASSIST SLOWDOWN",
+          "translation": "ASISTENCIA AL APUNTAR - RALENTIZACIÓN"
+        },
+        "fr": {
+          "original": "AIM ASSIST SLOWDOWN",
+          "translation": "AIDE À LA VISÉE"
+        },
+        "pt": {
+          "original": "AIM ASSIST SLOWDOWN",
+          "translation": "DESACELERAÇÃO DO AUXÍLIO DE MIRA"
+        },
+        "ru": {
+          "original": "AIM ASSIST SLOWDOWN",
+          "translation": "АВТОЗАМЕДЛЕНИЕ ПРИ ПРИЦЕЛИВАНИИ"
+        }
+      },
+      "text": "AIM ASSIST SLOWDOWN"
+    },
+    "console_options_announcer_volume": {
+      "data": {
+        "de": {
+          "original": "ANNOUNCER VOLUME",
+          "translation": "SPRECHERLAUTSTÄRKE"
+        },
+        "es": {
+          "original": "ANNOUNCER VOLUME",
+          "translation": "VOLUMEN DEL LOCUTOR"
+        },
+        "fr": {
+          "original": "ANNOUNCER VOLUME",
+          "translation": "VOLUME DE LA VOIX-OFF"
+        },
+        "pt": {
+          "original": "ANNOUNCER VOLUME",
+          "translation": "VOLUME DO LOCUTOR"
+        },
+        "ru": {
+          "original": "ANNOUNCER VOLUME",
+          "translation": "ГРОМКОСТЬ ГОЛОСА ЗА КАДРОМ"
+        }
+      },
+      "text": "ANNOUNCER VOLUME"
+    },
+    "console_options_auto_center": {
+      "data": {
+        "de": {
+          "original": "AUTO-CENTER LOOK",
+          "translation": "ZENTRALE ANSICHT"
+        },
+        "es": {
+          "original": "AUTO-CENTER LOOK",
+          "translation": "CENTRAR VISTA AUTOMÁTICAMENTE"
+        },
+        "fr": {
+          "original": "AUTO-CENTER LOOK",
+          "translation": "CAMÉRA CENTRÉE"
+        },
+        "pt": {
+          "original": "AUTO-CENTER LOOK",
+          "translation": "AUTOCENTRALIZAR MIRA"
+        },
+        "ru": {
+          "original": "AUTO-CENTER LOOK",
+          "translation": "АВТОЦЕНТРОВКА"
+        }
+      },
+      "text": "AUTO-CENTER LOOK"
+    },
+    "console_options_battle_chatter_volume": {
+      "data": {
+        "de": {
+          "original": "BATTLE CHATTER VOLUME",
+          "translation": "KAMPFGESPRÄCHE-LAUTSTÄRKE"
+        },
+        "es": {
+          "original": "BATTLE CHATTER VOLUME",
+          "translation": "VOLUMEN DE LA VOZ DE BATALLA"
+        },
+        "fr": {
+          "original": "BATTLE CHATTER VOLUME",
+          "translation": "VOLUME DES VOIX EN COMBAT"
+        },
+        "pt": {
+          "original": "BATTLE CHATTER VOLUME",
+          "translation": "VOLUME DAS FALAS NA BATALHA"
+        },
+        "ru": {
+          "original": "BATTLE CHATTER VOLUME",
+          "translation": "ГРОМКОСТЬ ЗВУКОВ В БОЮ"
+        }
+      },
+      "text": "BATTLE CHATTER VOLUME"
+    },
+    "console_options_block_decks_in_team_display": {
+      "data": {
+        "de": {
+          "original": "BLOCK DECKS IN TEAM DISPLAY",
+          "translation": "BLOCKDECKS IM TEAM-DISPLAY"
+        },
+        "es": {
+          "original": "BLOCK DECKS IN TEAM DISPLAY",
+          "translation": "PANEL DE BLOQUES EN LA INTERFAZ DE EQUIPO"
+        },
+        "fr": {
+          "original": "BLOCK DECKS IN TEAM DISPLAY",
+          "translation": "AFFICHAGE DES BLOCS DE VOTRE ÉQUIPE"
+        },
+        "pt": {
+          "original": "BLOCK DECKS IN TEAM DISPLAY",
+          "translation": "BARRA DE BLOCOS NA INTERFACE DE EQUIPE"
+        },
+        "ru": {
+          "original": "BLOCK DECKS IN TEAM DISPLAY",
+          "translation": "ПАНЕЛЬ БЛОКОВ НА КОМАНДНОМ ЭКРАНЕ"
+        }
+      },
+      "text": "BLOCK DECKS IN TEAM DISPLAY"
+    },
+    "console_options_block_silhouette": {
+      "data": {
+        "de": {
+          "original": "BLOCK SILHOUETTE",
+          "translation": "BLOCKSILHOUETTEN"
+        },
+        "es": {
+          "original": "BLOCK SILHOUETTE",
+          "translation": "MOSTRAR SILUETAS DE BLOQUES"
+        },
+        "fr": {
+          "original": "BLOCK SILHOUETTE",
+          "translation": "CONTOUR DES BLOCS"
+        },
+        "pt": {
+          "original": "BLOCK SILHOUETTE",
+          "translation": "SILHUETA DO BLOCO"
+        },
+        "ru": {
+          "original": "BLOCK SILHOUETTE",
+          "translation": "КОНТУРЫ БЛОКА"
+        }
+      },
+      "text": "BLOCK SILHOUETTE"
+    },
+    "console_options_block_wheel_information": {
+      "data": {
+        "de": {
+          "original": "BLOCK WHEEL INFORMATION",
+          "translation": "BLOCKRAD-INFORMATIONEN"
+        },
+        "es": {
+          "original": "BLOCK WHEEL INFORMATION",
+          "translation": "INFORMACIÓN DE LA RUEDA DE BLOQUES"
+        },
+        "fr": {
+          "original": "BLOCK WHEEL INFORMATION",
+          "translation": "MENU ROTATIF DES BLOCS"
+        },
+        "pt": {
+          "original": "BLOCK WHEEL INFORMATION",
+          "translation": "INFORMAÇÕES NA RODA DE BLOCOS"
+        },
+        "ru": {
+          "original": "BLOCK WHEEL INFORMATION",
+          "translation": "ВЫВОД ИНФОРМАЦИИ В МЕНЮ ПРОКРУТКИ БЛОКОВ"
+        }
+      },
+      "text": "BLOCK WHEEL INFORMATION"
+    },
+    "console_options_brightness_descr": {
+      "data": {
+        "de": {
+          "original": "Use the left stick to adjust the brightness slider until the image to the right is just barely",
+          "translation": "Verwende den linken Balken, um die Helligkeit mit dem Schieber einzustellen, bis das Bild rechts gerade passt."
+        },
+        "es": {
+          "original": "Use the left stick to adjust the brightness slider until the image to the right is just barely",
+          "translation": "Usa el stick izquierdo para deslizar la barra hasta que la imagen de la derecha sea apenas visible."
+        },
+        "fr": {
+          "original": "Use the left stick to adjust the brightness slider until the image to the right is just barely",
+          "translation": "Utilisez le stick gauche pour régler la luminosité jusqu'à ce que l'image de droite soit à peine"
+        },
+        "pt": {
+          "original": "Use the left stick to adjust the brightness slider until the image to the right is just barely",
+          "translation": "Use o direcional analógico esquerdo para ajustar o controle de brilho até que a imagem à direita mal esteja visível "
+        },
+        "ru": {
+          "original": "Use the left stick to adjust the brightness slider until the image to the right is just barely",
+          "translation": "Яркость регулируется с помощью левого мини-джойстика. Справа можно увидеть, как изображение будет выглядеть в игре."
+        }
+      },
+      "text": "Use the left stick to adjust the brightness slider until the image to the right is just barely"
+    },
+    "console_options_brightness_header": {
+      "data": {
+        "de": {
+          "original": "Adjust the in-game brightness",
+          "translation": "Helligkeit im Spiel anpassen"
+        },
+        "es": {
+          "original": "Adjust the in-game brightness",
+          "translation": "Ajusta el brillo de la pantalla."
+        },
+        "fr": {
+          "original": "Adjust the in-game brightness",
+          "translation": "Permet de régler la luminosité de l'écran en jeu."
+        },
+        "pt": {
+          "original": "Adjust the in-game brightness",
+          "translation": "Ajuste o brilho do jogo"
+        },
+        "ru": {
+          "original": "Adjust the in-game brightness",
+          "translation": "Регулировка яркости игрового изображения"
+        }
+      },
+      "text": "Adjust the in-game brightness"
+    },
+    "console_options_button_layout": {
+      "data": {
+        "de": {
+          "original": "BUTTON LAYOUT",
+          "translation": "TASTEN-LAYOUT"
+        },
+        "es": {
+          "original": "BUTTON LAYOUT",
+          "translation": "CONFIGURACIÓN DE LOS BOTONES"
+        },
+        "fr": {
+          "original": "BUTTON LAYOUT",
+          "translation": "DISPOSITION DES BOUTONS"
+        },
+        "pt": {
+          "original": "BUTTON LAYOUT",
+          "translation": "CONFIGURAÇÃO DE BOTÕES"
+        },
+        "ru": {
+          "original": "BUTTON LAYOUT",
+          "translation": "КОНФИГУРАЦИЯ КНОПОК"
+        }
+      },
+      "text": "BUTTON LAYOUT"
+    },
+    "console_options_combat_numbers": {
+      "data": {
+        "de": {
+          "original": "SHOW COMBAT NUMBERS",
+          "translation": "KAMPFWERTE ANZEIGEN"
+        },
+        "es": {
+          "original": "SHOW COMBAT NUMBERS",
+          "translation": "MOSTRAR CIFRAS DE DAÑO PROVOCADO"
+        },
+        "fr": {
+          "original": "SHOW COMBAT NUMBERS",
+          "translation": "AFFICHAGE DES DÉGÂTS EN COMBAT"
+        },
+        "pt": {
+          "original": "SHOW COMBAT NUMBERS",
+          "translation": "MOSTRAR NÚMEROS DE COMBATE"
+        },
+        "ru": {
+          "original": "SHOW COMBAT NUMBERS",
+          "translation": "ОТОБРАЖАТЬ ВЕЛИЧИНУ УРОНА"
+        }
+      },
+      "text": "SHOW COMBAT NUMBERS"
+    },
+    "console_options_controller_speaker": {
+      "data": {
+        "de": {
+          "original": "CONTROLLER SPEAKER",
+          "translation": "CONTROLLER-LAUTSPRECHER"
+        },
+        "es": {
+          "original": "CONTROLLER SPEAKER",
+          "translation": "ALTOPARLANTE DEL MANDO"
+        },
+        "fr": {
+          "original": "CONTROLLER SPEAKER",
+          "translation": "HAUT-PARLEUR DE LA MANETTE"
+        },
+        "pt": {
+          "original": "CONTROLLER SPEAKER",
+          "translation": "ALTO-FALANTE DO CONTROLE"
+        },
+        "ru": {
+          "original": "CONTROLLER SPEAKER",
+          "translation": "ДИНАМИК ГЕЙМПАДА"
+        }
+      },
+      "text": "CONTROLLER SPEAKER"
+    },
+    "console_options_crouch_toggle": {
+      "data": {
+        "de": {
+          "original": "CROUCH TOGGLE",
+          "translation": "KONTINUIERLICHES DUCKEN"
+        },
+        "es": {
+          "original": "CROUCH TOGGLE",
+          "translation": "AGACHARSE (PERMANENTE)"
+        },
+        "fr": {
+          "original": "CROUCH TOGGLE",
+          "translation": "AC./DÉSAC. POSITION ACCROUPIE"
+        },
+        "pt": {
+          "original": "CROUCH TOGGLE",
+          "translation": "ATIVAR/DESATIVAR AGACHAR"
+        },
+        "ru": {
+          "original": "CROUCH TOGGLE",
+          "translation": "ПЕРЕДВИЖЕНИЕ В ПРИСЕДЕ"
+        }
+      },
+      "text": "CROUCH TOGGLE"
+    },
+    "console_options_device_name": {
+      "data": {
+        "de": {
+          "original": "DEVICE NAME AND HEALTH BAR",
+          "translation": "GERÄTENAME UND GESUNDHEITSBALKEN"
+        },
+        "es": {
+          "original": "DEVICE NAME AND HEALTH BAR",
+          "translation": "NOMBRE DEL DISPOSITIVO Y BARRA DE SALUD"
+        },
+        "fr": {
+          "original": "DEVICE NAME AND HEALTH BAR",
+          "translation": "NOM ET BARRE DE POINTS DE VIE DES DISPOSITIFS"
+        },
+        "pt": {
+          "original": "DEVICE NAME AND HEALTH BAR",
+          "translation": "NOME DO DISPOSITIVO E BARRA DE PONTOS DE VIDA"
+        },
+        "ru": {
+          "original": "DEVICE NAME AND HEALTH BAR",
+          "translation": "НАЗВАНИЕ УСТРОЙСТВА И ИНДИКАТОР СОСТОЯНИЯ"
+        }
+      },
+      "text": "DEVICE NAME AND HEALTH BAR"
+    },
+    "console_options_display_brightness": {
+      "data": {
+        "de": {
+          "original": "Brightness",
+          "translation": "Helligkeit"
+        },
+        "es": {
+          "original": "Brightness",
+          "translation": "Brillo"
+        },
+        "fr": {
+          "original": "Brightness",
+          "translation": "Luminosité"
+        },
+        "pt": {
+          "original": "Brightness",
+          "translation": "Brilho"
+        },
+        "ru": {
+          "original": "Brightness",
+          "translation": "Яркость"
+        }
+      },
+      "text": "Brightness"
+    },
+    "console_options_equip_tool_with_block_deck": {
+      "data": {
+        "de": {
+          "original": "EQUIP TOOL WITH BLOCK DECK",
+          "translation": "WERKZEUG MIT BLOCKDECK AUSRÜSTEN"
+        },
+        "es": {
+          "original": "EQUIP TOOL WITH BLOCK DECK",
+          "translation": "EQUIPAR HERRAMIENTA MEDIANTE PANEL DE BLOQUES"
+        },
+        "fr": {
+          "original": "EQUIP TOOL WITH BLOCK DECK",
+          "translation": "ÉQUIPER L'OUTIL AVEC L'INTERFACE DES BLOCS"
+        },
+        "pt": {
+          "original": "EQUIP TOOL WITH BLOCK DECK",
+          "translation": "EQUIPAR FERRAMENTA COM A BARRA DE BLOCOS"
+        },
+        "ru": {
+          "original": "EQUIP TOOL WITH BLOCK DECK",
+          "translation": "ВЗЯТЬ ИНСТРУМЕНТ ЧЕРЕЗ ПАНЕЛЬ БЛОКОВ"
+        }
+      },
+      "text": "EQUIP TOOL WITH BLOCK DECK"
+    },
+    "console_options_equip_tool_with_block_wheel": {
+      "data": {
+        "de": {
+          "original": "EQUIP TOOL WITH BLOCK WHEEL",
+          "translation": "WERKZEUG MIT BLOCKRAD AUSRÜSTEN"
+        },
+        "es": {
+          "original": "EQUIP TOOL WITH BLOCK WHEEL",
+          "translation": "EQUIPAR HERRAMIENTA MEDIANTE RUEDA DE BLOQUES"
+        },
+        "fr": {
+          "original": "EQUIP TOOL WITH BLOCK WHEEL",
+          "translation": "ÉQUIPER L'OUTIL AVEC LE MENU ROTATIF DES BLOCS"
+        },
+        "pt": {
+          "original": "EQUIP TOOL WITH BLOCK WHEEL",
+          "translation": "EQUIPAR FERRAMENTA COM A RODA DE BLOCOS"
+        },
+        "ru": {
+          "original": "EQUIP TOOL WITH BLOCK WHEEL",
+          "translation": "ВЗЯТЬ ИНСТРУМЕНТ ЧЕРЕЗ МЕНЮ ПРОКРУТКИ БЛОКОВ"
+        }
+      },
+      "text": "EQUIP TOOL WITH BLOCK WHEEL"
+    },
+    "console_options_hud_block_deck": {
+      "data": {
+        "de": {
+          "original": "HUD BLOCK DECK",
+          "translation": "HUD-BLOCKDECK"
+        },
+        "es": {
+          "original": "HUD BLOCK DECK",
+          "translation": "Mostrar panel inferior"
+        },
+        "fr": {
+          "original": "HUD BLOCK DECK",
+          "translation": "AFFICHAGE DE L'INTERFACE DES BLOCS"
+        },
+        "pt": {
+          "original": "HUD BLOCK DECK",
+          "translation": "MOSTRAR BARRA DE BLOCOS"
+        },
+        "ru": {
+          "original": "HUD BLOCK DECK",
+          "translation": "Панель блоков на панели индикаторов"
+        }
+      },
+      "text": "HUD BLOCK DECK"
+    },
+    "console_options_hud_team_display": {
+      "data": {
+        "de": {
+          "original": "HUD TEAM DISPLAY",
+          "translation": "HUD-TEAM-DISPLAY"
+        },
+        "es": {
+          "original": "HUD TEAM DISPLAY",
+          "translation": "MOSTRAR COMPAÑEROS DE EQUIPO"
+        },
+        "fr": {
+          "original": "HUD TEAM DISPLAY",
+          "translation": "AFFICHAGE DE L'INTERFACE D'ÉQUIPE"
+        },
+        "pt": {
+          "original": "HUD TEAM DISPLAY",
+          "translation": "MOSTRAR COLEGAS DE EQUIPE"
+        },
+        "ru": {
+          "original": "HUD TEAM DISPLAY",
+          "translation": "КОМАНДНЫЙ ЭКРАН НА ПАНЕЛИ ИНДИКАТОРОВ"
+        }
+      },
+      "text": "HUD TEAM DISPLAY"
+    },
+    "console_options_impulse_triggers": {
+      "data": {
+        "de": {
+          "original": "IMPULSE TRIGGERS",
+          "translation": "IMPULS-TRIGGER"
+        },
+        "es": {
+          "original": "IMPULSE TRIGGERS",
+          "translation": "IMPULSAR GATILLOS"
+        },
+        "fr": {
+          "original": "IMPULSE TRIGGERS",
+          "translation": "GÂCHETTES À IMPULSION"
+        },
+        "pt": {
+          "original": "IMPULSE TRIGGERS",
+          "translation": "GATILHOS DE IMPULSO"
+        },
+        "ru": {
+          "original": "IMPULSE TRIGGERS",
+          "translation": "ВИБРАЦИЯ НА КУРКАХ"
+        }
+      },
+      "text": "IMPULSE TRIGGERS"
+    },
+    "console_options_lefty": {
+      "data": {
+        "de": {
+          "original": "LEFTY",
+          "translation": "LINKSHÄNDER"
+        },
+        "es": {
+          "original": "LEFTY",
+          "translation": "CONFIGURACIÓN PARA ZURDOS"
+        },
+        "fr": {
+          "original": "LEFTY",
+          "translation": "GAUCHER"
+        },
+        "pt": {
+          "original": "LEFTY",
+          "translation": "ESQUERDA"
+        },
+        "ru": {
+          "original": "LEFTY",
+          "translation": "ДЛЯ ЛЕВШИ"
+        }
+      },
+      "text": "LEFTY"
+    },
+    "console_options_look_inversion": {
+      "data": {
+        "de": {
+          "original": "LOOK INVERSION",
+          "translation": "BLICKINVERSION"
+        },
+        "es": {
+          "original": "LOOK INVERSION",
+          "translation": "INVERTIR VISTA"
+        },
+        "fr": {
+          "original": "LOOK INVERSION",
+          "translation": "CAMÉRA INVERSÉE"
+        },
+        "pt": {
+          "original": "LOOK INVERSION",
+          "translation": "INVERSÃO DE MIRA"
+        },
+        "ru": {
+          "original": "LOOK INVERSION",
+          "translation": "ИЗМЕНИТЬ НАПРАВЛЕНИЕ ОБЗОРА"
+        }
+      },
+      "text": "LOOK INVERSION"
+    },
+    "console_options_look_sensitivity": {
+      "data": {
+        "de": {
+          "original": "LOOK SENSITIVITY",
+          "translation": "BLICKEMPFINDLICHKEIT"
+        },
+        "es": {
+          "original": "LOOK SENSITIVITY",
+          "translation": "SENSIBILIDAD DE LA VISTA"
+        },
+        "fr": {
+          "original": "LOOK SENSITIVITY",
+          "translation": "SENSIBILITÉ CAMÉRA"
+        },
+        "pt": {
+          "original": "LOOK SENSITIVITY",
+          "translation": "SENSIBILIDADE DE MIRA"
+        },
+        "ru": {
+          "original": "LOOK SENSITIVITY",
+          "translation": "СКОРОСТЬ ПОВОРОТА ГОЛОВЫ"
+        }
+      },
+      "text": "LOOK SENSITIVITY"
+    },
+    "console_options_master_volume": {
+      "data": {
+        "de": {
+          "original": "MASTER VOLUME",
+          "translation": "GRUNDLAUTSTÄRKE"
+        },
+        "es": {
+          "original": "MASTER VOLUME",
+          "translation": "VOLUMEN GENERAL"
+        },
+        "fr": {
+          "original": "MASTER VOLUME",
+          "translation": "VOLUME PRINCIPAL"
+        },
+        "pt": {
+          "original": "MASTER VOLUME",
+          "translation": "VOLUME PRINCIPAL"
+        },
+        "ru": {
+          "original": "MASTER VOLUME",
+          "translation": "ОБЩИЕ НАСТРОЙКИ ГРОМКОСТИ"
+        }
+      },
+      "text": "MASTER VOLUME"
+    },
+    "console_options_music_volume": {
+      "data": {
+        "de": {
+          "original": "MUSIC VOLUME",
+          "translation": "MUSIKLAUTSTÄRKE"
+        },
+        "es": {
+          "original": "MUSIC VOLUME",
+          "translation": "VOLUMEN DE LA MÚSICA"
+        },
+        "fr": {
+          "original": "MUSIC VOLUME",
+          "translation": "VOLUME DE LA MUSIQUE"
+        },
+        "pt": {
+          "original": "MUSIC VOLUME",
+          "translation": "VOLUME DA MÚSICA"
+        },
+        "ru": {
+          "original": "MUSIC VOLUME",
+          "translation": "ГРОМКОСТЬ МУЗЫКИ"
+        }
+      },
+      "text": "MUSIC VOLUME"
+    },
+    "console_options_player_health_bar": {
+      "data": {
+        "de": {
+          "original": "PLAYER HEALTH BAR",
+          "translation": "SPIELER-GESUNDHEITSBALKEN"
+        },
+        "es": {
+          "original": "PLAYER HEALTH BAR",
+          "translation": "BARRA DE SALUD DEL JUGADOR"
+        },
+        "fr": {
+          "original": "PLAYER HEALTH BAR",
+          "translation": "BARRE DE POINTS DE VIE DES JOUEURS"
+        },
+        "pt": {
+          "original": "PLAYER HEALTH BAR",
+          "translation": "BARRA DE PONTOS DE VIDA DO JOGADOR"
+        },
+        "ru": {
+          "original": "PLAYER HEALTH BAR",
+          "translation": "ИНДИКАТОР ЗДОРОВЬЯ ИГРОКА"
+        }
+      },
+      "text": "PLAYER HEALTH BAR"
+    },
+    "console_options_quick_build": {
+      "data": {
+        "de": {
+          "original": "QUICK BUILD",
+          "translation": "SCHNELLBAU"
+        },
+        "es": {
+          "original": "QUICK BUILD",
+          "translation": "CONSTRUCCIÓN RÁPIDA"
+        },
+        "fr": {
+          "original": "QUICK BUILD",
+          "translation": "CONSTRUCTION RAPIDE"
+        },
+        "pt": {
+          "original": "QUICK BUILD",
+          "translation": "CONSTRUÇÃO RÁPIDA"
+        },
+        "ru": {
+          "original": "QUICK BUILD",
+          "translation": "БЫСТРАЯ ПОСТРОЙКА"
+        }
+      },
+      "text": "QUICK BUILD"
+    },
+    "console_options_screen_adjust": {
+      "data": {
+        "de": {
+          "original": "Screen Adjust",
+          "translation": "Bildschirmeinstellung"
+        },
+        "es": {
+          "original": "Screen Adjust",
+          "translation": "Ajuste de pantalla"
+        },
+        "fr": {
+          "original": "Screen Adjust",
+          "translation": "Réglage de l'écran"
+        },
+        "pt": {
+          "original": "Screen Adjust",
+          "translation": "Ajuste de Tela"
+        },
+        "ru": {
+          "original": "Screen Adjust",
+          "translation": "Настройка экрана"
+        }
+      },
+      "text": "Screen Adjust"
+    },
+    "console_options_screen_adjust_descr": {
+      "data": {},
+      "text": ""
+    },
+    "console_options_screen_adjust_header": {
+      "data": {
+        "de": {
+          "original": "Adjust the position of the in-game HUD",
+          "translation": "Passt die Position vom HUD im Spiel an."
+        },
+        "es": {
+          "original": "Adjust the position of the in-game HUD",
+          "translation": "Ajusta la posición del panel de información"
+        },
+        "fr": {
+          "original": "Adjust the position of the in-game HUD",
+          "translation": "Permet de régler la position de l'interface à l'écran."
+        },
+        "pt": {
+          "original": "Adjust the position of the in-game HUD",
+          "translation": "Ajuste a posição da interface dentro do jogo"
+        },
+        "ru": {
+          "original": "Adjust the position of the in-game HUD",
+          "translation": "Регулировка положения панели индикаторов"
+        }
+      },
+      "text": "Adjust the position of the in-game HUD"
+    },
+    "console_options_screen_adjust_info": {
+      "data": {
+        "de": {
+          "original": "Use the left stick to move the trench tools so they touch the corners of your screen",
+          "translation": "Nutz den linken Joystick, um die Spaten so zu bewegen, dass sie die Ränder deines Bildschirms berühren."
+        },
+        "es": {
+          "original": "Use the left stick to move the trench tools so they touch the corners of your screen",
+          "translation": "Usa el stick izquierdo para mover las palas hasta que toquen las esquinas de la pantalla."
+        },
+        "fr": {
+          "original": "Use the left stick to move the trench tools so they touch the corners of your screen",
+          "translation": "Utilisez le stick gauche pour déplacer votre outil afin qu'il touche les coins de votre écran."
+        },
+        "pt": {
+          "original": "Use the left stick to move the trench tools so they touch the corners of your screen",
+          "translation": "Use o direcional analógico esquerdo para mover as ferramentas para que toquem os cantos da tela"
+        },
+        "ru": {
+          "original": "Use the left stick to move the trench tools so they touch the corners of your screen",
+          "translation": "Перемещай саперную лопатку, пока она не окажется в углу экрана."
+        }
+      },
+      "text": "Use the left stick to move the trench tools so they touch the corners of your screen"
+    },
+    "console_options_sound_effects_volume": {
+      "data": {
+        "de": {
+          "original": "SOUND EFFECTS VOLUME",
+          "translation": "SOUNDEFFEKT-LAUTSTÄRKE"
+        },
+        "es": {
+          "original": "SOUND EFFECTS VOLUME",
+          "translation": "VOLUMEN DE LOS EFECTOS"
+        },
+        "fr": {
+          "original": "SOUND EFFECTS VOLUME",
+          "translation": "VOLUME DES EFFETS SONORES"
+        },
+        "pt": {
+          "original": "SOUND EFFECTS VOLUME",
+          "translation": "VOLUME DE EFEITOS SONOROS"
+        },
+        "ru": {
+          "original": "SOUND EFFECTS VOLUME",
+          "translation": "ГРОМКОСТЬ ЗВУКОВЫХ ЭФФЕКТОВ"
+        }
+      },
+      "text": "SOUND EFFECTS VOLUME"
+    },
+    "console_options_sprint_setting": {
+      "data": {
+        "de": {
+          "original": "SPRINT SETTING",
+          "translation": "RENN-EINSTELLUNGEN"
+        },
+        "es": {
+          "original": "SPRINT SETTING",
+          "translation": "CONFIGURACIÓN DE CORRER"
+        },
+        "fr": {
+          "original": "SPRINT SETTING",
+          "translation": "PARAMÈTRE DE COURSE"
+        },
+        "pt": {
+          "original": "SPRINT SETTING",
+          "translation": "CONFIGURAÇÃO DE ARRANCADA"
+        },
+        "ru": {
+          "original": "SPRINT SETTING",
+          "translation": "НАСТРОЙКА ПАРАМЕТРОВ БЕГА"
+        }
+      },
+      "text": "SPRINT SETTING"
+    },
+    "console_options_stick_layout": {
+      "data": {
+        "de": {
+          "original": "STICK LAYOUT",
+          "translation": "JOYSTICK-LAYOUT"
+        },
+        "es": {
+          "original": "STICK LAYOUT",
+          "translation": "CONFIGURACIÓN DE LOS STICKS"
+        },
+        "fr": {
+          "original": "STICK LAYOUT",
+          "translation": "DISPOSITION DU JOYSTICK"
+        },
+        "pt": {
+          "original": "STICK LAYOUT",
+          "translation": "CONFIGURAÇÃO DE DIRECIONAL ANALÓGICO"
+        },
+        "ru": {
+          "original": "STICK LAYOUT",
+          "translation": "КОНФИГУРАЦИЯ МИНИ-ДЖОЙСТИКОВ"
+        }
+      },
+      "text": "STICK LAYOUT"
+    },
+    "console_options_swap_ps": {
+      "data": {
+        "de": {
+          "original": "SWAP L1/R1 WITH L2/R2",
+          "translation": "L1/R1 GEGEN L2/R2 TAUSCHEN"
+        },
+        "es": {
+          "original": "SWAP L1/R1 WITH L2/R2",
+          "translation": "CAMBIAR L1/R1 POR L2/R2"
+        },
+        "fr": {
+          "original": "SWAP L1/R1 WITH L2/R2",
+          "translation": "REMPLACER L1/R1 PAR L2/R2"
+        },
+        "pt": {
+          "original": "SWAP L1/R1 WITH L2/R2",
+          "translation": "TROCAR L1/R1 POR L2/R2"
+        },
+        "ru": {
+          "original": "SWAP L1/R1 WITH L2/R2",
+          "translation": "ИСПОЛЬЗОВАТЬ L2/R2 ВМЕСТО L1/R1"
+        }
+      },
+      "text": "SWAP L1/R1 WITH L2/R2"
+    },
+    "console_options_swap_xbox": {
+      "data": {
+        "de": {
+          "original": "SWAP TRIGGERS WITH BUMPERS",
+          "translation": "TRIGGER GEGEN BUMPER TAUSCHEN"
+        },
+        "es": {
+          "original": "SWAP TRIGGERS WITH BUMPERS",
+          "translation": "CAMBIAR GATILLOS POR BOTONES SUPERIORES FRONTALES"
+        },
+        "fr": {
+          "original": "SWAP TRIGGERS WITH BUMPERS",
+          "translation": "REMPLACER GÂCHETTES PAR BOUTONS"
+        },
+        "pt": {
+          "original": "SWAP TRIGGERS WITH BUMPERS",
+          "translation": "TROCAR GATILHOS POR BOTÕES SUPERIORES"
+        },
+        "ru": {
+          "original": "SWAP TRIGGERS WITH BUMPERS",
+          "translation": "ИСПОЛЬЗОВАТЬ КНОПКИ-ТРИГГЕРЫ ВМЕСТО КУРКОВ"
+        }
+      },
+      "text": "SWAP TRIGGERS WITH BUMPERS"
+    },
+    "console_options_vibration": {
+      "data": {
+        "de": {
+          "original": "VIBRATION",
+          "translation": "VIBRATION"
+        },
+        "es": {
+          "original": "VIBRATION",
+          "translation": "VIBRACIÓN"
+        },
+        "fr": {
+          "original": "VIBRATION",
+          "translation": "VIBRATION"
+        },
+        "pt": {
+          "original": "VIBRATION",
+          "translation": "VIBRAÇÃO"
+        },
+        "ru": {
+          "original": "VIBRATION",
+          "translation": "ВИБРАЦИЯ"
+        }
+      },
+      "text": "VIBRATION"
+    },
+    "console_options_voice_chat": {
+      "data": {
+        "de": {
+          "original": "VOICE CHAT",
+          "translation": "SPRACHCHAT"
+        },
+        "es": {
+          "original": "VOICE CHAT",
+          "translation": "CHAT DE VOZ"
+        },
+        "fr": {
+          "original": "VOICE CHAT",
+          "translation": "DISCUSSION VOCALE"
+        },
+        "pt": {
+          "original": "VOICE CHAT",
+          "translation": "BATE-PAPO POR VOZ"
+        },
+        "ru": {
+          "original": "VOICE CHAT",
+          "translation": "ГОЛОСОВОЙ ЧАТ"
+        }
+      },
+      "text": "VOICE CHAT"
+    },
+    "console_options_voice_chat_volume": {
+      "data": {
+        "de": {
+          "original": "VOICE CHAT VOLUME",
+          "translation": "SPRACHCHAT-LAUTSTÄRKE"
+        },
+        "es": {
+          "original": "VOICE CHAT VOLUME",
+          "translation": "VOLUMEN DEL CHAT DE VOZ"
+        },
+        "fr": {
+          "original": "VOICE CHAT VOLUME",
+          "translation": "VOLUME DE LA DISCUSSION VOCALE"
+        },
+        "pt": {
+          "original": "VOICE CHAT VOLUME",
+          "translation": "VOLUME DO BATE-PAPO POR VOZ"
+        },
+        "ru": {
+          "original": "VOICE CHAT VOLUME",
+          "translation": "ГРОМКОСТЬ ЗВУКА В ГОЛОСОВОМ ЧАТЕ"
+        }
+      },
+      "text": "VOICE CHAT VOLUME"
+    },
+    "console_options_weapon_zoom_toggle": {
+      "data": {
+        "de": {
+          "original": "WEAPON ZOOM TOGGLE",
+          "translation": "WAFFEN-ZOOM AN/AUS"
+        },
+        "es": {
+          "original": "WEAPON ZOOM TOGGLE",
+          "translation": "ACERCAR VISTA DE ARMA (PERMANENTE)"
+        },
+        "fr": {
+          "original": "WEAPON ZOOM TOGGLE",
+          "translation": "AC./DÉSAC. ZOOM ARME"
+        },
+        "pt": {
+          "original": "WEAPON ZOOM TOGGLE",
+          "translation": "ATIVAR/DESATIVAR ZOOM DA ARMA"
+        },
+        "ru": {
+          "original": "WEAPON ZOOM TOGGLE",
+          "translation": "КРУПНЫЙ ПРИЦЕЛ"
+        }
+      },
+      "text": "WEAPON ZOOM TOGGLE"
+    },
+    "console_options_world_space_indicators": {
+      "data": {
+        "de": {
+          "original": "WORLD SPACE INDICATORS",
+          "translation": "SPIELWELTHINWEISE"
+        },
+        "es": {
+          "original": "WORLD SPACE INDICATORS",
+          "translation": "MOSTRAR INDICADORES DE MUNDO"
+        },
+        "fr": {
+          "original": "WORLD SPACE INDICATORS",
+          "translation": "INDICATEURS À L'ÉCRAN"
+        },
+        "pt": {
+          "original": "WORLD SPACE INDICATORS",
+          "translation": "MOSTRAR INDICADORES NO MUNDO"
+        },
+        "ru": {
+          "original": "WORLD SPACE INDICATORS",
+          "translation": "ПОКАЗАТЬ ИНДИКАТОРЫ РАССТОЯНИЙ"
+        }
+      },
+      "text": "WORLD SPACE INDICATORS"
+    },
+    "console_pause_options": {
+      "data": {
+        "de": {
+          "original": "Not got the right tool for the job? Take a look in this box a’ tricks. No more excuses.",
+          "translation": "Nicht das richtige Werkzeug für den Job? Dann schau dir mal diese tollen Sachen an. Keine Ausreden mehr!"
+        },
+        "es": {
+          "original": "Not got the right tool for the job? Take a look in this box a’ tricks. No more excuses.",
+          "translation": "¿No tienes la herramienta adecuada para el trabajo? Echa un vistazo en esta caja. ¡No tienes excusas!"
+        },
+        "fr": {
+          "original": "Not got the right tool for the job? Take a look in this box a’ tricks. No more excuses.",
+          "translation": "Vous n'avez pas les outils qu'il vous faut ? Jetez un œil à ces astuces. Vous n'avez plus d'excuses maintenant !"
+        },
+        "pt": {
+          "original": "Not got the right tool for the job? Take a look in this box a’ tricks. No more excuses.",
+          "translation": "Não tem a ferramenta certa? Dê uma olhada nestes truques. Não tem mais desculpa."
+        },
+        "ru": {
+          "original": "Not got the right tool for the job? Take a look in this box a’ tricks. No more excuses.",
+          "translation": "Без инструмента как без рук? Вот тебе полный ящик всякой всячины. Хватит от работы отлынивать."
+        }
+      },
+      "text": "Not got the right tool for the job? Take a look in this box a’ tricks. No more excuses."
+    },
+    "console_pause_quit": {
+      "data": {
+        "de": {
+          "original": "Lookie. Lookie. We’ve got ourselves a quitter. What is your major malfunction?",
+          "translation": "Sieh mal an. Hier haben wir wohl einen Schnellaufgeber. Leidest du grad an einer bedauerlichen Fehlfunktion?"
+        },
+        "es": {
+          "original": "Lookie. Lookie. We’ve got ourselves a quitter. What is your major malfunction?",
+          "translation": "Parece que tenemos un desertor. ¿Qué te sucede?"
+        },
+        "fr": {
+          "original": "Lookie. Lookie. We’ve got ourselves a quitter. What is your major malfunction?",
+          "translation": "Tiens, tiens. Alors comme ça, vous abandonnez ? Ça ne tourne pas rond chez vous, hein ?"
+        },
+        "pt": {
+          "original": "Lookie. Lookie. We’ve got ourselves a quitter. What is your major malfunction?",
+          "translation": "Olha só, se não temos um fujão aqui? Qual é o problema?"
+        },
+        "ru": {
+          "original": "Lookie. Lookie. We’ve got ourselves a quitter. What is your major malfunction?",
+          "translation": "Гляди-ка, да у нас дезертир завелся. Далеко бежим?"
+        }
+      },
+      "text": "Lookie. Lookie. We’ve got ourselves a quitter. What is your major malfunction?"
+    },
+    "console_pause_recall_active": {
+      "data": {
+        "de": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and defend your base.",
+          "translation": "Hast du dir eine eigene Grube gegraben und steckst fest? Zieh dich zurück und verteidige deine Basis!"
+        },
+        "es": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and defend your base.",
+          "translation": "¿Quedaste en una posición de la que no puedes salir? Vuelve al punto de partida y defiende el núcleo."
+        },
+        "fr": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and defend your base.",
+          "translation": "Vous êtes coincé au fond d'un trou ? Retournez à votre base et défendez-la."
+        },
+        "pt": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and defend your base.",
+          "translation": "Meteu-se numa enrascada? Recue e defenda sua base."
+        },
+        "ru": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and defend your base.",
+          "translation": "Сидишь в этой яме, как крыса в норе. Отступай на базу: враг на пороге. "
+        }
+      },
+      "text": "Dug yourself into a hole and got stuck? Fall back and defend your base."
+    },
+    "console_pause_recall_inactive": {
+      "data": {
+        "de": {
+          "original": "Falling back is not an option. Really, it’s not an option.",
+          "translation": "Rückzug ist hier keine Option. Wirklich, das geht hier nicht."
+        },
+        "es": {
+          "original": "Falling back is not an option. Really, it’s not an option.",
+          "translation": "¡No abandones la lucha! ¡No vale la pena!"
+        },
+        "fr": {
+          "original": "Falling back is not an option. Really, it’s not an option.",
+          "translation": "Ce n'est pas le moment de vous replier. Vraiment pas le moment."
+        },
+        "pt": {
+          "original": "Falling back is not an option. Really, it’s not an option.",
+          "translation": "Recuar não é uma opção. Estou falando sério."
+        },
+        "ru": {
+          "original": "Falling back is not an option. Really, it’s not an option.",
+          "translation": "Ни шагу назад. Отступать — врагу помогать."
+        }
+      },
+      "text": "Falling back is not an option. Really, it’s not an option."
+    },
+    "console_pause_resume": {
+      "data": {
+        "de": {
+          "original": "Whatcha waiting for!? Get back into the match blockhead. Your crew needs you.",
+          "translation": "Worauf wartest du noch? Zurück ins Match mit dir, Blockkopf. Dein Team braucht dich!"
+        },
+        "es": {
+          "original": "Whatcha waiting for!? Get back into the match blockhead. Your crew needs you.",
+          "translation": "¿Qué estás esperando? ¡Vuelve a la partida! ¡Tu equipo te necesita!"
+        },
+        "fr": {
+          "original": "Whatcha waiting for!? Get back into the match blockhead. Your crew needs you.",
+          "translation": "Qu'est-ce que vous attendez ?! La partie n'est pas finie, mon gars. Votre équipe a besoin de vous !"
+        },
+        "pt": {
+          "original": "Whatcha waiting for!? Get back into the match blockhead. Your crew needs you.",
+          "translation": "O que está esperando!? Volte para a partida, cabeça de cubo. Sua equipe precisa de você."
+        },
+        "ru": {
+          "original": "Whatcha waiting for!? Get back into the match blockhead. Your crew needs you.",
+          "translation": "Тебе что — особое приглашение надо? Вперед, мямля. Отряду нужна твоя помощь!"
+        }
+      },
+      "text": "Whatcha waiting for!? Get back into the match blockhead. Your crew needs you."
+    },
+    "console_pause_surrender_active": {
+      "data": {
+        "de": {
+          "original": "What’s the matter with you!? You can do better than that.",
+          "translation": "Was war das denn? Ich weiß, dass mehr in dir steckt!"
+        },
+        "es": {
+          "original": "What’s the matter with you!? You can do better than that.",
+          "translation": "¿Qué te sucede? ¡Esfuérzate un poco más!"
+        },
+        "fr": {
+          "original": "What’s the matter with you!? You can do better than that.",
+          "translation": "Qu'est-ce que vous prend ?! Vous pouvez faire mieux que ça !"
+        },
+        "pt": {
+          "original": "What’s the matter with you!? You can do better than that.",
+          "translation": "O que há de errado com você? Dá para fazer melhor que isso."
+        },
+        "ru": {
+          "original": "What’s the matter with you!? You can do better than that.",
+          "translation": "Да что с тобой такое?! Это всё, что ты умеешь?"
+        }
+      },
+      "text": "What’s the matter with you!? You can do better than that."
+    },
+    "console_pause_surrender_inactive": {
+      "data": {
+        "de": {
+          "original": "Barrier’s up! Don’t even think about surrendering until the barriers are down! Don’t even think about it then either.",
+          "translation": "Kraftfeld aktiv! Denk nicht mal daran, zu kapitulieren, bevor es deaktiviert wurde! Und auch danach nicht!"
+        },
+        "es": {
+          "original": "Barrier’s up! Don’t even think about surrendering until the barriers are down! Don’t even think about it then either.",
+          "translation": "La pelea todavía no comenzó, ¡así que ni se te ocurra rendirte ahora!"
+        },
+        "fr": {
+          "original": "Barrier’s up! Don’t even think about surrendering until the barriers are down! Don’t even think about it then either.",
+          "translation": "La barrière est active ! Pas question de capituler tant qu'elle ne s'est pas abaissée ! Pas question de capituler après non plus, d'ailleurs."
+        },
+        "pt": {
+          "original": "Barrier’s up! Don’t even think about surrendering until the barriers are down! Don’t even think about it then either.",
+          "translation": "Barreiras ativas! Nem pense em se render antes delas se abrirem - e depois também não."
+        },
+        "ru": {
+          "original": "Barrier’s up! Don’t even think about surrendering until the barriers are down! Don’t even think about it then either.",
+          "translation": "Поднять заграждения! Пока они стоят, никто не сдается. И потом тоже!"
+        }
+      },
+      "text": "Barrier’s up! Don’t even think about surrendering until the barriers are down! Don’t even think about it then either."
+    },
+    "console_pause_tutorial_quit": {
+      "data": {
+        "de": {
+          "original": "You're ready for the arena?! Remember the Practice Grounds are always available.",
+          "translation": "Bereit für die Arena!?! Denk dran, das Übungsgelände steht dir immer zur Verfügung."
+        },
+        "es": {
+          "original": "You're ready for the arena?! Remember the Practice Grounds are always available.",
+          "translation": "¡Ya sabes todo lo que necesitas para jugar! Recuerda que puedes volver al tutorial cuando quieras."
+        },
+        "fr": {
+          "original": "You're ready for the arena?! Remember the Practice Grounds are always available.",
+          "translation": "Vous êtes maintenant prêt pour l'arène ! N'oubliez pas que vous pouvez toujours faire un tour sur le terrain d'entraînement."
+        },
+        "pt": {
+          "original": "You're ready for the arena?! Remember the Practice Grounds are always available.",
+          "translation": "Está pronto para a arena!? Lembre-se de que a Área de Treinamento está sempre disponível."
+        },
+        "ru": {
+          "original": "You're ready for the arena?! Remember the Practice Grounds are always available.",
+          "translation": "Рвешься в бой? Если сомневаешься в себе, не поленись сходить на учебную площадку еще раз. "
+        }
+      },
+      "text": "You're ready for the arena?! Remember the Practice Grounds are always available."
+    },
+    "console_pause_tutorial_recall": {
+      "data": {
+        "de": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and start over.",
+          "translation": "Hast du dir eine eigene Grube gegraben und steckst fest? Zieh dich zurück und beginne von vorne."
+        },
+        "es": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and start over.",
+          "translation": "¿Quedaste en una posición de la que no puedes salir? Vuelve al punto de partida y empieza otra vez."
+        },
+        "fr": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and start over.",
+          "translation": "Vous êtes coincé au fond d'un trou ? Retournez à votre base et repartez au combat."
+        },
+        "pt": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and start over.",
+          "translation": "Meteu-se numa enrascada? Recue e tente de novo."
+        },
+        "ru": {
+          "original": "Dug yourself into a hole and got stuck? Fall back and start over.",
+          "translation": "Сидишь в этой яме, как крыса в норе. Отступай на базу: пора начинать с чистого листа. "
+        }
+      },
+      "text": "Dug yourself into a hole and got stuck? Fall back and start over."
+    },
+    "console_pause_tutorial_resume": {
+      "data": {
+        "de": {
+          "original": "Put the popcorn down. Try building something. Show me what you got.",
+          "translation": "Pack das Popcorn weg und bau mal was Neues. Zeig, was du drauf hast!"
+        },
+        "es": {
+          "original": "Put the popcorn down. Try building something. Show me what you got.",
+          "translation": "Deja de haraganear y ponte a construir."
+        },
+        "fr": {
+          "original": "Put the popcorn down. Try building something. Show me what you got.",
+          "translation": "On se réveille un peu ! Essayez de construire quelque chose. Montrez un peu de quoi vous êtes capable."
+        },
+        "pt": {
+          "original": "Put the popcorn down. Try building something. Show me what you got.",
+          "translation": "Deixa de preguiça. Tente construir alguma coisa. Mostre do que é capaz."
+        },
+        "ru": {
+          "original": "Put the popcorn down. Try building something. Show me what you got.",
+          "translation": "Хватит жрать попкорн — пора дело делать. Давай — покажи, какой из тебя строитель."
+        }
+      },
+      "text": "Put the popcorn down. Try building something. Show me what you got."
+    },
+    "console_pause_tutorial_surrender": {
+      "data": {
+        "de": {
+          "original": "You know you can’t surrender in the Practice Grounds, right?",
+          "translation": "Dir ist schon klar, dass du auf dem Übungsgelände nicht kapitulieren kannst, oder?"
+        },
+        "es": {
+          "original": "You know you can’t surrender in the Practice Grounds, right?",
+          "translation": "¡No puedes rendirte en el tutorial! ¿No lo sabías?"
+        },
+        "fr": {
+          "original": "You know you can’t surrender in the Practice Grounds, right?",
+          "translation": "Dites, vous savez que vous ne pouvez pas capituler sur le terrain d'entraînement ?"
+        },
+        "pt": {
+          "original": "You know you can’t surrender in the Practice Grounds, right?",
+          "translation": "Você sabe que não pode se render na Área de Treinamento, né?"
+        },
+        "ru": {
+          "original": "You know you can’t surrender in the Practice Grounds, right?",
+          "translation": "Ну ты же знаешь, что на учебной площадке не сдаются."
+        }
+      },
+      "text": "You know you can’t surrender in the Practice Grounds, right?"
+    },
+    "console_quit_custom": {
+      "data": {
+        "de": {
+          "original": "Are you sure you want to quit the match? If you’re in a squad you’ll also leave the squad.",
+          "translation": "Möchtest du das Match wirklich verlassen? Wenn du in einem Team bist, verlässt du dadurch auch dein Team."
+        },
+        "es": {
+          "original": "Are you sure you want to quit the match? If you’re in a squad you’ll also leave the squad.",
+          "translation": "¿Seguro que quieres abandonar la partida? Si estás en un equipo, también lo abandonarás."
+        },
+        "fr": {
+          "original": "Are you sure you want to quit the match? If you’re in a squad you’ll also leave the squad.",
+          "translation": "Voulez-vous vraiment quitter la partie ? Si vous faites partie d'une équipe, vous la quitterez aussi."
+        },
+        "pt": {
+          "original": "Are you sure you want to quit the match? If you’re in a squad you’ll also leave the squad.",
+          "translation": "Deseja mesmo sair da partida? Se estiver em um esquadrão, você também sairá dele."
+        },
+        "ru": {
+          "original": "Are you sure you want to quit the match? If you’re in a squad you’ll also leave the squad.",
+          "translation": "Точно хочешь покинуть бой? Если ты состоишь в отряде, то останешься без команды."
+        }
+      },
+      "text": "Are you sure you want to quit the match? If you’re in a squad you’ll also leave the squad."
+    },
+    "console_quit_friendly": {
+      "data": {
+        "de": {
+          "original": "Are you sure you want to quit the match? Leaving the match and not re-joining it will lose any XP you have earned.",
+          "translation": "Möchtest du das Match wirklich verlassen? Wenn du es verlässt und nicht wieder beitrittst, verlierst du alle erhaltenen EP."
+        },
+        "es": {
+          "original": "Are you sure you want to quit the match? Leaving the match and not re-joining it will lose any XP you have earned.",
+          "translation": "¿Seguro que quieres abandonar la partida? Si lo haces, perderás los PE que hayas ganado."
+        },
+        "fr": {
+          "original": "Are you sure you want to quit the match? Leaving the match and not re-joining it will lose any XP you have earned.",
+          "translation": "Voulez-vous vraiment quitter la partie ? Si vous ne la rejoignez pas, vous perdrez l'XP que vous avez gagnée pendant ce match."
+        },
+        "pt": {
+          "original": "Are you sure you want to quit the match? Leaving the match and not re-joining it will lose any XP you have earned.",
+          "translation": "Tem certeza de que deseja sair da partida? Se sair em vez de entrar novamente, você perderá toda EXP que ganhou."
+        },
+        "ru": {
+          "original": "Are you sure you want to quit the match? Leaving the match and not re-joining it will lose any XP you have earned.",
+          "translation": "Точно хочешь покинуть бой? Ты потеряешь все заработанные очки опыта, если не войдешь в игру снова."
+        }
+      },
+      "text": "Are you sure you want to quit the match? Leaving the match and not re-joining it will lose any XP you have earned."
+    },
+    "console_quit_tutorial": {
+      "data": {
+        "de": {
+          "original": "Are you sure you want to leave the Practice Grounds?",
+          "translation": "Möchtest du das Übungsgelände wirklich verlassen?"
+        },
+        "es": {
+          "original": "Are you sure you want to leave the Practice Grounds?",
+          "translation": "¿Seguro que quieres salir del tutorial?"
+        },
+        "fr": {
+          "original": "Are you sure you want to leave the Practice Grounds?",
+          "translation": "Voulez-vous vraiment quitter le terrain d'entraînement ?"
+        },
+        "pt": {
+          "original": "Are you sure you want to leave the Practice Grounds?",
+          "translation": "Deseja mesmo sair da Área de Treinamento?"
+        },
+        "ru": {
+          "original": "Are you sure you want to leave the Practice Grounds?",
+          "translation": "Точно покинуть учебную площадку?"
+        }
+      },
+      "text": "Are you sure you want to leave the Practice Grounds?"
+    },
+    "console_respawn_choose_resp_point": {
+      "data": {
+        "de": {
+          "original": "CHOOSE RESPAWN POINT",
+          "translation": "RESPAWNORT WÄHLEN"
+        },
+        "es": {
+          "original": "CHOOSE RESPAWN POINT",
+          "translation": "ELEGIR PUNTO DE REAPARICIÓN"
+        },
+        "fr": {
+          "original": "CHOOSE RESPAWN POINT",
+          "translation": "CHOISISSEZ UN POINT DE RÉAPPARITION"
+        },
+        "pt": {
+          "original": "CHOOSE RESPAWN POINT",
+          "translation": "ESCOLHER PONTO DE RESSURGIMENTO"
+        },
+        "ru": {
+          "original": "CHOOSE RESPAWN POINT",
+          "translation": "ВЫБЕРИ Т. ВОЗРОЖДЕНИЯ"
+        }
+      },
+      "text": "CHOOSE RESPAWN POINT"
+    },
+    "console_respawn_close": {
+      "data": {
+        "de": {
+          "original": "CLOSE",
+          "translation": "SCHLIESSEN"
+        },
+        "es": {
+          "original": "CLOSE",
+          "translation": "CERRAR"
+        },
+        "fr": {
+          "original": "CLOSE",
+          "translation": "FERMER"
+        },
+        "pt": {
+          "original": "CLOSE",
+          "translation": "FECHAR"
+        },
+        "ru": {
+          "original": "CLOSE",
+          "translation": "ЗАКРЫТЬ"
+        }
+      },
+      "text": "CLOSE"
+    },
+    "console_respawn_select_spawn": {
+      "data": {
+        "de": {
+          "original": "SELECT SPAWN POINT",
+          "translation": "SPAWNORT WÄHLEN"
+        },
+        "es": {
+          "original": "SELECT SPAWN POINT",
+          "translation": "ELEGIR PUNTO DE REAPARICIÓN"
+        },
+        "fr": {
+          "original": "SELECT SPAWN POINT",
+          "translation": "SÉLECTIONNEZ UN POINT DE RÉAPPARITION"
+        },
+        "pt": {
+          "original": "SELECT SPAWN POINT",
+          "translation": "SELECIONAR PONTO DE RESSURGIMENTO"
+        },
+        "ru": {
+          "original": "SELECT SPAWN POINT",
+          "translation": "ВЫБЕРИ ТОЧКУ ВОЗРОЖДЕНИЯ"
+        }
+      },
+      "text": "SELECT SPAWN POINT"
+    },
+    "console_respawn_show_key": {
+      "data": {
+        "de": {
+          "original": "SHOW KEY",
+          "translation": "TASTE ANZEIGEN"
+        },
+        "es": {
+          "original": "SHOW KEY",
+          "translation": "MOSTRAR TECLA"
+        },
+        "fr": {
+          "original": "SHOW KEY",
+          "translation": "AFFICHER TOUCHE"
+        },
+        "pt": {
+          "original": "SHOW KEY",
+          "translation": "MOSTRAR TECLA"
+        },
+        "ru": {
+          "original": "SHOW KEY",
+          "translation": "ПОКАЗАТЬ КНОПКИ"
+        }
+      },
+      "text": "SHOW KEY"
+    },
+    "console_respawn_spawn": {
+      "data": {
+        "de": {
+          "original": "SPAWN",
+          "translation": "SPAWN"
+        },
+        "es": {
+          "original": "SPAWN",
+          "translation": "REAPARECER"
+        },
+        "fr": {
+          "original": "SPAWN",
+          "translation": "RÉAPPARAÎTRE"
+        },
+        "pt": {
+          "original": "SPAWN",
+          "translation": "RESSURGIR"
+        },
+        "ru": {
+          "original": "SPAWN",
+          "translation": "ВОЗРОДИТЬСЯ"
+        }
+      },
+      "text": "SPAWN"
+    },
+    "console_respawn_spawn_base": {
+      "data": {
+        "de": {
+          "original": "SPAWN: Base",
+          "translation": "SPAWN: Basis"
+        },
+        "es": {
+          "original": "SPAWN: Base",
+          "translation": "REAPARECER: Núcleo"
+        },
+        "fr": {
+          "original": "SPAWN: Base",
+          "translation": "RÉAPPARITION : Base"
+        },
+        "pt": {
+          "original": "SPAWN: Base",
+          "translation": "RESSURGIR: Base"
+        },
+        "ru": {
+          "original": "SPAWN: Base",
+          "translation": "ВОЗРОДИТЬСЯ: база"
+        }
+      },
+      "text": "SPAWN: Base"
+    },
+    "console_respawn_spawn_player": {
+      "data": {
+        "de": {
+          "original": "SPAWN: {0}",
+          "translation": "SPAWN: {0}"
+        },
+        "es": {
+          "original": "SPAWN: {0}",
+          "translation": "REAPARECER: {0}"
+        },
+        "fr": {
+          "original": "SPAWN: {0}",
+          "translation": "RÉAPPARITION : {0}"
+        },
+        "pt": {
+          "original": "SPAWN: {0}",
+          "translation": "RESSURGIR: {0}"
+        },
+        "ru": {
+          "original": "SPAWN: {0}",
+          "translation": "ВОЗРОДИТЬСЯ: {0}"
+        }
+      },
+      "text": "SPAWN: {0}"
+    },
+    "console_respawn_to_choose_cam": {
+      "data": {
+        "de": {
+          "original": "TO CHANGE CAM",
+          "translation": "KAMERA ÄNDERN"
+        },
+        "es": {
+          "original": "TO CHANGE CAM",
+          "translation": "CAMBIAR DE CÁMARA"
+        },
+        "fr": {
+          "original": "TO CHANGE CAM",
+          "translation": "CHANGER L'ANGLE DE VUE"
+        },
+        "pt": {
+          "original": "TO CHANGE CAM",
+          "translation": "PARA TROCAR DE CÂMERA"
+        },
+        "ru": {
+          "original": "TO CHANGE CAM",
+          "translation": "ЧТОБЫ ИЗМЕНИТЬ КАМЕРУ"
+        }
+      },
+      "text": "TO CHANGE CAM"
+    },
+    "console_respawn_tutorial_ammo": {
+      "data": {
+        "de": {
+          "original": "AMMO CRATE",
+          "translation": "MUNITIONSKISTE"
+        },
+        "es": {
+          "original": "AMMO CRATE",
+          "translation": "CAJA DE MUNICIONES"
+        },
+        "fr": {
+          "original": "AMMO CRATE",
+          "translation": "CAISSE DE MUNITIONS"
+        },
+        "pt": {
+          "original": "AMMO CRATE",
+          "translation": "CAIXOTE DE MUNIÇÃO"
+        },
+        "ru": {
+          "original": "AMMO CRATE",
+          "translation": "ЯЩИК С БОЕПРИПАСАМИ"
+        }
+      },
+      "text": "AMMO CRATE"
+    },
+    "console_respawn_tutorial_auto_spawn": {
+      "data": {
+        "de": {
+          "original": "AUTO-SPAWN",
+          "translation": "AUTOSPAWN"
+        },
+        "es": {
+          "original": "AUTO-SPAWN",
+          "translation": "AUTOREAPARICIÓN"
+        },
+        "fr": {
+          "original": "AUTO-SPAWN",
+          "translation": "RÉAPPARITION AUTOMATIQUE"
+        },
+        "pt": {
+          "original": "AUTO-SPAWN",
+          "translation": "RESSURGIR AUTOMATICAMENTE"
+        },
+        "ru": {
+          "original": "AUTO-SPAWN",
+          "translation": "АВТОВОЗРОЖДЕНИЕ"
+        }
+      },
+      "text": "AUTO-SPAWN"
+    },
+    "console_respawn_tutorial_base": {
+      "data": {
+        "de": {
+          "original": "BASE: Defend",
+          "translation": "BASIS: Verteidigung"
+        },
+        "es": {
+          "original": "BASE: Defend",
+          "translation": "NÚCLEO: Defender"
+        },
+        "fr": {
+          "original": "BASE: Defend",
+          "translation": "BASE : En défense"
+        },
+        "pt": {
+          "original": "BASE: Defend",
+          "translation": "BASE: Defender"
+        },
+        "ru": {
+          "original": "BASE: Defend",
+          "translation": "БАЗА: защитить"
+        }
+      },
+      "text": "BASE: Defend"
+    },
+    "console_respawn_tutorial_close": {
+      "data": {
+        "de": {
+          "original": "CLOSE",
+          "translation": "SCHLIESSEN"
+        },
+        "es": {
+          "original": "CLOSE",
+          "translation": "CERRAR"
+        },
+        "fr": {
+          "original": "CLOSE",
+          "translation": "FERMER"
+        },
+        "pt": {
+          "original": "CLOSE",
+          "translation": "FECHAR"
+        },
+        "ru": {
+          "original": "CLOSE",
+          "translation": "ЗАКРЫТЬ"
+        }
+      },
+      "text": "CLOSE"
+    },
+    "console_respawn_tutorial_cube": {
+      "data": {
+        "de": {
+          "original": "CUBE: Defend",
+          "translation": "GENERATOR: Verteidigung"
+        },
+        "es": {
+          "original": "CUBE: Defend",
+          "translation": "GENERADOR: Defender"
+        },
+        "fr": {
+          "original": "CUBE: Defend",
+          "translation": "CUBE : En défense"
+        },
+        "pt": {
+          "original": "CUBE: Defend",
+          "translation": "CUBO: Defender"
+        },
+        "ru": {
+          "original": "CUBE: Defend",
+          "translation": "КУБ: защитить"
+        }
+      },
+      "text": "CUBE: Defend"
+    },
+    "console_respawn_tutorial_enemy_base": {
+      "data": {
+        "de": {
+          "original": "ENEMY BASE: Attack",
+          "translation": "GEGNER-BASIS: Angriff"
+        },
+        "es": {
+          "original": "ENEMY BASE: Attack",
+          "translation": "NÚCLEO ENEMIGO: Atacar"
+        },
+        "fr": {
+          "original": "ENEMY BASE: Attack",
+          "translation": "BASE ENNEMIE : À l'attaque"
+        },
+        "pt": {
+          "original": "ENEMY BASE: Attack",
+          "translation": "BASE INIMIGA: Atacar"
+        },
+        "ru": {
+          "original": "ENEMY BASE: Attack",
+          "translation": "ВРАЖЕСКАЯ БАЗА: атаковать"
+        }
+      },
+      "text": "ENEMY BASE: Attack"
+    },
+    "console_respawn_tutorial_enemy_cube": {
+      "data": {
+        "de": {
+          "original": "ENEMY CUBE: Attack",
+          "translation": "GEGNER-GENERATOR: Angriff"
+        },
+        "es": {
+          "original": "ENEMY CUBE: Attack",
+          "translation": "GENERADOR ENEMIGO: Atacar"
+        },
+        "fr": {
+          "original": "ENEMY CUBE: Attack",
+          "translation": "CUBE ENNEMI : À l'attaque"
+        },
+        "pt": {
+          "original": "ENEMY CUBE: Attack",
+          "translation": "CUBO INIMIGO: Atacar"
+        },
+        "ru": {
+          "original": "ENEMY CUBE: Attack",
+          "translation": "ВРАЖЕСКИЙ КУБ: атаковать"
+        }
+      },
+      "text": "ENEMY CUBE: Attack"
+    },
+    "console_respawn_tutorial_heal": {
+      "data": {
+        "de": {
+          "original": "HEAL STATION",
+          "translation": "HEILSTATION"
+        },
+        "es": {
+          "original": "HEAL STATION",
+          "translation": "BLOQUE CURATIVO"
+        },
+        "fr": {
+          "original": "HEAL STATION",
+          "translation": "STATION DE SOINS"
+        },
+        "pt": {
+          "original": "HEAL STATION",
+          "translation": "ESTAÇÃO DE CURA"
+        },
+        "ru": {
+          "original": "HEAL STATION",
+          "translation": "ЛЕЧЕБНЫЙ БЛОК"
+        }
+      },
+      "text": "HEAL STATION"
+    },
+    "console_respawn_tutorial_pad_active": {
+      "data": {
+        "de": {
+          "original": "ACTIVE",
+          "translation": "AKTIV"
+        },
+        "es": {
+          "original": "ACTIVE",
+          "translation": "ACTIVO"
+        },
+        "fr": {
+          "original": "ACTIVE",
+          "translation": "ACTIF"
+        },
+        "pt": {
+          "original": "ACTIVE",
+          "translation": "ATIVO"
+        },
+        "ru": {
+          "original": "ACTIVE",
+          "translation": "АКТИВНАЯ"
+        }
+      },
+      "text": "ACTIVE"
+    },
+    "console_respawn_tutorial_pad_active_bl": {
+      "data": {
+        "de": {
+          "original": "ACTIVE & BLOCKED",
+          "translation": "AKTIV & BLOCKIERT"
+        },
+        "es": {
+          "original": "ACTIVE & BLOCKED",
+          "translation": "ACTIVO Y BLOQUEADO"
+        },
+        "fr": {
+          "original": "ACTIVE & BLOCKED",
+          "translation": "ACTIF ET BLOQUÉ"
+        },
+        "pt": {
+          "original": "ACTIVE & BLOCKED",
+          "translation": "ATIVO E BLOQUEADO"
+        },
+        "ru": {
+          "original": "ACTIVE & BLOCKED",
+          "translation": "АКТИВНЫЕ И ЗАБЛОКИРОВАННЫЕ"
+        }
+      },
+      "text": "ACTIVE & BLOCKED"
+    },
+    "console_respawn_tutorial_pad_available": {
+      "data": {
+        "de": {
+          "original": "AVAILABLE",
+          "translation": "VERFÜGBAR"
+        },
+        "es": {
+          "original": "AVAILABLE",
+          "translation": "DISPONIBLE"
+        },
+        "fr": {
+          "original": "AVAILABLE",
+          "translation": "DISPONIBLE"
+        },
+        "pt": {
+          "original": "AVAILABLE",
+          "translation": "DISPONÍVEL"
+        },
+        "ru": {
+          "original": "AVAILABLE",
+          "translation": "ДОСТУПНО"
+        }
+      },
+      "text": "AVAILABLE"
+    },
+    "console_respawn_tutorial_pad_available_mine": {
+      "data": {
+        "de": {
+          "original": "AVAILABLE(MINE)",
+          "translation": "VERFÜGBAR (MEINS)"
+        },
+        "es": {
+          "original": "AVAILABLE(MINE)",
+          "translation": "DISPONIBLE (MINA)"
+        },
+        "fr": {
+          "original": "AVAILABLE(MINE)",
+          "translation": "DISPONIBLE (MINE)"
+        },
+        "pt": {
+          "original": "AVAILABLE(MINE)",
+          "translation": "DISPONÍVEL (MINA)"
+        },
+        "ru": {
+          "original": "AVAILABLE(MINE)",
+          "translation": "ДОСТУПНО (МОЕ)"
+        }
+      },
+      "text": "AVAILABLE(MINE)"
+    },
+    "console_respawn_tutorial_pad_blocked": {
+      "data": {
+        "de": {
+          "original": "BLOCKED",
+          "translation": "BLOCKIERT"
+        },
+        "es": {
+          "original": "BLOCKED",
+          "translation": "BLOQUEADO"
+        },
+        "fr": {
+          "original": "BLOCKED",
+          "translation": "BLOQUÉ"
+        },
+        "pt": {
+          "original": "BLOCKED",
+          "translation": "BLOQUEADO"
+        },
+        "ru": {
+          "original": "BLOCKED",
+          "translation": "ЗАБЛОКИРОВАНО"
+        }
+      },
+      "text": "BLOCKED"
+    },
+    "console_respawn_tutorial_pads": {
+      "data": {
+        "de": {
+          "original": "RESPAWN PADS:",
+          "translation": "RESPAWNFELDER:"
+        },
+        "es": {
+          "original": "RESPAWN PADS:",
+          "translation": "BLOQUES DE REAPARICIÓN:"
+        },
+        "fr": {
+          "original": "RESPAWN PADS:",
+          "translation": "BLOCS DE RÉAPPARITION :"
+        },
+        "pt": {
+          "original": "RESPAWN PADS:",
+          "translation": "PONTOS DE RESSURGIMENTO:"
+        },
+        "ru": {
+          "original": "RESPAWN PADS:",
+          "translation": "ПЛАТФОРМЫ ВОЗРОЖДЕНИЯ"
+        }
+      },
+      "text": "RESPAWN PADS:"
+    },
+    "console_respawn_tutorial_radar": {
+      "data": {
+        "de": {
+          "original": "RADAR",
+          "translation": "RADAR"
+        },
+        "es": {
+          "original": "RADAR",
+          "translation": "RADAR"
+        },
+        "fr": {
+          "original": "RADAR",
+          "translation": "RADAR"
+        },
+        "pt": {
+          "original": "RADAR",
+          "translation": "RADAR"
+        },
+        "ru": {
+          "original": "RADAR",
+          "translation": "РАДАР"
+        }
+      },
+      "text": "RADAR"
+    },
+    "console_respawn_tutorial_supply": {
+      "data": {
+        "de": {
+          "original": "SUPPLY DROP: Bricks",
+          "translation": "NACHSCHUB: Bausteine"
+        },
+        "es": {
+          "original": "SUPPLY DROP: Bricks",
+          "translation": "SUMINISTROS: Cubos"
+        },
+        "fr": {
+          "original": "SUPPLY DROP: Bricks",
+          "translation": "LARGAGE DE MATÉRIEL : Briques"
+        },
+        "pt": {
+          "original": "SUPPLY DROP: Bricks",
+          "translation": "SUPRIMENTOS: Tijolos"
+        },
+        "ru": {
+          "original": "SUPPLY DROP: Bricks",
+          "translation": "СБРОС РЕСУРСОВ: кирпичи"
+        }
+      },
+      "text": "SUPPLY DROP: Bricks"
+    },
+    "console_respawn_tutorial_text": {
+      "data": {
+        "de": {
+          "original": "If you select a respawn point before the auto-spawn timer has run out you will automatically spawn at that point once the timer reaches zero",
+          "translation": "Wenn du einen Ort zum Respawnen auswählst, bevor der Timer des Autospawns abgelaufen ist, wirst du an diesem Ort wiederbelebt, sobald der Timer bei 0 angekommen ist."
+        },
+        "es": {
+          "original": "If you select a respawn point before the auto-spawn timer has run out you will automatically spawn at that point once the timer reaches zero",
+          "translation": "Si eliges un punto de reaparición antes de que el reloj llegue a cero, aparecerás automáticamente en esa ubicación"
+        },
+        "fr": {
+          "original": "If you select a respawn point before the auto-spawn timer has run out you will automatically spawn at that point once the timer reaches zero",
+          "translation": "Si vous choisissez un point de réapparition avant la fin du délai de réapparition automatique, vous réapparaîtrez automatiquement au point sélectionné une fois le délai écoulé."
+        },
+        "pt": {
+          "original": "If you select a respawn point before the auto-spawn timer has run out you will automatically spawn at that point once the timer reaches zero",
+          "translation": "Se você selecionar um ponto de ressurgimento antes que o contador de ressurgimento automático se esgote, você vai ressurgir automaticamente naquele ponto quando o contador chegar a zero"
+        },
+        "ru": {
+          "original": "If you select a respawn point before the auto-spawn timer has run out you will automatically spawn at that point once the timer reaches zero",
+          "translation": "Если ты выберешь точку возрождения до того, как закончится отсчет до автовозрождения, то Возродишься в этой точке, как только выйдет время"
+        }
+      },
+      "text": "If you select a respawn point before the auto-spawn timer has run out you will automatically spawn at that point once the timer reaches zero"
+    },
+    "console_settings_binding_choose_tool": {
+      "data": {
+        "de": {
+          "original": "TOOL",
+          "translation": "WERKZEUG"
+        },
+        "es": {
+          "original": "TOOL",
+          "translation": "HERRAMIENTA"
+        },
+        "fr": {
+          "original": "TOOL",
+          "translation": "OUTIL"
+        },
+        "pt": {
+          "original": "TOOL",
+          "translation": "FERRAMENTA"
+        },
+        "ru": {
+          "original": "TOOL",
+          "translation": "ИНСТРУМЕНТ"
+        }
+      },
+      "text": "TOOL"
+    },
+    "console_settings_binding_crouch": {
+      "data": {
+        "de": {
+          "original": "CROUCH",
+          "translation": "DUCKEN"
+        },
+        "es": {
+          "original": "CROUCH",
+          "translation": "Agacharse"
+        },
+        "fr": {
+          "original": "CROUCH",
+          "translation": "S'ACCROUPIR"
+        },
+        "pt": {
+          "original": "CROUCH",
+          "translation": "AGACHAR"
+        },
+        "ru": {
+          "original": "CROUCH",
+          "translation": "ПРИСЕДАНИЕ"
+        }
+      },
+      "text": "CROUCH"
+    },
+    "console_settings_binding_crouch_toggle": {
+      "data": {
+        "de": {
+          "original": "CROUCH",
+          "translation": "DUCKEN"
+        },
+        "es": {
+          "original": "CROUCH",
+          "translation": "Agacharse"
+        },
+        "fr": {
+          "original": "CROUCH",
+          "translation": "S'ACCROUPIR"
+        },
+        "pt": {
+          "original": "CROUCH",
+          "translation": "AGACHAR"
+        },
+        "ru": {
+          "original": "CROUCH",
+          "translation": "ПРИСЕДАНИЕ"
+        }
+      },
+      "text": "CROUCH"
+    },
+    "console_settings_binding_full_size_map_toggle": {
+      "data": {
+        "de": {
+          "original": "BIG MAP",
+          "translation": "GROSSE KARTE"
+        },
+        "es": {
+          "original": "BIG MAP",
+          "translation": "MAPA GRANDE"
+        },
+        "fr": {
+          "original": "BIG MAP",
+          "translation": "CARTE INTÉGRALE"
+        },
+        "pt": {
+          "original": "BIG MAP",
+          "translation": "MAPA GRANDE"
+        },
+        "ru": {
+          "original": "BIG MAP",
+          "translation": "БОЛЬШАЯ КАРТА"
+        }
+      },
+      "text": "BIG MAP"
+    },
+    "console_settings_binding_jump": {
+      "data": {
+        "de": {
+          "original": "JUMP",
+          "translation": "SPRINGEN"
+        },
+        "es": {
+          "original": "JUMP",
+          "translation": "Saltar"
+        },
+        "fr": {
+          "original": "JUMP",
+          "translation": "SAUTER"
+        },
+        "pt": {
+          "original": "JUMP",
+          "translation": "PULAR"
+        },
+        "ru": {
+          "original": "JUMP",
+          "translation": "ПРЫЖОК"
+        }
+      },
+      "text": "JUMP"
+    },
+    "console_settings_binding_lockcursor": {
+      "data": {
+        "de": {
+          "original": "OPTIONS",
+          "translation": "OPTIONEN"
+        },
+        "es": {
+          "original": "OPTIONS",
+          "translation": "Opciones"
+        },
+        "fr": {
+          "original": "OPTIONS",
+          "translation": "OPTIONS"
+        },
+        "pt": {
+          "original": "OPTIONS",
+          "translation": "OPÇÕES"
+        },
+        "ru": {
+          "original": "OPTIONS",
+          "translation": "НАСТРОЙКИ"
+        }
+      },
+      "text": "OPTIONS"
+    },
+    "console_settings_binding_minimap_zoom_in": {
+      "data": {
+        "de": {
+          "original": "MAP ZOOM",
+          "translation": "KARTENZOOM"
+        },
+        "es": {
+          "original": "MAP ZOOM",
+          "translation": "TAMAÑO DE MAPA"
+        },
+        "fr": {
+          "original": "MAP ZOOM",
+          "translation": "ZOOM CARTE"
+        },
+        "pt": {
+          "original": "MAP ZOOM",
+          "translation": "ZOOM DO MAPA"
+        },
+        "ru": {
+          "original": "MAP ZOOM",
+          "translation": "МАСШТАБИРОВАНИЕ"
+        }
+      },
+      "text": "MAP ZOOM"
+    },
+    "console_settings_binding_next_device": {
+      "data": {
+        "de": {
+          "original": "NEXT BLOCK",
+          "translation": "NÄCHSTER BLOCK"
+        },
+        "es": {
+          "original": "NEXT BLOCK",
+          "translation": "Bloque siguiente"
+        },
+        "fr": {
+          "original": "NEXT BLOCK",
+          "translation": "BLOC SUIVANT"
+        },
+        "pt": {
+          "original": "NEXT BLOCK",
+          "translation": "PRÓXIMO BLOCO"
+        },
+        "ru": {
+          "original": "NEXT BLOCK",
+          "translation": "СЛЕД. БЛОК"
+        }
+      },
+      "text": "NEXT BLOCK"
+    },
+    "console_settings_binding_prev_device": {
+      "data": {
+        "de": {
+          "original": "PREVIOUS BLOCK",
+          "translation": "VORHERIGER BLOCK"
+        },
+        "es": {
+          "original": "PREVIOUS BLOCK",
+          "translation": "Bloque anterior"
+        },
+        "fr": {
+          "original": "PREVIOUS BLOCK",
+          "translation": "BLOC PRÉCÉDENT"
+        },
+        "pt": {
+          "original": "PREVIOUS BLOCK",
+          "translation": "BLOCO ANTERIOR"
+        },
+        "ru": {
+          "original": "PREVIOUS BLOCK",
+          "translation": "ПРЕД. БЛОК"
+        }
+      },
+      "text": "PREVIOUS BLOCK"
+    },
+    "console_settings_binding_recall": {
+      "data": {
+        "de": {
+          "original": "RECALL",
+          "translation": "RÜCKRUF"
+        },
+        "es": {
+          "original": "RECALL",
+          "translation": "VOLVER A LA BASE"
+        },
+        "fr": {
+          "original": "RECALL",
+          "translation": "RETOUR (BASE)"
+        },
+        "pt": {
+          "original": "RECALL",
+          "translation": "VOLTAR À BASE"
+        },
+        "ru": {
+          "original": "RECALL",
+          "translation": "ВОЗВРАТИТЬ"
+        }
+      },
+      "text": "RECALL"
+    },
+    "console_settings_binding_reload": {
+      "data": {
+        "de": {
+          "original": "RELOAD",
+          "translation": "NACHLADEN"
+        },
+        "es": {
+          "original": "RELOAD",
+          "translation": "Cargar arma"
+        },
+        "fr": {
+          "original": "RELOAD",
+          "translation": "RECHARGER"
+        },
+        "pt": {
+          "original": "RELOAD",
+          "translation": "RECARREGAR"
+        },
+        "ru": {
+          "original": "RELOAD",
+          "translation": "ПЕРЕЗАРЯДКА"
+        }
+      },
+      "text": "RELOAD"
+    },
+    "console_settings_binding_scores": {
+      "data": {
+        "de": {
+          "original": "SCOREBOARD",
+          "translation": "ERGEBNISSE"
+        },
+        "es": {
+          "original": "SCOREBOARD",
+          "translation": "TABLA DE PUNTAJE"
+        },
+        "fr": {
+          "original": "SCOREBOARD",
+          "translation": "TABLEAU DES SCORES"
+        },
+        "pt": {
+          "original": "SCOREBOARD",
+          "translation": "PLACAR"
+        },
+        "ru": {
+          "original": "SCOREBOARD",
+          "translation": "РЕЙТИНГОВЫЙ СПИСОК"
+        }
+      },
+      "text": "SCOREBOARD"
+    },
+    "console_settings_binding_sprint": {
+      "data": {
+        "de": {
+          "original": "SPRINT",
+          "translation": "RENNEN"
+        },
+        "es": {
+          "original": "SPRINT",
+          "translation": "Correr"
+        },
+        "fr": {
+          "original": "SPRINT",
+          "translation": "COURIR"
+        },
+        "pt": {
+          "original": "SPRINT",
+          "translation": "ARRANCADA"
+        },
+        "ru": {
+          "original": "SPRINT",
+          "translation": "БЕГ"
+        }
+      },
+      "text": "SPRINT"
+    },
+    "console_settings_binding_sprint_tap": {
+      "data": {
+        "de": {
+          "original": "SPRINT",
+          "translation": "RENNEN"
+        },
+        "es": {
+          "original": "SPRINT",
+          "translation": "Correr"
+        },
+        "fr": {
+          "original": "SPRINT",
+          "translation": "COURIR"
+        },
+        "pt": {
+          "original": "SPRINT",
+          "translation": "ARRANCADA"
+        },
+        "ru": {
+          "original": "SPRINT",
+          "translation": "БЕГ"
+        }
+      },
+      "text": "SPRINT"
+    },
+    "console_settings_binding_sprint_toggle": {
+      "data": {
+        "de": {
+          "original": "SPRINT",
+          "translation": "RENNEN"
+        },
+        "es": {
+          "original": "SPRINT",
+          "translation": "Correr"
+        },
+        "fr": {
+          "original": "SPRINT",
+          "translation": "COURIR"
+        },
+        "pt": {
+          "original": "SPRINT",
+          "translation": "ARRANCADA"
+        },
+        "ru": {
+          "original": "SPRINT",
+          "translation": "БЕГ"
+        }
+      },
+      "text": "SPRINT"
+    },
+    "console_settings_binding_squad_ping_defensive": {
+      "data": {
+        "de": {
+          "original": "DEFEND",
+          "translation": "VERTEIDIGUNG"
+        },
+        "es": {
+          "original": "DEFEND",
+          "translation": "DEFENSA"
+        },
+        "fr": {
+          "original": "DEFEND",
+          "translation": "DÉFENSIF"
+        },
+        "pt": {
+          "original": "DEFEND",
+          "translation": "DEFESA"
+        },
+        "ru": {
+          "original": "DEFEND",
+          "translation": "ОБОРОНА"
+        }
+      },
+      "text": "DEFEND"
+    },
+    "console_settings_binding_squad_ping_follow_me": {
+      "data": {
+        "de": {
+          "original": "FOLLOW ME",
+          "translation": "MIR NACH!"
+        },
+        "es": {
+          "original": "FOLLOW ME",
+          "translation": "SÍGANME"
+        },
+        "fr": {
+          "original": "FOLLOW ME",
+          "translation": "SUIVEZ-MOI !"
+        },
+        "pt": {
+          "original": "FOLLOW ME",
+          "translation": "SIGA-ME"
+        },
+        "ru": {
+          "original": "FOLLOW ME",
+          "translation": "ЗА МНОЙ"
+        }
+      },
+      "text": "FOLLOW ME"
+    },
+    "console_settings_binding_squad_ping_help": {
+      "data": {
+        "de": {
+          "original": "HELP",
+          "translation": "HILFE"
+        },
+        "es": {
+          "original": "HELP",
+          "translation": "AYUDA"
+        },
+        "fr": {
+          "original": "HELP",
+          "translation": "AIDE"
+        },
+        "pt": {
+          "original": "HELP",
+          "translation": "AJUDA"
+        },
+        "ru": {
+          "original": "HELP",
+          "translation": "ПОМОЩЬ"
+        }
+      },
+      "text": "HELP"
+    },
+    "console_settings_binding_squad_ping_offensive": {
+      "data": {
+        "de": {
+          "original": "ATTACK",
+          "translation": "ANGRIFF"
+        },
+        "es": {
+          "original": "ATTACK",
+          "translation": "ATAQUE"
+        },
+        "fr": {
+          "original": "ATTACK",
+          "translation": "OFFENSIF"
+        },
+        "pt": {
+          "original": "ATTACK",
+          "translation": "ATAQUE"
+        },
+        "ru": {
+          "original": "ATTACK",
+          "translation": "АТАКА"
+        }
+      },
+      "text": "ATTACK"
+    },
+    "console_settings_binding_start_cast_1": {
+      "data": {
+        "de": {
+          "original": "PRIMARY ACTION",
+          "translation": "HAUPTAKTION"
+        },
+        "es": {
+          "original": "PRIMARY ACTION",
+          "translation": "Efectuar acción principal"
+        },
+        "fr": {
+          "original": "PRIMARY ACTION",
+          "translation": "ACTION PRINCIPALE"
+        },
+        "pt": {
+          "original": "PRIMARY ACTION",
+          "translation": "AÇÃO PRIMÁRIA"
+        },
+        "ru": {
+          "original": "PRIMARY ACTION",
+          "translation": "ОСНОВНОЕ ДЕЙСТВИЕ"
+        }
+      },
+      "text": "PRIMARY ACTION"
+    },
+    "console_settings_binding_start_cast_2": {
+      "data": {
+        "de": {
+          "original": "SECONDARY ACTION",
+          "translation": "ZWEITAKTION"
+        },
+        "es": {
+          "original": "SECONDARY ACTION",
+          "translation": "Efectuar acción secundaria"
+        },
+        "fr": {
+          "original": "SECONDARY ACTION",
+          "translation": "ACTION SECONDAIRE"
+        },
+        "pt": {
+          "original": "SECONDARY ACTION",
+          "translation": "AÇÃO SECUNDÁRIA"
+        },
+        "ru": {
+          "original": "SECONDARY ACTION",
+          "translation": "ДОПОЛНИТЕЛЬНОЕ ДЕЙСТВИЕ"
+        }
+      },
+      "text": "SECONDARY ACTION"
+    },
+    "console_settings_binding_switch_to_tool": {
+      "data": {
+        "de": {
+          "original": "TOOL",
+          "translation": "WERKZEUG"
+        },
+        "es": {
+          "original": "TOOL",
+          "translation": "HERRAMIENTA"
+        },
+        "fr": {
+          "original": "TOOL",
+          "translation": "OUTIL"
+        },
+        "pt": {
+          "original": "TOOL",
+          "translation": "FERRAMENTA"
+        },
+        "ru": {
+          "original": "TOOL",
+          "translation": "ИНСТРУМЕНТ"
+        }
+      },
+      "text": "TOOL"
+    },
+    "console_settings_binding_toggle_weapons": {
+      "data": {
+        "de": {
+          "original": "SWITCH WEAPON",
+          "translation": "WAFFE WECHSELN"
+        },
+        "es": {
+          "original": "SWITCH WEAPON",
+          "translation": "CAMBIAR ARMA"
+        },
+        "fr": {
+          "original": "SWITCH WEAPON",
+          "translation": "CHANGER D'ARME"
+        },
+        "pt": {
+          "original": "SWITCH WEAPON",
+          "translation": "TROCAR DE ARMA"
+        },
+        "ru": {
+          "original": "SWITCH WEAPON",
+          "translation": "ПЕРЕКЛЮЧИТЬ ОРУЖИЕ"
+        }
+      },
+      "text": "SWITCH WEAPON"
+    },
+    "console_settings_binding_vote_no": {
+      "data": {
+        "de": {
+          "original": "NO",
+          "translation": "NEIN"
+        },
+        "es": {
+          "original": "NO",
+          "translation": "NO"
+        },
+        "fr": {
+          "original": "NO",
+          "translation": "NON"
+        },
+        "pt": {
+          "original": "NO",
+          "translation": "NÃO"
+        },
+        "ru": {
+          "original": "NO",
+          "translation": "НЕТ"
+        }
+      },
+      "text": "NO"
+    },
+    "console_settings_binding_vote_yes": {
+      "data": {
+        "de": {
+          "original": "YES",
+          "translation": "JA"
+        },
+        "es": {
+          "original": "YES",
+          "translation": "SÍ"
+        },
+        "fr": {
+          "original": "YES",
+          "translation": "OUI"
+        },
+        "pt": {
+          "original": "YES",
+          "translation": "SIM"
+        },
+        "ru": {
+          "original": "YES",
+          "translation": "ДА"
+        }
+      },
+      "text": "YES"
+    },
+    "console_settings_special_ability": {
+      "data": {
+        "de": {
+          "original": "SPECIAL ABILITY",
+          "translation": "SPEZIALFÄHIGKEIT"
+        },
+        "es": {
+          "original": "SPECIAL ABILITY",
+          "translation": "Ejecutar destreza especial"
+        },
+        "fr": {
+          "original": "SPECIAL ABILITY",
+          "translation": "CAPACITÉ SPÉCIALE"
+        },
+        "pt": {
+          "original": "SPECIAL ABILITY",
+          "translation": "HABILIDADE ESPECIAL"
+        },
+        "ru": {
+          "original": "SPECIAL ABILITY",
+          "translation": "СПЕЦИАЛЬНАЯ СПОСОБНОСТЬ"
+        }
+      },
+      "text": "SPECIAL ABILITY"
+    },
+    "respawn_tutorial_close": {
+      "data": {
+        "de": {
+          "original": "CLOSE",
+          "translation": "SCHLIESSEN"
+        },
+        "es": {
+          "original": "CLOSE",
+          "translation": "CERRAR"
+        },
+        "fr": {
+          "original": "CLOSE",
+          "translation": "FERMER"
+        },
+        "pt": {
+          "original": "CLOSE",
+          "translation": "FECHAR"
+        },
+        "ru": {
+          "original": "CLOSE",
+          "translation": "ЗАКРЫТЬ"
+        }
+      },
+      "text": "CLOSE"
+    }
+  }
+}

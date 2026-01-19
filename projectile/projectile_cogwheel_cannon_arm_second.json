@@ -1,0 +1,13 @@
+{
+  "_id": "projectile_cogwheel_cannon_arm_second",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "timeout": 0.05,
+    "trigger_radius": 0.3,
+    "type": "rocket"
+  },
+  "category": "projectile",
+  "prefab": "Prefabs/Projectiles/EmptyRocket",
+  "scope": "public"
+}

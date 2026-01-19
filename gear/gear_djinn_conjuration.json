@@ -1,0 +1,126 @@
+{
+  "_id": "gear_djinn_conjuration",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "EarthShaper",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Genie magic conjures blocks into existence and throws them out to be placed at distance! Also able to destroy blocks and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Beschwöre mit der Macht der Dschinn Blöcke aus der Ferne! Du kannst sie auch nutzen, um Blöcke und Angriffsziele zu vernichten. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "Genie magic conjures blocks into existence and throws them out to be placed at distance! Also able to destroy blocks and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "Genie magic conjures blocks into existence and throws them out to be placed at distance! Also able to destroy blocks and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Utilisez la magie du génie pour faire apparaître des blocs et les placer à distance, détruire des blocs ou attaquer les objectifs. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "Genie magic conjures blocks into existence and throws them out to be placed at distance! Also able to destroy blocks and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "A magia de Genie conjura blocos e os lança para serem posicionados à distância! Também é capaz de destruir blocos e objetivos. <BINDING_CAST1> para cavar, <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "Genie magic conjures blocks into existence and throws them out to be placed at distance! Also able to destroy blocks and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "С помощью своей магии Genie материализует блоки на расстоянии и бросает их для размещения! Можно также уничтожать блоки и объекты. <BINDING_CAST1> ― копать, <BINDING_CAST2> ― строить."
+      }
+    },
+    "text": "Genie magic conjures blocks into existence and throws them out to be placed at distance! Also able to destroy blocks and take down objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_djinn_tool",
+  "killscore_icon": "icon_killscore_farahtool",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Conjuration",
+        "translation": "Kunst der Beschwörung"
+      },
+      "es": {
+        "original": "Conjuration",
+        "translation": "Conjuro"
+      },
+      "fr": {
+        "original": "Conjuration",
+        "translation": "Conjuration"
+      },
+      "pt": {
+        "original": "Conjuration",
+        "translation": "Conjuração"
+      },
+      "ru": {
+        "original": "Conjuration",
+        "translation": "Материализация"
+      }
+    },
+    "text": "Conjuration"
+  },
+  "pickup_time": 0.5,
+  "prefab": "tool",
+  "primary_fire_icon": "djinn_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_djinn_tool",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.3
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_impact": "impact_djinn_tool_build",
+      "build_modifier": 1.2,
+      "bullet": {
+        "min_speed": 50,
+        "projectile_key": "projectile_djinn_conjuration_grenade",
+        "type": "projectile"
+      },
+      "cast_on_release": false,
+      "lock": "movement",
+      "range": 20,
+      "show_ghost": false,
+      "timing": {
+        "attack_time": 0.09
+      },
+      "type": "build"
+    }
+  ]
+}

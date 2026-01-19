@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_brick_magnus",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. Black is always in style and with these Bricks you can ensure your defences are as well.  They're just as durable as the normal Bricks.",
+        "translation": "Baublock. Schwarz hat eigentlich immer Stil und damit auch die Verteidigungsanlagen, die mit diesen Blöcken gebaut werden. Sie sind dabei ebenso hart, wie die normalen Blöcke."
+      },
+      "es": {
+        "original": "Building Block. Black is always in style and with these Bricks you can ensure your defences are as well.  They're just as durable as the normal Bricks.",
+        "translation": "Tan duradero y resistente como los ladrillos normales."
+      },
+      "fr": {
+        "original": "Building Block. Black is always in style and with these Bricks you can ensure your defences are as well.  They're just as durable as the normal Bricks.",
+        "translation": "Bloc de construction. Le noir est toujours du dernier chic, et ces briques vous assureront une défense à la mode ! Aussi durables que les briques ordinaires."
+      },
+      "pt": {
+        "original": "Building Block. Black is always in style and with these Bricks you can ensure your defences are as well.  They're just as durable as the normal Bricks.",
+        "translation": "Bloco de construção. O preto está sempre na moda, e com estes tijolos você pode garantir que as suas defesas também estarão. Eles são tão duráveis quanto tijolos normais."
+      },
+      "ru": {
+        "original": "Building Block. Black is always in style and with these Bricks you can ensure your defences are as well.  They're just as durable as the normal Bricks.",
+        "translation": "Блок. Черный всегда остается стильным, а благодаря этим кирпичам такими же будут и твои оборонительные сооружения. По прочности не уступает обычному кирпичу."
+      }
+    },
+    "text": "Building Block. Black is always in style and with these Bricks you can ensure your defences are as well.  They're just as durable as the normal Bricks."
+  },
+  "device_levels": [
+    "block_brick_magnus_lvl01",
+    "block_brick_magnus_lvl02",
+    "block_brick_magnus_lvl03",
+    "block_brick_magnus_lvl04",
+    "block_brick_magnus_lvl05",
+    "block_brick_magnus_lvl06",
+    "block_brick_magnus_lvl07",
+    "block_brick_magnus_lvl08",
+    "block_brick_magnus_lvl09",
+    "block_brick_magnus_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_brick",
+  "icon": "block_brick_magnus",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Black Bricks",
+        "translation": "Schwarze Bausteine"
+      },
+      "es": {
+        "original": "Black Bricks",
+        "translation": "Ladrillo negro"
+      },
+      "fr": {
+        "original": "Black Bricks",
+        "translation": "Briques noires"
+      },
+      "pt": {
+        "original": "Black Bricks",
+        "translation": "Tijolos Pretos"
+      },
+      "ru": {
+        "original": "Black Bricks",
+        "translation": "Черный кирпич"
+      }
+    },
+    "text": "Black Bricks"
+  },
+  "scope": "public"
+}

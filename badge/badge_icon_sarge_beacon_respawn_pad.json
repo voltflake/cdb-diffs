@@ -1,0 +1,33 @@
+{
+  "_id": "badge_icon_sarge_beacon_respawn_pad",
+  "badge_type": "icon",
+  "category": "badge",
+  "icon": "progress_sarge_item_prog50",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Leucht-Respawnfeld"
+      },
+      "es": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Bloque de reaparición señalizado"
+      },
+      "fr": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Point de réapparition balisé"
+      },
+      "pt": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Farol de Ressurgimento"
+      },
+      "ru": {
+        "original": "Beacon Respawn Pad",
+        "translation": "Платформа возрождения с маяком"
+      }
+    },
+    "text": "Beacon Respawn Pad"
+  },
+  "scope": "public",
+  "visible_in_emblems": true
+}

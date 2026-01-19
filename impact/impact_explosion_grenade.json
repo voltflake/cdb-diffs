@@ -1,0 +1,33 @@
+{
+  "_id": "impact_explosion_grenade",
+  "affect_material": true,
+  "category": "impact",
+  "explosion_data": {
+    "inner_radius": 5,
+    "outer_radius": 10,
+    "vibrations": [
+      {
+        "pulses": {
+          "custom": {
+            "duration": 100,
+            "max_end_value": 1,
+            "max_start_value": 1,
+            "min_end_value": 0,
+            "min_start_value": 0
+          }
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/SargeGrenadeHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/SargeGrenadeHit",
+  "hit_sound": {
+    "container_name": "grenade",
+    "event_name": "impact"
+  },
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "explosion",
+  "positive": false,
+  "scope": "public"
+}

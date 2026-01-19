@@ -1,0 +1,62 @@
+{
+  "_id": "match_medal_the_professional",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "You are a one hero army!",
+        "translation": "Du bist eine Ein-Held-Armee!"
+      },
+      "es": {
+        "original": "You are a one hero army!",
+        "translation": "¡Eres todo un ejército!"
+      },
+      "fr": {
+        "original": "You are a one hero army!",
+        "translation": "Pas besoin d'une armée quand on vous a vous !"
+      },
+      "pt": {
+        "original": "You are a one hero army!",
+        "translation": "Você é um exército de um homem só!"
+      },
+      "ru": {
+        "original": "You are a one hero army!",
+        "translation": "Ты в одиночку справишься с целой армией!"
+      }
+    },
+    "text": "You are a one hero army!"
+  },
+  "icon": "medal_weaponmaster",
+  "name": {
+    "data": {
+      "de": {
+        "original": "The Professional",
+        "translation": "Waffenprofi"
+      },
+      "es": {
+        "original": "The Professional",
+        "translation": "Asesino profesional"
+      },
+      "fr": {
+        "original": "The Professional",
+        "translation": "Travail de pro"
+      },
+      "pt": {
+        "original": "The Professional",
+        "translation": "O Profissional"
+      },
+      "ru": {
+        "original": "The Professional",
+        "translation": "Профессионал"
+      }
+    },
+    "text": "The Professional"
+  },
+  "scope": "public",
+  "server_counters": {
+    "damage_player_by_hero": 1,
+    "damage_player_critical_by_hero": 1,
+    "kill_player_by_hero": 20,
+    "kill_player_critical_by_hero": 20
+  }
+}

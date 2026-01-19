@@ -1,0 +1,19 @@
+{
+  "_id": "effect_hero_djinn_jinx_aura",
+  "category": "effect",
+  "effect": {
+    "constant_effects": [
+      "effect_hero_djinn_jinx_dizzy",
+      "effect_hero_djinn_jinx_confused"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "outer_radius": 5,
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

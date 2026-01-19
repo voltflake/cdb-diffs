@@ -1,0 +1,35 @@
+{
+  "_id": "note_command_need_respawn_point",
+  "category": "notification",
+  "minimap_notify_prefab": "Help",
+  "player_notify_sound": "command_needs_help",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> needs a Respawn Pad",
+        "translation": "<PLAYER> braucht ein Respawnfeld"
+      },
+      "es": {
+        "original": "<PLAYER> needs a Respawn Pad",
+        "translation": "<PLAYER> pide bloques de reaparición"
+      },
+      "fr": {
+        "original": "<PLAYER> needs a Respawn Pad",
+        "translation": "<PLAYER> a besoin d'un bloc de réapparition"
+      },
+      "pt": {
+        "original": "<PLAYER> needs a Respawn Pad",
+        "translation": "<PLAYER> precisa de um ponto de ressurgimento"
+      },
+      "ru": {
+        "original": "<PLAYER> needs a Respawn Pad",
+        "translation": "<PLAYER>: Нужна площадка возрождения"
+      }
+    },
+    "text": "<PLAYER> needs a Respawn Pad"
+  },
+  "world_notify_icon": "wsi_help"
+}

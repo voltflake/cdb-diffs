@@ -1,0 +1,92 @@
+{
+  "_id": "perk_hero_boxer_pleased_to_meet_you",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Graviton Stance reload time reduced by 30% / Graviton Stance ammo pool size reduced by 3",
+        "translation": "-30 % Nachladezeit von Gravitonhaltung / -3 Munition für Gravitonhaltung "
+      },
+      "es": {
+        "original": "Graviton Stance reload time reduced by 30% / Graviton Stance ammo pool size reduced by 3",
+        "translation": "-30% tiempo de recarga de Puños de titanio / -3 municiones de Puños de titanio"
+      },
+      "fr": {
+        "original": "Graviton Stance reload time reduced by 30% / Graviton Stance ammo pool size reduced by 3",
+        "translation": "Combat gravitationnel – Temps de rechargement : -30 % / Combat gravitationnel – Munitions : -3"
+      },
+      "pt": {
+        "original": "Graviton Stance reload time reduced by 30% / Graviton Stance ammo pool size reduced by 3",
+        "translation": "Tempo de recarregamento de Postura de Gráviton reduzido em 30% / Munição de Postura de Gráviton reduzida em 3"
+      },
+      "ru": {
+        "original": "Graviton Stance reload time reduced by 30% / Graviton Stance ammo pool size reduced by 3",
+        "translation": "Время ожидания повторной активации стойки «Гравитон» снижается на 30%. / Количество зарядов уменьшается на 3."
+      }
+    },
+    "text": "Graviton Stance reload time reduced by 30% / Graviton Stance ammo pool size reduced by 3"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "hero_dependency": "unit_hero_boxer",
+  "icon": "shop_perk_hero_boxer_to_meet_you",
+  "label": "pleased_to_meet_you",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Pleased To Meet You",
+        "translation": "Kaffeekränzchen"
+      },
+      "es": {
+        "original": "Pleased To Meet You",
+        "translation": "Encuentros cercanos"
+      },
+      "fr": {
+        "original": "Pleased To Meet You",
+        "translation": "Enchanté !"
+      },
+      "pt": {
+        "original": "Pleased To Meet You",
+        "translation": "Prazer em Conhecer"
+      },
+      "ru": {
+        "original": "Pleased To Meet You",
+        "translation": "Приятно познакомиться"
+      }
+    },
+    "text": "Pleased To Meet You"
+  },
+  "perk_mods": [
+    {
+      "replace_from": "gear_boxer_graviton_stance",
+      "replace_to": "gear_boxer_graviton_stance_pleased_to_meet_you",
+      "type": "gear"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "hero"
+}

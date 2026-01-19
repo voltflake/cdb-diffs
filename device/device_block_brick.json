@@ -1,0 +1,74 @@
+{
+  "_id": "device_block_brick",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Building Block. Tough, durable basic building block. The backbone of any good structure.",
+        "translation": "Baublock. Strapazierfähige und beständige Grundbausteine. Das Fundament jeder Baustruktur."
+      },
+      "es": {
+        "original": "Building Block. Tough, durable basic building block. The backbone of any good structure.",
+        "translation": "Bloque básico, resistente y duradero. La parte esencial de cualquier buena estructura."
+      },
+      "fr": {
+        "original": "Building Block. Tough, durable basic building block. The backbone of any good structure.",
+        "translation": "Bloc de construction. Robuste, basique et durable, c'est la clé de voûte de toute structure solide."
+      },
+      "pt": {
+        "original": "Building Block. Tough, durable basic building block. The backbone of any good structure.",
+        "translation": "Bloco de construção. Um bloco de construção básico resistente e durável. A base de qualquer boa estrutura."
+      },
+      "ru": {
+        "original": "Building Block. Tough, durable basic building block. The backbone of any good structure.",
+        "translation": "Блок. Крепкий и прочный стандартный строительный блок. Основа для любой прочной постройки."
+      }
+    },
+    "text": "Building Block. Tough, durable basic building block. The backbone of any good structure."
+  },
+  "device_levels": [
+    "block_brick_lvl01",
+    "block_brick_lvl02",
+    "block_brick_lvl03",
+    "block_brick_lvl04",
+    "block_brick_lvl05",
+    "block_brick_lvl06",
+    "block_brick_lvl07",
+    "block_brick_lvl08",
+    "block_brick_lvl09",
+    "block_brick_lvl10"
+  ],
+  "full_block": true,
+  "group_key": "device_group_block_brick",
+  "icon": "block_concrete_player",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Bricks",
+        "translation": "Bausteine"
+      },
+      "es": {
+        "original": "Bricks",
+        "translation": "Ladrillos"
+      },
+      "fr": {
+        "original": "Bricks",
+        "translation": "Briques"
+      },
+      "pt": {
+        "original": "Bricks",
+        "translation": "Tijolos"
+      },
+      "ru": {
+        "original": "Bricks",
+        "translation": "Кирпичи"
+      }
+    },
+    "text": "Bricks"
+  },
+  "scope": "public"
+}

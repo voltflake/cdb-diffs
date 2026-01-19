@@ -1,0 +1,82 @@
+{
+  "_id": "block_window",
+  "block_id": 25,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 0
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 6
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_window",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": true,
+        "is_right": true,
+        "is_top": true,
+        "mirror": "line_z",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Window",
+              "translation": "Fenster"
+            },
+            "es": {
+              "original": "Window",
+              "translation": "Ventana"
+            },
+            "fr": {
+              "original": "Window",
+              "translation": "Fenêtre"
+            },
+            "pt": {
+              "original": "Window",
+              "translation": "Janela"
+            },
+            "ru": {
+              "original": "Window",
+              "translation": "Окно"
+            }
+          },
+          "text": "Window"
+        },
+        "prefab": "Prefabs/Blocks/Window"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

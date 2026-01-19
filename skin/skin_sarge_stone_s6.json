@@ -1,0 +1,49 @@
+{
+  "_id": "skin_sarge_stone_s6",
+  "bundle": "character_sergeant",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_sarge"
+  },
+  "fps_bundle": "fps_sergeant_s6",
+  "fps_prefab": "Prefabs/Player/SergeantPlayerS6",
+  "hero_key": "unit_hero_sarge_stone",
+  "icon_portrait": "portrait_sergeantS6",
+  "icon_portrait_profile": "shop_sarge_s6",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "sarge_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "sarge_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "Blok Ops Sarge",
+        "translation": "Blok Ops Sarge"
+      },
+      "es": {
+        "original": "Blok Ops Sarge",
+        "translation": "Comando especial"
+      },
+      "fr": {
+        "original": "Blok Ops Sarge",
+        "translation": "Sergent des Blok Ops"
+      },
+      "pt": {
+        "original": "Blok Ops Sarge",
+        "translation": "Sarge Blok Ops"
+      },
+      "ru": {
+        "original": "Blok Ops Sarge",
+        "translation": "Диверсант Sarge"
+      }
+    },
+    "text": "Blok Ops Sarge"
+  },
+  "prefab": "Prefabs/Units/SergeantS6",
+  "scope": "public"
+}

@@ -1,0 +1,11 @@
+{
+  "_id": "impact_engineer_nail_gun_hit",
+  "affect_material": false,
+  "category": "impact",
+  "hit_prefab_for_player": "Prefabs/Effects/Instant/EngineerNailGunHit",
+  "hit_prefab_for_unit": "Prefabs/Effects/Instant/EngineerNailGunHit",
+  "ignore_wrong_damage_sound": false,
+  "impact_type": "bullet",
+  "positive": false,
+  "scope": "public"
+}

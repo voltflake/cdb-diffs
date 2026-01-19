@@ -1,0 +1,88 @@
+{
+  "_id": "challenge_match_build_5_health",
+  "category": "challenge",
+  "challenge_type": "single_match",
+  "counters": [
+    {
+      "device": "device_generic_heal_station",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_djinn",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_eliza",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_trondson",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_heal_station_firstaid",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Platzier 3 Heilstationen in einem Match."
+      },
+      "es": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Coloca 3 bloques curativos en una partida"
+      },
+      "fr": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Placer 3 stations de soins en une partie."
+      },
+      "pt": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Construir 3 estações de cura em uma única partida"
+      },
+      "ru": {
+        "original": "Build 3 Heal Stations in a single match",
+        "translation": "Сооруди 3 лечебных блока в одном сражении"
+      }
+    },
+    "text": "Build 3 Heal Stations in a single match"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Community Hospital",
+        "translation": "Krankenhaus"
+      },
+      "es": {
+        "original": "Community Hospital",
+        "translation": "Hospital comunal"
+      },
+      "fr": {
+        "original": "Community Hospital",
+        "translation": "Hôpital local"
+      },
+      "pt": {
+        "original": "Community Hospital",
+        "translation": "Hospital Comunitário"
+      },
+      "ru": {
+        "original": "Community Hospital",
+        "translation": "Вылечим всех"
+      }
+    },
+    "text": "Community Hospital"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 500
+  },
+  "rubble_rewards": {
+    "rubble_generic_heal_station": 100
+  },
+  "scope": "public",
+  "total_value_required": 3
+}

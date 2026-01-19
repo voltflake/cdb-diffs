@@ -1,0 +1,17 @@
+{
+  "_id": "effect_hero_ninja_wall_climb_shadow_lizard",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "wall_climb": 4.2
+    },
+    "type": "buff"
+  },
+  "labels": [
+    "buff_mobility"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

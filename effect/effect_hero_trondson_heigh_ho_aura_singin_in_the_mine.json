@@ -1,0 +1,34 @@
+{
+  "_id": "effect_hero_trondson_heigh_ho_aura_singin_in_the_mine",
+  "category": "effect",
+  "duration": 12,
+  "effect": {
+    "constant_effects": [
+      "effect_hero_trondson_heigh_ho_buff"
+    ],
+    "interval": 0,
+    "interval_effects": [],
+    "outer_radius": 16,
+    "targeting": {
+      "affected_team": "friendly",
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "aura"
+  },
+  "labels": [],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public",
+  "sound_for_player": {
+    "container_name": "character_sfx_trondson",
+    "end_event_name": "ability_stop_player",
+    "start_event_name": "ability_start_player"
+  },
+  "sound_for_unit": {
+    "container_name": "character_sfx_trondson",
+    "end_event_name": "ability_stop_unit",
+    "start_event_name": "ability_start_unit"
+  }
+}

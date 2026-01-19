@@ -1,0 +1,19 @@
+{
+  "_id": "device_group_block_false",
+  "block_category": "building",
+  "category": "device_group",
+  "devices": [
+    "device_block_false"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_block_false",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "base_cost": "{base_cost}",
+    "max_health": "{health.max_health}",
+    "splash_resistance": "{splash_resistance}",
+    "toughness": "{health.toughness}"
+  }
+}

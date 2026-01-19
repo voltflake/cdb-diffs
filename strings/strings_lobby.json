@@ -1,0 +1,2707 @@
+{
+  "_id": "strings_lobby",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "acid_cloud_damage": {
+      "data": {
+        "de": {
+          "original": "Acid Cloud Damage",
+          "translation": "Säurewolke-Schaden"
+        },
+        "es": {
+          "original": "Acid Cloud Damage",
+          "translation": "Daño de nube de ácido"
+        },
+        "fr": {
+          "original": "Acid Cloud Damage",
+          "translation": "Dégâts du nuage d'acide"
+        },
+        "pt": {
+          "original": "Acid Cloud Damage",
+          "translation": "Dano da Nuvem de Ácido"
+        },
+        "ru": {
+          "original": "Acid Cloud Damage",
+          "translation": "Урон от кислотного облака"
+        }
+      },
+      "text": "Acid Cloud Damage"
+    },
+    "acid_cloud_lifetime": {
+      "data": {
+        "de": {
+          "original": "Acid Cloud Duration",
+          "translation": "Säurewolke-Dauer"
+        },
+        "es": {
+          "original": "Acid Cloud Duration",
+          "translation": "Duración de nube de ácido"
+        },
+        "fr": {
+          "original": "Acid Cloud Duration",
+          "translation": "Durée du nuage d'acide"
+        },
+        "pt": {
+          "original": "Acid Cloud Duration",
+          "translation": "Duração da Nuvem de Ácido"
+        },
+        "ru": {
+          "original": "Acid Cloud Duration",
+          "translation": "Длительность кислотного облака"
+        }
+      },
+      "text": "Acid Cloud Duration"
+    },
+    "ammo_regen_rate": {
+      "data": {
+        "de": {
+          "original": "Ammo Regen Rate",
+          "translation": "Muni-Aufladungsrate"
+        },
+        "es": {
+          "original": "Ammo Regen Rate",
+          "translation": "Frecuencia de regeneración de municiones"
+        },
+        "fr": {
+          "original": "Ammo Regen Rate",
+          "translation": "Taux de régénération des munitions"
+        },
+        "pt": {
+          "original": "Ammo Regen Rate",
+          "translation": "Taxa de Reabastecer"
+        },
+        "ru": {
+          "original": "Ammo Regen Rate",
+          "translation": "Скорость восполнения боеприпасов"
+        }
+      },
+      "text": "Ammo Regen Rate"
+    },
+    "attack_range": {
+      "data": {
+        "de": {
+          "original": "Attack Range",
+          "translation": "Angriffsreichweite"
+        },
+        "es": {
+          "original": "Attack Range",
+          "translation": "Rango de ataque"
+        },
+        "fr": {
+          "original": "Attack Range",
+          "translation": "Portée"
+        },
+        "pt": {
+          "original": "Attack Range",
+          "translation": "Alcance de Ataque"
+        },
+        "ru": {
+          "original": "Attack Range",
+          "translation": "Дальность атаки"
+        }
+      },
+      "text": "Attack Range"
+    },
+    "base_cost": {
+      "data": {
+        "de": {
+          "original": "Block Cost",
+          "translation": "Blockkosten"
+        },
+        "es": {
+          "original": "Block Cost",
+          "translation": "Costo del bloque"
+        },
+        "fr": {
+          "original": "Block Cost",
+          "translation": "Coût du bloc"
+        },
+        "pt": {
+          "original": "Block Cost",
+          "translation": "Custo do Bloco"
+        },
+        "ru": {
+          "original": "Block Cost",
+          "translation": "Стоимость блока"
+        }
+      },
+      "text": "Block Cost"
+    },
+    "blast_radius": {
+      "data": {
+        "de": {
+          "original": "Explosion Radius",
+          "translation": "Explosionsradius"
+        },
+        "es": {
+          "original": "Explosion Radius",
+          "translation": "Radio de explosión"
+        },
+        "fr": {
+          "original": "Explosion Radius",
+          "translation": "Rayon d'action"
+        },
+        "pt": {
+          "original": "Explosion Radius",
+          "translation": "Raio de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Radius",
+          "translation": "Радиус взрыва"
+        }
+      },
+      "text": "Explosion Radius"
+    },
+    "bleed_duration": {
+      "data": {
+        "de": {
+          "original": "Bleed Duration",
+          "translation": "Bluteffektdauer"
+        },
+        "es": {
+          "original": "Bleed Duration",
+          "translation": "Duración de sangrado"
+        },
+        "fr": {
+          "original": "Bleed Duration",
+          "translation": "Durée de saignement"
+        },
+        "pt": {
+          "original": "Bleed Duration",
+          "translation": "Duração do Sangramento"
+        },
+        "ru": {
+          "original": "Bleed Duration",
+          "translation": "Длительность кровотечения"
+        }
+      },
+      "text": "Bleed Duration"
+    },
+    "bounce_force": {
+      "data": {
+        "de": {
+          "original": "Bounce Force",
+          "translation": "Sprungkraft"
+        },
+        "es": {
+          "original": "Bounce Force",
+          "translation": "Fuerza de rebote"
+        },
+        "fr": {
+          "original": "Bounce Force",
+          "translation": "Force de rebond"
+        },
+        "pt": {
+          "original": "Bounce Force",
+          "translation": "Força de Salto"
+        },
+        "ru": {
+          "original": "Bounce Force",
+          "translation": "Сила батута"
+        }
+      },
+      "text": "Bounce Force"
+    },
+    "build_time": {
+      "data": {
+        "de": {
+          "original": "Build Time",
+          "translation": "Bauphase"
+        },
+        "es": {
+          "original": "Build Time",
+          "translation": "Tiempo de construcción"
+        },
+        "fr": {
+          "original": "Build Time",
+          "translation": "Temps de construction"
+        },
+        "pt": {
+          "original": "Build Time",
+          "translation": "Tempo de Construção"
+        },
+        "ru": {
+          "original": "Build Time",
+          "translation": "Время строительства"
+        }
+      },
+      "text": "Build Time"
+    },
+    "burning_duration": {
+      "data": {
+        "de": {
+          "original": "Burning duration",
+          "translation": "Brenndauer"
+        },
+        "es": {
+          "original": "Burning duration",
+          "translation": "Duración de quemaduras"
+        },
+        "fr": {
+          "original": "Burning duration",
+          "translation": "Durée de l'effet de feu"
+        },
+        "pt": {
+          "original": "Burning duration",
+          "translation": "Duração do Efeito Flamejante"
+        },
+        "ru": {
+          "original": "Burning duration",
+          "translation": "Длительность горения"
+        }
+      },
+      "text": "Burning duration"
+    },
+    "cloud_damage": {
+      "data": {
+        "de": {
+          "original": "Cloud Damage",
+          "translation": "Wolke-Schaden"
+        },
+        "es": {
+          "original": "Cloud Damage",
+          "translation": "Daño de nube"
+        },
+        "fr": {
+          "original": "Cloud Damage",
+          "translation": "Dégâts du nuage"
+        },
+        "pt": {
+          "original": "Cloud Damage",
+          "translation": "Dano da Nuvem"
+        },
+        "ru": {
+          "original": "Cloud Damage",
+          "translation": "Урон от облака"
+        }
+      },
+      "text": "Cloud Damage"
+    },
+    "cloud_lifetime": {
+      "data": {
+        "de": {
+          "original": "Cloud Lifetime",
+          "translation": "Wolkendauer"
+        },
+        "es": {
+          "original": "Cloud Lifetime",
+          "translation": "Duración de nube"
+        },
+        "fr": {
+          "original": "Cloud Lifetime",
+          "translation": "Durée du nuage"
+        },
+        "pt": {
+          "original": "Cloud Lifetime",
+          "translation": "Duração da Nuvem"
+        },
+        "ru": {
+          "original": "Cloud Lifetime",
+          "translation": "Время действия облака"
+        }
+      },
+      "text": "Cloud Lifetime"
+    },
+    "cost_inc_per_unit": {
+      "data": {
+        "de": {
+          "original": "Incremental Build Cost",
+          "translation": "Schrittweise Baukosten"
+        },
+        "es": {
+          "original": "Incremental Build Cost",
+          "translation": "Costo de construcción progresivo"
+        },
+        "fr": {
+          "original": "Incremental Build Cost",
+          "translation": "Coût de construction croissant"
+        },
+        "pt": {
+          "original": "Incremental Build Cost",
+          "translation": "Custo de Construção Incremental"
+        },
+        "ru": {
+          "original": "Incremental Build Cost",
+          "translation": "Нарастающая стоимость"
+        }
+      },
+      "text": "Incremental Build Cost"
+    },
+    "damage": {
+      "data": {
+        "de": {
+          "original": "Damage",
+          "translation": "Schaden"
+        },
+        "es": {
+          "original": "Damage",
+          "translation": "Daño"
+        },
+        "fr": {
+          "original": "Damage",
+          "translation": "Dégâts"
+        },
+        "pt": {
+          "original": "Damage",
+          "translation": "Dano"
+        },
+        "ru": {
+          "original": "Damage",
+          "translation": "Урон"
+        }
+      },
+      "text": "Damage"
+    },
+    "damage_interval": {
+      "data": {
+        "de": {
+          "original": "Damage Frequency",
+          "translation": "Schadenfrequenz"
+        },
+        "es": {
+          "original": "Damage Frequency",
+          "translation": "Frecuencia de daño"
+        },
+        "fr": {
+          "original": "Damage Frequency",
+          "translation": "Fréquence des dégâts"
+        },
+        "pt": {
+          "original": "Damage Frequency",
+          "translation": "Frequência de Dano"
+        },
+        "ru": {
+          "original": "Damage Frequency",
+          "translation": "Периодичность урона"
+        }
+      },
+      "text": "Damage Frequency"
+    },
+    "damage_radius": {
+      "data": {
+        "de": {
+          "original": "Explosion Radius",
+          "translation": "Explosionsradius"
+        },
+        "es": {
+          "original": "Explosion Radius",
+          "translation": "Radio de explosión"
+        },
+        "fr": {
+          "original": "Explosion Radius",
+          "translation": "Rayon d'action"
+        },
+        "pt": {
+          "original": "Explosion Radius",
+          "translation": "Raio de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Radius",
+          "translation": "Радиус взрыва"
+        }
+      },
+      "text": "Explosion Radius"
+    },
+    "dart_damage": {
+      "data": {
+        "de": {
+          "original": "Dart Damage",
+          "translation": "Pfeilschaden"
+        },
+        "es": {
+          "original": "Dart Damage",
+          "translation": "Daño de dardos"
+        },
+        "fr": {
+          "original": "Dart Damage",
+          "translation": "Dégâts de fléchette"
+        },
+        "pt": {
+          "original": "Dart Damage",
+          "translation": "Dano de Dardo"
+        },
+        "ru": {
+          "original": "Dart Damage",
+          "translation": "Урон от дротиков"
+        }
+      },
+      "text": "Dart Damage"
+    },
+    "detect_radius": {
+      "data": {
+        "de": {
+          "original": "Detection Radius",
+          "translation": "Erkennungsradius"
+        },
+        "es": {
+          "original": "Detection Radius",
+          "translation": "Radio de detección"
+        },
+        "fr": {
+          "original": "Detection Radius",
+          "translation": "Rayon de détection"
+        },
+        "pt": {
+          "original": "Detection Radius",
+          "translation": "Raio de Detecção"
+        },
+        "ru": {
+          "original": "Detection Radius",
+          "translation": "Радиус обнаружения"
+        }
+      },
+      "text": "Detection Radius"
+    },
+    "distance": {
+      "data": {
+        "de": {
+          "original": "Accelerated Distance",
+          "translation": "Beschleunigte Distanz"
+        },
+        "es": {
+          "original": "Accelerated Distance",
+          "translation": "Distancia acelerada"
+        },
+        "fr": {
+          "original": "Accelerated Distance",
+          "translation": "Distance d'accélération"
+        },
+        "pt": {
+          "original": "Accelerated Distance",
+          "translation": "Distância Acelerada"
+        },
+        "ru": {
+          "original": "Accelerated Distance",
+          "translation": "Дистанция с ускорением"
+        }
+      },
+      "text": "Accelerated Distance"
+    },
+    "dizzy_duration": {
+      "data": {
+        "de": {
+          "original": "Dizzy Duration",
+          "translation": "Schwindeldauer"
+        },
+        "es": {
+          "original": "Dizzy Duration",
+          "translation": "Duración de mareo"
+        },
+        "fr": {
+          "original": "Dizzy Duration",
+          "translation": "Durée d'étourdissement"
+        },
+        "pt": {
+          "original": "Dizzy Duration",
+          "translation": "Duração do Atordoamento"
+        },
+        "ru": {
+          "original": "Dizzy Duration",
+          "translation": "Длительность головокружения"
+        }
+      },
+      "text": "Dizzy Duration"
+    },
+    "enemy_reward": {
+      "data": {
+        "de": {
+          "original": "Opponent Brick Reward",
+          "translation": "Gegnerische Bausteinbelohnung"
+        },
+        "es": {
+          "original": "Opponent Brick Reward",
+          "translation": "Recompensa de cubos de oponentes"
+        },
+        "fr": {
+          "original": "Opponent Brick Reward",
+          "translation": "Gain de briques (ennemi)"
+        },
+        "pt": {
+          "original": "Opponent Brick Reward",
+          "translation": "Tijolo do Oponente"
+        },
+        "ru": {
+          "original": "Opponent Brick Reward",
+          "translation": "Награда для противника"
+        }
+      },
+      "text": "Opponent Brick Reward"
+    },
+    "explosion_damage": {
+      "data": {
+        "de": {
+          "original": "Explosion Damage",
+          "translation": "Explosionsschaden"
+        },
+        "es": {
+          "original": "Explosion Damage",
+          "translation": "Daño por explosión"
+        },
+        "fr": {
+          "original": "Explosion Damage",
+          "translation": "Dégâts d'explosion"
+        },
+        "pt": {
+          "original": "Explosion Damage",
+          "translation": "Dano de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Damage",
+          "translation": "Урон от взрыва"
+        }
+      },
+      "text": "Explosion Damage"
+    },
+    "explosion_radius": {
+      "data": {
+        "de": {
+          "original": "Explosion Radius",
+          "translation": "Explosionsradius"
+        },
+        "es": {
+          "original": "Explosion Radius",
+          "translation": "Radio de explosión"
+        },
+        "fr": {
+          "original": "Explosion Radius",
+          "translation": "Rayon d'action"
+        },
+        "pt": {
+          "original": "Explosion Radius",
+          "translation": "Raio de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Radius",
+          "translation": "Радиус взрыва"
+        }
+      },
+      "text": "Explosion Radius"
+    },
+    "fire_debris_damage": {
+      "data": {
+        "de": {
+          "original": "Fire Debris Damage",
+          "translation": "Feuertrümmerschaden"
+        },
+        "es": {
+          "original": "Fire Debris Damage",
+          "translation": "Daño de esquirlas ardientes"
+        },
+        "fr": {
+          "original": "Fire Debris Damage",
+          "translation": "Dégâts des débris de feu"
+        },
+        "pt": {
+          "original": "Fire Debris Damage",
+          "translation": "Dano de Escombros de Fogo"
+        },
+        "ru": {
+          "original": "Fire Debris Damage",
+          "translation": "Урон от горящих обломков"
+        }
+      },
+      "text": "Fire Debris Damage"
+    },
+    "fire_debris_radius": {
+      "data": {
+        "de": {
+          "original": "Fire Debris Radius",
+          "translation": "Feuertrümmerradius"
+        },
+        "es": {
+          "original": "Fire Debris Radius",
+          "translation": "Radio de esquirlas ardientes"
+        },
+        "fr": {
+          "original": "Fire Debris Radius",
+          "translation": "Rayon des débris de feu"
+        },
+        "pt": {
+          "original": "Fire Debris Radius",
+          "translation": "Raio de Escombros de Fogo"
+        },
+        "ru": {
+          "original": "Fire Debris Radius",
+          "translation": "Радиус разброса"
+        }
+      },
+      "text": "Fire Debris Radius"
+    },
+    "heal_radius": {
+      "data": {
+        "de": {
+          "original": "Healing Radius",
+          "translation": "Heilradius"
+        },
+        "es": {
+          "original": "Healing Radius",
+          "translation": "Radio de curación"
+        },
+        "fr": {
+          "original": "Healing Radius",
+          "translation": "Rayon d'action"
+        },
+        "pt": {
+          "original": "Healing Radius",
+          "translation": "Raio de Cura"
+        },
+        "ru": {
+          "original": "Healing Radius",
+          "translation": "Радиус лечения"
+        }
+      },
+      "text": "Healing Radius"
+    },
+    "hits_limit": {
+      "data": {
+        "de": {
+          "original": "Drill Power",
+          "translation": "Bohrerpower"
+        },
+        "es": {
+          "original": "Drill Power",
+          "translation": "Potencia de taladro"
+        },
+        "fr": {
+          "original": "Drill Power",
+          "translation": "Puissance de forage"
+        },
+        "pt": {
+          "original": "Drill Power",
+          "translation": "Poder da Furadeira"
+        },
+        "ru": {
+          "original": "Drill Power",
+          "translation": "Мощность дрели"
+        }
+      },
+      "text": "Drill Power"
+    },
+    "knockback_force": {
+      "data": {
+        "de": {
+          "original": "Knockback Force",
+          "translation": "Rückschlagkraft"
+        },
+        "es": {
+          "original": "Knockback Force",
+          "translation": "Potencia de rechazo"
+        },
+        "fr": {
+          "original": "Knockback Force",
+          "translation": "Force de recul"
+        },
+        "pt": {
+          "original": "Knockback Force",
+          "translation": "Força de Arremesso"
+        },
+        "ru": {
+          "original": "Knockback Force",
+          "translation": "Сила отбрасывания"
+        }
+      },
+      "text": "Knockback Force"
+    },
+    "lifetime": {
+      "data": {
+        "de": {
+          "original": "Duration",
+          "translation": "Dauer"
+        },
+        "es": {
+          "original": "Duration",
+          "translation": "Duración"
+        },
+        "fr": {
+          "original": "Duration",
+          "translation": "Durée"
+        },
+        "pt": {
+          "original": "Duration",
+          "translation": "Duração"
+        },
+        "ru": {
+          "original": "Duration",
+          "translation": "Длительность"
+        }
+      },
+      "text": "Duration"
+    },
+    "lobby_available_blocks": {
+      "data": {
+        "de": {
+          "original": "AVAILABLE BLOCKS",
+          "translation": "VERFÜGBARE BLÖCKE"
+        },
+        "es": {
+          "original": "AVAILABLE BLOCKS",
+          "translation": "BLOQUES DISPONIBLES"
+        },
+        "fr": {
+          "original": "AVAILABLE BLOCKS",
+          "translation": "BLOCS DISPONIBLES"
+        },
+        "pt": {
+          "original": "AVAILABLE BLOCKS",
+          "translation": "BLOCOS DISPONÍVEIS"
+        },
+        "ru": {
+          "original": "AVAILABLE BLOCKS",
+          "translation": "ДОСТУПНЫЕ БЛОКИ"
+        }
+      },
+      "text": "AVAILABLE BLOCKS"
+    },
+    "lobby_available_blocks_notify": {
+      "data": {
+        "de": {
+          "original": "Click a block to add it your set",
+          "translation": "Klick auf einen Block, um ihm deinem Set hinzuzufügen."
+        },
+        "es": {
+          "original": "Click a block to add it your set",
+          "translation": "Haz clic en un bloque para añadirlo a tu inventario"
+        },
+        "fr": {
+          "original": "Click a block to add it your set",
+          "translation": "Cliquez sur un bloc pour l'ajouter à votre sélection"
+        },
+        "pt": {
+          "original": "Click a block to add it your set",
+          "translation": "Clique em um bloco para adicioná-lo ao seu conjunto"
+        },
+        "ru": {
+          "original": "Click a block to add it your set",
+          "translation": "Выбери блок, чтобы добавить его в свой набор."
+        }
+      },
+      "text": "Click a block to add it your set"
+    },
+    "lobby_block_load_not_available": {
+      "data": {
+        "de": {
+          "original": "You must be level 6 or above to change your block loadout",
+          "translation": "Du musst mindestens auf Stufe 6 sein, um deine Blockauswahl ändern zu können."
+        },
+        "es": {
+          "original": "You must be level 6 or above to change your block loadout",
+          "translation": "Para elegir otros bloques debes tener nivel 6 como mínimo."
+        },
+        "fr": {
+          "original": "You must be level 6 or above to change your block loadout",
+          "translation": "Vous devez avoir atteint au moins le niveau 6 pour changer votre sélection de blocs."
+        },
+        "pt": {
+          "original": "You must be level 6 or above to change your block loadout",
+          "translation": "É preciso ter pelo menos nível 6 para trocar seus blocos."
+        },
+        "ru": {
+          "original": "You must be level 6 or above to change your block loadout",
+          "translation": "Ты не сможешь выбирать снаряжение, пока не перейдешь на 6-й уровень"
+        }
+      },
+      "text": "You must be level 6 or above to change your block loadout"
+    },
+    "lobby_block_selection": {
+      "data": {
+        "de": {
+          "original": "BLOCK SELECTION",
+          "translation": "BLOCKAUSWAHL"
+        },
+        "es": {
+          "original": "BLOCK SELECTION",
+          "translation": "ELEGIR BLOQUES"
+        },
+        "fr": {
+          "original": "BLOCK SELECTION",
+          "translation": "SÉLECTION DE BLOCS"
+        },
+        "pt": {
+          "original": "BLOCK SELECTION",
+          "translation": "SELEÇÃO DE BLOCOS"
+        },
+        "ru": {
+          "original": "BLOCK SELECTION",
+          "translation": "ВЫБОР БЛОКОВ"
+        }
+      },
+      "text": "BLOCK SELECTION"
+    },
+    "lobby_device_build_time_seconds_short": {
+      "data": {
+        "de": {
+          "original": "sec",
+          "translation": "Sek"
+        },
+        "es": {
+          "original": "sec",
+          "translation": "seg"
+        },
+        "fr": {
+          "original": "sec",
+          "translation": "s"
+        },
+        "pt": {
+          "original": "sec",
+          "translation": "seg"
+        },
+        "ru": {
+          "original": "sec",
+          "translation": "сек."
+        }
+      },
+      "text": "sec"
+    },
+    "lobby_device_tooltip_durability": {
+      "data": {
+        "de": {
+          "original": "Durability",
+          "translation": "Belastbarkeit"
+        },
+        "es": {
+          "original": "Durability",
+          "translation": "Durabilidad"
+        },
+        "fr": {
+          "original": "Durability",
+          "translation": "Résistance"
+        },
+        "pt": {
+          "original": "Durability",
+          "translation": "Durabilidade"
+        },
+        "ru": {
+          "original": "Durability",
+          "translation": "Прочность"
+        }
+      },
+      "text": "Durability"
+    },
+    "lobby_device_tooltip_resource_cost": {
+      "data": {
+        "de": {
+          "original": "Resource Cost",
+          "translation": "Baukosten"
+        },
+        "es": {
+          "original": "Resource Cost",
+          "translation": "Costo"
+        },
+        "fr": {
+          "original": "Resource Cost",
+          "translation": "Coût en ressources"
+        },
+        "pt": {
+          "original": "Resource Cost",
+          "translation": "Custo de Recurso"
+        },
+        "ru": {
+          "original": "Resource Cost",
+          "translation": "Стоимость ресурсов"
+        }
+      },
+      "text": "Resource Cost"
+    },
+    "lobby_device_tooltip_time_to_build": {
+      "data": {
+        "de": {
+          "original": "Build Time",
+          "translation": "Bauphase"
+        },
+        "es": {
+          "original": "Build Time",
+          "translation": "Tiempo de construcción"
+        },
+        "fr": {
+          "original": "Build Time",
+          "translation": "Temps de construction"
+        },
+        "pt": {
+          "original": "Build Time",
+          "translation": "Tempo de Construção"
+        },
+        "ru": {
+          "original": "Build Time",
+          "translation": "Время строительства"
+        }
+      },
+      "text": "Build Time"
+    },
+    "lobby_header_blocks": {
+      "data": {
+        "de": {
+          "original": "SELECT YOUR BLOCKS",
+          "translation": "WÄHL DEINE BLÖCKE"
+        },
+        "es": {
+          "original": "SELECT YOUR BLOCKS",
+          "translation": "ELIGE TUS BLOQUES"
+        },
+        "fr": {
+          "original": "SELECT YOUR BLOCKS",
+          "translation": "SÉLECTIONNEZ VOS BLOCS"
+        },
+        "pt": {
+          "original": "SELECT YOUR BLOCKS",
+          "translation": "SELECIONE SEUS BLOCOS"
+        },
+        "ru": {
+          "original": "SELECT YOUR BLOCKS",
+          "translation": "ВЫБЕРИ БЛОКИ"
+        }
+      },
+      "text": "SELECT YOUR BLOCKS"
+    },
+    "lobby_header_caharacter": {
+      "data": {
+        "de": {
+          "original": "PICK YOUR HERO",
+          "translation": "WÄHL DEINEN HELDEN"
+        },
+        "es": {
+          "original": "PICK YOUR HERO",
+          "translation": "ELIGE TU PERSONAJE"
+        },
+        "fr": {
+          "original": "PICK YOUR HERO",
+          "translation": "SÉLECTIONNEZ UN HÉROS"
+        },
+        "pt": {
+          "original": "PICK YOUR HERO",
+          "translation": "ESCOLHA SEU HERÓI"
+        },
+        "ru": {
+          "original": "PICK YOUR HERO",
+          "translation": "ВЫБЕРИ ГЕРОЯ"
+        }
+      },
+      "text": "PICK YOUR HERO"
+    },
+    "lobby_header_locked": {
+      "data": {
+        "de": {
+          "original": "GOOD LUCK! HAVE FUN!",
+          "translation": "VIEL GLÜCK UND VIEL SPASS!"
+        },
+        "es": {
+          "original": "GOOD LUCK! HAVE FUN!",
+          "translation": "¡DIVIÉRTETE!"
+        },
+        "fr": {
+          "original": "GOOD LUCK! HAVE FUN!",
+          "translation": "BONNE CHANCE ! AMUSEZ-VOUS BIEN !"
+        },
+        "pt": {
+          "original": "GOOD LUCK! HAVE FUN!",
+          "translation": "BOA SORTE! DIVIRTA-SE!"
+        },
+        "ru": {
+          "original": "GOOD LUCK! HAVE FUN!",
+          "translation": "УДАЧИ! ВЕСЕЛИСЬ!"
+        }
+      },
+      "text": "GOOD LUCK! HAVE FUN!"
+    },
+    "lobby_header_perks": {
+      "data": {
+        "de": {
+          "original": "Select your perks",
+          "translation": "Wähl deine Boni"
+        },
+        "es": {
+          "original": "Select your perks",
+          "translation": "Elige tus extras"
+        },
+        "fr": {
+          "original": "Select your perks",
+          "translation": "Sélectionnez vos atouts"
+        },
+        "pt": {
+          "original": "Select your perks",
+          "translation": "Selecione suas vantagens"
+        },
+        "ru": {
+          "original": "Select your perks",
+          "translation": "Выбор особых навыков"
+        }
+      },
+      "text": "Select your perks"
+    },
+    "lobby_header_skin": {
+      "data": {
+        "de": {
+          "original": "CHOOSE YOUR SKIN",
+          "translation": "WÄHL DEIN AUSSEHEN"
+        },
+        "es": {
+          "original": "CHOOSE YOUR SKIN",
+          "translation": "ELIGE TU ASPECTO"
+        },
+        "fr": {
+          "original": "CHOOSE YOUR SKIN",
+          "translation": "CHOISISSEZ UNE APPARENCE"
+        },
+        "pt": {
+          "original": "CHOOSE YOUR SKIN",
+          "translation": "SELECIONE SEU VISUAL"
+        },
+        "ru": {
+          "original": "CHOOSE YOUR SKIN",
+          "translation": "ВЫБЕРИ ВНЕШНОСТЬ"
+        }
+      },
+      "text": "CHOOSE YOUR SKIN"
+    },
+    "lobby_hero_class_assassins": {
+      "data": {
+        "de": {
+          "original": "Skill",
+          "translation": "Profi"
+        },
+        "es": {
+          "original": "Skill",
+          "translation": "Destreza"
+        },
+        "fr": {
+          "original": "Skill",
+          "translation": "Experts"
+        },
+        "pt": {
+          "original": "Skill",
+          "translation": "Habilidade"
+        },
+        "ru": {
+          "original": "Skill",
+          "translation": "Умение"
+        }
+      },
+      "text": "Skill"
+    },
+    "lobby_hero_class_attackers": {
+      "data": {
+        "de": {
+          "original": "Brawn",
+          "translation": "Kraftpaket"
+        },
+        "es": {
+          "original": "Brawn",
+          "translation": "Fuerza"
+        },
+        "fr": {
+          "original": "Brawn",
+          "translation": "Muscles"
+        },
+        "pt": {
+          "original": "Brawn",
+          "translation": "Força"
+        },
+        "ru": {
+          "original": "Brawn",
+          "translation": "Сила"
+        }
+      },
+      "text": "Brawn"
+    },
+    "lobby_hero_class_defenders": {
+      "data": {
+        "de": {
+          "original": "Brains",
+          "translation": "Genie"
+        },
+        "es": {
+          "original": "Brains",
+          "translation": "Inteligencia"
+        },
+        "fr": {
+          "original": "Brains",
+          "translation": "Cerveaux"
+        },
+        "pt": {
+          "original": "Brains",
+          "translation": "Mente"
+        },
+        "ru": {
+          "original": "Brains",
+          "translation": "Голова"
+        }
+      },
+      "text": "Brains"
+    },
+    "lobby_lock_in": {
+      "data": {
+        "de": {
+          "original": "BLOCK IN",
+          "translation": "EINBLOCKEN"
+        },
+        "es": {
+          "original": "BLOCK IN",
+          "translation": "ACEPTAR"
+        },
+        "fr": {
+          "original": "BLOCK IN",
+          "translation": "VALIDER "
+        },
+        "pt": {
+          "original": "BLOCK IN",
+          "translation": "CONFIRMAR "
+        },
+        "ru": {
+          "original": "BLOCK IN",
+          "translation": "ПОДТВЕРДИТЬ"
+        }
+      },
+      "text": "BLOCK IN"
+    },
+    "lobby_locked_in": {
+      "data": {
+        "de": {
+          "original": "BLOCKED IN! ",
+          "translation": "EINGEBLOCKT! "
+        },
+        "es": {
+          "original": "BLOCKED IN! ",
+          "translation": "CONFIRMADO"
+        },
+        "fr": {
+          "original": "BLOCKED IN! ",
+          "translation": "CONFIRMÉ !"
+        },
+        "pt": {
+          "original": "BLOCKED IN! ",
+          "translation": "CONFIRMADO! "
+        },
+        "ru": {
+          "original": "BLOCKED IN! ",
+          "translation": "ВПЕРЕД!"
+        }
+      },
+      "text": "BLOCKED IN! "
+    },
+    "lobby_mute_all": {
+      "data": {
+        "de": {
+          "original": "Mute all",
+          "translation": "Alle stumm"
+        },
+        "es": {
+          "original": "Mute all",
+          "translation": "Silenciar"
+        },
+        "fr": {
+          "original": "Mute all",
+          "translation": "Désac. voix"
+        },
+        "pt": {
+          "original": "Mute all",
+          "translation": "Mudo"
+        },
+        "ru": {
+          "original": "Mute all",
+          "translation": "Заглушить"
+        }
+      },
+      "text": "Mute all"
+    },
+    "lobby_perk_equip": {
+      "data": {
+        "de": {
+          "original": "Equip",
+          "translation": "Ausrüsten"
+        },
+        "es": {
+          "original": "Equip",
+          "translation": "Equipar"
+        },
+        "fr": {
+          "original": "Equip",
+          "translation": "Équiper"
+        },
+        "pt": {
+          "original": "Equip",
+          "translation": "Equipar"
+        },
+        "ru": {
+          "original": "Equip",
+          "translation": "Взять"
+        }
+      },
+      "text": "Equip"
+    },
+    "lobby_perk_have_no": {
+      "data": {
+        "de": {
+          "original": "You have no perks equipped",
+          "translation": "Du hast noch keine Boni ausgerüstet."
+        },
+        "es": {
+          "original": "You have no perks equipped",
+          "translation": "No equipaste ningún extra"
+        },
+        "fr": {
+          "original": "You have no perks equipped",
+          "translation": "Vous n'avez équipé aucun atout."
+        },
+        "pt": {
+          "original": "You have no perks equipped",
+          "translation": "Você não tem nenhuma vantagem equipada"
+        },
+        "ru": {
+          "original": "You have no perks equipped",
+          "translation": "Навыки не выбраны"
+        }
+      },
+      "text": "You have no perks equipped"
+    },
+    "lobby_perk_remove": {
+      "data": {
+        "de": {
+          "original": "Remove",
+          "translation": "Entfernen"
+        },
+        "es": {
+          "original": "Remove",
+          "translation": "Quitar"
+        },
+        "fr": {
+          "original": "Remove",
+          "translation": "Supprimer"
+        },
+        "pt": {
+          "original": "Remove",
+          "translation": "Remover"
+        },
+        "ru": {
+          "original": "Remove",
+          "translation": "Удалить"
+        }
+      },
+      "text": "Remove"
+    },
+    "lobby_perk_select": {
+      "data": {
+        "de": {
+          "original": "Click to select your perk",
+          "translation": "Klick, um deinen Bonus auszuwählen."
+        },
+        "es": {
+          "original": "Click to select your perk",
+          "translation": "Haz clic para elegir los extras"
+        },
+        "fr": {
+          "original": "Click to select your perk",
+          "translation": "Sélectionnez vos atouts"
+        },
+        "pt": {
+          "original": "Click to select your perk",
+          "translation": "Clique para selecionar sua vantagem"
+        },
+        "ru": {
+          "original": "Click to select your perk",
+          "translation": "Выберите особый навык"
+        }
+      },
+      "text": "Click to select your perk"
+    },
+    "lobby_perks_defensive": {
+      "data": {
+        "de": {
+          "original": "Defensive",
+          "translation": "Defensive"
+        },
+        "es": {
+          "original": "Defensive",
+          "translation": "De defensa"
+        },
+        "fr": {
+          "original": "Defensive",
+          "translation": "Défensif"
+        },
+        "pt": {
+          "original": "Defensive",
+          "translation": "Defensivas"
+        },
+        "ru": {
+          "original": "Defensive",
+          "translation": "Оборона"
+        }
+      },
+      "text": "Defensive"
+    },
+    "lobby_perks_done": {
+      "data": {
+        "de": {
+          "original": "Done",
+          "translation": "Fertig"
+        },
+        "es": {
+          "original": "Done",
+          "translation": "Aceptar"
+        },
+        "fr": {
+          "original": "Done",
+          "translation": "Confirmer"
+        },
+        "pt": {
+          "original": "Done",
+          "translation": "OK"
+        },
+        "ru": {
+          "original": "Done",
+          "translation": "Готово"
+        }
+      },
+      "text": "Done"
+    },
+    "lobby_perks_hero": {
+      "data": {
+        "de": {
+          "original": "Hero",
+          "translation": "Held"
+        },
+        "es": {
+          "original": "Hero",
+          "translation": "De personaje"
+        },
+        "fr": {
+          "original": "Hero",
+          "translation": "Héros "
+        },
+        "pt": {
+          "original": "Hero",
+          "translation": "Herói"
+        },
+        "ru": {
+          "original": "Hero",
+          "translation": "Герой"
+        }
+      },
+      "text": "Hero"
+    },
+    "lobby_perks_offensive": {
+      "data": {
+        "de": {
+          "original": "Offensive",
+          "translation": "Offensive"
+        },
+        "es": {
+          "original": "Offensive",
+          "translation": "De ataque"
+        },
+        "fr": {
+          "original": "Offensive",
+          "translation": "Offensif"
+        },
+        "pt": {
+          "original": "Offensive",
+          "translation": "Ofensivas"
+        },
+        "ru": {
+          "original": "Offensive",
+          "translation": "Атака"
+        }
+      },
+      "text": "Offensive"
+    },
+    "lobby_premium_skin": {
+      "data": {
+        "de": {
+          "original": "BUY IN STEAM STORE",
+          "translation": "AUF STEAM KAUFEN"
+        },
+        "es": {
+          "original": "BUY IN STEAM STORE",
+          "translation": "COMPRAR EN LA TIENDA DE STEAM"
+        },
+        "fr": {
+          "original": "BUY IN STEAM STORE",
+          "translation": "ACHETER SUR STEAM"
+        },
+        "pt": {
+          "original": "BUY IN STEAM STORE",
+          "translation": "COMPRE NA LOJA DO STEAM"
+        },
+        "ru": {
+          "original": "BUY IN STEAM STORE",
+          "translation": "КУПИТЬ В МАГАЗИНЕ STEAM"
+        }
+      },
+      "text": "BUY IN STEAM STORE"
+    },
+    "lobby_recommend_blocks": {
+      "data": {
+        "de": {
+          "original": "RECOMMEND BLOCKS",
+          "translation": "EMPFOHLENE BLÖCKE"
+        },
+        "es": {
+          "original": "RECOMMEND BLOCKS",
+          "translation": "BLOQUES SUGERIDOS"
+        },
+        "fr": {
+          "original": "RECOMMEND BLOCKS",
+          "translation": "BLOCS CONSEILLÉS"
+        },
+        "pt": {
+          "original": "RECOMMEND BLOCKS",
+          "translation": "SUGERIR BLOCOS"
+        },
+        "ru": {
+          "original": "RECOMMEND BLOCKS",
+          "translation": "РЕКОМЕНДУЕМЫЕ БЛОКИ"
+        }
+      },
+      "text": "RECOMMEND BLOCKS"
+    },
+    "lobby_role_attack": {
+      "data": {
+        "de": {
+          "original": "Attack",
+          "translation": "Angriff"
+        },
+        "es": {
+          "original": "Attack",
+          "translation": "Atacaré"
+        },
+        "fr": {
+          "original": "Attack",
+          "translation": "Offensif"
+        },
+        "pt": {
+          "original": "Attack",
+          "translation": "Atacar"
+        },
+        "ru": {
+          "original": "Attack",
+          "translation": "Атака"
+        }
+      },
+      "text": "Attack"
+    },
+    "lobby_role_defend": {
+      "data": {
+        "de": {
+          "original": "Defend",
+          "translation": "Verteidigung"
+        },
+        "es": {
+          "original": "Defend",
+          "translation": "Defenderé"
+        },
+        "fr": {
+          "original": "Defend",
+          "translation": "Défensif"
+        },
+        "pt": {
+          "original": "Defend",
+          "translation": "Defender"
+        },
+        "ru": {
+          "original": "Defend",
+          "translation": "Защита"
+        }
+      },
+      "text": "Defend"
+    },
+    "lobby_role_notify": {
+      "data": {
+        "de": {
+          "original": "Tell your teammates how you intend to play!",
+          "translation": "Lass dein Team wissen, wie du spielen möchtest!"
+        },
+        "es": {
+          "original": "Tell your teammates how you intend to play!",
+          "translation": "¿En qué posición prefieres jugar?"
+        },
+        "fr": {
+          "original": "Tell your teammates how you intend to play!",
+          "translation": "Indiquez à vos coéquipiers comment vous souhaitez jouer !"
+        },
+        "pt": {
+          "original": "Tell your teammates how you intend to play!",
+          "translation": "Diga a seus companheiros de equipe como pretende jogar!"
+        },
+        "ru": {
+          "original": "Tell your teammates how you intend to play!",
+          "translation": "Пусть твои товарищи знают, какую задачу ты выполняешь. "
+        }
+      },
+      "text": "Tell your teammates how you intend to play!"
+    },
+    "lobby_selected_blocks": {
+      "data": {
+        "de": {
+          "original": "SELECTED BLOCKS",
+          "translation": "AUSGEWÄHLTE BLÖCKE"
+        },
+        "es": {
+          "original": "SELECTED BLOCKS",
+          "translation": "BLOQUES ELEGIDOS"
+        },
+        "fr": {
+          "original": "SELECTED BLOCKS",
+          "translation": "BLOCS SÉLECTIONNÉS"
+        },
+        "pt": {
+          "original": "SELECTED BLOCKS",
+          "translation": "BLOCOS SELECIONADOS"
+        },
+        "ru": {
+          "original": "SELECTED BLOCKS",
+          "translation": "ВЫБРАННЫЕ БЛОКИ"
+        }
+      },
+      "text": "SELECTED BLOCKS"
+    },
+    "lobby_skin_requires_level": {
+      "data": {
+        "de": {
+          "original": "REQUIRES HERO LEVEL",
+          "translation": "ERFORDERT HELD AUF STUFE"
+        },
+        "es": {
+          "original": "REQUIRES HERO LEVEL",
+          "translation": "REQUIERE NIVEL DE PERSONAJE"
+        },
+        "fr": {
+          "original": "REQUIRES HERO LEVEL",
+          "translation": "HÉROS DE NIVEAU"
+        },
+        "pt": {
+          "original": "REQUIRES HERO LEVEL",
+          "translation": "REQUER HERÓI DE NÍVEL"
+        },
+        "ru": {
+          "original": "REQUIRES HERO LEVEL",
+          "translation": "ТРЕБУЕМЫЙ УРОВЕНЬ ГЕРОЯ"
+        }
+      },
+      "text": "REQUIRES HERO LEVEL"
+    },
+    "lobby_tab_next": {
+      "data": {
+        "de": {
+          "original": "NEXT",
+          "translation": "WEITER"
+        },
+        "es": {
+          "original": "NEXT",
+          "translation": "SIGUIENTE"
+        },
+        "fr": {
+          "original": "NEXT",
+          "translation": "SUIVANT"
+        },
+        "pt": {
+          "original": "NEXT",
+          "translation": "PRÓXIMA"
+        },
+        "ru": {
+          "original": "NEXT",
+          "translation": "СЛЕД."
+        }
+      },
+      "text": "NEXT"
+    },
+    "lobby_tab_role": {
+      "data": {
+        "de": {
+          "original": "What do you want to do?",
+          "translation": "Was möchtest du tun?"
+        },
+        "es": {
+          "original": "What do you want to do?",
+          "translation": "¿Que quieres hacer?"
+        },
+        "fr": {
+          "original": "What do you want to do?",
+          "translation": "Que voulez-vous faire ?"
+        },
+        "pt": {
+          "original": "What do you want to do?",
+          "translation": "O que você deseja fazer?"
+        },
+        "ru": {
+          "original": "What do you want to do?",
+          "translation": "Что дальше?"
+        }
+      },
+      "text": "What do you want to do?"
+    },
+    "lobby_team_1": {
+      "data": {
+        "de": {
+          "original": "TEAM PURPLE",
+          "translation": "TEAM PURPUR"
+        },
+        "es": {
+          "original": "TEAM PURPLE",
+          "translation": "EQUIPO PÚRPURA"
+        },
+        "fr": {
+          "original": "TEAM PURPLE",
+          "translation": "ÉQUIPE VIOLETTE"
+        },
+        "pt": {
+          "original": "TEAM PURPLE",
+          "translation": "EQUIPE ROXA"
+        },
+        "ru": {
+          "original": "TEAM PURPLE",
+          "translation": "ФИОЛЕТОВАЯ КОМАНДА"
+        }
+      },
+      "text": "TEAM PURPLE"
+    },
+    "lobby_team_2": {
+      "data": {
+        "de": {
+          "original": "TEAM YELLOW",
+          "translation": "TEAM GELB"
+        },
+        "es": {
+          "original": "TEAM YELLOW",
+          "translation": "EQUIPO AMARILLO"
+        },
+        "fr": {
+          "original": "TEAM YELLOW",
+          "translation": "ÉQUIPE JAUNE"
+        },
+        "pt": {
+          "original": "TEAM YELLOW",
+          "translation": "EQUIPE AMARELA"
+        },
+        "ru": {
+          "original": "TEAM YELLOW",
+          "translation": "ЖЕЛТАЯ КОМАНДА"
+        }
+      },
+      "text": "TEAM YELLOW"
+    },
+    "lobby_team_composition_caption": {
+      "data": {
+        "de": {
+          "original": "Team composition may be unbalanced",
+          "translation": "Teamaufstellung könnte unausgeglichen sein"
+        },
+        "es": {
+          "original": "Team composition may be unbalanced",
+          "translation": "Es posible que la distribución de tu equipo no sea equilibrada"
+        },
+        "fr": {
+          "original": "Team composition may be unbalanced",
+          "translation": "La composition de l'équipe peut être déséquilibrée"
+        },
+        "pt": {
+          "original": "Team composition may be unbalanced",
+          "translation": "A composição da equipe pode ser desequilibrada"
+        },
+        "ru": {
+          "original": "Team composition may be unbalanced",
+          "translation": "Возможно, состав команды не сбалансирован"
+        }
+      },
+      "text": "Team composition may be unbalanced"
+    },
+    "lobby_team_composition_excess_same_role": {
+      "data": {
+        "de": {
+          "original": "Your team has [HEROES_NUMBER] [ROLE] Heroes.",
+          "translation": "Dein Team hat [HEROES_NUMBER] [ROLE]-Helden."
+        },
+        "es": {
+          "original": "Your team has [HEROES_NUMBER] [ROLE] Heroes.",
+          "translation": "Tu equipo tiene [HEROES_NUMBER] personajes de clase [ROLE]"
+        },
+        "fr": {
+          "original": "Your team has [HEROES_NUMBER] [ROLE] Heroes.",
+          "translation": "Votre équipe compte [HEROES_NUMBER] héros de catégorie [ROLE]."
+        },
+        "pt": {
+          "original": "Your team has [HEROES_NUMBER] [ROLE] Heroes.",
+          "translation": "Sua equipe tem [HEROES_NUMBER] heróis de [ROLE]."
+        },
+        "ru": {
+          "original": "Your team has [HEROES_NUMBER] [ROLE] Heroes.",
+          "translation": "Число героев с ролью [ROLE] в твоей команде — [HEROES_NUMBER]."
+        }
+      },
+      "text": "Your team has [HEROES_NUMBER] [ROLE] Heroes."
+    },
+    "lobby_team_composition_no_role_1": {
+      "data": {
+        "de": {
+          "original": "Your team has no [ROLE1] Heroes.",
+          "translation": "Dein Team hat keine [ROLE1]-Helden."
+        },
+        "es": {
+          "original": "Your team has no [ROLE1] Heroes.",
+          "translation": "Tu equipo no tiene personajes de clase [ROLE1]"
+        },
+        "fr": {
+          "original": "Your team has no [ROLE1] Heroes.",
+          "translation": "Votre équipe n'a aucun héros de catégorie [ROLE1]."
+        },
+        "pt": {
+          "original": "Your team has no [ROLE1] Heroes.",
+          "translation": "Sua equipe não tem heróis de [ROLE1]."
+        },
+        "ru": {
+          "original": "Your team has no [ROLE1] Heroes.",
+          "translation": "В твоей команде нет героев с ролью [ROLE1]."
+        }
+      },
+      "text": "Your team has no [ROLE1] Heroes."
+    },
+    "lobby_team_composition_no_role_2": {
+      "data": {
+        "de": {
+          "original": "Your team has no [ROLE1] or [ROLE2] Heroes.",
+          "translation": "Dein Team hat keine [ROLE1]- oder [ROLE2]-Helden."
+        },
+        "es": {
+          "original": "Your team has no [ROLE1] or [ROLE2] Heroes.",
+          "translation": "Tu equipo no tiene personajes de clase [ROLE1] ni [ROLE2]"
+        },
+        "fr": {
+          "original": "Your team has no [ROLE1] or [ROLE2] Heroes.",
+          "translation": "Votre équipe n'a aucun héros de catégorie [ROLE1] ou [ROLE2]."
+        },
+        "pt": {
+          "original": "Your team has no [ROLE1] or [ROLE2] Heroes.",
+          "translation": "Sua equipe não tem heróis de [ROLE1] ou [ROLE2]."
+        },
+        "ru": {
+          "original": "Your team has no [ROLE1] or [ROLE2] Heroes.",
+          "translation": "В твоей команде нет героев с ролью [ROLE1] или [ROLE2]."
+        }
+      },
+      "text": "Your team has no [ROLE1] or [ROLE2] Heroes."
+    },
+    "lobby_time_left": {
+      "data": {
+        "de": {
+          "original": "TIME LEFT",
+          "translation": "ÜBRIGE ZEIT"
+        },
+        "es": {
+          "original": "TIME LEFT",
+          "translation": "TIEMPO RESTANTE"
+        },
+        "fr": {
+          "original": "TIME LEFT",
+          "translation": "TEMPS RESTANT"
+        },
+        "pt": {
+          "original": "TIME LEFT",
+          "translation": "TEMPO RESTANTE"
+        },
+        "ru": {
+          "original": "TIME LEFT",
+          "translation": "ОСТАЛОСЬ ВРЕМЕНИ"
+        }
+      },
+      "text": "TIME LEFT"
+    },
+    "lobby_tooltip_active_ability": {
+      "data": {
+        "de": {
+          "original": "Active Ability",
+          "translation": "Aktive Fähigkeit"
+        },
+        "es": {
+          "original": "Active Ability",
+          "translation": "Destreza activa"
+        },
+        "fr": {
+          "original": "Active Ability",
+          "translation": "Capacité active"
+        },
+        "pt": {
+          "original": "Active Ability",
+          "translation": "Habilidade Ativa"
+        },
+        "ru": {
+          "original": "Active Ability",
+          "translation": "Активная способность"
+        }
+      },
+      "text": "Active Ability"
+    },
+    "lobby_tooltip_digging_tool": {
+      "data": {
+        "de": {
+          "original": "Digging Tool",
+          "translation": "Grabwerkzeug"
+        },
+        "es": {
+          "original": "Digging Tool",
+          "translation": "Herramienta"
+        },
+        "fr": {
+          "original": "Digging Tool",
+          "translation": "Outil d'excavation"
+        },
+        "pt": {
+          "original": "Digging Tool",
+          "translation": "Ferramenta de Escavação"
+        },
+        "ru": {
+          "original": "Digging Tool",
+          "translation": "Инструмент для копания"
+        }
+      },
+      "text": "Digging Tool"
+    },
+    "lobby_tooltip_hero_block": {
+      "data": {
+        "de": {
+          "original": "Hero Block",
+          "translation": "Heldenblock"
+        },
+        "es": {
+          "original": "Hero Block",
+          "translation": "Bloque del personaje"
+        },
+        "fr": {
+          "original": "Hero Block",
+          "translation": "Bloc spécial"
+        },
+        "pt": {
+          "original": "Hero Block",
+          "translation": "Bloco de Herói"
+        },
+        "ru": {
+          "original": "Hero Block",
+          "translation": "Особый блок"
+        }
+      },
+      "text": "Hero Block"
+    },
+    "lobby_tooltip_hero_limitation": {
+      "data": {
+        "de": {
+          "original": "Role or Hero has already been selected by the maximum number of players allowed for this game mode.",
+          "translation": "Rolle oder Held wurden bereits von der maximal erlaubten Anzahl an Spielern für diesen Spielmodus gewählt."
+        },
+        "es": {
+          "original": "Role or Hero has already been selected by the maximum number of players allowed for this game mode.",
+          "translation": "Esta clase de personaje ya fue elegida por la cantidad máxima de jugadores permitida en este modo de juego."
+        },
+        "fr": {
+          "original": "Role or Hero has already been selected by the maximum number of players allowed for this game mode.",
+          "translation": "Ce rôle ou héros a été sélectionné par le nombre maximal de joueurs autorisé pour ce mode de jeu."
+        },
+        "pt": {
+          "original": "Role or Hero has already been selected by the maximum number of players allowed for this game mode.",
+          "translation": "A função ou o herói já foi selecionado pelo número máximo de jogadores permitido neste modo de jogo."
+        },
+        "ru": {
+          "original": "Role or Hero has already been selected by the maximum number of players allowed for this game mode.",
+          "translation": "Этого героя уже выбрало максимально возможное в данном режиме игры число игроков."
+        }
+      },
+      "text": "Role or Hero has already been selected by the maximum number of players allowed for this game mode."
+    },
+    "lobby_tooltip_on_free_rotation": {
+      "data": {
+        "de": {
+          "original": "Hero currently on free rotation",
+          "translation": "Gratis spielbarer Held"
+        },
+        "es": {
+          "original": "Hero currently on free rotation",
+          "translation": "Personaje gratuito actual"
+        },
+        "fr": {
+          "original": "Hero currently on free rotation",
+          "translation": "Héros actuellement disponible en rotation gratuite"
+        },
+        "pt": {
+          "original": "Hero currently on free rotation",
+          "translation": "Herói grátis hoje"
+        },
+        "ru": {
+          "original": "Hero currently on free rotation",
+          "translation": "Сейчас в бесплатных героях"
+        }
+      },
+      "text": "Hero currently on free rotation"
+    },
+    "lobby_tooltip_on_free_rotation_with_level": {
+      "data": {
+        "de": {
+          "original": "Free rotation slot unlocked at Player Level [PLAYER_LEVEL]",
+          "translation": "Weiterer gratis spielbarer Held freigeschaltet auf Stufe [PLAYER_LEVEL]"
+        },
+        "es": {
+          "original": "Free rotation slot unlocked at Player Level [PLAYER_LEVEL]",
+          "translation": "El acceso al personaje gratuito se habilita en el nivel de jugador [PLAYER_LEVEL]"
+        },
+        "fr": {
+          "original": "Free rotation slot unlocked at Player Level [PLAYER_LEVEL]",
+          "translation": "Emplacement de rotation gratuite débloquée au niveau [PLAYER_LEVEL]"
+        },
+        "pt": {
+          "original": "Free rotation slot unlocked at Player Level [PLAYER_LEVEL]",
+          "translation": "Espaço de herói grátis desbloqueado no Nível do Jogador [PLAYER_LEVEL]"
+        },
+        "ru": {
+          "original": "Free rotation slot unlocked at Player Level [PLAYER_LEVEL]",
+          "translation": "Ячейка бесплатного героя откроется на [PLAYER_LEVEL]-м уровне игрока"
+        }
+      },
+      "text": "Free rotation slot unlocked at Player Level [PLAYER_LEVEL]"
+    },
+    "lobby_tooltip_passive_ability": {
+      "data": {
+        "de": {
+          "original": "Passive Ability",
+          "translation": "Passive Fähigkeit"
+        },
+        "es": {
+          "original": "Passive Ability",
+          "translation": "Destreza pasiva"
+        },
+        "fr": {
+          "original": "Passive Ability",
+          "translation": "Capacité passive"
+        },
+        "pt": {
+          "original": "Passive Ability",
+          "translation": "Habilidade Passiva"
+        },
+        "ru": {
+          "original": "Passive Ability",
+          "translation": "Пассивная способность"
+        }
+      },
+      "text": "Passive Ability"
+    },
+    "lobby_tooltip_primary_weapon": {
+      "data": {
+        "de": {
+          "original": "Primary Weapon",
+          "translation": "Hauptwaffe"
+        },
+        "es": {
+          "original": "Primary Weapon",
+          "translation": "Arma principal"
+        },
+        "fr": {
+          "original": "Primary Weapon",
+          "translation": "Arme principale"
+        },
+        "pt": {
+          "original": "Primary Weapon",
+          "translation": "Arma Primária"
+        },
+        "ru": {
+          "original": "Primary Weapon",
+          "translation": "Основное оружие"
+        }
+      },
+      "text": "Primary Weapon"
+    },
+    "lobby_tooltip_secondary_weapon": {
+      "data": {
+        "de": {
+          "original": "Secondary Weapon",
+          "translation": "Zweitwaffe"
+        },
+        "es": {
+          "original": "Secondary Weapon",
+          "translation": "Arma secundaria"
+        },
+        "fr": {
+          "original": "Secondary Weapon",
+          "translation": "Arme secondaire"
+        },
+        "pt": {
+          "original": "Secondary Weapon",
+          "translation": "Arma Secundária"
+        },
+        "ru": {
+          "original": "Secondary Weapon",
+          "translation": "Дополнительное оружие"
+        }
+      },
+      "text": "Secondary Weapon"
+    },
+    "max_health": {
+      "data": {
+        "de": {
+          "original": "Durability",
+          "translation": "Belastbarkeit"
+        },
+        "es": {
+          "original": "Durability",
+          "translation": "Durabilidad"
+        },
+        "fr": {
+          "original": "Durability",
+          "translation": "Résistance"
+        },
+        "pt": {
+          "original": "Durability",
+          "translation": "Durabilidade"
+        },
+        "ru": {
+          "original": "Durability",
+          "translation": "Прочность"
+        }
+      },
+      "text": "Durability"
+    },
+    "move_speed": {
+      "data": {
+        "de": {
+          "original": "Movement Speed",
+          "translation": "Bewegungstempo"
+        },
+        "es": {
+          "original": "Movement Speed",
+          "translation": "Velocidad de desplazamiento"
+        },
+        "fr": {
+          "original": "Movement Speed",
+          "translation": "Vitesse de déplacement"
+        },
+        "pt": {
+          "original": "Movement Speed",
+          "translation": "Velocidade de Movimento"
+        },
+        "ru": {
+          "original": "Movement Speed",
+          "translation": "Скорость передвижения"
+        }
+      },
+      "text": "Movement Speed"
+    },
+    "player_damage": {
+      "data": {
+        "de": {
+          "original": "Damage on Heroes",
+          "translation": "Schaden bei Helden"
+        },
+        "es": {
+          "original": "Damage on Heroes",
+          "translation": "Daño a personajes"
+        },
+        "fr": {
+          "original": "Damage on Heroes",
+          "translation": "Dégâts infligés aux héros"
+        },
+        "pt": {
+          "original": "Damage on Heroes",
+          "translation": "Dano nos Heróis"
+        },
+        "ru": {
+          "original": "Damage on Heroes",
+          "translation": "Урон по героям"
+        }
+      },
+      "text": "Damage on Heroes"
+    },
+    "player_reward": {
+      "data": {
+        "de": {
+          "original": "Brick Reward",
+          "translation": "Bausteinbelohnung"
+        },
+        "es": {
+          "original": "Brick Reward",
+          "translation": "Recompensa de cubos"
+        },
+        "fr": {
+          "original": "Brick Reward",
+          "translation": "Gain de briques"
+        },
+        "pt": {
+          "original": "Brick Reward",
+          "translation": "Recompensa do Tijolo"
+        },
+        "ru": {
+          "original": "Brick Reward",
+          "translation": "Кирпич в награду"
+        }
+      },
+      "text": "Brick Reward"
+    },
+    "poison_damage": {
+      "data": {
+        "de": {
+          "original": "Poison Damage",
+          "translation": "Giftschaden"
+        },
+        "es": {
+          "original": "Poison Damage",
+          "translation": "Daño de veneno"
+        },
+        "fr": {
+          "original": "Poison Damage",
+          "translation": "Dégâts de poison"
+        },
+        "pt": {
+          "original": "Poison Damage",
+          "translation": "Dano de Veneno"
+        },
+        "ru": {
+          "original": "Poison Damage",
+          "translation": "Урон от яда"
+        }
+      },
+      "text": "Poison Damage"
+    },
+    "poison_duration": {
+      "data": {
+        "de": {
+          "original": "Poison Duration",
+          "translation": "Giftdauer"
+        },
+        "es": {
+          "original": "Poison Duration",
+          "translation": "Duración de veneno"
+        },
+        "fr": {
+          "original": "Poison Duration",
+          "translation": "Durée d'effet du poison"
+        },
+        "pt": {
+          "original": "Poison Duration",
+          "translation": "Duração do Veneno"
+        },
+        "ru": {
+          "original": "Poison Duration",
+          "translation": "Длительность отравления"
+        }
+      },
+      "text": "Poison Duration"
+    },
+    "propagation_range": {
+      "data": {
+        "de": {
+          "original": "Propagation Range",
+          "translation": "Ausbreitungsreichweite"
+        },
+        "es": {
+          "original": "Propagation Range",
+          "translation": "Rango de propagación"
+        },
+        "fr": {
+          "original": "Propagation Range",
+          "translation": "Zone de propagation"
+        },
+        "pt": {
+          "original": "Propagation Range",
+          "translation": "Alcance de Propagação"
+        },
+        "ru": {
+          "original": "Propagation Range",
+          "translation": "Дальность распространения"
+        }
+      },
+      "text": "Propagation Range"
+    },
+    "pull_radius": {
+      "data": {
+        "de": {
+          "original": "Pull Radius",
+          "translation": "Ziehradius"
+        },
+        "es": {
+          "original": "Pull Radius",
+          "translation": "Radio de atracción"
+        },
+        "fr": {
+          "original": "Pull Radius",
+          "translation": "Rayon d'attraction"
+        },
+        "pt": {
+          "original": "Pull Radius",
+          "translation": "Raio de Tração"
+        },
+        "ru": {
+          "original": "Pull Radius",
+          "translation": "Радиус притягивания"
+        }
+      },
+      "text": "Pull Radius"
+    },
+    "range": {
+      "data": {
+        "de": {
+          "original": "Range",
+          "translation": "Reichweite"
+        },
+        "es": {
+          "original": "Range",
+          "translation": "Rango"
+        },
+        "fr": {
+          "original": "Range",
+          "translation": "Portée"
+        },
+        "pt": {
+          "original": "Range",
+          "translation": "Alcance"
+        },
+        "ru": {
+          "original": "Range",
+          "translation": "Дальность"
+        }
+      },
+      "text": "Range"
+    },
+    "resupply_radius": {
+      "data": {
+        "de": {
+          "original": "Resupply Radius",
+          "translation": "Nachschubradius"
+        },
+        "es": {
+          "original": "Resupply Radius",
+          "translation": "Radio de reabastecimiento"
+        },
+        "fr": {
+          "original": "Resupply Radius",
+          "translation": "Rayon de réapprovisionnement"
+        },
+        "pt": {
+          "original": "Resupply Radius",
+          "translation": "Raio de Reabastecer"
+        },
+        "ru": {
+          "original": "Resupply Radius",
+          "translation": "Радиус действия"
+        }
+      },
+      "text": "Resupply Radius"
+    },
+    "root_duration": {
+      "data": {
+        "de": {
+          "original": "Root Duration",
+          "translation": "Stammdauer"
+        },
+        "es": {
+          "original": "Root Duration",
+          "translation": "Duración de inmovilización"
+        },
+        "fr": {
+          "original": "Root Duration",
+          "translation": "Durée (immobilisation)"
+        },
+        "pt": {
+          "original": "Root Duration",
+          "translation": "Duração da Imobilização"
+        },
+        "ru": {
+          "original": "Root Duration",
+          "translation": "Длительность обездвиживания"
+        }
+      },
+      "text": "Root Duration"
+    },
+    "slow_duration": {
+      "data": {
+        "de": {
+          "original": "Slow Duration",
+          "translation": "Trägheitsdauer"
+        },
+        "es": {
+          "original": "Slow Duration",
+          "translation": "Duración lenta"
+        },
+        "fr": {
+          "original": "Slow Duration",
+          "translation": "Durée de ralentissement"
+        },
+        "pt": {
+          "original": "Slow Duration",
+          "translation": "Tempo de Lentidão"
+        },
+        "ru": {
+          "original": "Slow Duration",
+          "translation": "Длительность замедления"
+        }
+      },
+      "text": "Slow Duration"
+    },
+    "slow_reduction": {
+      "data": {
+        "de": {
+          "original": "Movement Reduction",
+          "translation": "Bewegungseinschränkung"
+        },
+        "es": {
+          "original": "Movement Reduction",
+          "translation": "Reducción de desplazamiento"
+        },
+        "fr": {
+          "original": "Movement Reduction",
+          "translation": "Ralentissement"
+        },
+        "pt": {
+          "original": "Movement Reduction",
+          "translation": "Redução do Movimento"
+        },
+        "ru": {
+          "original": "Movement Reduction",
+          "translation": "Снижение скорости передвижения"
+        }
+      },
+      "text": "Movement Reduction"
+    },
+    "speed": {
+      "data": {
+        "de": {
+          "original": "Speed [m/s]",
+          "translation": "Tempo [M/S]"
+        },
+        "es": {
+          "original": "Speed [m/s]",
+          "translation": "Velocidad (m/s)"
+        },
+        "fr": {
+          "original": "Speed [m/s]",
+          "translation": "Vitesse [m/s]"
+        },
+        "pt": {
+          "original": "Speed [m/s]",
+          "translation": "Velocidade [m/s]"
+        },
+        "ru": {
+          "original": "Speed [m/s]",
+          "translation": "Скорость [м/с]"
+        }
+      },
+      "text": "Speed [m/s]"
+    },
+    "splash_damage": {
+      "data": {
+        "de": {
+          "original": "Explosion Damage",
+          "translation": "Explosionsschaden"
+        },
+        "es": {
+          "original": "Explosion Damage",
+          "translation": "Daño por explosión"
+        },
+        "fr": {
+          "original": "Explosion Damage",
+          "translation": "Dégâts d'explosion"
+        },
+        "pt": {
+          "original": "Explosion Damage",
+          "translation": "Dano de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Damage",
+          "translation": "Урон от взрыва"
+        }
+      },
+      "text": "Explosion Damage"
+    },
+    "splash_damage_reduction": {
+      "data": {
+        "de": {
+          "original": "Explosion Damage Reduction",
+          "translation": "Explosionsschadenverringerung"
+        },
+        "es": {
+          "original": "Explosion Damage Reduction",
+          "translation": "Reducción de daño por explosión"
+        },
+        "fr": {
+          "original": "Explosion Damage Reduction",
+          "translation": "Réduction des dégâts d'explosion"
+        },
+        "pt": {
+          "original": "Explosion Damage Reduction",
+          "translation": "Redução de Dano de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Damage Reduction",
+          "translation": "Снижение урона от взрыва"
+        }
+      },
+      "text": "Explosion Damage Reduction"
+    },
+    "splash_resistance": {
+      "data": {
+        "de": {
+          "original": "Explosion Damage Resistance",
+          "translation": "Explosionsschadenresistenz"
+        },
+        "es": {
+          "original": "Explosion Damage Resistance",
+          "translation": "Resistencia de daño por explosión"
+        },
+        "fr": {
+          "original": "Explosion Damage Resistance",
+          "translation": "Résistance aux dégâts d'explosion"
+        },
+        "pt": {
+          "original": "Explosion Damage Resistance",
+          "translation": "Resistência a Dano de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Damage Resistance",
+          "translation": "Сопротивление урону от взрыва"
+        }
+      },
+      "text": "Explosion Damage Resistance"
+    },
+    "team_reward": {
+      "data": {
+        "de": {
+          "original": "Team Brick Reward",
+          "translation": "Team-Bausteinbelohnung"
+        },
+        "es": {
+          "original": "Team Brick Reward",
+          "translation": "Recompensa de cubos de equipo"
+        },
+        "fr": {
+          "original": "Team Brick Reward",
+          "translation": "Gain de briques (équipe)"
+        },
+        "pt": {
+          "original": "Team Brick Reward",
+          "translation": "Recompensa de Tijolo da Equipe"
+        },
+        "ru": {
+          "original": "Team Brick Reward",
+          "translation": "Кирпич в награду для команды"
+        }
+      },
+      "text": "Team Brick Reward"
+    },
+    "timeout": {
+      "data": {
+        "de": {
+          "original": "Timer",
+          "translation": "Timer"
+        },
+        "es": {
+          "original": "Timer",
+          "translation": "Cuenta regresiva"
+        },
+        "fr": {
+          "original": "Timer",
+          "translation": "Compte à rebours"
+        },
+        "pt": {
+          "original": "Timer",
+          "translation": "Tempo"
+        },
+        "ru": {
+          "original": "Timer",
+          "translation": "Таймер"
+        }
+      },
+      "text": "Timer"
+    },
+    "timeout_time": {
+      "data": {
+        "de": {
+          "original": "Timer",
+          "translation": "Timer"
+        },
+        "es": {
+          "original": "Timer",
+          "translation": "Cuenta regresiva"
+        },
+        "fr": {
+          "original": "Timer",
+          "translation": "Compte à rebours"
+        },
+        "pt": {
+          "original": "Timer",
+          "translation": "Tempo"
+        },
+        "ru": {
+          "original": "Timer",
+          "translation": "Таймер"
+        }
+      },
+      "text": "Timer"
+    },
+    "trigger_radius": {
+      "data": {
+        "de": {
+          "original": "Explosion Trigger Radius",
+          "translation": "Explosionsauslösungsradius"
+        },
+        "es": {
+          "original": "Explosion Trigger Radius",
+          "translation": "Radio de detonación de explosión"
+        },
+        "fr": {
+          "original": "Explosion Trigger Radius",
+          "translation": "Rayon d'action"
+        },
+        "pt": {
+          "original": "Explosion Trigger Radius",
+          "translation": "Raio de Ativação de Explosão"
+        },
+        "ru": {
+          "original": "Explosion Trigger Radius",
+          "translation": "Радиус срабатывания взрыва"
+        }
+      },
+      "text": "Explosion Trigger Radius"
+    },
+    "upgraded_lamp_items": {
+      "data": {
+        "de": {
+          "original": "Upgraded Lamp Items",
+          "translation": "Bessere Lampenobjekte"
+        },
+        "es": {
+          "original": "Upgraded Lamp Items",
+          "translation": "Objetos mejorados por lámpara"
+        },
+        "fr": {
+          "original": "Upgraded Lamp Items",
+          "translation": "Bonus améliorés"
+        },
+        "pt": {
+          "original": "Upgraded Lamp Items",
+          "translation": "Melhoria de Itens de Lâmpadas"
+        },
+        "ru": {
+          "original": "Upgraded Lamp Items",
+          "translation": "Улучшенные предметы светильника"
+        }
+      },
+      "text": "Upgraded Lamp Items"
+    },
+    "waste_health": {
+      "data": {
+        "de": {
+          "original": "Waste Durability",
+          "translation": "Müllhaltbarkeit"
+        },
+        "es": {
+          "original": "Waste Durability",
+          "translation": "Durabilidad de desperdicios"
+        },
+        "fr": {
+          "original": "Waste Durability",
+          "translation": "Résistance des déchets"
+        },
+        "pt": {
+          "original": "Waste Durability",
+          "translation": "Durabilidade do Lixo"
+        },
+        "ru": {
+          "original": "Waste Durability",
+          "translation": "Прочность отходов"
+        }
+      },
+      "text": "Waste Durability"
+    },
+    "waste_radius": {
+      "data": {
+        "de": {
+          "original": "Waste Dispersion Radius",
+          "translation": "Müllverteilungsradius"
+        },
+        "es": {
+          "original": "Waste Dispersion Radius",
+          "translation": "Radio de dispersión de desperdicios"
+        },
+        "fr": {
+          "original": "Waste Dispersion Radius",
+          "translation": "Zone de dispersion des déchets"
+        },
+        "pt": {
+          "original": "Waste Dispersion Radius",
+          "translation": "Raio de Dispersão do Lixo"
+        },
+        "ru": {
+          "original": "Waste Dispersion Radius",
+          "translation": "Радиус разбрасывания отходов"
+        }
+      },
+      "text": "Waste Dispersion Radius"
+    },
+    "world_damage": {
+      "data": {
+        "de": {
+          "original": "Damage on world",
+          "translation": "Schaden an der Welt"
+        },
+        "es": {
+          "original": "Damage on world",
+          "translation": "Daño al escenario"
+        },
+        "fr": {
+          "original": "Damage on world",
+          "translation": "Dégâts infligés à la carte"
+        },
+        "pt": {
+          "original": "Damage on world",
+          "translation": "Dano no mundo"
+        },
+        "ru": {
+          "original": "Damage on world",
+          "translation": "Урон по окружению"
+        }
+      },
+      "text": "Damage on world"
+    },
+    "worse_opponent_loot_item_ammo": {
+      "data": {
+        "de": {
+          "original": "Opponent Ammo Gain",
+          "translation": "Gegnerischer Munitionsgewinn"
+        },
+        "es": {
+          "original": "Opponent Ammo Gain",
+          "translation": "Ganancia de municiones de oponentes"
+        },
+        "fr": {
+          "original": "Opponent Ammo Gain",
+          "translation": "Gain de munitions (ennemi)"
+        },
+        "pt": {
+          "original": "Opponent Ammo Gain",
+          "translation": "Ganho de Munição do Oponente"
+        },
+        "ru": {
+          "original": "Opponent Ammo Gain",
+          "translation": "Приток боеприпасов противника"
+        }
+      },
+      "text": "Opponent Ammo Gain"
+    },
+    "worse_opponent_loot_item_heal": {
+      "data": {
+        "de": {
+          "original": "Opponent Regeneration Time",
+          "translation": "Gegnerische Regenerationszeit"
+        },
+        "es": {
+          "original": "Opponent Regeneration Time",
+          "translation": "Tiempo de regeneración de oponentes"
+        },
+        "fr": {
+          "original": "Opponent Regeneration Time",
+          "translation": "Temps de régénération (ennemi)"
+        },
+        "pt": {
+          "original": "Opponent Regeneration Time",
+          "translation": "Tempo de Regeneração do Oponente"
+        },
+        "ru": {
+          "original": "Opponent Regeneration Time",
+          "translation": "Время восстановления для противника"
+        }
+      },
+      "text": "Opponent Regeneration Time"
+    }
+  }
+}

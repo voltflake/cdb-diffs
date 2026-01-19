@@ -1,0 +1,75 @@
+{
+  "_id": "device_generic_large_bomb_gift_wrapped",
+  "attach_ceiling": true,
+  "attach_floor": true,
+  "attach_walls": true,
+  "category": "device",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Device Block. Goes boom. Gift wrapped as a present for your foes. Destroy it with your tool before detonation to prevent the explosion.  ",
+        "translation": "Geräteblock. Boom! Ein schön eingepacktes Geschenk für deine Gegner. Zerstör es mit deinem Werkzeug, um die Explosion zu verhindern. "
+      },
+      "es": {
+        "original": "Device Block. Goes boom. Gift wrapped as a present for your foes. Destroy it with your tool before detonation to prevent the explosion.  ",
+        "translation": "Explota tras una cuenta regresiva. Si cambias de parecer, puedes destruirla con tu herramienta antes de la detonación. Envuelta en papel de regalo."
+      },
+      "fr": {
+        "original": "Device Block. Goes boom. Gift wrapped as a present for your foes. Destroy it with your tool before detonation to prevent the explosion.  ",
+        "translation": "Dispositif. Disparaît dans un grand boum. Emballé dans un joli papier cadeau pour vos ennemis. Détruisez-le avec votre outil avant détonation pour empêcher qu'il n'explose."
+      },
+      "pt": {
+        "original": "Device Block. Goes boom. Gift wrapped as a present for your foes. Destroy it with your tool before detonation to prevent the explosion.  ",
+        "translation": "Bloco de dispositivo. Faz \"bum\". Embrulhado para presente para seus inimigos. Destrua com sua ferramenta antes que seja detonado para interromper a explosão."
+      },
+      "ru": {
+        "original": "Device Block. Goes boom. Gift wrapped as a present for your foes. Destroy it with your tool before detonation to prevent the explosion.  ",
+        "translation": "Устройство. Бабахает будь здоров! Упакованный подарочек для врагов. Можно уничтожить инструментом еще до взрыва. "
+      }
+    },
+    "text": "Device Block. Goes boom. Gift wrapped as a present for your foes. Destroy it with your tool before detonation to prevent the explosion.  "
+  },
+  "device_levels": [
+    "unit_device_generic_large_bomb_gift_wrapped_lvl01",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl02",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl03",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl04",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl05",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl06",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl07",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl08",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl09",
+    "unit_device_generic_large_bomb_gift_wrapped_lvl10"
+  ],
+  "full_block": true,
+  "ghost_radius": 4,
+  "group_key": "device_group_generic_large_bomb",
+  "icon": "block_jackbomb_xmas",
+  "inverse_direction": false,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Gift Wrapped Large Bomb",
+        "translation": "Große Geschenkbombe"
+      },
+      "es": {
+        "original": "Gift Wrapped Large Bomb",
+        "translation": "Bomba obsequio"
+      },
+      "fr": {
+        "original": "Gift Wrapped Large Bomb",
+        "translation": "Bombe cadeau"
+      },
+      "pt": {
+        "original": "Gift Wrapped Large Bomb",
+        "translation": "Bomba Grande para Presente"
+      },
+      "ru": {
+        "original": "Gift Wrapped Large Bomb",
+        "translation": "БОЛЬШАЯ БОМБА В ПОДАРОК"
+      }
+    },
+    "text": "Gift Wrapped Large Bomb"
+  },
+  "scope": "public"
+}

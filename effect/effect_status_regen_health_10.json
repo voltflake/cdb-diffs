@@ -1,0 +1,22 @@
+{
+  "_id": "effect_status_regen_health_10",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "health_regen": 10
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_regenhealth",
+    "icon_form_type": "square",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "heal"
+  ],
+  "positive": true,
+  "prefab_player": "Prefabs/Effects/Constant/Player/GenericHeal",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/GenericIconHeal",
+  "scope": "public"
+}

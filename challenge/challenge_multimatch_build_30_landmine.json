@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_multimatch_build_30_landmine",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "device": "device_generic_landmine",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_landmine_cogwheel",
+      "type": "device_built"
+    },
+    {
+      "device": "device_generic_landmine_abe",
+      "type": "device_built"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "[Draft] Build 30 Landmine blocks",
+        "translation": "[Draft] Platzier 30 Landminen."
+      },
+      "es": {
+        "original": "[Draft] Build 30 Landmine blocks",
+        "translation": "[DRAFT] Coloca 30 minas"
+      },
+      "fr": {
+        "original": "[Draft] Build 30 Landmine blocks",
+        "translation": "[Draft] Placer 30 mines terrestres."
+      },
+      "pt": {
+        "original": "[Draft] Build 30 Landmine blocks",
+        "translation": "[Draft] Construir 30 blocos de mina terrestre"
+      },
+      "ru": {
+        "original": "[Draft] Build 30 Landmine blocks",
+        "translation": "[Draft] Заложи 30 мин"
+      }
+    },
+    "text": "[Draft] Build 30 Landmine blocks"
+  },
+  "friend_challenge_allowed": false,
+  "label": "build",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[Draft] Mine Field Ahead",
+        "translation": "[Draft] Explosiv!"
+      },
+      "es": {
+        "original": "[Draft] Mine Field Ahead",
+        "translation": "[DRAFT] Campo minado"
+      },
+      "fr": {
+        "original": "[Draft] Mine Field Ahead",
+        "translation": "[Draft] Danger, terrain miné"
+      },
+      "pt": {
+        "original": "[Draft] Mine Field Ahead",
+        "translation": "[Draft] Campo Minado Adiante"
+      },
+      "ru": {
+        "original": "[Draft] Mine Field Ahead",
+        "translation": "[Draft] Прямо по курсу — минное поле"
+      }
+    },
+    "text": "[Draft] Mine Field Ahead"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_landmine": 200
+  },
+  "scope": "public",
+  "total_value_required": 30
+}

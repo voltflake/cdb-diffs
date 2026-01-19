@@ -1,0 +1,16 @@
+{
+  "_id": "effect_perk_killer_ammo_onkill",
+  "category": "effect",
+  "effect": {
+    "effect": {
+      "fraction": 0.2,
+      "type": "add_ammo_percent"
+    },
+    "type": "on_kill"
+  },
+  "labels": [],
+  "positive": false,
+  "prefab_player": "",
+  "prefab_unit": "",
+  "scope": "public"
+}

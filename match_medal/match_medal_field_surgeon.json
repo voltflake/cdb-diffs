@@ -1,0 +1,59 @@
+{
+  "_id": "match_medal_field_surgeon",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Hacksaw and hammer, you are good to go!",
+        "translation": "Säge und Hammer sind eingepackt, es kann losgehen!"
+      },
+      "es": {
+        "original": "Hacksaw and hammer, you are good to go!",
+        "translation": "¡Demostraste tu vocación por curar a los demás!"
+      },
+      "fr": {
+        "original": "Hacksaw and hammer, you are good to go!",
+        "translation": "Une scie à métaux, un marteau, et c'est parti !"
+      },
+      "pt": {
+        "original": "Hacksaw and hammer, you are good to go!",
+        "translation": "Serra e martelo, e você está pronto pra outra!"
+      },
+      "ru": {
+        "original": "Hacksaw and hammer, you are good to go!",
+        "translation": "С пилой и молотком вам все нипочем!"
+      }
+    },
+    "text": "Hacksaw and hammer, you are good to go!"
+  },
+  "icon": "medal_combatmedic",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Field Surgeon",
+        "translation": "Oberfeldarzt"
+      },
+      "es": {
+        "original": "Field Surgeon",
+        "translation": "Médico de campo"
+      },
+      "fr": {
+        "original": "Field Surgeon",
+        "translation": "Infirmier en chef"
+      },
+      "pt": {
+        "original": "Field Surgeon",
+        "translation": "Cirurgião de Campo"
+      },
+      "ru": {
+        "original": "Field Surgeon",
+        "translation": "Полевой врач"
+      }
+    },
+    "text": "Field Surgeon"
+  },
+  "scope": "public",
+  "server_counters": {
+    "heal_player_by_block": 1
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "block_brick_astro_lvl05",
+  "base_cost": 7,
+  "block_id": 349,
+  "build_time": 0.2,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 105,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 6
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 2,
+    "mining": true,
+    "player_reward": 4
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_brick_astro",
+    "material": "material_brick",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Silver Bricks",
+          "translation": "Silber-Bausteine"
+        },
+        "es": {
+          "original": "Silver Bricks",
+          "translation": "Ladrillo gris"
+        },
+        "fr": {
+          "original": "Silver Bricks",
+          "translation": "Briques argentées"
+        },
+        "pt": {
+          "original": "Silver Bricks",
+          "translation": "Tijolos de Prata"
+        },
+        "ru": {
+          "original": "Silver Bricks",
+          "translation": "Серебряный кирпич"
+        }
+      },
+      "text": "Silver Bricks"
+    },
+    "texture_indices": [
+      [
+        57,
+        57,
+        56,
+        56,
+        56,
+        56
+      ]
+    ],
+    "type": "cube"
+  }
+}

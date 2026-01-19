@@ -1,0 +1,26 @@
+{
+  "_id": "shop_item_block_skin_heal_first_aid",
+  "available_in_shop": true,
+  "category": "shop_item",
+  "description": {
+    "data": {},
+    "text": "First Aid Heal Station"
+  },
+  "featured_image": "",
+  "free_to_try": false,
+  "image": "shop_chest_silver",
+  "is_new": false,
+  "items": [
+    "device_generic_heal_station_firstaid"
+  ],
+  "name": {
+    "data": {},
+    "text": "First Aid Heal Station"
+  },
+  "price_real": 10000,
+  "scope": "public",
+  "short_description": {
+    "data": {},
+    "text": ""
+  }
+}

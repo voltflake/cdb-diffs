@@ -1,0 +1,59 @@
+{
+  "_id": "match_medal_just_too_tough_to_die",
+  "category": "match_medal",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Living on the edge, 'cause that's what life's about!",
+        "translation": "Leben auf Messers Schneide!"
+      },
+      "es": {
+        "original": "Living on the edge, 'cause that's what life's about!",
+        "translation": "¡Vives al límite y nada te detiene!"
+      },
+      "fr": {
+        "original": "Living on the edge, 'cause that's what life's about!",
+        "translation": "Vous vivez sur le fil du rasoir !"
+      },
+      "pt": {
+        "original": "Living on the edge, 'cause that's what life's about!",
+        "translation": "Vivendo perigosamente, pois só se vive uma vez!"
+      },
+      "ru": {
+        "original": "Living on the edge, 'cause that's what life's about!",
+        "translation": "Постоянно на грани смерти... Такова жизнь!"
+      }
+    },
+    "text": "Living on the edge, 'cause that's what life's about!"
+  },
+  "icon": "medal_kamikaze",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Just too Tough to Die",
+        "translation": "Nicht umzunieten"
+      },
+      "es": {
+        "original": "Just too Tough to Die",
+        "translation": "Duro de matar"
+      },
+      "fr": {
+        "original": "Just too Tough to Die",
+        "translation": "Trompe-la-mort"
+      },
+      "pt": {
+        "original": "Just too Tough to Die",
+        "translation": "Duro na Queda"
+      },
+      "ru": {
+        "original": "Just too Tough to Die",
+        "translation": "Крепкий орешек"
+      }
+    },
+    "text": "Just too Tough to Die"
+  },
+  "scope": "public",
+  "server_counters": {
+    "low_health_time": 1
+  }
+}

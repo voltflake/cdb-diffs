@@ -1,0 +1,33 @@
+{
+  "_id": "projectile_kira_katty_launcher_secondary",
+  "behaviour": {
+    "collide_with": "both",
+    "hit_on_timeout": true,
+    "random_torque": false,
+    "stop_on_collision": false,
+    "timeout": 5,
+    "trigger_radius": 0.1,
+    "type": "grenade"
+  },
+  "category": "projectile",
+  "player_attachment": {
+    "chase_distance": 4,
+    "name": "AttachmentNode_LeftHand",
+    "offset": {
+      "x": 0,
+      "y": -0.1,
+      "z": 0.3
+    }
+  },
+  "prefab": "Prefabs/Projectiles/KiraKattyLauncherSecondaryProjectile",
+  "scope": "public",
+  "unit_attachment": {
+    "chase_distance": 4,
+    "name": "AttachmentNode_LeftHand",
+    "offset": {
+      "x": -0.398,
+      "y": 0,
+      "z": 0.214
+    }
+  }
+}

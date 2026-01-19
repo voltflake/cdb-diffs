@@ -1,0 +1,124 @@
+{
+  "_id": "gear_kreepy_balloon_shovel",
+  "aim_assist": {
+    "is_melee": true,
+    "range": 10
+  },
+  "animation_tag": "",
+  "category": "gear",
+  "description": {
+    "data": {
+      "de": {
+        "original": "It may look harmless, but Kreepy's Balloon Shovel is surprisingly effective at digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Sie mag vielleicht harmlos aussehen, doch Kreepys Ballonschaufel ist überraschend effektiv beim Graben, Bauen und Zerstören von Zielen. <BINDING_CAST1> zum Graben, <BINDING_CAST2> zum Bauen."
+      },
+      "es": {
+        "original": "It may look harmless, but Kreepy's Balloon Shovel is surprisingly effective at digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "<BINDING_CAST1> para romper bloques. <BINDING_CAST2> para construir bloques."
+      },
+      "fr": {
+        "original": "It may look harmless, but Kreepy's Balloon Shovel is surprisingly effective at digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Sous ses airs inoffensifs, la pelle baudruche de Kreepy est étonnamment efficace pour creuser, construire et infliger des dégâts aux objectifs. L'action principale (<BINDING_CAST1>) vous permet de creuser, et l'action secondaire (<BINDING_CAST2>) de construire."
+      },
+      "pt": {
+        "original": "It may look harmless, but Kreepy's Balloon Shovel is surprisingly effective at digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Pode parecer inofensiva, mas a Pá de Balão de Kreepy é surpreendentemente eficaz para escavar, construir e destruir objetivos. Pressione <BINDING_CAST1> para cavar e <BINDING_CAST2> para construir."
+      },
+      "ru": {
+        "original": "It may look harmless, but Kreepy's Balloon Shovel is surprisingly effective at digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build.",
+        "translation": "Саперная лопатка Kreepy — с виду безобидная игрушка, а на деле — настоящая палочка-выручалочка. Лопаткой можно копать, строить и разрушать. <BINDING_CAST1> — копать, <BINDING_CAST2> — строить."
+      }
+    },
+    "text": "It may look harmless, but Kreepy's Balloon Shovel is surprisingly effective at digging, building and taking out objectives. <BINDING_CAST1> to dig, <BINDING_CAST2> to build."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [
+    "effect_digtool_speed"
+  ],
+  "icon": "weaponicon_kreepy_tool",
+  "killscore_icon": "icon_killscore_kreepytool",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Balloon Shovel",
+        "translation": "Ballonschaufel"
+      },
+      "es": {
+        "original": "Balloon Shovel",
+        "translation": "Pala globo"
+      },
+      "fr": {
+        "original": "Balloon Shovel",
+        "translation": "Pelle baudruche"
+      },
+      "pt": {
+        "original": "Balloon Shovel",
+        "translation": "Pá de Balão"
+      },
+      "ru": {
+        "original": "Balloon Shovel",
+        "translation": "Саперная лопатка"
+      }
+    },
+    "text": "Balloon Shovel"
+  },
+  "pickup_time": 0.3,
+  "prefab": "kreepy_balloon_shovel",
+  "primary_fire_icon": "kreepy_icon_tool",
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 3,
+      "preview_max_range": 3,
+      "show_in_ads": true,
+      "type": "dot"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "auto_fire": true,
+      "auto_switch": true,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "hit_effect": {
+        "crit_modifier": 1.5,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": false,
+          "mining": true,
+          "objective_damage": 15,
+          "player_damage": 5,
+          "world_damage": 25
+        },
+        "impact": "impact_melee_common",
+        "type": "damage"
+      },
+      "hit_on_out_of_range": false,
+      "range": 3,
+      "timing": {
+        "attack_time": 0.15,
+        "pre_attack_time": 0.15
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "build_modifier": 1,
+      "bullet": {
+        "type": "hitscan"
+      },
+      "cast_on_release": false,
+      "lock": "movement_and_rotation",
+      "range": 3,
+      "show_ghost": true,
+      "timing": {
+        "attack_time": 0
+      },
+      "type": "build"
+    }
+  ]
+}

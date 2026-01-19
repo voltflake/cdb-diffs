@@ -1,0 +1,94 @@
+{
+  "_id": "block_brick_magnus_lvl04",
+  "base_cost": 7,
+  "block_id": 468,
+  "build_time": 0.2,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "block",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 105,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 6
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": false,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 4,
+    "mining": true,
+    "player_reward": 4
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": false,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": false,
+  "visual": {
+    "collider": "solid",
+    "decal_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "icon": "block_brick_magnus",
+    "material": "material_brick",
+    "materials": [
+      "BlockBumpedSpecular"
+    ],
+    "name": {
+      "data": {
+        "de": {
+          "original": "Black Bricks",
+          "translation": "Schwarze Bausteine"
+        },
+        "es": {
+          "original": "Black Bricks",
+          "translation": "Ladrillo negro"
+        },
+        "fr": {
+          "original": "Black Bricks",
+          "translation": "Briques noires"
+        },
+        "pt": {
+          "original": "Black Bricks",
+          "translation": "Tijolos Pretos"
+        },
+        "ru": {
+          "original": "Black Bricks",
+          "translation": "Черный кирпич"
+        }
+      },
+      "text": "Black Bricks"
+    },
+    "texture_indices": [
+      [
+        61,
+        61,
+        60,
+        60,
+        60,
+        60
+      ]
+    ],
+    "type": "cube"
+  }
+}

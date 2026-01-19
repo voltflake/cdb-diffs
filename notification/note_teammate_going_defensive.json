@@ -1,0 +1,35 @@
+{
+  "_id": "note_teammate_going_defensive",
+  "category": "notification",
+  "minimap_notify_prefab": "Defensive",
+  "player_notify_sound": "command_going_defensive",
+  "range": 15,
+  "scope": "public",
+  "show_on_kill_scroll": false,
+  "small_notify_text": {
+    "data": {
+      "de": {
+        "original": "<PLAYER> is going defensive.",
+        "translation": "<PLAYER> geht in die Defensive."
+      },
+      "es": {
+        "original": "<PLAYER> is going defensive.",
+        "translation": "<PLAYER> va a defender"
+      },
+      "fr": {
+        "original": "<PLAYER> is going defensive.",
+        "translation": "<PLAYER> passe en mode défensif."
+      },
+      "pt": {
+        "original": "<PLAYER> is going defensive.",
+        "translation": "<PLAYER> está na defensiva."
+      },
+      "ru": {
+        "original": "<PLAYER> is going defensive.",
+        "translation": "<PLAYER> обороняется."
+      }
+    },
+    "text": "<PLAYER> is going defensive."
+  },
+  "world_notify_icon": "wsi_defensive"
+}

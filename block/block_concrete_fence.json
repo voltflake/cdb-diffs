@@ -1,0 +1,154 @@
+{
+  "_id": "block_concrete_fence",
+  "block_id": 22,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 25,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 8
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 13
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_concrete",
+    "prefabs": [
+      {
+        "icon": "block_concrete_fence",
+        "is_back": true,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "line_z",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Barrier Concrete (Middle)",
+              "translation": "Betonbarriere (Mitte)"
+            },
+            "es": {
+              "original": "Barrier Concrete (Middle)",
+              "translation": "Barrera de hormigón (centro)"
+            },
+            "fr": {
+              "original": "Barrier Concrete (Middle)",
+              "translation": "Barrière en béton (milieu)"
+            },
+            "pt": {
+              "original": "Barrier Concrete (Middle)",
+              "translation": "Barreira de Concreto (Meio)"
+            },
+            "ru": {
+              "original": "Barrier Concrete (Middle)",
+              "translation": "Бетонный барьер (середина)"
+            }
+          },
+          "text": "Barrier Concrete (Middle)"
+        },
+        "prefab": "Prefabs/Blocks/ConcreteFence"
+      },
+      {
+        "icon": "block_concrete_fence_1",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": true,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "corner",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Barrier Concrete (Corner)",
+              "translation": "Betonbarriere (Ecke)"
+            },
+            "es": {
+              "original": "Barrier Concrete (Corner)",
+              "translation": "Barrera de hormigón (esquina)"
+            },
+            "fr": {
+              "original": "Barrier Concrete (Corner)",
+              "translation": "Barrière en béton (coin)"
+            },
+            "pt": {
+              "original": "Barrier Concrete (Corner)",
+              "translation": "Barreira de Concreto (Canto)"
+            },
+            "ru": {
+              "original": "Barrier Concrete (Corner)",
+              "translation": "Бетонный барьер (угол)"
+            }
+          },
+          "text": "Barrier Concrete (Corner)"
+        },
+        "prefab": "Prefabs/Blocks/ConcreteFenceCorner"
+      },
+      {
+        "icon": "block_concrete_fence_2",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": true,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "line_z",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Barrier Concrete (End)",
+              "translation": "Betonbarriere (Ende)"
+            },
+            "es": {
+              "original": "Barrier Concrete (End)",
+              "translation": "Barrera de hormigón (extremo)"
+            },
+            "fr": {
+              "original": "Barrier Concrete (End)",
+              "translation": "Barrière en béton (fin)"
+            },
+            "pt": {
+              "original": "Barrier Concrete (End)",
+              "translation": "Barreira de Concreto (Extremidade)"
+            },
+            "ru": {
+              "original": "Barrier Concrete (End)",
+              "translation": "Бетонный барьер (конец)"
+            }
+          },
+          "text": "Barrier Concrete (End)"
+        },
+        "prefab": "Prefabs/Blocks/ConcreteFenceEnd"
+      }
+    ],
+    "rotation": true,
+    "type": "prefab"
+  }
+}

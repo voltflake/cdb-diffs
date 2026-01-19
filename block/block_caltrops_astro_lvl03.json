@@ -1,0 +1,114 @@
+{
+  "_id": "block_caltrops_astro_lvl03",
+  "base_cost": 50,
+  "block_id": 877,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "device",
+  "grounded": true,
+  "has_team": true,
+  "health": {
+    "health_type": "world",
+    "max_health": 15,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 3
+  },
+  "killscore_icon": "icon_killscore_rockspikes",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "any",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "enemy_reward": 25,
+    "mining": true,
+    "player_reward": 25
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": false,
+  "special": {
+    "interval": 0.33,
+    "interval_effect": {
+      "effect": {
+        "crit_modifier": 1,
+        "damage": {
+          "ignore_defences": false,
+          "ignore_invincibility": false,
+          "melee": true,
+          "mining": false,
+          "objective_damage": 0,
+          "player_damage": 7.5,
+          "world_damage": 0
+        },
+        "targeting": {
+          "affected_team": "opponent",
+          "affected_units": [
+            "player"
+          ],
+          "caster_owned_only": false,
+          "ignore_caster": false
+        },
+        "type": "damage"
+      },
+      "target_self": false,
+      "target_unit": true
+    },
+    "trigger_team": "opponent",
+    "type": "inside_effect"
+  },
+  "splash_falloff": 0,
+  "splash_resistance": 5,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": false,
+    "material": "material_metal",
+    "prefabs": [
+      {
+        "icon": "block_caltrops_astro",
+        "is_back": false,
+        "is_bottom": false,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": false,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Electro Caltrops",
+              "translation": "Elektro-Krähenfüße"
+            },
+            "es": {
+              "original": "Electro Caltrops",
+              "translation": "Electroabrojos"
+            },
+            "fr": {
+              "original": "Electro Caltrops",
+              "translation": "Chausse-trapes électroniques"
+            },
+            "pt": {
+              "original": "Electro Caltrops",
+              "translation": "Estrepes Elétricas"
+            },
+            "ru": {
+              "original": "Electro Caltrops",
+              "translation": "Электрошипы"
+            }
+          },
+          "text": "Electro Caltrops"
+        },
+        "prefab": "Prefabs/Blocks/CaltropsAstro"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

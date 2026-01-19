@@ -1,0 +1,82 @@
+{
+  "_id": "block_metal_framework",
+  "block_id": 38,
+  "can_stay_in_air": false,
+  "can_swim": false,
+  "category": "block",
+  "destructible": true,
+  "device_type": "none",
+  "grounded": false,
+  "has_team": false,
+  "health": {
+    "health_type": "world",
+    "max_health": 50,
+    "melee_only": false,
+    "mining_only": false,
+    "shield": 0,
+    "toughness": 10
+  },
+  "killscore_icon": "",
+  "level": 1,
+  "light_fade": 1,
+  "light_transparent": true,
+  "passable": "none",
+  "passable_block_falling": false,
+  "replaceable": false,
+  "reward": {
+    "mining": true,
+    "player_reward": 25
+  },
+  "scope": "public",
+  "self_light": 0,
+  "skylight_transparent": true,
+  "solid": true,
+  "splash_falloff": 0,
+  "splash_resistance": 0,
+  "transparent": true,
+  "visual": {
+    "collider": "none",
+    "face_align": true,
+    "material": "material_concrete",
+    "prefabs": [
+      {
+        "icon": "block_metal_framework",
+        "is_back": false,
+        "is_bottom": true,
+        "is_forward": false,
+        "is_left": false,
+        "is_right": false,
+        "is_top": true,
+        "mirror": "square",
+        "name": {
+          "data": {
+            "de": {
+              "original": "Frame Cross",
+              "translation": "Rahmenkreuz"
+            },
+            "es": {
+              "original": "Frame Cross",
+              "translation": "Torre metálica"
+            },
+            "fr": {
+              "original": "Frame Cross",
+              "translation": "Section de mât"
+            },
+            "pt": {
+              "original": "Frame Cross",
+              "translation": "Cruz de Estrutura"
+            },
+            "ru": {
+              "original": "Frame Cross",
+              "translation": "Рамка крест"
+            }
+          },
+          "text": "Frame Cross"
+        },
+        "prefab": "Prefabs/Blocks/MetalFramework"
+      }
+    ],
+    "rotation": false,
+    "type": "prefab"
+  }
+}

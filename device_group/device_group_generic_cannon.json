@@ -1,0 +1,22 @@
+{
+  "_id": "device_group_generic_cannon",
+  "block_category": "device",
+  "category": "device_group",
+  "devices": [
+    "device_generic_cannon"
+  ],
+  "gold_prices": [],
+  "is_upgradable": true,
+  "rubble_key": "rubble_generic_cannon",
+  "rubble_prices": [],
+  "scope": "public",
+  "upgradable_stats": {
+    "attack_range": "{data.attack_range}",
+    "attack_time": "{data.attack_time}",
+    "base_cost": "{base_cost}",
+    "blast_radius": "{data.hit_effect.instant[0].radius}",
+    "build_time": "{build_time}",
+    "max_health": "{health.health.max_health}",
+    "player_damage": "{data.hit_effect.instant[0].damage.player_damage}"
+  }
+}

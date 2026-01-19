@@ -1,0 +1,6603 @@
+{
+  "_id": "strings",
+  "category": "strings",
+  "scope": "public",
+  "strings": {
+    "active_ability": {
+      "data": {
+        "de": {
+          "original": "Active Ability",
+          "translation": "Aktive Fähigkeit"
+        },
+        "es": {
+          "original": "Active Ability",
+          "translation": "Destreza activa"
+        },
+        "fr": {
+          "original": "Active Ability",
+          "translation": "Capacité active"
+        },
+        "pt": {
+          "original": "Active Ability",
+          "translation": "Habilidade Ativa"
+        },
+        "ru": {
+          "original": "Active Ability",
+          "translation": "Активная способность"
+        }
+      },
+      "text": "Active Ability"
+    },
+    "alert_no_message": {
+      "data": {
+        "de": {
+          "original": "Alert no message",
+          "translation": "Keine Nachricht"
+        },
+        "es": {
+          "original": "Alert no message",
+          "translation": "Alertar cuando no hay mensajes"
+        },
+        "fr": {
+          "original": "Alert no message",
+          "translation": "Attention : aucun message"
+        },
+        "pt": {
+          "original": "Alert no message",
+          "translation": "Alerta sem mensagem"
+        },
+        "ru": {
+          "original": "Alert no message",
+          "translation": "Не предупреждать о сообщениях"
+        }
+      },
+      "text": "Alert no message"
+    },
+    "all": {
+      "data": {
+        "de": {
+          "original": "All",
+          "translation": "All"
+        },
+        "es": {
+          "original": "All",
+          "translation": "Todos"
+        },
+        "fr": {
+          "original": "All",
+          "translation": "Tous"
+        },
+        "pt": {
+          "original": "All",
+          "translation": "Todos"
+        },
+        "ru": {
+          "original": "All",
+          "translation": "Все"
+        }
+      },
+      "text": "All"
+    },
+    "assists": {
+      "data": {
+        "de": {
+          "original": "Assists",
+          "translation": "Assists"
+        },
+        "es": {
+          "original": "Assists",
+          "translation": "Asistencias"
+        },
+        "fr": {
+          "original": "Assists",
+          "translation": "Aides"
+        },
+        "pt": {
+          "original": "Assists",
+          "translation": "Assistências"
+        },
+        "ru": {
+          "original": "Assists",
+          "translation": "Помощь"
+        }
+      },
+      "text": "Assists"
+    },
+    "attack_time": {
+      "data": {
+        "en": {
+          "original": "Firing Rate",
+          "translation": "Firing Rate"
+        },
+        "ru": {
+          "original": "Firing Rate",
+          "translation": "Скорострельность"
+        }
+      },
+      "text": "Firing Rate"
+    },
+    "available_in_store": {
+      "data": {
+        "de": {
+          "original": "Available in Shop",
+          "translation": "Im Shop verfügbar"
+        },
+        "es": {
+          "original": "Available in Shop",
+          "translation": "Visita la tienda"
+        },
+        "fr": {
+          "original": "Available in Shop",
+          "translation": "Dispo. dans le magasin"
+        },
+        "pt": {
+          "original": "Available in Shop",
+          "translation": "Disponível na Loja"
+        },
+        "ru": {
+          "original": "Available in Shop",
+          "translation": "Уже в магазине"
+        }
+      },
+      "text": "Available in Shop"
+    },
+    "avg_kdr": {
+      "data": {
+        "de": {
+          "original": "Average KDR",
+          "translation": "KTV-\nDurchschnitt"
+        },
+        "es": {
+          "original": "Average KDR",
+          "translation": "% de bajas enem./propias"
+        },
+        "fr": {
+          "original": "Average KDR",
+          "translation": "Taux Vict./Morts moyen"
+        },
+        "pt": {
+          "original": "Average KDR",
+          "translation": "A/M Média"
+        },
+        "ru": {
+          "original": "Average KDR",
+          "translation": "СУС (в сред.)"
+        }
+      },
+      "text": "Average KDR"
+    },
+    "best_value": {
+      "data": {
+        "de": {
+          "original": "BEST VALUE",
+          "translation": "BESTER WERT"
+        },
+        "es": {
+          "original": "BEST VALUE",
+          "translation": "MEJOR OFERTA"
+        },
+        "fr": {
+          "original": "BEST VALUE",
+          "translation": "MEILLEUR PRIX"
+        },
+        "pt": {
+          "original": "BEST VALUE",
+          "translation": "MELHOR VALOR"
+        },
+        "ru": {
+          "original": "BEST VALUE",
+          "translation": "ЛУЧШАЯ ЦЕНА"
+        }
+      },
+      "text": "BEST VALUE"
+    },
+    "billion": {
+      "data": {
+        "de": {
+          "original": "Billion",
+          "translation": "Milliarde"
+        },
+        "es": {
+          "original": "Billion",
+          "translation": "Mil millones"
+        },
+        "fr": {
+          "original": "Billion",
+          "translation": "Milliard"
+        },
+        "pt": {
+          "original": "Billion",
+          "translation": "Bilhão"
+        },
+        "ru": {
+          "original": "Billion",
+          "translation": "Млрд"
+        }
+      },
+      "text": "Billion"
+    },
+    "block": {
+      "data": {
+        "de": {
+          "original": "Block",
+          "translation": "Block"
+        },
+        "es": {
+          "original": "Block",
+          "translation": "Bloque"
+        },
+        "fr": {
+          "original": "Block",
+          "translation": "Bloc"
+        },
+        "pt": {
+          "original": "Block",
+          "translation": "Bloco"
+        },
+        "ru": {
+          "original": "Block",
+          "translation": "Блок"
+        }
+      },
+      "text": "Block"
+    },
+    "block_built": {
+      "data": {
+        "de": {
+          "original": "Blocks Built",
+          "translation": "Gebaute Blöcke"
+        },
+        "es": {
+          "original": "Blocks Built",
+          "translation": "Bloques construidos"
+        },
+        "fr": {
+          "original": "Blocks Built",
+          "translation": "Blocs construits"
+        },
+        "pt": {
+          "original": "Blocks Built",
+          "translation": "Blocos Construídos"
+        },
+        "ru": {
+          "original": "Blocks Built",
+          "translation": "Построено блоков"
+        }
+      },
+      "text": "Blocks Built"
+    },
+    "bonus": {
+      "data": {
+        "de": {
+          "original": "Bonus",
+          "translation": "Bonus"
+        },
+        "es": {
+          "original": "Bonus",
+          "translation": "¡REGALO!"
+        },
+        "fr": {
+          "original": "Bonus",
+          "translation": "Bonus"
+        },
+        "pt": {
+          "original": "Bonus",
+          "translation": "Bônus"
+        },
+        "ru": {
+          "original": "Bonus",
+          "translation": "Бонус"
+        }
+      },
+      "text": "Bonus"
+    },
+    "bonus_first_match": {
+      "data": {
+        "de": {
+          "original": "Are you ready to play your first match? You'll get a new player bonus of {0} Gold Bars on completion of a Casual match - win or lose!",
+          "translation": "Bist du bereit für dein erstes Match? Du erhältst einen Anfängerbonus von {0} Goldbarren, wenn du ein Freundschaftsmatch abschließt – egal ob du gewinnst oder verlierst!"
+        },
+        "es": {
+          "original": "Are you ready to play your first match? You'll get a new player bonus of {0} Gold Bars on completion of a Casual match - win or lose!",
+          "translation": "¡Juega tu primera partida en modo Casual y recibirás {0} barras de oro de regalo, ganes o pierdas!"
+        },
+        "fr": {
+          "original": "Are you ready to play your first match? You'll get a new player bonus of {0} Gold Bars on completion of a Casual match - win or lose!",
+          "translation": "Prêt pour votre première partie ? Vous recevrez un bonus du débutant de {0} lingots d'or à la fin d'une partie libre, en cas de défaite comme en cas de victoire !"
+        },
+        "pt": {
+          "original": "Are you ready to play your first match? You'll get a new player bonus of {0} Gold Bars on completion of a Casual match - win or lose!",
+          "translation": "Você está pronto para jogar sua primeira partida? Você receberá um bônus de jogador novo de {0} barras de ouro ao completar uma partida Casual, perdendo ou ganhando!"
+        },
+        "ru": {
+          "original": "Are you ready to play your first match? You'll get a new player bonus of {0} Gold Bars on completion of a Casual match - win or lose!",
+          "translation": "Рвешься в свой первый бой? Сыграй дружескую игру и получишь бонус — {0} слитков золота независимо от исхода боя."
+        }
+      },
+      "text": "Are you ready to play your first match? You'll get a new player bonus of {0} Gold Bars on completion of a Casual match - win or lose!"
+    },
+    "bonus_watch_tutorial": {
+      "data": {
+        "de": {
+          "original": "Watch the Tutorial video for a one-time only reward of {0} Gold Bars!\n\nWatch it to the end to earn your reward - no cheating!",
+          "translation": "Schau dir das Einführungsvideo an und hol dir deine einmalige Belohnung von {0} Goldbarren!\n\nSchau es dir dafür bis zum Ende an - und kein Cheaten!"
+        },
+        "es": {
+          "original": "Watch the Tutorial video for a one-time only reward of {0} Gold Bars!\n\nWatch it to the end to earn your reward - no cheating!",
+          "translation": "¡Mira el video por completo\ny recibe {0} barras de oro!"
+        },
+        "fr": {
+          "original": "Watch the Tutorial video for a one-time only reward of {0} Gold Bars!\n\nWatch it to the end to earn your reward - no cheating!",
+          "translation": "Regardez notre vidéo de présentation pour remporter une récompense unique de {0} lingots d'or !\n\nMais attention, vous devez aller jusqu'au bout pour gagner votre récompense !"
+        },
+        "pt": {
+          "original": "Watch the Tutorial video for a one-time only reward of {0} Gold Bars!\n\nWatch it to the end to earn your reward - no cheating!",
+          "translation": "Assista ao Vídeo Tutorial para ganhar uma recompensa única de {0} barras de ouro!\n\nAssista até o fim para ganhar a recompensa - não vale trapacear!"
+        },
+        "ru": {
+          "original": "Watch the Tutorial video for a one-time only reward of {0} Gold Bars!\n\nWatch it to the end to earn your reward - no cheating!",
+          "translation": "Хочешь получить {0} слитков золота? Посмотри обучающее видео всего один раз.\n\nТолько чур смотреть до конца — без обмана!"
+        }
+      },
+      "text": "Watch the Tutorial video for a one-time only reward of {0} Gold Bars!\n\nWatch it to the end to earn your reward - no cheating!"
+    },
+    "brains": {
+      "data": {
+        "de": {
+          "original": "BRAINS",
+          "translation": "GENIE"
+        },
+        "es": {
+          "original": "BRAINS",
+          "translation": "INTELECTO"
+        },
+        "fr": {
+          "original": "BRAINS",
+          "translation": "CERVEAUX"
+        },
+        "pt": {
+          "original": "BRAINS",
+          "translation": "MENTE"
+        },
+        "ru": {
+          "original": "BRAINS",
+          "translation": "ГОЛОВА"
+        }
+      },
+      "text": "BRAINS"
+    },
+    "brawn": {
+      "data": {
+        "de": {
+          "original": "BRAWN",
+          "translation": "KRAFTPAKET"
+        },
+        "es": {
+          "original": "BRAWN",
+          "translation": "FUERZA"
+        },
+        "fr": {
+          "original": "BRAWN",
+          "translation": "MUSCLES"
+        },
+        "pt": {
+          "original": "BRAWN",
+          "translation": "FORÇA"
+        },
+        "ru": {
+          "original": "BRAWN",
+          "translation": "СИЛА"
+        }
+      },
+      "text": "BRAWN"
+    },
+    "brick_utilization": {
+      "data": {
+        "de": {
+          "original": "Brick Utilization",
+          "translation": "Bausteinnutzung"
+        },
+        "es": {
+          "original": "Brick Utilization",
+          "translation": "Uso de cubos"
+        },
+        "fr": {
+          "original": "Brick Utilization",
+          "translation": "Utilisation de briques"
+        },
+        "pt": {
+          "original": "Brick Utilization",
+          "translation": "Utilização de Tijolos"
+        },
+        "ru": {
+          "original": "Brick Utilization",
+          "translation": "Использ. кирпичей"
+        }
+      },
+      "text": "Brick Utilization"
+    },
+    "bricks": {
+      "data": {
+        "de": {
+          "original": "bricks",
+          "translation": "Bausteine"
+        },
+        "es": {
+          "original": "bricks",
+          "translation": "cubos"
+        },
+        "fr": {
+          "original": "bricks",
+          "translation": "briques"
+        },
+        "pt": {
+          "original": "bricks",
+          "translation": "tijolos"
+        },
+        "ru": {
+          "original": "bricks",
+          "translation": "ресурсов"
+        }
+      },
+      "text": "bricks"
+    },
+    "bricks_earned": {
+      "data": {
+        "de": {
+          "original": "Bricks Earned",
+          "translation": "Verdiente Bausteine"
+        },
+        "es": {
+          "original": "Bricks Earned",
+          "translation": "Cubos obtenidos"
+        },
+        "fr": {
+          "original": "Bricks Earned",
+          "translation": "Briques gagnées"
+        },
+        "pt": {
+          "original": "Bricks Earned",
+          "translation": "Tijolos Recebidos"
+        },
+        "ru": {
+          "original": "Bricks Earned",
+          "translation": "Получено ресурсов"
+        }
+      },
+      "text": "Bricks Earned"
+    },
+    "build_cost": {
+      "data": {
+        "de": {
+          "original": "Block cost",
+          "translation": "Blockkosten"
+        },
+        "en": {
+          "original": "Block cost",
+          "translation": "Block cost"
+        },
+        "es": {
+          "original": "Block cost",
+          "translation": "Costo del bloque"
+        },
+        "fr": {
+          "original": "Block cost",
+          "translation": "Coût du bloc"
+        },
+        "pt": {
+          "original": "Block cost",
+          "translation": "Custo do bloco"
+        },
+        "ru": {
+          "original": "Block cost",
+          "translation": "Стоимость блока"
+        }
+      },
+      "text": "Block cost"
+    },
+    "build_time": {
+      "data": {
+        "de": {
+          "original": "Build Time",
+          "translation": "Bauphase"
+        },
+        "es": {
+          "original": "Build Time",
+          "translation": "Tiempo de construcción"
+        },
+        "fr": {
+          "original": "Build Time",
+          "translation": "Temps de construction"
+        },
+        "pt": {
+          "original": "Build Time",
+          "translation": "Tempo de Construção"
+        },
+        "ru": {
+          "original": "Build Time",
+          "translation": "Время строительства"
+        }
+      },
+      "text": "Build Time"
+    },
+    "build_time_tooltip": {
+      "data": {
+        "de": {
+          "original": "Set the duration for the initial ceasefire period.",
+          "translation": "Bestimmt die Dauer der anfänglichen Waffenruhe."
+        },
+        "es": {
+          "original": "Set the duration for the initial ceasefire period.",
+          "translation": "Establece la duración del período de cese del fuego inicial."
+        },
+        "fr": {
+          "original": "Set the duration for the initial ceasefire period.",
+          "translation": "Déterminez la durée de la période de trêve initiale."
+        },
+        "pt": {
+          "original": "Set the duration for the initial ceasefire period.",
+          "translation": "Definir a duração do período inicial de cessar-fogo."
+        },
+        "ru": {
+          "original": "Set the duration for the initial ceasefire period.",
+          "translation": "Установи длительность перемирия в начале матча."
+        }
+      },
+      "text": "Set the duration for the initial ceasefire period."
+    },
+    "button_no": {
+      "data": {
+        "de": {
+          "original": "NO",
+          "translation": "NEIN"
+        },
+        "es": {
+          "original": "NO",
+          "translation": "NO"
+        },
+        "fr": {
+          "original": "NO",
+          "translation": "NON"
+        },
+        "pt": {
+          "original": "NO",
+          "translation": "NÃO"
+        },
+        "ru": {
+          "original": "NO",
+          "translation": "НЕТ"
+        }
+      },
+      "text": "NO"
+    },
+    "button_ok": {
+      "data": {
+        "de": {
+          "original": "OK",
+          "translation": "OK"
+        },
+        "es": {
+          "original": "OK",
+          "translation": "Aceptar"
+        },
+        "fr": {
+          "original": "OK",
+          "translation": "OK"
+        },
+        "pt": {
+          "original": "OK",
+          "translation": "OK"
+        },
+        "ru": {
+          "original": "OK",
+          "translation": "OK"
+        }
+      },
+      "text": "OK"
+    },
+    "button_yes": {
+      "data": {
+        "de": {
+          "original": "YES",
+          "translation": "JA"
+        },
+        "es": {
+          "original": "YES",
+          "translation": "SÍ"
+        },
+        "fr": {
+          "original": "YES",
+          "translation": "OUI"
+        },
+        "pt": {
+          "original": "YES",
+          "translation": "SIM"
+        },
+        "ru": {
+          "original": "YES",
+          "translation": "ДА"
+        }
+      },
+      "text": "YES"
+    },
+    "cancel": {
+      "data": {
+        "de": {
+          "original": "Cancel",
+          "translation": "Abbrechen"
+        },
+        "es": {
+          "original": "Cancel",
+          "translation": "Cancelar"
+        },
+        "fr": {
+          "original": "Cancel",
+          "translation": "Annuler"
+        },
+        "pt": {
+          "original": "Cancel",
+          "translation": "Cancelar"
+        },
+        "ru": {
+          "original": "Cancel",
+          "translation": "Отмена"
+        }
+      },
+      "text": "Cancel"
+    },
+    "challenge_header_alternate": {
+      "data": {
+        "de": {
+          "original": "Your Challenges",
+          "translation": "Deine Herausforderungen"
+        },
+        "es": {
+          "original": "Your Challenges",
+          "translation": "Tus desafíos"
+        },
+        "fr": {
+          "original": "Your Challenges",
+          "translation": "Vos défis"
+        },
+        "pt": {
+          "original": "Your Challenges",
+          "translation": "Seus Desafios"
+        },
+        "ru": {
+          "original": "Your Challenges",
+          "translation": "Твои задания"
+        }
+      },
+      "text": "Your Challenges"
+    },
+    "choose_your_respawn_point": {
+      "data": {
+        "de": {
+          "original": "Choose Your Respawn Point",
+          "translation": "Wähl einen Ort zum Respawnen"
+        },
+        "es": {
+          "original": "Choose Your Respawn Point",
+          "translation": "Elige dónde reaparecerás"
+        },
+        "fr": {
+          "original": "Choose Your Respawn Point",
+          "translation": "Choisissez un point de réapparition."
+        },
+        "pt": {
+          "original": "Choose Your Respawn Point",
+          "translation": "Escolha seu ponto de ressurgimento"
+        },
+        "ru": {
+          "original": "Choose Your Respawn Point",
+          "translation": "Выбери точку возрождения"
+        }
+      },
+      "text": "Choose Your Respawn Point"
+    },
+    "class": {
+      "data": {
+        "de": {
+          "original": "CLASS",
+          "translation": "KLASSE"
+        },
+        "es": {
+          "original": "CLASS",
+          "translation": "CATEGORÍA"
+        },
+        "fr": {
+          "original": "CLASS",
+          "translation": "CLASSE"
+        },
+        "pt": {
+          "original": "CLASS",
+          "translation": "CLASSE"
+        },
+        "ru": {
+          "original": "CLASS",
+          "translation": "КЛАСС"
+        }
+      },
+      "text": "CLASS"
+    },
+    "close": {
+      "data": {
+        "de": {
+          "original": "CLOSE",
+          "translation": "SCHLIESSEN"
+        },
+        "es": {
+          "original": "CLOSE",
+          "translation": "CERRAR"
+        },
+        "fr": {
+          "original": "CLOSE",
+          "translation": "FERMER"
+        },
+        "pt": {
+          "original": "CLOSE",
+          "translation": "FECHAR"
+        },
+        "ru": {
+          "original": "CLOSE",
+          "translation": "ЗАКРЫТЬ"
+        }
+      },
+      "text": "CLOSE"
+    },
+    "colon": {
+      "data": {
+        "de": {
+          "original": ":",
+          "translation": ":"
+        },
+        "es": {
+          "original": ":",
+          "translation": ":"
+        },
+        "fr": {
+          "original": ":",
+          "translation": " :"
+        },
+        "pt": {
+          "original": ":",
+          "translation": ":"
+        },
+        "ru": {
+          "original": ":",
+          "translation": ":"
+        }
+      },
+      "text": ":"
+    },
+    "complexity": {
+      "data": {
+        "de": {
+          "original": "Complexity",
+          "translation": "Komplexität"
+        },
+        "es": {
+          "original": "Complexity",
+          "translation": "Intelecto"
+        },
+        "fr": {
+          "original": "Complexity",
+          "translation": "Difficulté"
+        },
+        "pt": {
+          "original": "Complexity",
+          "translation": "Complexidade"
+        },
+        "ru": {
+          "original": "Complexity",
+          "translation": "Сложность"
+        }
+      },
+      "text": "Complexity"
+    },
+    "conection_lost": {
+      "data": {
+        "de": {
+          "original": "Connection lost",
+          "translation": "Verbindungsverlust"
+        },
+        "es": {
+          "original": "Connection lost",
+          "translation": "Error de conexión"
+        },
+        "fr": {
+          "original": "Connection lost",
+          "translation": "Connexion perdue"
+        },
+        "pt": {
+          "original": "Connection lost",
+          "translation": "Conexão perdida"
+        },
+        "ru": {
+          "original": "Connection lost",
+          "translation": "Разрыв подключения"
+        }
+      },
+      "text": "Connection lost"
+    },
+    "confirm_invitation_to_squad": {
+      "data": {
+        "de": {
+          "original": "{0} has invited you to join a squad. Accept?",
+          "translation": "{0} möchte, dass du dem Team beitrittst. Annehmen?"
+        },
+        "es": {
+          "original": "{0} has invited you to join a squad. Accept?",
+          "translation": "¿Aceptas la invitación de {0}?"
+        },
+        "fr": {
+          "original": "{0} has invited you to join a squad. Accept?",
+          "translation": "{0} vous a envoyé une invitation à rejoindre une équipe. Accepter ?"
+        },
+        "pt": {
+          "original": "{0} has invited you to join a squad. Accept?",
+          "translation": "{0} convidou você para um esquadrão. Aceitar?"
+        },
+        "ru": {
+          "original": "{0} has invited you to join a squad. Accept?",
+          "translation": "{0} приглашает в отряд. Принять приглашение?"
+        }
+      },
+      "text": "{0} has invited you to join a squad. Accept?"
+    },
+    "connecting": {
+      "data": {
+        "de": {
+          "original": "Connecting...",
+          "translation": "Verbindungsherstellung ..."
+        },
+        "es": {
+          "original": "Connecting...",
+          "translation": "Cargando..."
+        },
+        "fr": {
+          "original": "Connecting...",
+          "translation": "Connexion en cours..."
+        },
+        "pt": {
+          "original": "Connecting...",
+          "translation": "Conectando..."
+        },
+        "ru": {
+          "original": "Connecting...",
+          "translation": "Подключение..."
+        }
+      },
+      "text": "Connecting..."
+    },
+    "construction": {
+      "data": {
+        "de": {
+          "original": "CONSTRUCTION",
+          "translation": "BAUEN"
+        },
+        "es": {
+          "original": "CONSTRUCTION",
+          "translation": "CONSTRUCCIÓN"
+        },
+        "fr": {
+          "original": "CONSTRUCTION",
+          "translation": "CONSTRUCTION"
+        },
+        "pt": {
+          "original": "CONSTRUCTION",
+          "translation": "CONSTRUÇÃO"
+        },
+        "ru": {
+          "original": "CONSTRUCTION",
+          "translation": "СТРОИТЕЛЬСТВО"
+        }
+      },
+      "text": "CONSTRUCTION"
+    },
+    "create_game": {
+      "data": {
+        "de": {
+          "original": "Create Game",
+          "translation": "Match erstellen"
+        },
+        "es": {
+          "original": "Create Game",
+          "translation": "Crear partida"
+        },
+        "fr": {
+          "original": "Create Game",
+          "translation": "Créer une partie"
+        },
+        "pt": {
+          "original": "Create Game",
+          "translation": "Criar Partida"
+        },
+        "ru": {
+          "original": "Create Game",
+          "translation": "Создать игру"
+        }
+      },
+      "text": "Create Game"
+    },
+    "cubes_destroyed": {
+      "data": {
+        "de": {
+          "original": "Cubes Destroyed",
+          "translation": "Generatoren zerstört"
+        },
+        "es": {
+          "original": "Cubes Destroyed",
+          "translation": "Generadores destruidos"
+        },
+        "fr": {
+          "original": "Cubes Destroyed",
+          "translation": "Nb. de cubes détruits"
+        },
+        "pt": {
+          "original": "Cubes Destroyed",
+          "translation": "Cubos Destruídos"
+        },
+        "ru": {
+          "original": "Cubes Destroyed",
+          "translation": "Разбито кубов"
+        }
+      },
+      "text": "Cubes Destroyed"
+    },
+    "custom_allow_backfilling": {
+      "data": {
+        "de": {
+          "original": "ALLOW BACKFILLING",
+          "translation": "AUFFÜLLEN ERLAUBEN"
+        },
+        "es": {
+          "original": "ALLOW BACKFILLING",
+          "translation": "PERMITIR COMPLETAR EQUIPO"
+        },
+        "fr": {
+          "original": "ALLOW BACKFILLING",
+          "translation": "POSSIBILITÉ DE REJOINDRE LA PARTIE"
+        },
+        "pt": {
+          "original": "ALLOW BACKFILLING",
+          "translation": "PERMITIR ENTRADA EM ANDAMENTO"
+        },
+        "ru": {
+          "original": "ALLOW BACKFILLING",
+          "translation": "МОЖНО ПРИСОЕДИНЯТЬСЯ В ХОДЕ ИГРЫ"
+        }
+      },
+      "text": "ALLOW BACKFILLING"
+    },
+    "custom_game_enter": {
+      "data": {
+        "de": {
+          "original": "Enter",
+          "translation": "Beitreten"
+        },
+        "es": {
+          "original": "Enter",
+          "translation": "Entrar"
+        },
+        "fr": {
+          "original": "Enter",
+          "translation": "Se connecter"
+        },
+        "pt": {
+          "original": "Enter",
+          "translation": "Entrar"
+        },
+        "ru": {
+          "original": "Enter",
+          "translation": "Войти"
+        }
+      },
+      "text": "Enter"
+    },
+    "custom_initial_resources": {
+      "data": {
+        "de": {
+          "original": "INITIAL BRICKS",
+          "translation": "ANFANGSBAUSTEINE"
+        },
+        "es": {
+          "original": "INITIAL BRICKS",
+          "translation": "CUBOS INICIALES"
+        },
+        "fr": {
+          "original": "INITIAL BRICKS",
+          "translation": "NB. DE BRIQUES DE BASE"
+        },
+        "pt": {
+          "original": "INITIAL BRICKS",
+          "translation": "TIJOLOS INICIAIS"
+        },
+        "ru": {
+          "original": "INITIAL BRICKS",
+          "translation": "НАЧАЛЬНЫЙ ЗАПАС КИРПИЧЕЙ"
+        }
+      },
+      "text": "INITIAL BRICKS"
+    },
+    "custom_join_game": {
+      "data": {
+        "de": {
+          "original": "JOIN GAME",
+          "translation": "BEITRETEN"
+        },
+        "es": {
+          "original": "JOIN GAME",
+          "translation": "UNIRSE A LA PARTIDA"
+        },
+        "fr": {
+          "original": "JOIN GAME",
+          "translation": "REJOINDRE LA PARTIE"
+        },
+        "pt": {
+          "original": "JOIN GAME",
+          "translation": "ENTRAR EM PARTIDA"
+        },
+        "ru": {
+          "original": "JOIN GAME",
+          "translation": "ПРИСОЕДИНИТЬСЯ К ИГРЕ"
+        }
+      },
+      "text": "JOIN GAME"
+    },
+    "custom_resources_cap": {
+      "data": {
+        "de": {
+          "original": "BRICK WALLET CAP",
+          "translation": "BAUSTEINLIMIT"
+        },
+        "es": {
+          "original": "BRICK WALLET CAP",
+          "translation": "LÍMITE DE CUBOS"
+        },
+        "fr": {
+          "original": "BRICK WALLET CAP",
+          "translation": "LIMITE DE BRIQUES"
+        },
+        "pt": {
+          "original": "BRICK WALLET CAP",
+          "translation": "LIMITE DE TIJOLOS"
+        },
+        "ru": {
+          "original": "BRICK WALLET CAP",
+          "translation": "КИРПИЧНЫЙ ЛИМИТ"
+        }
+      },
+      "text": "BRICK WALLET CAP"
+    },
+    "custom_start_game": {
+      "data": {
+        "de": {
+          "original": "START GAME",
+          "translation": "MATCH STARTEN"
+        },
+        "es": {
+          "original": "START GAME",
+          "translation": "EMPEZAR PARTIDA"
+        },
+        "fr": {
+          "original": "START GAME",
+          "translation": "LANCER LA PARTIE"
+        },
+        "pt": {
+          "original": "START GAME",
+          "translation": "COMEÇAR PARTIDA"
+        },
+        "ru": {
+          "original": "START GAME",
+          "translation": "НАЧАТЬ ИГРУ"
+        }
+      },
+      "text": "START GAME"
+    },
+    "deaths": {
+      "data": {
+        "de": {
+          "original": "Deaths",
+          "translation": "Tode"
+        },
+        "es": {
+          "original": "Deaths",
+          "translation": "Bajas propias"
+        },
+        "fr": {
+          "original": "Deaths",
+          "translation": "Morts"
+        },
+        "pt": {
+          "original": "Deaths",
+          "translation": "Mortes"
+        },
+        "ru": {
+          "original": "Deaths",
+          "translation": "Смерти"
+        }
+      },
+      "text": "Deaths"
+    },
+    "decimal_separator": {
+      "data": {
+        "de": {
+          "original": ".",
+          "translation": ","
+        },
+        "es": {
+          "original": ".",
+          "translation": ","
+        },
+        "fr": {
+          "original": ".",
+          "translation": ","
+        },
+        "pt": {
+          "original": ".",
+          "translation": ","
+        },
+        "ru": {
+          "original": ".",
+          "translation": ","
+        }
+      },
+      "text": "."
+    },
+    "default_skin": {
+      "data": {
+        "de": {
+          "original": "Default Skin",
+          "translation": "Standard"
+        },
+        "es": {
+          "original": "Default Skin",
+          "translation": "Aspecto predeterminado"
+        },
+        "fr": {
+          "original": "Default Skin",
+          "translation": "Apparence par défaut"
+        },
+        "pt": {
+          "original": "Default Skin",
+          "translation": "Visual Padrão"
+        },
+        "ru": {
+          "original": "Default Skin",
+          "translation": "По умолчанию"
+        }
+      },
+      "text": "Default Skin"
+    },
+    "dependency": {
+      "data": {
+        "de": {
+          "original": "Requires:",
+          "translation": "Benötigt:"
+        },
+        "es": {
+          "original": "Requires:",
+          "translation": "Requiere:"
+        },
+        "fr": {
+          "original": "Requires:",
+          "translation": "Nécessite :"
+        },
+        "pt": {
+          "original": "Requires:",
+          "translation": "Requer:"
+        },
+        "ru": {
+          "original": "Requires:",
+          "translation": "Требуется:"
+        }
+      },
+      "text": "Requires:"
+    },
+    "difficulty_easy": {
+      "data": {
+        "de": {
+          "original": "Starter",
+          "translation": "Leicht"
+        },
+        "es": {
+          "original": "Starter",
+          "translation": "Principiante"
+        },
+        "fr": {
+          "original": "Starter",
+          "translation": "Débutant"
+        },
+        "pt": {
+          "original": "Starter",
+          "translation": "Iniciante"
+        },
+        "ru": {
+          "original": "Starter",
+          "translation": "Новичок"
+        }
+      },
+      "text": "Starter"
+    },
+    "difficulty_hard": {
+      "data": {
+        "de": {
+          "original": "Advanced",
+          "translation": "Fortgeschritten"
+        },
+        "es": {
+          "original": "Advanced",
+          "translation": "Avanzado"
+        },
+        "fr": {
+          "original": "Advanced",
+          "translation": "Avancé"
+        },
+        "pt": {
+          "original": "Advanced",
+          "translation": "Avançada"
+        },
+        "ru": {
+          "original": "Advanced",
+          "translation": "Мастер"
+        }
+      },
+      "text": "Advanced"
+    },
+    "difficulty_medium": {
+      "data": {
+        "de": {
+          "original": "Intermediate",
+          "translation": "Mittel"
+        },
+        "es": {
+          "original": "Intermediate",
+          "translation": "Intermedio"
+        },
+        "fr": {
+          "original": "Intermediate",
+          "translation": "Intermédiaire"
+        },
+        "pt": {
+          "original": "Intermediate",
+          "translation": "Intermediária"
+        },
+        "ru": {
+          "original": "Intermediate",
+          "translation": "Любитель"
+        }
+      },
+      "text": "Intermediate"
+    },
+    "division": {
+      "data": {
+        "de": {
+          "original": "DIVISION",
+          "translation": "LIGA"
+        },
+        "es": {
+          "original": "DIVISION",
+          "translation": "DIVISIÓN"
+        },
+        "fr": {
+          "original": "DIVISION",
+          "translation": "DIVISION"
+        },
+        "pt": {
+          "original": "DIVISION",
+          "translation": "DIVISÃO"
+        },
+        "ru": {
+          "original": "DIVISION",
+          "translation": "ДИВИЗИОН"
+        }
+      },
+      "text": "DIVISION"
+    },
+    "do_you_want_to_leave_lobby_game": {
+      "data": {
+        "de": {
+          "original": "If you abandon your teammates now your Merit will be decreased! Are you sure you want to leave?",
+          "translation": "Wenn du deine Teamkollegen jetzt im Stich lässt, wird dein Verdienst verringert! Willst du wirklich gehen?"
+        },
+        "es": {
+          "original": "If you abandon your teammates now your Merit will be decreased! Are you sure you want to leave?",
+          "translation": "¡Si abandonas a tus compañeros, disminuirá tu reputación! ¿Seguro que quieres abandonar?"
+        },
+        "fr": {
+          "original": "If you abandon your teammates now your Merit will be decreased! Are you sure you want to leave?",
+          "translation": "Si vous abandonnez votre équipe maintenant, votre niveau de mérite diminuera ! Voulez-vous vraiment quitter ?"
+        },
+        "pt": {
+          "original": "If you abandon your teammates now your Merit will be decreased! Are you sure you want to leave?",
+          "translation": "Se você abandonar seus companheiros agora, seu Mérito diminuirá! Tem certeza de que deseja sair?"
+        },
+        "ru": {
+          "original": "If you abandon your teammates now your Merit will be decreased! Are you sure you want to leave?",
+          "translation": "Если бросишь своих товарищей, то твоя значимость будет снижена! Все равно уйти?"
+        }
+      },
+      "text": "If you abandon your teammates now your Merit will be decreased! Are you sure you want to leave?"
+    },
+    "enter_password": {
+      "data": {
+        "de": {
+          "original": "Enter Password",
+          "translation": "Passwort eingeben"
+        },
+        "es": {
+          "original": "Enter Password",
+          "translation": "Escribir contraseña"
+        },
+        "fr": {
+          "original": "Enter Password",
+          "translation": "Entrez le mot de passe"
+        },
+        "pt": {
+          "original": "Enter Password",
+          "translation": "Inserir Senha"
+        },
+        "ru": {
+          "original": "Enter Password",
+          "translation": "Введи пароль"
+        }
+      },
+      "text": "Enter Password"
+    },
+    "equipped": {
+      "data": {
+        "de": {
+          "original": "Equipped",
+          "translation": "Ausgewählt"
+        },
+        "es": {
+          "original": "Equipped",
+          "translation": "Equipado"
+        },
+        "fr": {
+          "original": "Equipped",
+          "translation": "Équipé"
+        },
+        "pt": {
+          "original": "Equipped",
+          "translation": "Equipado"
+        },
+        "ru": {
+          "original": "Equipped",
+          "translation": "На герое"
+        }
+      },
+      "text": "Equipped"
+    },
+    "exit": {
+      "data": {
+        "de": {
+          "original": "EXIT",
+          "translation": "VERLASSEN"
+        },
+        "es": {
+          "original": "EXIT",
+          "translation": "SALIR"
+        },
+        "fr": {
+          "original": "EXIT",
+          "translation": "QUITTER"
+        },
+        "pt": {
+          "original": "EXIT",
+          "translation": "SAIR"
+        },
+        "ru": {
+          "original": "EXIT",
+          "translation": "ВЫЙТИ"
+        }
+      },
+      "text": "EXIT"
+    },
+    "exit_confirmation": {
+      "data": {
+        "de": {
+          "original": "Are you sure you want to exit Block N Load?",
+          "translation": "Möchtest du Block N Load wirklich beenden?"
+        },
+        "es": {
+          "original": "Are you sure you want to exit Block N Load?",
+          "translation": "¿Seguro que quieres salir?"
+        },
+        "fr": {
+          "original": "Are you sure you want to exit Block N Load?",
+          "translation": "Voulez-vous vraiment quitter Block N Load ?"
+        },
+        "pt": {
+          "original": "Are you sure you want to exit Block N Load?",
+          "translation": "Deseja mesmo sair do Block N Load?"
+        },
+        "ru": {
+          "original": "Are you sure you want to exit Block N Load?",
+          "translation": "Выйти из игры Block N Load?"
+        }
+      },
+      "text": "Are you sure you want to exit Block N Load?"
+    },
+    "filter_sort": {
+      "data": {
+        "de": {
+          "original": "Sort:",
+          "translation": "Sortieren:"
+        },
+        "es": {
+          "original": "Sort:",
+          "translation": "Ordenar por:"
+        },
+        "fr": {
+          "original": "Sort:",
+          "translation": "Trier :"
+        },
+        "pt": {
+          "original": "Sort:",
+          "translation": "Classificar:"
+        },
+        "ru": {
+          "original": "Sort:",
+          "translation": "Сортировать:"
+        }
+      },
+      "text": "Sort:"
+    },
+    "filter_viewtype": {
+      "data": {
+        "de": {
+          "original": "View Type:",
+          "translation": "Ansicht:"
+        },
+        "es": {
+          "original": "View Type:",
+          "translation": "Tipo de vista:"
+        },
+        "fr": {
+          "original": "View Type:",
+          "translation": "Type de vue :"
+        },
+        "pt": {
+          "original": "View Type:",
+          "translation": "Tipo de Exibição:"
+        },
+        "ru": {
+          "original": "View Type:",
+          "translation": "Вид просмотра:"
+        }
+      },
+      "text": "View Type:"
+    },
+    "first_weapon": {
+      "data": {
+        "de": {
+          "original": "Primary Weapon",
+          "translation": "Hauptwaffe"
+        },
+        "es": {
+          "original": "Primary Weapon",
+          "translation": "Arma principal"
+        },
+        "fr": {
+          "original": "Primary Weapon",
+          "translation": "Arme principale"
+        },
+        "pt": {
+          "original": "Primary Weapon",
+          "translation": "Arma Primária"
+        },
+        "ru": {
+          "original": "Primary Weapon",
+          "translation": "Основное оружие"
+        }
+      },
+      "text": "Primary Weapon"
+    },
+    "first_win_of_the_day_available": {
+      "data": {},
+      "text": " "
+    },
+    "free": {
+      "data": {
+        "de": {
+          "original": "FREE ROTATION",
+          "translation": "GRATIS TESTEN"
+        },
+        "es": {
+          "original": "FREE ROTATION",
+          "translation": "GRATIS POR HOY"
+        },
+        "fr": {
+          "original": "FREE ROTATION",
+          "translation": "ROTATION GRATUITE"
+        },
+        "pt": {
+          "original": "FREE ROTATION",
+          "translation": "GRÁTIS HOJE"
+        },
+        "ru": {
+          "original": "FREE ROTATION",
+          "translation": "БЕСПЛАТНЫЕ ГЕРОИ"
+        }
+      },
+      "text": "FREE ROTATION"
+    },
+    "free_with_level": {
+      "data": {
+        "de": {
+          "original": "FREE ROTATION\nPlayer Level <PLAYER_LEVEL>",
+          "translation": "GRATIS TESTEN\nSpielerstufe <PLAYER_LEVEL>"
+        },
+        "es": {
+          "original": "FREE ROTATION\nPlayer Level <PLAYER_LEVEL>",
+          "translation": "GRATIS POR HOY\nNivel de jugador <PLAYER_LEVEL>"
+        },
+        "fr": {
+          "original": "FREE ROTATION\nPlayer Level <PLAYER_LEVEL>",
+          "translation": "ROTATION GRATUITE\nNiveau du joueur <PLAYER_LEVEL>"
+        },
+        "pt": {
+          "original": "FREE ROTATION\nPlayer Level <PLAYER_LEVEL>",
+          "translation": "GRÁTIS HOJE\nJogador Nível <PLAYER_LEVEL>"
+        },
+        "ru": {
+          "original": "FREE ROTATION\nPlayer Level <PLAYER_LEVEL>",
+          "translation": "БЕСПЛАТНЫЕ ГЕРОИ\nУровень Игрока <PLAYER_LEVEL>"
+        }
+      },
+      "text": "FREE ROTATION\nPlayer Level <PLAYER_LEVEL>"
+    },
+    "friends_only": {
+      "data": {
+        "de": {
+          "original": "FRIENDS ONLY",
+          "translation": "NUR FREUNDE"
+        },
+        "es": {
+          "original": "FRIENDS ONLY",
+          "translation": "SÓLO PARA AMIGOS"
+        },
+        "fr": {
+          "original": "FRIENDS ONLY",
+          "translation": "AMIS UNIQUEMENT"
+        },
+        "pt": {
+          "original": "FRIENDS ONLY",
+          "translation": "SOMENTE AMIGOS"
+        },
+        "ru": {
+          "original": "FRIENDS ONLY",
+          "translation": "ТОЛЬКО ДРУЗЬЯ"
+        }
+      },
+      "text": "FRIENDS ONLY"
+    },
+    "game_browser": {
+      "data": {
+        "de": {
+          "original": "GAME BROWSER",
+          "translation": "MATCHFINDER"
+        },
+        "es": {
+          "original": "GAME BROWSER",
+          "translation": "PARTIDAS DISPONIBLES"
+        },
+        "fr": {
+          "original": "GAME BROWSER",
+          "translation": "PARTIES EN COURS"
+        },
+        "pt": {
+          "original": "GAME BROWSER",
+          "translation": "PARTIDAS DISPONÍVEIS"
+        },
+        "ru": {
+          "original": "GAME BROWSER",
+          "translation": "ИГРОВОЙ БРАУЗЕР"
+        }
+      },
+      "text": "GAME BROWSER"
+    },
+    "game_browser_game_details": {
+      "data": {
+        "de": {
+          "original": "Game Details",
+          "translation": "Matchdetails"
+        },
+        "es": {
+          "original": "Game Details",
+          "translation": "Detalles de la partida"
+        },
+        "fr": {
+          "original": "Game Details",
+          "translation": "Détails de la partie"
+        },
+        "pt": {
+          "original": "Game Details",
+          "translation": "Detalhes da Partida"
+        },
+        "ru": {
+          "original": "Game Details",
+          "translation": "Информация об игре"
+        }
+      },
+      "text": "Game Details"
+    },
+    "game_mode_time_trial": {
+      "data": {
+        "de": {
+          "original": "Assault Course",
+          "translation": "Hindernisparcours"
+        },
+        "es": {
+          "original": "Assault Course",
+          "translation": "Mapa"
+        },
+        "fr": {
+          "original": "Assault Course",
+          "translation": "Parcours d'obstacles"
+        },
+        "pt": {
+          "original": "Assault Course",
+          "translation": "Percurso de Assalto"
+        },
+        "ru": {
+          "original": "Assault Course",
+          "translation": "Блиц-игра"
+        }
+      },
+      "text": "Assault Course"
+    },
+    "game_name": {
+      "data": {
+        "de": {
+          "original": "Game Name",
+          "translation": "Matchname"
+        },
+        "es": {
+          "original": "Game Name",
+          "translation": "Partida"
+        },
+        "fr": {
+          "original": "Game Name",
+          "translation": "Nom de la partie"
+        },
+        "pt": {
+          "original": "Game Name",
+          "translation": "Nome da Partida"
+        },
+        "ru": {
+          "original": "Game Name",
+          "translation": "Название игры"
+        }
+      },
+      "text": "Game Name"
+    },
+    "game_overview": {
+      "data": {
+        "de": {
+          "original": "GAME OVERVIEW",
+          "translation": "SPIELANLEITUNG"
+        },
+        "es": {
+          "original": "GAME OVERVIEW",
+          "translation": "RESUMEN DEL JUEGO"
+        },
+        "fr": {
+          "original": "GAME OVERVIEW",
+          "translation": "PRÉSENTATION DU JEU"
+        },
+        "pt": {
+          "original": "GAME OVERVIEW",
+          "translation": "VISÃO GERAL DA PARTIDA"
+        },
+        "ru": {
+          "original": "GAME OVERVIEW",
+          "translation": "ОБЗОР ИГРЫ"
+        }
+      },
+      "text": "GAME OVERVIEW"
+    },
+    "game_started": {
+      "data": {
+        "de": {
+          "original": "game started",
+          "translation": "Match läuft"
+        },
+        "es": {
+          "original": "game started",
+          "translation": "partida iniciada"
+        },
+        "fr": {
+          "original": "game started",
+          "translation": "partie en cours"
+        },
+        "pt": {
+          "original": "game started",
+          "translation": "partida iniciada"
+        },
+        "ru": {
+          "original": "game started",
+          "translation": "игра началась"
+        }
+      },
+      "text": "game started"
+    },
+    "game_starter": {
+      "data": {
+        "de": {
+          "original": "Game Starter",
+          "translation": "Veranstalter"
+        },
+        "es": {
+          "original": "Game Starter",
+          "translation": "Creada por"
+        },
+        "fr": {
+          "original": "Game Starter",
+          "translation": "Créateur"
+        },
+        "pt": {
+          "original": "Game Starter",
+          "translation": "Criador da Partida"
+        },
+        "ru": {
+          "original": "Game Starter",
+          "translation": "Инициатор игры"
+        }
+      },
+      "text": "Game Starter"
+    },
+    "global": {
+      "data": {
+        "de": {
+          "original": "Global",
+          "translation": "Global"
+        },
+        "es": {
+          "original": "Global",
+          "translation": "Promedio general"
+        },
+        "fr": {
+          "original": "Global",
+          "translation": "Global"
+        },
+        "pt": {
+          "original": "Global",
+          "translation": "Global"
+        },
+        "ru": {
+          "original": "Global",
+          "translation": "Общая стат-ка"
+        }
+      },
+      "text": "Global"
+    },
+    "go_back": {
+      "data": {
+        "de": {
+          "original": "Go Back",
+          "translation": "Zurück"
+        },
+        "es": {
+          "original": "Go Back",
+          "translation": "Atrás"
+        },
+        "fr": {
+          "original": "Go Back",
+          "translation": "Retour"
+        },
+        "pt": {
+          "original": "Go Back",
+          "translation": "Voltar"
+        },
+        "ru": {
+          "original": "Go Back",
+          "translation": "Назад"
+        }
+      },
+      "text": "Go Back"
+    },
+    "graveyard_enter_first": {
+      "data": {
+        "de": {
+          "original": "Your account has been temporarily banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Dein Konto wurde vorübergehend gesperrt, da du unsere Verhaltensregeln gebrochen hast. Kontaktier die Kundenbetreuung über https://www.blocknload.com/contact/ für mehr Details."
+        },
+        "es": {
+          "original": "Your account has been temporarily banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Tu cuenta fue desactivada temporalmente por haber infringido el código de conducta. Para más detalles visita https://www.blocknload.com/contact."
+        },
+        "fr": {
+          "original": "Your account has been temporarily banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Votre compte a été exclu temporairement car vous n'avez pas respecté le code de conduite. Contactez le service clientèle à l'adresse https://www.blocknload.com/contact/ pour en savoir plus."
+        },
+        "pt": {
+          "original": "Your account has been temporarily banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Sua conta foi banida temporariamente por violar nosso Código de Conduta. Entre em contato com o suporte em https://www.blocknload.com/contact/ para saber mais detalhes."
+        },
+        "ru": {
+          "original": "Your account has been temporarily banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Ты нарушил правила поведения, поэтому твоя учетная запись временно заблокирована. Больше информации может предоставить служба поддержки: https://www.blocknload.com/contact/."
+        }
+      },
+      "text": "Your account has been temporarily banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details."
+    },
+    "graveyard_enter_no_timeout": {
+      "data": {
+        "de": {
+          "original": "Your account has been permanently banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Dein Konto wurde permanent gesperrt, da du unsere Verhaltensregeln gebrochen hast. Kontaktier die Kundenbetreuung über https://www.blocknload.com/contact/ für mehr Details."
+        },
+        "es": {
+          "original": "Your account has been permanently banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Tu cuenta fue desactivada permanentemente por haber infringido el código de conducta. Para más detalles visita https://www.blocknload.com/contact."
+        },
+        "fr": {
+          "original": "Your account has been permanently banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Votre compte a été exclu à titre définitif car vous n'avez pas respecté le code de conduite. Contactez le service clientèle à l'adresse https://www.blocknload.com/contact/ pour en savoir plus."
+        },
+        "pt": {
+          "original": "Your account has been permanently banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Sua conta foi banida permanentemente por violar nosso Código de Conduta. Entre em contato com o suporte em https://www.blocknload.com/contact/ para saber mais detalhes."
+        },
+        "ru": {
+          "original": "Your account has been permanently banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details.",
+          "translation": "Ты нарушил правила поведения, поэтому твоя учетная запись заблокирована навсегда. Больше информации может предоставить служба поддержки: https://www.blocknload.com/contact/."
+        }
+      },
+      "text": "Your account has been permanently banned for breaching our Code of Conduct.  Contact support at https://www.blocknload.com/contact/ for details."
+    },
+    "graveyard_enter_ranked_afk": {
+      "data": {
+        "de": {
+          "original": "You were inactive for too long during your last Ranked match. You cannot queue for another match for <TIME> minutes.",
+          "translation": "Du warst während des letzten Ligamatches zu lange inaktiv. Du kannst erst in <TIME> Minuten wieder teilnehmen."
+        },
+        "es": {
+          "original": "You were inactive for too long during your last Ranked match. You cannot queue for another match for <TIME> minutes.",
+          "translation": "Te ausentaste demasiado tiempo durante la última partida del modo clasificatorio. Podrás volver a entrar en la lista de espera en <TIME> minutos."
+        },
+        "fr": {
+          "original": "You were inactive for too long during your last Ranked match. You cannot queue for another match for <TIME> minutes.",
+          "translation": "Vous êtes resté inactif trop longtemps pendant votre dernière partie classée. Vous ne pourrez pas rejoindre la file d'attente avant <TIME> minutes."
+        },
+        "pt": {
+          "original": "You were inactive for too long during your last Ranked match. You cannot queue for another match for <TIME> minutes.",
+          "translation": "Você ficou inativo por tempo demais durante sua última partida classificatória. Você não poderá entrar na fila para outra partida por <TIME> minutos."
+        },
+        "ru": {
+          "original": "You were inactive for too long during your last Ranked match. You cannot queue for another match for <TIME> minutes.",
+          "translation": "Из-за длительного периода неактивности в последнем ранговом матче ты не сможешь встать в очередь на другой матч в течение <TIME> мин."
+        }
+      },
+      "text": "You were inactive for too long during your last Ranked match. You cannot queue for another match for <TIME> minutes."
+    },
+    "ground_tool": {
+      "data": {
+        "de": {
+          "original": "Ground Tool",
+          "translation": "Bodenwerkzeug"
+        },
+        "es": {
+          "original": "Ground Tool",
+          "translation": "Herramienta"
+        },
+        "fr": {
+          "original": "Ground Tool",
+          "translation": "Outil terrestre"
+        },
+        "pt": {
+          "original": "Ground Tool",
+          "translation": "Ferramenta de Escavação"
+        },
+        "ru": {
+          "original": "Ground Tool",
+          "translation": "Инструмент землекопа"
+        }
+      },
+      "text": "Ground Tool"
+    },
+    "healing": {
+      "data": {
+        "de": {
+          "original": "HEALING",
+          "translation": "HEILUNG"
+        },
+        "es": {
+          "original": "HEALING",
+          "translation": "CURACIÓN"
+        },
+        "fr": {
+          "original": "HEALING",
+          "translation": "SOINS"
+        },
+        "pt": {
+          "original": "HEALING",
+          "translation": "CURA"
+        },
+        "ru": {
+          "original": "HEALING",
+          "translation": "ЛЕЧЕНИЕ"
+        }
+      },
+      "text": "HEALING"
+    },
+    "hero": {
+      "data": {
+        "de": {
+          "original": "Hero",
+          "translation": "Held"
+        },
+        "es": {
+          "original": "Hero",
+          "translation": "De personaje"
+        },
+        "fr": {
+          "original": "Hero",
+          "translation": "Héros "
+        },
+        "pt": {
+          "original": "Hero",
+          "translation": "Herói"
+        },
+        "ru": {
+          "original": "Hero",
+          "translation": "Герой"
+        }
+      },
+      "text": "Hero"
+    },
+    "hero_difficulty": {
+      "data": {
+        "de": {
+          "original": "Difficulty",
+          "translation": "Schwierigkeit"
+        },
+        "es": {
+          "original": "Difficulty",
+          "translation": "Dificultad"
+        },
+        "fr": {
+          "original": "Difficulty",
+          "translation": "Niveau de difficulté "
+        },
+        "pt": {
+          "original": "Difficulty",
+          "translation": "Dificuldade"
+        },
+        "ru": {
+          "original": "Difficulty",
+          "translation": "Сложность"
+        }
+      },
+      "text": "Difficulty"
+    },
+    "hero_skins": {
+      "data": {
+        "de": {
+          "original": "Hero Skins",
+          "translation": "Helden-Skins"
+        },
+        "es": {
+          "original": "Hero Skins",
+          "translation": "Aspectos"
+        },
+        "fr": {
+          "original": "Hero Skins",
+          "translation": "Apparences de héros"
+        },
+        "pt": {
+          "original": "Hero Skins",
+          "translation": "Visuais de Herói"
+        },
+        "ru": {
+          "original": "Hero Skins",
+          "translation": "Внешность для героев"
+        }
+      },
+      "text": "Hero Skins"
+    },
+    "hero_squad": {
+      "data": {
+        "de": {
+          "original": "HERO SQUAD",
+          "translation": "HELDENTEAM"
+        },
+        "es": {
+          "original": "HERO SQUAD",
+          "translation": "EQUIPO"
+        },
+        "fr": {
+          "original": "HERO SQUAD",
+          "translation": "ÉQUIPE DE HÉROS"
+        },
+        "pt": {
+          "original": "HERO SQUAD",
+          "translation": "ESQUADRÃO DE HERÓIS"
+        },
+        "ru": {
+          "original": "HERO SQUAD",
+          "translation": "ОТРЯД ГЕРОЕВ"
+        }
+      },
+      "text": "HERO SQUAD"
+    },
+    "hero_switching": {
+      "data": {
+        "de": {
+          "original": "Hero Switching",
+          "translation": "Heldenwechsel"
+        },
+        "es": {
+          "original": "Hero Switching",
+          "translation": "Cambio de personaje"
+        },
+        "fr": {
+          "original": "Hero Switching",
+          "translation": "Changement de perso "
+        },
+        "pt": {
+          "original": "Hero Switching",
+          "translation": "Troca de Heróis"
+        },
+        "ru": {
+          "original": "Hero Switching",
+          "translation": "Смена героя"
+        }
+      },
+      "text": "Hero Switching"
+    },
+    "hero_switching_tooltip": {
+      "data": {
+        "de": {
+          "original": "Enable or disable hero switching on the respawn screen.",
+          "translation": "Aktiviere oder deaktiviere das Wechseln des Helden im Respawnfenster."
+        },
+        "es": {
+          "original": "Enable or disable hero switching on the respawn screen.",
+          "translation": "Activa o desactiva el cambio de personaje en la pantalla de reapariciones."
+        },
+        "fr": {
+          "original": "Enable or disable hero switching on the respawn screen.",
+          "translation": "Activez ou désactivez la fonction de changement de personnage sur l'écran de réapparition."
+        },
+        "pt": {
+          "original": "Enable or disable hero switching on the respawn screen.",
+          "translation": "Ativar ou desativar troca de heróis na tela de ressurgimento."
+        },
+        "ru": {
+          "original": "Enable or disable hero switching on the respawn screen.",
+          "translation": "Включить или отключить смену героя на экране возрождения."
+        }
+      },
+      "text": "Enable or disable hero switching on the respawn screen."
+    },
+    "hours_played": {
+      "data": {
+        "de": {
+          "original": "Hours Played",
+          "translation": "Stunden gespielt"
+        },
+        "es": {
+          "original": "Hours Played",
+          "translation": "Horas jugadas"
+        },
+        "fr": {
+          "original": "Hours Played",
+          "translation": "Nb. d'heures en jeu"
+        },
+        "pt": {
+          "original": "Hours Played",
+          "translation": "Horas Jogadas"
+        },
+        "ru": {
+          "original": "Hours Played",
+          "translation": "Потрачено часов"
+        }
+      },
+      "text": "Hours Played"
+    },
+    "hud_exp_to_next_rank": {
+      "data": {
+        "de": {
+          "original": "to next rank",
+          "translation": "bis zum nächsten Rang."
+        },
+        "es": {
+          "original": "to next rank",
+          "translation": "al siguiente puesto"
+        },
+        "fr": {
+          "original": "to next rank",
+          "translation": "avant le rang suivant"
+        },
+        "pt": {
+          "original": "to next rank",
+          "translation": "para a próxima classificação"
+        },
+        "ru": {
+          "original": "to next rank",
+          "translation": "до след. ранга"
+        }
+      },
+      "text": "to next rank"
+    },
+    "hud_prepare_for_battle": {
+      "data": {
+        "de": {
+          "original": "Prepare for Battle",
+          "translation": "Bereite dich auf den Kampf vor!"
+        },
+        "es": {
+          "original": "Prepare for Battle",
+          "translation": "Prepárate para la batalla"
+        },
+        "fr": {
+          "original": "Prepare for Battle",
+          "translation": "Préparez-vous au combat !"
+        },
+        "pt": {
+          "original": "Prepare for Battle",
+          "translation": "Prepare-se para a Batalha"
+        },
+        "ru": {
+          "original": "Prepare for Battle",
+          "translation": "Приготовься к битве"
+        }
+      },
+      "text": "Prepare for Battle"
+    },
+    "indicators": {
+      "data": {
+        "de": {
+          "original": "Indicators",
+          "translation": "Kennzeichen"
+        },
+        "es": {
+          "original": "Indicators",
+          "translation": "Indicadores"
+        },
+        "fr": {
+          "original": "Indicators",
+          "translation": "Indicateurs"
+        },
+        "pt": {
+          "original": "Indicators",
+          "translation": "Indicadores"
+        },
+        "ru": {
+          "original": "Indicators",
+          "translation": "Индикаторы"
+        }
+      },
+      "text": "Indicators"
+    },
+    "input_type_here": {
+      "data": {
+        "de": {
+          "original": "Type Here",
+          "translation": "Hier tippen"
+        },
+        "es": {
+          "original": "Type Here",
+          "translation": "Escribe aquí"
+        },
+        "fr": {
+          "original": "Type Here",
+          "translation": "Entrer votre texte ici"
+        },
+        "pt": {
+          "original": "Type Here",
+          "translation": "Digite Aqui"
+        },
+        "ru": {
+          "original": "Type Here",
+          "translation": "Пиши здесь"
+        }
+      },
+      "text": "Type Here"
+    },
+    "insufficient_currency": {
+      "data": {
+        "de": {
+          "original": "You need",
+          "translation": "Benötigt"
+        },
+        "es": {
+          "original": "You need",
+          "translation": "Precio:"
+        },
+        "fr": {
+          "original": "You need",
+          "translation": "Nécessite"
+        },
+        "pt": {
+          "original": "You need",
+          "translation": "Exigido:"
+        },
+        "ru": {
+          "original": "You need",
+          "translation": "Нужно"
+        }
+      },
+      "text": "You need"
+    },
+    "join": {
+      "data": {
+        "de": {
+          "original": "Join",
+          "translation": "Beitreten"
+        },
+        "es": {
+          "original": "Join",
+          "translation": "Unirse"
+        },
+        "fr": {
+          "original": "Join",
+          "translation": "Rejoindre"
+        },
+        "pt": {
+          "original": "Join",
+          "translation": "Entrar"
+        },
+        "ru": {
+          "original": "Join",
+          "translation": "Вступить"
+        }
+      },
+      "text": "Join"
+    },
+    "joining_to_game": {
+      "data": {
+        "de": {
+          "original": "Joining game",
+          "translation": "Matchbeitritt"
+        },
+        "es": {
+          "original": "Joining game",
+          "translation": "Cargando"
+        },
+        "fr": {
+          "original": "Joining game",
+          "translation": "Entrée dans la partie"
+        },
+        "pt": {
+          "original": "Joining game",
+          "translation": "Entrando na partida"
+        },
+        "ru": {
+          "original": "Joining game",
+          "translation": "Вступление в игру"
+        }
+      },
+      "text": "Joining game"
+    },
+    "kdr": {
+      "data": {
+        "de": {
+          "original": "KDR",
+          "translation": "KTV"
+        },
+        "es": {
+          "original": "KDR",
+          "translation": "Bajas enemigas/propias"
+        },
+        "fr": {
+          "original": "KDR",
+          "translation": "Victimes/Morts"
+        },
+        "pt": {
+          "original": "KDR",
+          "translation": "A/M"
+        },
+        "ru": {
+          "original": "KDR",
+          "translation": "СУС"
+        }
+      },
+      "text": "KDR"
+    },
+    "kick": {
+      "data": {
+        "de": {
+          "original": "Kick",
+          "translation": "Kicken"
+        },
+        "es": {
+          "original": "Kick",
+          "translation": "Expulsar"
+        },
+        "fr": {
+          "original": "Kick",
+          "translation": "Expulser"
+        },
+        "pt": {
+          "original": "Kick",
+          "translation": "Expulsar"
+        },
+        "ru": {
+          "original": "Kick",
+          "translation": "Выгнать"
+        }
+      },
+      "text": "Kick"
+    },
+    "kills": {
+      "data": {
+        "de": {
+          "original": "Kills",
+          "translation": "Kills"
+        },
+        "es": {
+          "original": "Kills",
+          "translation": "Bajas enemigas"
+        },
+        "fr": {
+          "original": "Kills",
+          "translation": "Victimes"
+        },
+        "pt": {
+          "original": "Kills",
+          "translation": "Abates"
+        },
+        "ru": {
+          "original": "Kills",
+          "translation": "Убийства"
+        }
+      },
+      "text": "Kills"
+    },
+    "latency": {
+      "data": {
+        "de": {
+          "original": "Ping",
+          "translation": "Ping"
+        },
+        "es": {
+          "original": "Ping",
+          "translation": "Ping"
+        },
+        "fr": {
+          "original": "Ping",
+          "translation": "Ping"
+        },
+        "pt": {
+          "original": "Ping",
+          "translation": "Ping"
+        },
+        "ru": {
+          "original": "Ping",
+          "translation": "Пинг"
+        }
+      },
+      "text": "Ping"
+    },
+    "leaderboards": {
+      "data": {
+        "de": {
+          "original": "Leaderboards",
+          "translation": "Bestenlisten"
+        },
+        "es": {
+          "original": "Leaderboards",
+          "translation": "Posiciones"
+        },
+        "fr": {
+          "original": "Leaderboards",
+          "translation": "Classements"
+        },
+        "pt": {
+          "original": "Leaderboards",
+          "translation": "Placares"
+        },
+        "ru": {
+          "original": "Leaderboards",
+          "translation": "Списки лидеров"
+        }
+      },
+      "text": "Leaderboards"
+    },
+    "league_leaderboards": {
+      "data": {
+        "de": {
+          "original": "LEAGUE LEADERBOARDS",
+          "translation": "LIGABESTENLISTEN"
+        },
+        "es": {
+          "original": "LEAGUE LEADERBOARDS",
+          "translation": "TABLA DE POSICIONES"
+        },
+        "fr": {
+          "original": "LEAGUE LEADERBOARDS",
+          "translation": "CLASSEMENTS DE LA LIGUE"
+        },
+        "pt": {
+          "original": "LEAGUE LEADERBOARDS",
+          "translation": "PLACAR DA LIGA"
+        },
+        "ru": {
+          "original": "LEAGUE LEADERBOARDS",
+          "translation": "ЛИДЕРЫ ЛИГИ"
+        }
+      },
+      "text": "LEAGUE LEADERBOARDS"
+    },
+    "league_points": {
+      "data": {
+        "de": {
+          "original": "League Points",
+          "translation": "Ligapunkte"
+        },
+        "es": {
+          "original": "League Points",
+          "translation": "Puntos de liga"
+        },
+        "fr": {
+          "original": "League Points",
+          "translation": "Points de ligue "
+        },
+        "pt": {
+          "original": "League Points",
+          "translation": "Pontos de Liga"
+        },
+        "ru": {
+          "original": "League Points",
+          "translation": "Очков"
+        }
+      },
+      "text": "League Points"
+    },
+    "league_rank": {
+      "data": {
+        "de": {
+          "original": "League Rank",
+          "translation": "Ligarang"
+        },
+        "es": {
+          "original": "League Rank",
+          "translation": "Posición en la liga"
+        },
+        "fr": {
+          "original": "League Rank",
+          "translation": "Rang dans la ligue"
+        },
+        "pt": {
+          "original": "League Rank",
+          "translation": "Classificação na Liga"
+        },
+        "ru": {
+          "original": "League Rank",
+          "translation": "Ранг в лиге"
+        }
+      },
+      "text": "League Rank"
+    },
+    "left_click_to_skip": {
+      "data": {
+        "de": {
+          "original": "left click to skip",
+          "translation": "Linksklick zum Überspringen"
+        },
+        "es": {
+          "original": "left click to skip",
+          "translation": "Haz clic para continuar"
+        },
+        "fr": {
+          "original": "left click to skip",
+          "translation": "cliquez pour passer"
+        },
+        "pt": {
+          "original": "left click to skip",
+          "translation": "clique para pular"
+        },
+        "ru": {
+          "original": "left click to skip",
+          "translation": "ЛКМ для пропуска"
+        }
+      },
+      "text": "left click to skip"
+    },
+    "level": {
+      "data": {
+        "de": {
+          "original": "Level",
+          "translation": "Stufe"
+        },
+        "es": {
+          "original": "Level",
+          "translation": "Nivel"
+        },
+        "fr": {
+          "original": "Level",
+          "translation": "Niveau"
+        },
+        "pt": {
+          "original": "Level",
+          "translation": "Nível"
+        },
+        "ru": {
+          "original": "Level",
+          "translation": "Уровень"
+        }
+      },
+      "text": "Level"
+    },
+    "loading": {
+      "data": {
+        "de": {
+          "original": "LOADING",
+          "translation": "LÄDT:"
+        },
+        "es": {
+          "original": "LOADING",
+          "translation": "CARGANDO"
+        },
+        "fr": {
+          "original": "LOADING",
+          "translation": "CHARGEMENT"
+        },
+        "pt": {
+          "original": "LOADING",
+          "translation": "CARREGANDO"
+        },
+        "ru": {
+          "original": "LOADING",
+          "translation": "ЗАГРУЗКА:"
+        }
+      },
+      "text": "LOADING"
+    },
+    "lobby": {
+      "data": {
+        "de": {
+          "original": "LOBBY",
+          "translation": "LOBBY"
+        },
+        "es": {
+          "original": "LOBBY",
+          "translation": "VESTÍBULO"
+        },
+        "fr": {
+          "original": "LOBBY",
+          "translation": "DE L'ÉCRAN D'ACCUEIL"
+        },
+        "pt": {
+          "original": "LOBBY",
+          "translation": "LOBBY"
+        },
+        "ru": {
+          "original": "LOBBY",
+          "translation": "ФОЙЕ"
+        }
+      },
+      "text": "LOBBY"
+    },
+    "lobby_hero_not_selected": {
+      "data": {
+        "de": {
+          "original": "hero not selected",
+          "translation": "Kein Held ausgewählt."
+        },
+        "es": {
+          "original": "hero not selected",
+          "translation": "personaje no elegido"
+        },
+        "fr": {
+          "original": "hero not selected",
+          "translation": "aucun héros sélectionné"
+        },
+        "pt": {
+          "original": "hero not selected",
+          "translation": "herói não selecionado"
+        },
+        "ru": {
+          "original": "hero not selected",
+          "translation": "герой не выбран"
+        }
+      },
+      "text": "hero not selected"
+    },
+    "lobby_map_label": {
+      "data": {
+        "de": {
+          "original": "ARENA",
+          "translation": "ARENA"
+        },
+        "es": {
+          "original": "ARENA",
+          "translation": "ESCENARIO"
+        },
+        "fr": {
+          "original": "ARENA",
+          "translation": "ARÈNE"
+        },
+        "pt": {
+          "original": "ARENA",
+          "translation": "ARENA"
+        },
+        "ru": {
+          "original": "ARENA",
+          "translation": "КАРТА"
+        }
+      },
+      "text": "ARENA"
+    },
+    "lobby_notify": {
+      "data": {
+        "de": {
+          "original": "PICK YOUR CHARACTER!",
+          "translation": "WÄHL DEINEN CHARAKTER!"
+        },
+        "es": {
+          "original": "PICK YOUR CHARACTER!",
+          "translation": "ELIGE TU PERSONAJE"
+        },
+        "fr": {
+          "original": "PICK YOUR CHARACTER!",
+          "translation": "SÉLECTIONNEZ UN PERSONNAGE !"
+        },
+        "pt": {
+          "original": "PICK YOUR CHARACTER!",
+          "translation": "ESCOLHA SEU PERSONAGEM!"
+        },
+        "ru": {
+          "original": "PICK YOUR CHARACTER!",
+          "translation": "ВЫБЕРИ ПЕРСОНАЖА!"
+        }
+      },
+      "text": "PICK YOUR CHARACTER!"
+    },
+    "locale_de": {
+      "data": {
+        "de": {
+          "original": "German",
+          "translation": "Deutsch"
+        },
+        "es": {
+          "original": "German",
+          "translation": "Alemán"
+        },
+        "fr": {
+          "original": "German",
+          "translation": "Allemand"
+        },
+        "pt": {
+          "original": "German",
+          "translation": "Alemão"
+        },
+        "ru": {
+          "original": "German",
+          "translation": "Немецкий"
+        }
+      },
+      "text": "German"
+    },
+    "locale_en": {
+      "data": {
+        "de": {
+          "original": "English",
+          "translation": "Englisch"
+        },
+        "es": {
+          "original": "English",
+          "translation": "Inglés"
+        },
+        "fr": {
+          "original": "English",
+          "translation": "Anglais"
+        },
+        "pt": {
+          "original": "English",
+          "translation": "Inglês"
+        },
+        "ru": {
+          "original": "English",
+          "translation": "Английский"
+        }
+      },
+      "text": "English"
+    },
+    "locale_es": {
+      "data": {
+        "de": {
+          "original": "Spanish",
+          "translation": "Spanisch"
+        },
+        "es": {
+          "original": "Spanish",
+          "translation": "Español"
+        },
+        "fr": {
+          "original": "Spanish",
+          "translation": "Espagnol"
+        },
+        "pt": {
+          "original": "Spanish",
+          "translation": "Espanhol"
+        },
+        "ru": {
+          "original": "Spanish",
+          "translation": "Испанский"
+        }
+      },
+      "text": "Spanish"
+    },
+    "locale_fr": {
+      "data": {
+        "de": {
+          "original": "French",
+          "translation": "Französisch"
+        },
+        "es": {
+          "original": "French",
+          "translation": "Francés"
+        },
+        "fr": {
+          "original": "French",
+          "translation": "Français"
+        },
+        "pt": {
+          "original": "French",
+          "translation": "Francês"
+        },
+        "ru": {
+          "original": "French",
+          "translation": "Французский"
+        }
+      },
+      "text": "French"
+    },
+    "locale_pt": {
+      "data": {
+        "de": {
+          "original": "Portuguese",
+          "translation": "Portugiesisch"
+        },
+        "es": {
+          "original": "Portuguese",
+          "translation": "Portugués"
+        },
+        "fr": {
+          "original": "Portuguese",
+          "translation": "Portugais"
+        },
+        "pt": {
+          "original": "Portuguese",
+          "translation": "Português"
+        },
+        "ru": {
+          "original": "Portuguese",
+          "translation": "Португальский"
+        }
+      },
+      "text": "Portuguese"
+    },
+    "locale_ru": {
+      "data": {
+        "de": {
+          "original": "Russian",
+          "translation": "Russisch"
+        },
+        "es": {
+          "original": "Russian",
+          "translation": "Ruso"
+        },
+        "fr": {
+          "original": "Russian",
+          "translation": "Russe"
+        },
+        "pt": {
+          "original": "Russian",
+          "translation": "Russo"
+        },
+        "ru": {
+          "original": "Russian",
+          "translation": "Русский"
+        }
+      },
+      "text": "Russian"
+    },
+    "m": {
+      "data": {
+        "de": {
+          "original": "M",
+          "translation": "M"
+        },
+        "es": {
+          "original": "M",
+          "translation": "M"
+        },
+        "fr": {
+          "original": "M",
+          "translation": "M"
+        },
+        "pt": {
+          "original": "M",
+          "translation": "M"
+        },
+        "ru": {
+          "original": "M",
+          "translation": "М"
+        }
+      },
+      "text": "M"
+    },
+    "map_card_only": {
+      "data": {
+        "de": {
+          "original": "Standard Maps Only",
+          "translation": "Nur Standardkarten"
+        },
+        "es": {
+          "original": "Standard Maps Only",
+          "translation": "Sólo mapas estándar"
+        },
+        "fr": {
+          "original": "Standard Maps Only",
+          "translation": "Cartes standard uniquement"
+        },
+        "pt": {
+          "original": "Standard Maps Only",
+          "translation": "Apenas Mapas Padrões"
+        },
+        "ru": {
+          "original": "Standard Maps Only",
+          "translation": "Только стандартные карты"
+        }
+      },
+      "text": "Standard Maps Only"
+    },
+    "map_name": {
+      "data": {
+        "de": {
+          "original": "Arena Name",
+          "translation": "Arena"
+        },
+        "es": {
+          "original": "Arena Name",
+          "translation": "Escenario"
+        },
+        "fr": {
+          "original": "Arena Name",
+          "translation": "Nom de l'arène"
+        },
+        "pt": {
+          "original": "Arena Name",
+          "translation": "Nome da Arena"
+        },
+        "ru": {
+          "original": "Arena Name",
+          "translation": "Название карты"
+        }
+      },
+      "text": "Arena Name"
+    },
+    "map_steam_only": {
+      "data": {
+        "de": {
+          "original": "Workshop Maps Only",
+          "translation": "Nur Workshopkarten"
+        },
+        "es": {
+          "original": "Workshop Maps Only",
+          "translation": "Sólo mapas de Steam Workshop"
+        },
+        "fr": {
+          "original": "Workshop Maps Only",
+          "translation": "Cartes du Workshop uniquement"
+        },
+        "pt": {
+          "original": "Workshop Maps Only",
+          "translation": "Apenas Mapas da Oficina"
+        },
+        "ru": {
+          "original": "Workshop Maps Only",
+          "translation": "Только карты игроков"
+        }
+      },
+      "text": "Workshop Maps Only"
+    },
+    "maps": {
+      "data": {
+        "de": {
+          "original": "Maps",
+          "translation": "Karten"
+        },
+        "es": {
+          "original": "Maps",
+          "translation": "MAPAS"
+        },
+        "fr": {
+          "original": "Maps",
+          "translation": "Cartes"
+        },
+        "pt": {
+          "original": "Maps",
+          "translation": "Mapas"
+        },
+        "ru": {
+          "original": "Maps",
+          "translation": "Карты"
+        }
+      },
+      "text": "Maps"
+    },
+    "match": {
+      "data": {
+        "de": {
+          "original": "MATCH",
+          "translation": "MATCH"
+        },
+        "es": {
+          "original": "MATCH",
+          "translation": "PARTIDA"
+        },
+        "fr": {
+          "original": "MATCH",
+          "translation": "DE LA PARTIE"
+        },
+        "pt": {
+          "original": "MATCH",
+          "translation": "PARTIDA"
+        },
+        "ru": {
+          "original": "MATCH",
+          "translation": "МАТЧ"
+        }
+      },
+      "text": "MATCH"
+    },
+    "match_options": {
+      "data": {
+        "de": {
+          "original": "MATCH OPTIONS",
+          "translation": "MATCHOPTIONEN"
+        },
+        "es": {
+          "original": "MATCH OPTIONS",
+          "translation": "OPCIONES DE LA PARTIDA"
+        },
+        "fr": {
+          "original": "MATCH OPTIONS",
+          "translation": "PARAMÈTRES DE LA PARTIE"
+        },
+        "pt": {
+          "original": "MATCH OPTIONS",
+          "translation": "OPÇÕES DA PARTIDA"
+        },
+        "ru": {
+          "original": "MATCH OPTIONS",
+          "translation": "НАСТРОЙКИ МАТЧА"
+        }
+      },
+      "text": "MATCH OPTIONS"
+    },
+    "match_setup_link_to_steam_read_more": {
+      "data": {
+        "de": {
+          "original": "Read more and rate on the Steam Workshop",
+          "translation": "Lies weiter und hinterlass deine Bewertung beim Steam Workshop"
+        },
+        "es": {
+          "original": "Read more and rate on the Steam Workshop",
+          "translation": "Para más información, visita Steam Workshop"
+        },
+        "fr": {
+          "original": "Read more and rate on the Steam Workshop",
+          "translation": "En savoir plus et noter sur le Steam Workshop"
+        },
+        "pt": {
+          "original": "Read more and rate on the Steam Workshop",
+          "translation": "Saiba mais e dê uma nota na Oficina Steam"
+        },
+        "ru": {
+          "original": "Read more and rate on the Steam Workshop",
+          "translation": "Читай подробнее и ставь оценку в мастерской Steam"
+        }
+      },
+      "text": "Read more and rate on the Steam Workshop"
+    },
+    "matches": {
+      "data": {
+        "de": {
+          "original": "Matches",
+          "translation": "Matche"
+        },
+        "es": {
+          "original": "Matches",
+          "translation": "Partidas"
+        },
+        "fr": {
+          "original": "Matches",
+          "translation": "Parties"
+        },
+        "pt": {
+          "original": "Matches",
+          "translation": "Partidas"
+        },
+        "ru": {
+          "original": "Matches",
+          "translation": "Боев"
+        }
+      },
+      "text": "Matches"
+    },
+    "max_respawn_time": {
+      "data": {
+        "de": {
+          "original": "Respawn Time",
+          "translation": "Respawnzeit"
+        },
+        "es": {
+          "original": "Respawn Time",
+          "translation": "Tiempo de reaparición"
+        },
+        "fr": {
+          "original": "Respawn Time",
+          "translation": "Temps de réapparition "
+        },
+        "pt": {
+          "original": "Respawn Time",
+          "translation": "Tempo de Ressurgimento"
+        },
+        "ru": {
+          "original": "Respawn Time",
+          "translation": "Время возрождения"
+        }
+      },
+      "text": "Respawn Time"
+    },
+    "max_respawn_time_tooltip": {
+      "data": {
+        "de": {
+          "original": "Sets the modifier of respawn time. +100% will double the initial respawn time as well as each one after.",
+          "translation": "Bestimmt die Respawnzeit. +100 % verdoppelt die anfängliche Respawnzeit sowie alle danach."
+        },
+        "es": {
+          "original": "Sets the modifier of respawn time. +100% will double the initial respawn time as well as each one after.",
+          "translation": "Establece el tiempo de reapariciones. Al elegir +100% se duplicará el tiempo de reaparición inicial y los sucesivos."
+        },
+        "fr": {
+          "original": "Sets the modifier of respawn time. +100% will double the initial respawn time as well as each one after.",
+          "translation": "Détermine le délai de réapparition. S'il est défini sur +100 %, le délai de réapparition initial et les délais suivants seront doublés."
+        },
+        "pt": {
+          "original": "Sets the modifier of respawn time. +100% will double the initial respawn time as well as each one after.",
+          "translation": "Configura o modificador de tempo de ressurgimento. +100% dobra o tempo do ressurgimento inicial e também dos conseguintes."
+        },
+        "ru": {
+          "original": "Sets the modifier of respawn time. +100% will double the initial respawn time as well as each one after.",
+          "translation": "Установить время возрождения. +100% означает, что время первого и любого следующего возрождения будет удвоено."
+        }
+      },
+      "text": "Sets the modifier of respawn time. +100% will double the initial respawn time as well as each one after."
+    },
+    "maximal_level": {
+      "data": {
+        "de": {
+          "original": "MAX",
+          "translation": "MAX"
+        },
+        "en": {
+          "original": "MAX",
+          "translation": "MAX"
+        },
+        "es": {
+          "original": "MAX",
+          "translation": "MÁX"
+        },
+        "fr": {
+          "original": "MAX",
+          "translation": "MAX"
+        },
+        "pt": {
+          "original": "MAX",
+          "translation": "MÁX"
+        },
+        "ru": {
+          "original": "MAX",
+          "translation": "МАКС."
+        }
+      },
+      "text": "MAX"
+    },
+    "menu": {
+      "data": {
+        "de": {
+          "original": "MENU",
+          "translation": "MENÜ"
+        },
+        "es": {
+          "original": "MENU",
+          "translation": "MENÚ"
+        },
+        "fr": {
+          "original": "MENU",
+          "translation": "MENU"
+        },
+        "pt": {
+          "original": "MENU",
+          "translation": "MENU"
+        },
+        "ru": {
+          "original": "MENU",
+          "translation": "МЕНЮ"
+        }
+      },
+      "text": "MENU"
+    },
+    "million": {
+      "data": {
+        "de": {
+          "original": "Million",
+          "translation": "Millionen"
+        },
+        "es": {
+          "original": "Million",
+          "translation": "Millones"
+        },
+        "fr": {
+          "original": "Million",
+          "translation": "Million"
+        },
+        "pt": {
+          "original": "Million",
+          "translation": "Milhão"
+        },
+        "ru": {
+          "original": "Million",
+          "translation": "Млн"
+        }
+      },
+      "text": "Million"
+    },
+    "mobility": {
+      "data": {
+        "de": {
+          "original": "Mobility",
+          "translation": "Mobilität"
+        },
+        "es": {
+          "original": "Mobility",
+          "translation": "Agilidad"
+        },
+        "fr": {
+          "original": "Mobility",
+          "translation": "Mouvements"
+        },
+        "pt": {
+          "original": "Mobility",
+          "translation": "Mobilidade"
+        },
+        "ru": {
+          "original": "Mobility",
+          "translation": "Подвижность"
+        }
+      },
+      "text": "Mobility"
+    },
+    "money_gold_bricks_short": {
+      "data": {
+        "de": {
+          "original": "G",
+          "translation": "G"
+        },
+        "es": {
+          "original": "G",
+          "translation": "O"
+        },
+        "fr": {
+          "original": "G",
+          "translation": "O"
+        },
+        "pt": {
+          "original": "G",
+          "translation": "O"
+        },
+        "ru": {
+          "original": "G",
+          "translation": "з"
+        }
+      },
+      "text": "G"
+    },
+    "most_assists": {
+      "data": {
+        "de": {
+          "original": "Most Assists",
+          "translation": "Meiste Assists"
+        },
+        "es": {
+          "original": "Most Assists",
+          "translation": "Más asistencias"
+        },
+        "fr": {
+          "original": "Most Assists",
+          "translation": "Aides (max.)"
+        },
+        "pt": {
+          "original": "Most Assists",
+          "translation": "Máximo de Assistências"
+        },
+        "ru": {
+          "original": "Most Assists",
+          "translation": "Лучший ассистент"
+        }
+      },
+      "text": "Most Assists"
+    },
+    "most_bricks_earned": {
+      "data": {
+        "de": {
+          "original": "Most Bricks Earned",
+          "translation": "Meiste verdiente Bausteine"
+        },
+        "es": {
+          "original": "Most Bricks Earned",
+          "translation": "Más cubos obtenidos"
+        },
+        "fr": {
+          "original": "Most Bricks Earned",
+          "translation": "Briques gagnées (max.)"
+        },
+        "pt": {
+          "original": "Most Bricks Earned",
+          "translation": "Máximo de Tijolos Recebidos"
+        },
+        "ru": {
+          "original": "Most Bricks Earned",
+          "translation": "Лучший добытчик кирпичей"
+        }
+      },
+      "text": "Most Bricks Earned"
+    },
+    "most_cube_damage": {
+      "data": {
+        "de": {
+          "original": "Most Cube Damage",
+          "translation": "Meister Generatorschaden"
+        },
+        "es": {
+          "original": "Most Cube Damage",
+          "translation": "Más daño al núcleo"
+        },
+        "fr": {
+          "original": "Most Cube Damage",
+          "translation": "Dégâts infligés au cube (max.)"
+        },
+        "pt": {
+          "original": "Most Cube Damage",
+          "translation": "Máximo de Dano a Cubos"
+        },
+        "ru": {
+          "original": "Most Cube Damage",
+          "translation": "Лучший разрушитель кубов"
+        }
+      },
+      "text": "Most Cube Damage"
+    },
+    "most_destruction": {
+      "data": {
+        "de": {
+          "original": "Most Destruction",
+          "translation": "Meiste Zerstörung"
+        },
+        "es": {
+          "original": "Most Destruction",
+          "translation": "Más destrucción"
+        },
+        "fr": {
+          "original": "Most Destruction",
+          "translation": "Destruction (max.)"
+        },
+        "pt": {
+          "original": "Most Destruction",
+          "translation": "Máximo de Destruição"
+        },
+        "ru": {
+          "original": "Most Destruction",
+          "translation": "Лучший разрушитель"
+        }
+      },
+      "text": "Most Destruction"
+    },
+    "most_kills": {
+      "data": {
+        "de": {
+          "original": "Most Kills",
+          "translation": "Meiste Kills"
+        },
+        "es": {
+          "original": "Most Kills",
+          "translation": "Más víctimas"
+        },
+        "fr": {
+          "original": "Most Kills",
+          "translation": "Victimes (max.)"
+        },
+        "pt": {
+          "original": "Most Kills",
+          "translation": "Máximo de Abates"
+        },
+        "ru": {
+          "original": "Most Kills",
+          "translation": "Лучший убийца"
+        }
+      },
+      "text": "Most Kills"
+    },
+    "most_popular": {
+      "data": {
+        "de": {
+          "original": "MOST POPULAR",
+          "translation": "AM BELIEBTESTEN"
+        },
+        "es": {
+          "original": "MOST POPULAR",
+          "translation": "MÁS POPULAR"
+        },
+        "fr": {
+          "original": "MOST POPULAR",
+          "translation": "PLUS POPULAIRE"
+        },
+        "pt": {
+          "original": "MOST POPULAR",
+          "translation": "MAIS POPULAR"
+        },
+        "ru": {
+          "original": "MOST POPULAR",
+          "translation": "САМОЕ ПОПУЛЯРНОЕ"
+        }
+      },
+      "text": "MOST POPULAR"
+    },
+    "most_recent": {
+      "data": {
+        "de": {
+          "original": "Most Recent",
+          "translation": "Neuestes"
+        },
+        "es": {
+          "original": "Most Recent",
+          "translation": "Más reciente"
+        },
+        "fr": {
+          "original": "Most Recent",
+          "translation": "Plus récent"
+        },
+        "pt": {
+          "original": "Most Recent",
+          "translation": "Mais Recente"
+        },
+        "ru": {
+          "original": "Most Recent",
+          "translation": "Недавние"
+        }
+      },
+      "text": "Most Recent"
+    },
+    "mouse_look": {
+      "data": {
+        "de": {
+          "original": "MOUSE LOOK",
+          "translation": "MAUSANSICHT"
+        },
+        "es": {
+          "original": "MOUSE LOOK",
+          "translation": "VISTA DEL MOUSE"
+        },
+        "fr": {
+          "original": "MOUSE LOOK",
+          "translation": "CAMÉRA DIRIGÉE AVEC LA SOURIS"
+        },
+        "pt": {
+          "original": "MOUSE LOOK",
+          "translation": "MIRA"
+        },
+        "ru": {
+          "original": "MOUSE LOOK",
+          "translation": "ОБЗОР МЫШЬЮ"
+        }
+      },
+      "text": "MOUSE LOOK"
+    },
+    "name": {
+      "data": {
+        "de": {
+          "original": "Name",
+          "translation": "Name"
+        },
+        "es": {
+          "original": "Name",
+          "translation": "Nombre"
+        },
+        "fr": {
+          "original": "Name",
+          "translation": "Nom"
+        },
+        "pt": {
+          "original": "Name",
+          "translation": "Nome"
+        },
+        "ru": {
+          "original": "Name",
+          "translation": "Имя"
+        }
+      },
+      "text": "Name"
+    },
+    "new": {
+      "data": {
+        "de": {
+          "original": "New",
+          "translation": "Neu"
+        },
+        "es": {
+          "original": "New",
+          "translation": "NUEVO"
+        },
+        "fr": {
+          "original": "New",
+          "translation": "Nouveauté"
+        },
+        "pt": {
+          "original": "New",
+          "translation": "Novo"
+        },
+        "ru": {
+          "original": "New",
+          "translation": "Новый"
+        }
+      },
+      "text": "New"
+    },
+    "new_item": {
+      "data": {
+        "de": {
+          "original": "NEW",
+          "translation": "NEU"
+        },
+        "en": {
+          "original": "NEW",
+          "translation": "NEW"
+        },
+        "es": {
+          "original": "NEW",
+          "translation": "NUEVO"
+        },
+        "fr": {
+          "original": "NEW",
+          "translation": "NOUV."
+        },
+        "pt": {
+          "original": "NEW",
+          "translation": "NOVO"
+        },
+        "ru": {
+          "original": "NEW",
+          "translation": "НОВОЕ"
+        }
+      },
+      "text": "NEW"
+    },
+    "new_match": {
+      "data": {
+        "de": {
+          "original": "New Match",
+          "translation": "Neues Match"
+        },
+        "es": {
+          "original": "New Match",
+          "translation": "Nueva partida"
+        },
+        "fr": {
+          "original": "New Match",
+          "translation": "Nouvelle partie"
+        },
+        "pt": {
+          "original": "New Match",
+          "translation": "Nova Partida"
+        },
+        "ru": {
+          "original": "New Match",
+          "translation": "Новый матч"
+        }
+      },
+      "text": "New Match"
+    },
+    "next_page": {
+      "data": {
+        "de": {
+          "original": "NEXT PAGE",
+          "translation": "WEITER"
+        },
+        "es": {
+          "original": "NEXT PAGE",
+          "translation": "PÁGINA SIGUIENTE"
+        },
+        "fr": {
+          "original": "NEXT PAGE",
+          "translation": "PAGE SUIV."
+        },
+        "pt": {
+          "original": "NEXT PAGE",
+          "translation": "PRÓXIMA"
+        },
+        "ru": {
+          "original": "NEXT PAGE",
+          "translation": "СЛЕД. СТРАНИЦА"
+        }
+      },
+      "text": "NEXT PAGE"
+    },
+    "no_info_found": {
+      "data": {
+        "de": {
+          "original": "No info found",
+          "translation": "Keine Info gefunden."
+        },
+        "es": {
+          "original": "No info found",
+          "translation": "Sin información"
+        },
+        "fr": {
+          "original": "No info found",
+          "translation": "Aucune info disponible"
+        },
+        "pt": {
+          "original": "No info found",
+          "translation": "Informação não encontrada"
+        },
+        "ru": {
+          "original": "No info found",
+          "translation": "Нет данных"
+        }
+      },
+      "text": "No info found"
+    },
+    "no_message": {
+      "data": {
+        "de": {
+          "original": "no message",
+          "translation": "Keine Nachricht"
+        },
+        "es": {
+          "original": "no message",
+          "translation": "sin mensajes"
+        },
+        "fr": {
+          "original": "no message",
+          "translation": "aucun message"
+        },
+        "pt": {
+          "original": "no message",
+          "translation": "sem mensagem"
+        },
+        "ru": {
+          "original": "no message",
+          "translation": "сообщений нет"
+        }
+      },
+      "text": "no message"
+    },
+    "no_ownership_dependency_hero": {
+      "data": {
+        "de": {
+          "original": "You do not own the required hero.",
+          "translation": "Der benötigte Held gehört dir noch nicht."
+        },
+        "es": {
+          "original": "You do not own the required hero.",
+          "translation": "Aún no posees el personaje requerido."
+        },
+        "fr": {
+          "original": "You do not own the required hero.",
+          "translation": "Vous ne possédez pas le héros requis."
+        },
+        "pt": {
+          "original": "You do not own the required hero.",
+          "translation": "Você não possui o herói requerido."
+        },
+        "ru": {
+          "original": "You do not own the required hero.",
+          "translation": "У тебя нет нужного героя."
+        }
+      },
+      "text": "You do not own the required hero."
+    },
+    "no_ownership_hero": {
+      "data": {
+        "de": {
+          "original": "You do not own this hero.",
+          "translation": "Dieser Held gehört dir noch nicht."
+        },
+        "es": {
+          "original": "You do not own this hero.",
+          "translation": "Aún no posees este personaje."
+        },
+        "fr": {
+          "original": "You do not own this hero.",
+          "translation": "Vous ne possédez pas ce héros."
+        },
+        "pt": {
+          "original": "You do not own this hero.",
+          "translation": "Você não possui este herói."
+        },
+        "ru": {
+          "original": "You do not own this hero.",
+          "translation": "Это не твой герой."
+        }
+      },
+      "text": "You do not own this hero."
+    },
+    "no_progression_found": {
+      "data": {
+        "de": {
+          "original": "No progression data available for this hero.",
+          "translation": "Für diesen Helden stehen keine Fortschrittdaten zur Verfügung."
+        },
+        "es": {
+          "original": "No progression data available for this hero.",
+          "translation": "Este personaje no tiene progreso disponible"
+        },
+        "fr": {
+          "original": "No progression data available for this hero.",
+          "translation": "Aucunes données de progression disponibles."
+        },
+        "pt": {
+          "original": "No progression data available for this hero.",
+          "translation": "Dados de progresso indisponíveis."
+        },
+        "ru": {
+          "original": "No progression data available for this hero.",
+          "translation": "Нет данных об уровне развития этого героя."
+        }
+      },
+      "text": "No progression data available for this hero."
+    },
+    "nobody_found": {
+      "data": {
+        "de": {
+          "original": "Nobody Found",
+          "translation": "Kein Treffer"
+        },
+        "es": {
+          "original": "Nobody Found",
+          "translation": "Sin resultados."
+        },
+        "fr": {
+          "original": "Nobody Found",
+          "translation": "Aucun résultat"
+        },
+        "pt": {
+          "original": "Nobody Found",
+          "translation": "Sem resultados"
+        },
+        "ru": {
+          "original": "Nobody Found",
+          "translation": "Никого\nне найдено"
+        }
+      },
+      "text": "Nobody Found"
+    },
+    "none": {
+      "data": {
+        "de": {
+          "original": "None",
+          "translation": "Nichts"
+        },
+        "es": {
+          "original": "None",
+          "translation": "Ninguna"
+        },
+        "fr": {
+          "original": "None",
+          "translation": "Aucun"
+        },
+        "pt": {
+          "original": "None",
+          "translation": "Nenhum"
+        },
+        "ru": {
+          "original": "None",
+          "translation": "Нет"
+        }
+      },
+      "text": "None"
+    },
+    "not_available": {
+      "data": {
+        "de": {
+          "original": "N/A",
+          "translation": "-"
+        },
+        "es": {
+          "original": "N/A",
+          "translation": "N/D"
+        },
+        "fr": {
+          "original": "N/A",
+          "translation": "N/A"
+        },
+        "pt": {
+          "original": "N/A",
+          "translation": "N/D"
+        },
+        "ru": {
+          "original": "N/A",
+          "translation": "Нет данных"
+        }
+      },
+      "text": "N/A"
+    },
+    "objective_damage": {
+      "data": {
+        "de": {
+          "original": "Objective Damage",
+          "translation": "Angriffsziel- Schaden"
+        },
+        "es": {
+          "original": "Objective Damage",
+          "translation": "Daño a los objetivos"
+        },
+        "fr": {
+          "original": "Objective Damage",
+          "translation": "Dégâts - objectif"
+        },
+        "pt": {
+          "original": "Objective Damage",
+          "translation": "Danos no Objetivo"
+        },
+        "ru": {
+          "original": "Objective Damage",
+          "translation": "Урон по цели"
+        }
+      },
+      "text": "Objective Damage"
+    },
+    "objective_damage_dealt": {
+      "data": {
+        "de": {
+          "original": "Objective Damage",
+          "translation": "Angriffsziel-Schaden"
+        },
+        "es": {
+          "original": "Objective Damage",
+          "translation": "Daño a los objetivos"
+        },
+        "fr": {
+          "original": "Objective Damage",
+          "translation": "Dégâts - objectif"
+        },
+        "pt": {
+          "original": "Objective Damage",
+          "translation": "Danos no Objetivo"
+        },
+        "ru": {
+          "original": "Objective Damage",
+          "translation": "Урон по цели"
+        }
+      },
+      "text": "Objective Damage"
+    },
+    "opponent_team_surrendered": {
+      "data": {
+        "de": {
+          "original": "Opponent team surrendered!",
+          "translation": "Das gegnerische Team hat kapituliert!"
+        },
+        "es": {
+          "original": "Opponent team surrendered!",
+          "translation": "¡El enemigo se rindió!"
+        },
+        "fr": {
+          "original": "Opponent team surrendered!",
+          "translation": "L'équipe adverse a capitulé !"
+        },
+        "pt": {
+          "original": "Opponent team surrendered!",
+          "translation": "A equipe adversária se rendeu!"
+        },
+        "ru": {
+          "original": "Opponent team surrendered!",
+          "translation": "Команда противника сдалась!"
+        }
+      },
+      "text": "Opponent team surrendered!"
+    },
+    "or": {
+      "data": {
+        "de": {
+          "original": "OR",
+          "translation": "ODER"
+        },
+        "es": {
+          "original": "OR",
+          "translation": "O"
+        },
+        "fr": {
+          "original": "OR",
+          "translation": "OU"
+        },
+        "pt": {
+          "original": "OR",
+          "translation": "OU"
+        },
+        "ru": {
+          "original": "OR",
+          "translation": "ИЛИ"
+        }
+      },
+      "text": "OR"
+    },
+    "page": {
+      "data": {
+        "de": {
+          "original": "Page",
+          "translation": "Seite"
+        },
+        "es": {
+          "original": "Page",
+          "translation": "Página"
+        },
+        "fr": {
+          "original": "Page",
+          "translation": "Page"
+        },
+        "pt": {
+          "original": "Page",
+          "translation": "Página"
+        },
+        "ru": {
+          "original": "Page",
+          "translation": "Страница"
+        }
+      },
+      "text": "Page"
+    },
+    "passive_ability": {
+      "data": {
+        "de": {
+          "original": "Passive Ability",
+          "translation": "Passive Fähigkeit"
+        },
+        "es": {
+          "original": "Passive Ability",
+          "translation": "Destreza pasiva"
+        },
+        "fr": {
+          "original": "Passive Ability",
+          "translation": "Capacité passive"
+        },
+        "pt": {
+          "original": "Passive Ability",
+          "translation": "Habilidade Passiva"
+        },
+        "ru": {
+          "original": "Passive Ability",
+          "translation": "Пассивная способность"
+        }
+      },
+      "text": "Passive Ability"
+    },
+    "password": {
+      "data": {
+        "de": {
+          "original": "Password",
+          "translation": "Passwort"
+        },
+        "es": {
+          "original": "Password",
+          "translation": "Contraseña"
+        },
+        "fr": {
+          "original": "Password",
+          "translation": "Mot de passe"
+        },
+        "pt": {
+          "original": "Password",
+          "translation": "Senha"
+        },
+        "ru": {
+          "original": "Password",
+          "translation": "Пароль"
+        }
+      },
+      "text": "Password"
+    },
+    "percent_sign": {
+      "data": {
+        "de": {
+          "original": "%",
+          "translation": " %"
+        },
+        "es": {
+          "original": "%",
+          "translation": "%"
+        },
+        "fr": {
+          "original": "%",
+          "translation": " %"
+        },
+        "pt": {
+          "original": "%",
+          "translation": "%"
+        },
+        "ru": {
+          "original": "%",
+          "translation": "%"
+        }
+      },
+      "text": "%"
+    },
+    "performance": {
+      "data": {
+        "de": {
+          "original": "Performance",
+          "translation": "Leistung"
+        },
+        "es": {
+          "original": "Performance",
+          "translation": "Desempeño"
+        },
+        "fr": {
+          "original": "Performance",
+          "translation": "Performance"
+        },
+        "pt": {
+          "original": "Performance",
+          "translation": "Desempenho"
+        },
+        "ru": {
+          "original": "Performance",
+          "translation": "Эффективность"
+        }
+      },
+      "text": "Performance"
+    },
+    "platinum": {
+      "data": {
+        "de": {
+          "original": "PLATINUM",
+          "translation": "PLATIN"
+        },
+        "es": {
+          "original": "PLATINUM",
+          "translation": "PLATINO"
+        },
+        "fr": {
+          "original": "PLATINUM",
+          "translation": "PLATINE"
+        },
+        "pt": {
+          "original": "PLATINUM",
+          "translation": "PLATINA"
+        },
+        "ru": {
+          "original": "PLATINUM",
+          "translation": "ПЛАТИНА"
+        }
+      },
+      "text": "PLATINUM"
+    },
+    "player_left_the_queue": {
+      "data": {
+        "de": {
+          "original": "{0} selected Leave Queue. Please requeue.",
+          "translation": "{0} hat die Warteschleife verlassen. Bitte wieder beitreten."
+        },
+        "es": {
+          "original": "{0} selected Leave Queue. Please requeue.",
+          "translation": "{0} te quitó de la lista de espera. Vuelve a ingresar."
+        },
+        "fr": {
+          "original": "{0} selected Leave Queue. Please requeue.",
+          "translation": "{0} a choisi de quitter la file et doit la rejoindre de nouveau."
+        },
+        "pt": {
+          "original": "{0} selected Leave Queue. Please requeue.",
+          "translation": "{0} selecionou Sair da Fila. É necessário voltar para a fila."
+        },
+        "ru": {
+          "original": "{0} selected Leave Queue. Please requeue.",
+          "translation": "{0} решает покинуть очередь. Нужно снова занять очередь."
+        }
+      },
+      "text": "{0} selected Leave Queue. Please requeue."
+    },
+    "player_level": {
+      "data": {
+        "de": {
+          "original": "PLAYER LEVEL:",
+          "translation": "STUFE:"
+        },
+        "es": {
+          "original": "PLAYER LEVEL:",
+          "translation": "NIVEL:"
+        },
+        "fr": {
+          "original": "PLAYER LEVEL:",
+          "translation": "NIVEAU :"
+        },
+        "pt": {
+          "original": "PLAYER LEVEL:",
+          "translation": "NÍVEL DO JOGADOR:"
+        },
+        "ru": {
+          "original": "PLAYER LEVEL:",
+          "translation": "УРОВЕНЬ ИГРОКА:"
+        }
+      },
+      "text": "PLAYER LEVEL:"
+    },
+    "player_name": {
+      "data": {
+        "de": {
+          "original": "PLAYER NAME",
+          "translation": "SPIELERNAME"
+        },
+        "es": {
+          "original": "PLAYER NAME",
+          "translation": "JUGADOR"
+        },
+        "fr": {
+          "original": "PLAYER NAME",
+          "translation": "NOM DU JOUEUR"
+        },
+        "pt": {
+          "original": "PLAYER NAME",
+          "translation": "NOME DO JOGADOR"
+        },
+        "ru": {
+          "original": "PLAYER NAME",
+          "translation": "ИМЯ ИГРОКА"
+        }
+      },
+      "text": "PLAYER NAME"
+    },
+    "player_score": {
+      "data": {
+        "de": {
+          "original": "PLAYER LEVEL:",
+          "translation": "STUFE:"
+        },
+        "es": {
+          "original": "PLAYER LEVEL:",
+          "translation": "NIVEL:"
+        },
+        "fr": {
+          "original": "PLAYER LEVEL:",
+          "translation": "NIVEAU :"
+        },
+        "pt": {
+          "original": "PLAYER LEVEL:",
+          "translation": "NÍVEL DO JOGADOR:"
+        },
+        "ru": {
+          "original": "PLAYER LEVEL:",
+          "translation": "УРОВЕНЬ ИГРОКА:"
+        }
+      },
+      "text": "PLAYER LEVEL:"
+    },
+    "players": {
+      "data": {
+        "de": {
+          "original": "Players",
+          "translation": "Spieler"
+        },
+        "es": {
+          "original": "Players",
+          "translation": "Jugadores"
+        },
+        "fr": {
+          "original": "Players",
+          "translation": "Joueurs"
+        },
+        "pt": {
+          "original": "Players",
+          "translation": "Jogadores"
+        },
+        "ru": {
+          "original": "Players",
+          "translation": "Игроки"
+        }
+      },
+      "text": "Players"
+    },
+    "players_are_now_earning_more_blocks": {
+      "data": {
+        "de": {
+          "original": "Players are now earning more bricks",
+          "translation": "Spieler erhalten jetzt mehr Bausteine."
+        },
+        "es": {
+          "original": "Players are now earning more bricks",
+          "translation": "Ahora los jugadores ganan más cubos"
+        },
+        "fr": {
+          "original": "Players are now earning more bricks",
+          "translation": "Les joueurs récupèrent maintenant plus de briques."
+        },
+        "pt": {
+          "original": "Players are now earning more bricks",
+          "translation": "Agora jogadores recebem mais tijolos"
+        },
+        "ru": {
+          "original": "Players are now earning more bricks",
+          "translation": "Игроки теперь получают больше ресурсов"
+        }
+      },
+      "text": "Players are now earning more bricks"
+    },
+    "plyaer_menu_report": {
+      "data": {
+        "de": {
+          "original": "Report",
+          "translation": "Melden"
+        },
+        "es": {
+          "original": "Report",
+          "translation": "Denunciar"
+        },
+        "fr": {
+          "original": "Report",
+          "translation": "Signaler"
+        },
+        "pt": {
+          "original": "Report",
+          "translation": "Reportar"
+        },
+        "ru": {
+          "original": "Report",
+          "translation": "Пожаловаться"
+        }
+      },
+      "text": "Report"
+    },
+    "position": {
+      "data": {
+        "de": {
+          "original": "Position",
+          "translation": "Position"
+        },
+        "es": {
+          "original": "Position",
+          "translation": "Puesto"
+        },
+        "fr": {
+          "original": "Position",
+          "translation": "Position"
+        },
+        "pt": {
+          "original": "Position",
+          "translation": "Posição"
+        },
+        "ru": {
+          "original": "Position",
+          "translation": "Место"
+        }
+      },
+      "text": "Position"
+    },
+    "prepare_your_base": {
+      "data": {
+        "de": {
+          "original": "Prepare your base",
+          "translation": "Befestigt eure Basis!"
+        },
+        "es": {
+          "original": "Prepare your base",
+          "translation": "Construye tus defensas"
+        },
+        "fr": {
+          "original": "Prepare your base",
+          "translation": "Préparez votre base !"
+        },
+        "pt": {
+          "original": "Prepare your base",
+          "translation": "Prepare sua base"
+        },
+        "ru": {
+          "original": "Prepare your base",
+          "translation": "Подготовь свою базу"
+        }
+      },
+      "text": "Prepare your base"
+    },
+    "press_n": {
+      "data": {
+        "de": {
+          "original": "Press <BINDING_VoteNo> to vote NO!",
+          "translation": "Drück '<BINDING_VoteNo>', um NEIN zu stimmen!"
+        },
+        "es": {
+          "original": "Press <BINDING_VoteNo> to vote NO!",
+          "translation": "Oprime <BINDING_VoteNo> si no quieres rendirte"
+        },
+        "fr": {
+          "original": "Press <BINDING_VoteNo> to vote NO!",
+          "translation": "Appuyez sur <BINDING_VoteNo> pour voter NON !"
+        },
+        "pt": {
+          "original": "Press <BINDING_VoteNo> to vote NO!",
+          "translation": "Pressione <BINDING_VoteNo> para votar NÃO!"
+        },
+        "ru": {
+          "original": "Press <BINDING_VoteNo> to vote NO!",
+          "translation": "Нажми <BINDING_VoteYes>, чтобы проголосовать ПРОТИВ!"
+        }
+      },
+      "text": "Press <BINDING_VoteNo> to vote NO!"
+    },
+    "press_y": {
+      "data": {
+        "de": {
+          "original": "Press <BINDING_VoteYes> to vote YES!",
+          "translation": "Drück '<BINDING_VoteYes>', um JA zu stimmen!"
+        },
+        "es": {
+          "original": "Press <BINDING_VoteYes> to vote YES!",
+          "translation": "Oprime <BINDING_VoteYes> si quieres rendirte"
+        },
+        "fr": {
+          "original": "Press <BINDING_VoteYes> to vote YES!",
+          "translation": "Appuyez sur <BINDING_VoteYes> pour voter OUI !"
+        },
+        "pt": {
+          "original": "Press <BINDING_VoteYes> to vote YES!",
+          "translation": "Pressione <BINDING_VoteYes> para votar SIM!"
+        },
+        "ru": {
+          "original": "Press <BINDING_VoteYes> to vote YES!",
+          "translation": "Нажми <BINDING_VoteYes>, чтобы проголосовать ЗА!"
+        }
+      },
+      "text": "Press <BINDING_VoteYes> to vote YES!"
+    },
+    "prev_page": {
+      "data": {
+        "de": {
+          "original": "PREV PAGE",
+          "translation": "ZURÜCK"
+        },
+        "es": {
+          "original": "PREV PAGE",
+          "translation": "PÁGINA ANTERIOR"
+        },
+        "fr": {
+          "original": "PREV PAGE",
+          "translation": "PAGE PRÉC."
+        },
+        "pt": {
+          "original": "PREV PAGE",
+          "translation": "ANTERIOR"
+        },
+        "ru": {
+          "original": "PREV PAGE",
+          "translation": "ПРЕД. СТРАНИЦА"
+        }
+      },
+      "text": "PREV PAGE"
+    },
+    "progression": {
+      "data": {
+        "de": {
+          "original": "Progression",
+          "translation": "Fortschritt"
+        },
+        "es": {
+          "original": "Progression",
+          "translation": "Progreso"
+        },
+        "fr": {
+          "original": "Progression",
+          "translation": "Progression"
+        },
+        "pt": {
+          "original": "Progression",
+          "translation": "Progressão"
+        },
+        "ru": {
+          "original": "Progression",
+          "translation": "Уровень развития"
+        }
+      },
+      "text": "Progression"
+    },
+    "rank": {
+      "data": {
+        "de": {
+          "original": "RANK",
+          "translation": "RANG"
+        },
+        "es": {
+          "original": "RANK",
+          "translation": "PUESTO"
+        },
+        "fr": {
+          "original": "RANK",
+          "translation": "RANG"
+        },
+        "pt": {
+          "original": "RANK",
+          "translation": "CLASSIFICAÇÃO"
+        },
+        "ru": {
+          "original": "RANK",
+          "translation": "РАНГ"
+        }
+      },
+      "text": "RANK"
+    },
+    "rating": {
+      "data": {
+        "de": {
+          "original": "Rating",
+          "translation": "Bewertung"
+        },
+        "es": {
+          "original": "Rating",
+          "translation": "Puntuación"
+        },
+        "fr": {
+          "original": "Rating",
+          "translation": "Nombre de points"
+        },
+        "pt": {
+          "original": "Rating",
+          "translation": "Avaliação"
+        },
+        "ru": {
+          "original": "Rating",
+          "translation": "Рейтинг"
+        }
+      },
+      "text": "Rating"
+    },
+    "ready": {
+      "data": {
+        "de": {
+          "original": "READY",
+          "translation": "BEREIT"
+        },
+        "es": {
+          "original": "READY",
+          "translation": "LISTO"
+        },
+        "fr": {
+          "original": "READY",
+          "translation": "OK"
+        },
+        "pt": {
+          "original": "READY",
+          "translation": "PRONTO"
+        },
+        "ru": {
+          "original": "READY",
+          "translation": "ГОТОВ"
+        }
+      },
+      "text": "READY"
+    },
+    "recall": {
+      "data": {
+        "de": {
+          "original": "RECALL",
+          "translation": "RÜCKRUF"
+        },
+        "es": {
+          "original": "RECALL",
+          "translation": "VOLVER A LA BASE"
+        },
+        "fr": {
+          "original": "RECALL",
+          "translation": "RETOUR (BASE)"
+        },
+        "pt": {
+          "original": "RECALL",
+          "translation": "VOLTAR À BASE"
+        },
+        "ru": {
+          "original": "RECALL",
+          "translation": "ВОЗВРАТИТЬ"
+        }
+      },
+      "text": "RECALL"
+    },
+    "recalling": {
+      "data": {
+        "de": {
+          "original": "RECALLING",
+          "translation": "RÜCKRUF ERFOLGT"
+        },
+        "es": {
+          "original": "RECALLING",
+          "translation": "VOLVIENDO A LA BASE"
+        },
+        "fr": {
+          "original": "RECALLING",
+          "translation": "RETOUR À LA BASE…"
+        },
+        "pt": {
+          "original": "RECALLING",
+          "translation": "RETORNANDO"
+        },
+        "ru": {
+          "original": "RECALLING",
+          "translation": "ВОЗВРАЩЕНИЕ"
+        }
+      },
+      "text": "RECALLING"
+    },
+    "refresh": {
+      "data": {
+        "de": {
+          "original": "Refresh",
+          "translation": "Aktualisieren"
+        },
+        "es": {
+          "original": "Refresh",
+          "translation": "Actualizar"
+        },
+        "fr": {
+          "original": "Refresh",
+          "translation": "Actualiser"
+        },
+        "pt": {
+          "original": "Refresh",
+          "translation": "Atualizar"
+        },
+        "ru": {
+          "original": "Refresh",
+          "translation": "Обновить"
+        }
+      },
+      "text": "Refresh"
+    },
+    "region": {
+      "data": {
+        "de": {
+          "original": "REGION",
+          "translation": "REGION"
+        },
+        "es": {
+          "original": "REGION",
+          "translation": "REGIÓN"
+        },
+        "fr": {
+          "original": "REGION",
+          "translation": "ZONE"
+        },
+        "pt": {
+          "original": "REGION",
+          "translation": "REGIÃO"
+        },
+        "ru": {
+          "original": "REGION",
+          "translation": "РЕГИОН"
+        }
+      },
+      "text": "REGION"
+    },
+    "relogin": {
+      "data": {
+        "de": {
+          "original": "Relogin",
+          "translation": "Erneut einloggen"
+        },
+        "es": {
+          "original": "Relogin",
+          "translation": "Volver a conectarse"
+        },
+        "fr": {
+          "original": "Relogin",
+          "translation": "Se reconnecter"
+        },
+        "pt": {
+          "original": "Relogin",
+          "translation": "Entrar de novo"
+        },
+        "ru": {
+          "original": "Relogin",
+          "translation": "Зайти еще раз"
+        }
+      },
+      "text": "Relogin"
+    },
+    "requires_hero_level": {
+      "data": {},
+      "text": "Required Hero Wins"
+    },
+    "requires_level": {
+      "data": {
+        "de": {
+          "original": "Req.Lvl",
+          "translation": "Benötigte St."
+        },
+        "es": {
+          "original": "Req.Lvl",
+          "translation": "Nivel requerido"
+        },
+        "fr": {
+          "original": "Req.Lvl",
+          "translation": "Niv. requis "
+        },
+        "pt": {
+          "original": "Req.Lvl",
+          "translation": "Nível Requerido"
+        },
+        "ru": {
+          "original": "Req.Lvl",
+          "translation": "Треб. ур."
+        }
+      },
+      "text": "Req.Lvl"
+    },
+    "resource_per_interval": {
+      "data": {
+        "en": {
+          "original": "Bricks per second",
+          "translation": "Bricks per second"
+        },
+        "ru": {
+          "original": "Bricks per second",
+          "translation": "Ресурсов в секунду"
+        }
+      },
+      "text": "Bricks per second"
+    },
+    "resume_game": {
+      "data": {
+        "de": {
+          "original": "RESUME GAME",
+          "translation": "WEITERSPIELEN"
+        },
+        "es": {
+          "original": "RESUME GAME",
+          "translation": "VOLVER"
+        },
+        "fr": {
+          "original": "RESUME GAME",
+          "translation": "RETOUR AU JEU"
+        },
+        "pt": {
+          "original": "RESUME GAME",
+          "translation": "VOLTAR"
+        },
+        "ru": {
+          "original": "RESUME GAME",
+          "translation": "ПРОДОЛЖИТЬ"
+        }
+      },
+      "text": "RESUME GAME"
+    },
+    "rewards": {
+      "data": {
+        "de": {
+          "original": "Rewards",
+          "translation": "Belohnungen"
+        },
+        "es": {
+          "original": "Rewards",
+          "translation": "Recompensas"
+        },
+        "fr": {
+          "original": "Rewards",
+          "translation": "Récompenses"
+        },
+        "pt": {
+          "original": "Rewards",
+          "translation": "Recompensas"
+        },
+        "ru": {
+          "original": "Rewards",
+          "translation": "Награды"
+        }
+      },
+      "text": "Rewards"
+    },
+    "search": {
+      "data": {
+        "de": {
+          "original": "Search",
+          "translation": "Suchen"
+        },
+        "es": {
+          "original": "Search",
+          "translation": "Buscar"
+        },
+        "fr": {
+          "original": "Search",
+          "translation": "Recherche"
+        },
+        "pt": {
+          "original": "Search",
+          "translation": "Buscar"
+        },
+        "ru": {
+          "original": "Search",
+          "translation": "Поиск"
+        }
+      },
+      "text": "Search"
+    },
+    "second_weapon": {
+      "data": {
+        "de": {
+          "original": "Secondary Weapon",
+          "translation": "Zweitwaffe"
+        },
+        "es": {
+          "original": "Secondary Weapon",
+          "translation": "Arma secundaria"
+        },
+        "fr": {
+          "original": "Secondary Weapon",
+          "translation": "Arme secondaire"
+        },
+        "pt": {
+          "original": "Secondary Weapon",
+          "translation": "Arma Secundária"
+        },
+        "ru": {
+          "original": "Secondary Weapon",
+          "translation": "Дополнительное оружие"
+        }
+      },
+      "text": "Secondary Weapon"
+    },
+    "seconds_to_respawn": {
+      "data": {
+        "de": {
+          "original": "seconds to respawn",
+          "translation": "Sekunden bis zum Respawn!"
+        },
+        "es": {
+          "original": "seconds to respawn",
+          "translation": "segundos hasta reaparecer"
+        },
+        "fr": {
+          "original": "seconds to respawn",
+          "translation": "secondes avant réapparition"
+        },
+        "pt": {
+          "original": "seconds to respawn",
+          "translation": "segundos para ressurgir"
+        },
+        "ru": {
+          "original": "seconds to respawn",
+          "translation": "сек. до возрождения"
+        }
+      },
+      "text": "seconds to respawn"
+    },
+    "select_a_map": {
+      "data": {
+        "de": {
+          "original": "Select a Map",
+          "translation": "Wähl eine Karte aus"
+        },
+        "es": {
+          "original": "Select a Map",
+          "translation": "Elige un mapa"
+        },
+        "fr": {
+          "original": "Select a Map",
+          "translation": "Sélectionnez une carte"
+        },
+        "pt": {
+          "original": "Select a Map",
+          "translation": "Selecionar um Mapa"
+        },
+        "ru": {
+          "original": "Select a Map",
+          "translation": "Выбрать карту"
+        }
+      },
+      "text": "Select a Map"
+    },
+    "select_your_skin": {
+      "data": {
+        "de": {
+          "original": "SELECT YOUR SKIN!",
+          "translation": "WÄHL DEIN AUSSEHEN!"
+        },
+        "es": {
+          "original": "SELECT YOUR SKIN!",
+          "translation": "ELIGE TU ASPECTO"
+        },
+        "fr": {
+          "original": "SELECT YOUR SKIN!",
+          "translation": "CHOISISSEZ UNE APPARENCE !"
+        },
+        "pt": {
+          "original": "SELECT YOUR SKIN!",
+          "translation": "SELECIONE SEU VISUAL!"
+        },
+        "ru": {
+          "original": "SELECT YOUR SKIN!",
+          "translation": "ВЫБЕРИТЕ СВОЙ ОБЛИК!"
+        }
+      },
+      "text": "SELECT YOUR SKIN!"
+    },
+    "settings": {
+      "data": {
+        "de": {
+          "original": "SETTINGS",
+          "translation": "EINSTELLUNGEN"
+        },
+        "es": {
+          "original": "SETTINGS",
+          "translation": "AJUSTES"
+        },
+        "fr": {
+          "original": "SETTINGS",
+          "translation": "OPTIONS"
+        },
+        "pt": {
+          "original": "SETTINGS",
+          "translation": "CONFIGURAÇÃO"
+        },
+        "ru": {
+          "original": "SETTINGS",
+          "translation": "НАСТРОЙКИ"
+        }
+      },
+      "text": "SETTINGS"
+    },
+    "shop_currency_aud": {
+      "data": {
+        "de": {
+          "original": "A$<PRICE>",
+          "translation": "<PRICE> USD"
+        },
+        "es": {
+          "original": "A$<PRICE>",
+          "translation": "A$<PRICE>"
+        },
+        "fr": {
+          "original": "A$<PRICE>",
+          "translation": "<PRICE> A$"
+        },
+        "pt": {
+          "original": "A$<PRICE>",
+          "translation": "A$<PRICE>"
+        },
+        "ru": {
+          "original": "A$<PRICE>",
+          "translation": "<PRICE> A$"
+        }
+      },
+      "text": "A$<PRICE>"
+    },
+    "shop_currency_brl": {
+      "data": {
+        "de": {
+          "original": "R$<PRICE>",
+          "translation": "<PRICE> BRL"
+        },
+        "es": {
+          "original": "R$<PRICE>",
+          "translation": "R$<PRICE>"
+        },
+        "fr": {
+          "original": "R$<PRICE>",
+          "translation": "<PRICE> R$"
+        },
+        "pt": {
+          "original": "R$<PRICE>",
+          "translation": "R$<PRICE>"
+        },
+        "ru": {
+          "original": "R$<PRICE>",
+          "translation": "<PRICE> R$"
+        }
+      },
+      "text": "R$<PRICE>"
+    },
+    "shop_currency_cad": {
+      "data": {
+        "de": {
+          "original": "CDN$<PRICE>",
+          "translation": "<PRICE> CAD"
+        },
+        "es": {
+          "original": "CDN$<PRICE>",
+          "translation": "CDN$<PRICE>"
+        },
+        "fr": {
+          "original": "CDN$<PRICE>",
+          "translation": "<PRICE> CDN$"
+        },
+        "pt": {
+          "original": "CDN$<PRICE>",
+          "translation": "CDN$<PRICE>"
+        },
+        "ru": {
+          "original": "CDN$<PRICE>",
+          "translation": "<PRICE> CDN$"
+        }
+      },
+      "text": "CDN$<PRICE>"
+    },
+    "shop_currency_eur": {
+      "data": {
+        "de": {
+          "original": "€<PRICE>",
+          "translation": "<PRICE> €"
+        },
+        "es": {
+          "original": "€<PRICE>",
+          "translation": "€<PRICE>"
+        },
+        "fr": {
+          "original": "€<PRICE>",
+          "translation": "<PRICE> €"
+        },
+        "pt": {
+          "original": "€<PRICE>",
+          "translation": "€<PRICE>"
+        },
+        "ru": {
+          "original": "€<PRICE>",
+          "translation": "<PRICE> €"
+        }
+      },
+      "text": "€<PRICE>"
+    },
+    "shop_currency_gbp": {
+      "data": {
+        "de": {
+          "original": "£<PRICE>",
+          "translation": "<PRICE> £"
+        },
+        "es": {
+          "original": "£<PRICE>",
+          "translation": "£<PRICE>"
+        },
+        "fr": {
+          "original": "£<PRICE>",
+          "translation": "<PRICE> £"
+        },
+        "pt": {
+          "original": "£<PRICE>",
+          "translation": "£<PRICE>"
+        },
+        "ru": {
+          "original": "£<PRICE>",
+          "translation": "<PRICE> £"
+        }
+      },
+      "text": "£<PRICE>"
+    },
+    "shop_currency_idr": {
+      "data": {
+        "de": {
+          "original": "Rp<PRICE>",
+          "translation": "<PRICE> IDR"
+        },
+        "es": {
+          "original": "Rp<PRICE>",
+          "translation": "Rp<PRICE>"
+        },
+        "fr": {
+          "original": "Rp<PRICE>",
+          "translation": "<PRICE> Rp"
+        },
+        "pt": {
+          "original": "Rp<PRICE>",
+          "translation": "Rp<PRICE>"
+        },
+        "ru": {
+          "original": "Rp<PRICE>",
+          "translation": "<PRICE> Rp"
+        }
+      },
+      "text": "Rp<PRICE>"
+    },
+    "shop_currency_jpy": {
+      "data": {
+        "de": {
+          "original": "¥<PRICE>",
+          "translation": "<PRICE> ¥"
+        },
+        "es": {
+          "original": "¥<PRICE>",
+          "translation": "¥<PRICE>"
+        },
+        "fr": {
+          "original": "¥<PRICE>",
+          "translation": "<PRICE> ¥"
+        },
+        "pt": {
+          "original": "¥<PRICE>",
+          "translation": "¥<PRICE>"
+        },
+        "ru": {
+          "original": "¥<PRICE>",
+          "translation": "<PRICE> ¥"
+        }
+      },
+      "text": "¥<PRICE>"
+    },
+    "shop_currency_krw": {
+      "data": {
+        "de": {
+          "original": "₩<PRICE>",
+          "translation": "<PRICE> ₩"
+        },
+        "es": {
+          "original": "₩<PRICE>",
+          "translation": "₩<PRICE>"
+        },
+        "fr": {
+          "original": "₩<PRICE>",
+          "translation": "<PRICE> ₩"
+        },
+        "pt": {
+          "original": "₩<PRICE>",
+          "translation": "₩<PRICE>"
+        },
+        "ru": {
+          "original": "₩<PRICE>",
+          "translation": "<PRICE> ₩"
+        }
+      },
+      "text": "₩<PRICE>"
+    },
+    "shop_currency_mxn": {
+      "data": {
+        "de": {
+          "original": "Mex$<PRICE>",
+          "translation": "<PRICE> MEXD"
+        },
+        "es": {
+          "original": "Mex$<PRICE>",
+          "translation": "Mex$<PRICE>"
+        },
+        "fr": {
+          "original": "Mex$<PRICE>",
+          "translation": "<PRICE> Mex$"
+        },
+        "pt": {
+          "original": "Mex$<PRICE>",
+          "translation": "Mex$<PRICE>"
+        },
+        "ru": {
+          "original": "Mex$<PRICE>",
+          "translation": "<PRICE> Mex$"
+        }
+      },
+      "text": "Mex$<PRICE>"
+    },
+    "shop_currency_myr": {
+      "data": {
+        "de": {
+          "original": "RM<PRICE>",
+          "translation": "<PRICE> RM"
+        },
+        "es": {
+          "original": "RM<PRICE>",
+          "translation": "RM<PRICE>"
+        },
+        "fr": {
+          "original": "RM<PRICE>",
+          "translation": "<PRICE> RM"
+        },
+        "pt": {
+          "original": "RM<PRICE>",
+          "translation": "RM<PRICE>"
+        },
+        "ru": {
+          "original": "RM<PRICE>",
+          "translation": "<PRICE> RM"
+        }
+      },
+      "text": "RM<PRICE>"
+    },
+    "shop_currency_nok": {
+      "data": {
+        "de": {
+          "original": "kr<PRICE>",
+          "translation": "<PRICE> KR"
+        },
+        "es": {
+          "original": "kr<PRICE>",
+          "translation": "kr<PRICE>"
+        },
+        "fr": {
+          "original": "kr<PRICE>",
+          "translation": "<PRICE> kr"
+        },
+        "pt": {
+          "original": "kr<PRICE>",
+          "translation": "kr<PRICE>"
+        },
+        "ru": {
+          "original": "kr<PRICE>",
+          "translation": "<PRICE> kr"
+        }
+      },
+      "text": "kr<PRICE>"
+    },
+    "shop_currency_nzd": {
+      "data": {
+        "de": {
+          "original": "NZ$<PRICE>",
+          "translation": "<PRICE> NZD"
+        },
+        "es": {
+          "original": "NZ$<PRICE>",
+          "translation": "NZ$<PRICE>"
+        },
+        "fr": {
+          "original": "NZ$<PRICE>",
+          "translation": "<PRICE> NZ$"
+        },
+        "pt": {
+          "original": "NZ$<PRICE>",
+          "translation": "NZ$<PRICE>"
+        },
+        "ru": {
+          "original": "NZ$<PRICE>",
+          "translation": "<PRICE> NZ$"
+        }
+      },
+      "text": "NZ$<PRICE>"
+    },
+    "shop_currency_php": {
+      "data": {
+        "de": {
+          "original": "P<PRICE>",
+          "translation": "<PRICE> P"
+        },
+        "es": {
+          "original": "P<PRICE>",
+          "translation": "P<PRICE>"
+        },
+        "fr": {
+          "original": "P<PRICE>",
+          "translation": "<PRICE> P"
+        },
+        "pt": {
+          "original": "P<PRICE>",
+          "translation": "P<PRICE>"
+        },
+        "ru": {
+          "original": "P<PRICE>",
+          "translation": "<PRICE> P"
+        }
+      },
+      "text": "P<PRICE>"
+    },
+    "shop_currency_rub": {
+      "data": {
+        "de": {
+          "original": "руб <PRICE>",
+          "translation": "<PRICE> RUB"
+        },
+        "es": {
+          "original": "руб <PRICE>",
+          "translation": "руб <PRICE>"
+        },
+        "fr": {
+          "original": "руб <PRICE>",
+          "translation": "<PRICE> руб"
+        },
+        "pt": {
+          "original": "руб <PRICE>",
+          "translation": "руб <PRICE>"
+        },
+        "ru": {
+          "original": "руб <PRICE>",
+          "translation": "<PRICE> руб."
+        }
+      },
+      "text": "руб <PRICE>"
+    },
+    "shop_currency_sgd": {
+      "data": {
+        "de": {
+          "original": "S$<PRICE>",
+          "translation": "<PRICE> SGD"
+        },
+        "es": {
+          "original": "S$<PRICE>",
+          "translation": "S$<PRICE>"
+        },
+        "fr": {
+          "original": "S$<PRICE>",
+          "translation": "<PRICE> S$"
+        },
+        "pt": {
+          "original": "S$<PRICE>",
+          "translation": "S$<PRICE>"
+        },
+        "ru": {
+          "original": "S$<PRICE>",
+          "translation": "<PRICE> S$"
+        }
+      },
+      "text": "S$<PRICE>"
+    },
+    "shop_currency_thb": {
+      "data": {
+        "de": {
+          "original": "฿<PRICE>",
+          "translation": "<PRICE> ฿"
+        },
+        "es": {
+          "original": "฿<PRICE>",
+          "translation": "฿<PRICE>"
+        },
+        "fr": {
+          "original": "฿<PRICE>",
+          "translation": "<PRICE> ฿"
+        },
+        "pt": {
+          "original": "฿<PRICE>",
+          "translation": "฿<PRICE>"
+        },
+        "ru": {
+          "original": "฿<PRICE>",
+          "translation": "<PRICE> ฿"
+        }
+      },
+      "text": "฿<PRICE>"
+    },
+    "shop_currency_try": {
+      "data": {
+        "de": {
+          "original": "TL<PRICE>",
+          "translation": "<PRICE> TRY"
+        },
+        "es": {
+          "original": "TL<PRICE>",
+          "translation": "TL<PRICE>"
+        },
+        "fr": {
+          "original": "TL<PRICE>",
+          "translation": "<PRICE> TL"
+        },
+        "pt": {
+          "original": "TL<PRICE>",
+          "translation": "TL<PRICE>"
+        },
+        "ru": {
+          "original": "TL<PRICE>",
+          "translation": "<PRICE> TL"
+        }
+      },
+      "text": "TL<PRICE>"
+    },
+    "shop_currency_uah": {
+      "data": {
+        "de": {
+          "original": "₴<PRICE>",
+          "translation": "<PRICE> ₴"
+        },
+        "es": {
+          "original": "₴<PRICE>",
+          "translation": "₴<PRICE>"
+        },
+        "fr": {
+          "original": "₴<PRICE>",
+          "translation": "<PRICE> ₴"
+        },
+        "pt": {
+          "original": "₴<PRICE>",
+          "translation": "₴<PRICE>"
+        },
+        "ru": {
+          "original": "₴<PRICE>",
+          "translation": "<PRICE> ₴"
+        }
+      },
+      "text": "₴<PRICE>"
+    },
+    "shop_currency_usd": {
+      "data": {
+        "de": {
+          "original": "$<PRICE>",
+          "translation": "<PRICE> $"
+        },
+        "es": {
+          "original": "$<PRICE>",
+          "translation": "$<PRICE>"
+        },
+        "fr": {
+          "original": "$<PRICE>",
+          "translation": "<PRICE> $"
+        },
+        "pt": {
+          "original": "$<PRICE>",
+          "translation": "$<PRICE>"
+        },
+        "ru": {
+          "original": "$<PRICE>",
+          "translation": "<PRICE> $"
+        }
+      },
+      "text": "$<PRICE>"
+    },
+    "shop_discount": {
+      "data": {
+        "de": {
+          "original": "% Off",
+          "translation": "% Rabatt"
+        },
+        "es": {
+          "original": "% Off",
+          "translation": "% de descuento"
+        },
+        "fr": {
+          "original": "% Off",
+          "translation": " % de réduction"
+        },
+        "pt": {
+          "original": "% Off",
+          "translation": "% de Desconto"
+        },
+        "ru": {
+          "original": "% Off",
+          "translation": "% скидка"
+        }
+      },
+      "text": "% Off"
+    },
+    "show_all": {
+      "data": {
+        "de": {
+          "original": "Show All",
+          "translation": "Alles anzeigen"
+        },
+        "es": {
+          "original": "Show All",
+          "translation": "Todos"
+        },
+        "fr": {
+          "original": "Show All",
+          "translation": "Tout afficher"
+        },
+        "pt": {
+          "original": "Show All",
+          "translation": "Exibir Todos"
+        },
+        "ru": {
+          "original": "Show All",
+          "translation": "Показать все"
+        }
+      },
+      "text": "Show All"
+    },
+    "skill": {
+      "data": {
+        "de": {
+          "original": "SKILL",
+          "translation": "PROFI"
+        },
+        "es": {
+          "original": "SKILL",
+          "translation": "HABILIDAD"
+        },
+        "fr": {
+          "original": "SKILL",
+          "translation": "EXPERTS"
+        },
+        "pt": {
+          "original": "SKILL",
+          "translation": "HABILIDADE"
+        },
+        "ru": {
+          "original": "SKILL",
+          "translation": "УМЕНИЕ"
+        }
+      },
+      "text": "SKILL"
+    },
+    "skills": {
+      "data": {
+        "de": {
+          "original": "Skills",
+          "translation": "Fähigkeiten"
+        },
+        "es": {
+          "original": "Skills",
+          "translation": "Habilidad"
+        },
+        "fr": {
+          "original": "Skills",
+          "translation": "Experts"
+        },
+        "pt": {
+          "original": "Skills",
+          "translation": "Habilidade"
+        },
+        "ru": {
+          "original": "Skills",
+          "translation": "Навыки"
+        }
+      },
+      "text": "Skills"
+    },
+    "slots": {
+      "data": {
+        "de": {
+          "original": "Slots",
+          "translation": "Plätze"
+        },
+        "es": {
+          "original": "Slots",
+          "translation": "Vacantes"
+        },
+        "fr": {
+          "original": "Slots",
+          "translation": "Places"
+        },
+        "pt": {
+          "original": "Slots",
+          "translation": "Espaços"
+        },
+        "ru": {
+          "original": "Slots",
+          "translation": "Ячейки"
+        }
+      },
+      "text": "Slots"
+    },
+    "spawn_point_blocked_by_other_player": {
+      "data": {
+        "de": {
+          "original": "Respawn point blocked by another player",
+          "translation": "Dieser Respawnplatz wird durch einen anderen Spieler blockiert."
+        },
+        "es": {
+          "original": "Respawn point blocked by another player",
+          "translation": "Ubicación bloqueada por otro jugador"
+        },
+        "fr": {
+          "original": "Respawn point blocked by another player",
+          "translation": "Point de réapparition bloqué par un autre joueur."
+        },
+        "pt": {
+          "original": "Respawn point blocked by another player",
+          "translation": "Ponto de ressurgimento bloqueado por outro jogador"
+        },
+        "ru": {
+          "original": "Respawn point blocked by another player",
+          "translation": "Точка возрождения заблокирована другим игроком"
+        }
+      },
+      "text": "Respawn point blocked by another player"
+    },
+    "spawn_point_blocked_by_worlds_objects": {
+      "data": {
+        "de": {
+          "original": "Respawn point blocked by world objects",
+          "translation": "Der Respawnplatz wird durch Gegenstände blockiert."
+        },
+        "es": {
+          "original": "Respawn point blocked by world objects",
+          "translation": "Ubicación bloqueada por un objeto"
+        },
+        "fr": {
+          "original": "Respawn point blocked by world objects",
+          "translation": "Le point de réapparition est bloqué par des objets."
+        },
+        "pt": {
+          "original": "Respawn point blocked by world objects",
+          "translation": "Ponto de ressurgimento bloqueado por objetos"
+        },
+        "ru": {
+          "original": "Respawn point blocked by world objects",
+          "translation": "Точка возрождения заблокирована объектами"
+        }
+      },
+      "text": "Respawn point blocked by world objects"
+    },
+    "special_device": {
+      "data": {
+        "de": {
+          "original": "Special Block",
+          "translation": "Spezialblock"
+        },
+        "es": {
+          "original": "Special Block",
+          "translation": "Bloque especial"
+        },
+        "fr": {
+          "original": "Special Block",
+          "translation": "Bloc spécial"
+        },
+        "pt": {
+          "original": "Special Block",
+          "translation": "Bloco Especial"
+        },
+        "ru": {
+          "original": "Special Block",
+          "translation": "Специальный блок"
+        }
+      },
+      "text": "Special Block"
+    },
+    "squad_already_in_squad": {
+      "data": {
+        "de": {
+          "original": "You can't invite this player as he's in another squad.",
+          "translation": "Diesen Spieler kannst du nicht einladen, da er bereits in einem Team ist."
+        },
+        "es": {
+          "original": "You can't invite this player as he's in another squad.",
+          "translation": "No puedes invitar a ese jugador porque pertenece a otro equipo."
+        },
+        "fr": {
+          "original": "You can't invite this player as he's in another squad.",
+          "translation": "Vous ne pouvez pas inviter ce joueur, car il fait partie d'une autre équipe."
+        },
+        "pt": {
+          "original": "You can't invite this player as he's in another squad.",
+          "translation": "Você não pode convidar este jogador, pois ele está em outro esquadrão."
+        },
+        "ru": {
+          "original": "You can't invite this player as he's in another squad.",
+          "translation": "Нельзя пригласить этого игрока, так как он уже в другом отряде."
+        }
+      },
+      "text": "You can't invite this player as he's in another squad."
+    },
+    "squad_invitation_another_region": {
+      "data": {
+        "de": {
+          "original": "{0} is in another region.",
+          "translation": "{0} ist in einer anderen Region."
+        },
+        "es": {
+          "original": "{0} is in another region.",
+          "translation": "{0} está en otra región."
+        },
+        "fr": {
+          "original": "{0} is in another region.",
+          "translation": "{0} joue dans une autre zone géographique."
+        },
+        "pt": {
+          "original": "{0} is in another region.",
+          "translation": "{0} está em outra região."
+        },
+        "ru": {
+          "original": "{0} is in another region.",
+          "translation": "{0} в другом регионе."
+        }
+      },
+      "text": "{0} is in another region."
+    },
+    "squad_invitation_banned": {
+      "data": {
+        "de": {
+          "original": "{0} has been banned.",
+          "translation": "{0} wurde verbannt."
+        },
+        "es": {
+          "original": "{0} has been banned.",
+          "translation": "{0} fue expulsado."
+        },
+        "fr": {
+          "original": "{0} has been banned.",
+          "translation": "{0} a fait l'objet d'une exclusion."
+        },
+        "pt": {
+          "original": "{0} has been banned.",
+          "translation": "{0} foi banido."
+        },
+        "ru": {
+          "original": "{0} has been banned.",
+          "translation": "{0} подвергается исключению."
+        }
+      },
+      "text": "{0} has been banned."
+    },
+    "squad_invitation_declined": {
+      "data": {
+        "de": {
+          "original": "{0} declined your invitation.",
+          "translation": "{0} hat deine Einladung abgelehnt."
+        },
+        "es": {
+          "original": "{0} declined your invitation.",
+          "translation": "{0} rechazó tu invitación."
+        },
+        "fr": {
+          "original": "{0} declined your invitation.",
+          "translation": "{0} a décliné votre invitation."
+        },
+        "pt": {
+          "original": "{0} declined your invitation.",
+          "translation": "{0} recusou o seu convite."
+        },
+        "ru": {
+          "original": "{0} declined your invitation.",
+          "translation": "{0} отклоняет твое приглашение."
+        }
+      },
+      "text": "{0} declined your invitation."
+    },
+    "squad_invitation_in_match": {
+      "data": {
+        "de": {
+          "original": "{0} is in a match.",
+          "translation": "{0} ist in einem Match."
+        },
+        "es": {
+          "original": "{0} is in a match.",
+          "translation": "{0} está en una partida."
+        },
+        "fr": {
+          "original": "{0} is in a match.",
+          "translation": "{0} est en pleine partie."
+        },
+        "pt": {
+          "original": "{0} is in a match.",
+          "translation": "{0} está numa partida."
+        },
+        "ru": {
+          "original": "{0} is in a match.",
+          "translation": "{0} участвует в матче."
+        }
+      },
+      "text": "{0} is in a match."
+    },
+    "squad_invite_decline_another_region": {
+      "data": {
+        "de": {
+          "original": "{0} is playing in another region.",
+          "translation": "{0} spielt in einer anderen Region."
+        },
+        "es": {
+          "original": "{0} is playing in another region.",
+          "translation": "{0} está jugando en otra región."
+        },
+        "fr": {
+          "original": "{0} is playing in another region.",
+          "translation": "{0} joue dans une autre zone géographique."
+        },
+        "pt": {
+          "original": "{0} is playing in another region.",
+          "translation": "{0} está jogando em outra região."
+        },
+        "ru": {
+          "original": "{0} is playing in another region.",
+          "translation": "{0} играет в другом регионе."
+        }
+      },
+      "text": "{0} is playing in another region."
+    },
+    "squad_invite_prompt": {
+      "data": {
+        "de": {
+          "original": "Invite a friend to your squad!",
+          "translation": "Lade einen Freund in dein Team ein!"
+        },
+        "es": {
+          "original": "Invite a friend to your squad!",
+          "translation": "¡Invita a alguien a tu equipo!"
+        },
+        "fr": {
+          "original": "Invite a friend to your squad!",
+          "translation": "Invitez un ami dans votre équipe !"
+        },
+        "pt": {
+          "original": "Invite a friend to your squad!",
+          "translation": "Convide um amigo para seu esquadrão!"
+        },
+        "ru": {
+          "original": "Invite a friend to your squad!",
+          "translation": "Возьми в команду друга."
+        }
+      },
+      "text": "Invite a friend to your squad!"
+    },
+    "squad_invitee_in_match": {
+      "data": {
+        "de": {
+          "original": "{0} is already in a match and cannot accept your invitation.",
+          "translation": "{0} ist bereits in einem Match und kann deine Einladung nicht annehmen."
+        },
+        "es": {
+          "original": "{0} is already in a match and cannot accept your invitation.",
+          "translation": "{0} ya está en una partida y no puede aceptar tu invitación."
+        },
+        "fr": {
+          "original": "{0} is already in a match and cannot accept your invitation.",
+          "translation": "{0} est déjà en pleine partie et ne peut accepter votre invitation."
+        },
+        "pt": {
+          "original": "{0} is already in a match and cannot accept your invitation.",
+          "translation": "{0} já está numa partida e não pode aceitar o seu convite."
+        },
+        "ru": {
+          "original": "{0} is already in a match and cannot accept your invitation.",
+          "translation": "{0} уже участвует в матче и не может принять твое приглашение."
+        }
+      },
+      "text": "{0} is already in a match and cannot accept your invitation."
+    },
+    "squad_leave_prompt": {
+      "data": {
+        "de": {
+          "original": "Leave Squad",
+          "translation": "Team Verlassen"
+        },
+        "es": {
+          "original": "Leave Squad",
+          "translation": "Abandonar equipo"
+        },
+        "fr": {
+          "original": "Leave Squad",
+          "translation": "Quitter l'équipe"
+        },
+        "pt": {
+          "original": "Leave Squad",
+          "translation": "Sair do Esquadrão"
+        },
+        "ru": {
+          "original": "Leave Squad",
+          "translation": "Покинуть отряд"
+        }
+      },
+      "text": "Leave Squad"
+    },
+    "start_game": {
+      "data": {
+        "de": {
+          "original": "Start Game",
+          "translation": "Match starten"
+        },
+        "es": {
+          "original": "Start Game",
+          "translation": "Empezar partida"
+        },
+        "fr": {
+          "original": "Start Game",
+          "translation": "Lancer la partie"
+        },
+        "pt": {
+          "original": "Start Game",
+          "translation": "Começar Partida"
+        },
+        "ru": {
+          "original": "Start Game",
+          "translation": "Начать игру"
+        }
+      },
+      "text": "Start Game"
+    },
+    "sudden_death": {
+      "data": {
+        "de": {
+          "original": "Sudden Death",
+          "translation": "Plötzlicher Tod"
+        },
+        "es": {
+          "original": "Sudden Death",
+          "translation": "Muerte súbita"
+        },
+        "fr": {
+          "original": "Sudden Death",
+          "translation": "Mort subite"
+        },
+        "pt": {
+          "original": "Sudden Death",
+          "translation": "Morte Súbita"
+        },
+        "ru": {
+          "original": "Sudden Death",
+          "translation": "Дополнительное время"
+        }
+      },
+      "text": "Sudden Death"
+    },
+    "super_supply_drops": {
+      "data": {
+        "de": {
+          "original": "Super Supply Drops",
+          "translation": "Große Nachschubkisten"
+        },
+        "es": {
+          "original": "Super Supply Drops",
+          "translation": "Superprovisiones"
+        },
+        "fr": {
+          "original": "Super Supply Drops",
+          "translation": "Matériel amélioré "
+        },
+        "pt": {
+          "original": "Super Supply Drops",
+          "translation": "Supersuprimentos"
+        },
+        "ru": {
+          "original": "Super Supply Drops",
+          "translation": "Суперящики с ресурсами"
+        }
+      },
+      "text": "Super Supply Drops"
+    },
+    "super_supply_drops_tooltip": {
+      "data": {
+        "de": {
+          "original": "Increases the number of Bricks provided by each Supply Drop.",
+          "translation": "Erhöht die Anzahl der Bausteine durch Nachschubkisten."
+        },
+        "es": {
+          "original": "Increases the number of Bricks provided by each Supply Drop.",
+          "translation": "Aumenta la cantidad de cubos que brindan los suministros"
+        },
+        "fr": {
+          "original": "Increases the number of Bricks provided by each Supply Drop.",
+          "translation": "Augmente le nombre de briques récupérées dans chaque largage de matériel."
+        },
+        "pt": {
+          "original": "Increases the number of Bricks provided by each Supply Drop.",
+          "translation": "Aumenta o número de tijolos fornecido por cada suprimento de paraquedas."
+        },
+        "ru": {
+          "original": "Increases the number of Bricks provided by each Supply Drop.",
+          "translation": "Увеличивает количество кирпичей в ящиках с ресурсами."
+        }
+      },
+      "text": "Increases the number of Bricks provided by each Supply Drop."
+    },
+    "surrender": {
+      "data": {
+        "de": {
+          "original": "SURRENDER",
+          "translation": "KAPITULIEREN"
+        },
+        "es": {
+          "original": "SURRENDER",
+          "translation": "RENDIRME"
+        },
+        "fr": {
+          "original": "SURRENDER",
+          "translation": "CAPITULER"
+        },
+        "pt": {
+          "original": "SURRENDER",
+          "translation": "RENDER-SE"
+        },
+        "ru": {
+          "original": "SURRENDER",
+          "translation": "СДАТЬСЯ"
+        }
+      },
+      "text": "SURRENDER"
+    },
+    "switch_hero": {
+      "data": {
+        "de": {
+          "original": "Switch Hero",
+          "translation": "Held wechseln"
+        },
+        "es": {
+          "original": "Switch Hero",
+          "translation": "Cambiar personaje"
+        },
+        "fr": {
+          "original": "Switch Hero",
+          "translation": "Autre héros"
+        },
+        "pt": {
+          "original": "Switch Hero",
+          "translation": "Trocar de Herói"
+        },
+        "ru": {
+          "original": "Switch Hero",
+          "translation": "Поменять героя"
+        }
+      },
+      "text": "Switch Hero"
+    },
+    "switch_team": {
+      "data": {
+        "de": {
+          "original": "Switch Team",
+          "translation": "Team wechseln"
+        },
+        "es": {
+          "original": "Switch Team",
+          "translation": "Cambiar de equipo"
+        },
+        "fr": {
+          "original": "Switch Team",
+          "translation": "Changer d'équipe"
+        },
+        "pt": {
+          "original": "Switch Team",
+          "translation": "Trocar de Equipe"
+        },
+        "ru": {
+          "original": "Switch Team",
+          "translation": "Сменить команду"
+        }
+      },
+      "text": "Switch Team"
+    },
+    "tactic": {
+      "data": {
+        "de": {
+          "original": "TACTIC",
+          "translation": "TAKTIK"
+        },
+        "es": {
+          "original": "TACTIC",
+          "translation": "TÁCTICA"
+        },
+        "fr": {
+          "original": "TACTIC",
+          "translation": "STRATÉGIE"
+        },
+        "pt": {
+          "original": "TACTIC",
+          "translation": "ESTRATÉGIA"
+        },
+        "ru": {
+          "original": "TACTIC",
+          "translation": "ТАКТИКА"
+        }
+      },
+      "text": "TACTIC"
+    },
+    "tier_0": {
+      "data": {
+        "de": {
+          "original": "BRONZE",
+          "translation": "BRONZE"
+        },
+        "es": {
+          "original": "BRONZE",
+          "translation": "BRONCE"
+        },
+        "fr": {
+          "original": "BRONZE",
+          "translation": "BRONZE"
+        },
+        "pt": {
+          "original": "BRONZE",
+          "translation": "BRONZE"
+        },
+        "ru": {
+          "original": "BRONZE",
+          "translation": "БРОНЗА"
+        }
+      },
+      "text": "BRONZE"
+    },
+    "tier_1": {
+      "data": {
+        "de": {
+          "original": "SILVER",
+          "translation": "SILBER"
+        },
+        "es": {
+          "original": "SILVER",
+          "translation": "PLATA"
+        },
+        "fr": {
+          "original": "SILVER",
+          "translation": "ARGENT"
+        },
+        "pt": {
+          "original": "SILVER",
+          "translation": "PRATA"
+        },
+        "ru": {
+          "original": "SILVER",
+          "translation": "СЕРЕБРО"
+        }
+      },
+      "text": "SILVER"
+    },
+    "tier_2": {
+      "data": {
+        "de": {
+          "original": "GOLD",
+          "translation": "GOLD"
+        },
+        "es": {
+          "original": "GOLD",
+          "translation": "ORO"
+        },
+        "fr": {
+          "original": "GOLD",
+          "translation": "OR"
+        },
+        "pt": {
+          "original": "GOLD",
+          "translation": "OURO"
+        },
+        "ru": {
+          "original": "GOLD",
+          "translation": "ЗОЛОТО"
+        }
+      },
+      "text": "GOLD"
+    },
+    "tier_3": {
+      "data": {
+        "de": {
+          "original": "Pro",
+          "translation": "Pro"
+        },
+        "es": {
+          "original": "Pro",
+          "translation": "Pro"
+        },
+        "fr": {
+          "original": "Pro",
+          "translation": "Pro"
+        },
+        "pt": {
+          "original": "Pro",
+          "translation": "Profissional"
+        },
+        "ru": {
+          "original": "Pro",
+          "translation": "Профи"
+        }
+      },
+      "text": "Pro"
+    },
+    "time": {
+      "data": {
+        "de": {
+          "original": "Time",
+          "translation": "Zeit"
+        },
+        "es": {
+          "original": "Time",
+          "translation": "Tiempo"
+        },
+        "fr": {
+          "original": "Time",
+          "translation": "Temps"
+        },
+        "pt": {
+          "original": "Time",
+          "translation": "Tempo"
+        },
+        "ru": {
+          "original": "Time",
+          "translation": "Время"
+        }
+      },
+      "text": "Time"
+    },
+    "time_day_short": {
+      "data": {
+        "de": {
+          "original": "d",
+          "translation": "T"
+        },
+        "es": {
+          "original": "d",
+          "translation": "d"
+        },
+        "fr": {
+          "original": "d",
+          "translation": "j"
+        },
+        "pt": {
+          "original": "d",
+          "translation": "d"
+        },
+        "ru": {
+          "original": "d",
+          "translation": "д."
+        }
+      },
+      "text": "d"
+    },
+    "time_hour_short": {
+      "data": {
+        "de": {
+          "original": "h",
+          "translation": "Std"
+        },
+        "es": {
+          "original": "h",
+          "translation": "h"
+        },
+        "fr": {
+          "original": "h",
+          "translation": "h"
+        },
+        "pt": {
+          "original": "h",
+          "translation": "h"
+        },
+        "ru": {
+          "original": "h",
+          "translation": "ч."
+        }
+      },
+      "text": "h"
+    },
+    "time_is_running_out": {
+      "data": {
+        "de": {
+          "original": "Time is running out",
+          "translation": "Die Zeit läuft ab!"
+        },
+        "es": {
+          "original": "Time is running out",
+          "translation": "Se acaba el tiempo"
+        },
+        "fr": {
+          "original": "Time is running out",
+          "translation": "Le temps presse"
+        },
+        "pt": {
+          "original": "Time is running out",
+          "translation": "O tempo está se esgotando"
+        },
+        "ru": {
+          "original": "Time is running out",
+          "translation": "Время на исходе"
+        }
+      },
+      "text": "Time is running out"
+    },
+    "time_minute_short": {
+      "data": {
+        "de": {
+          "original": "m",
+          "translation": "M"
+        },
+        "es": {
+          "original": "m",
+          "translation": "m"
+        },
+        "fr": {
+          "original": "m",
+          "translation": "m"
+        },
+        "pt": {
+          "original": "m",
+          "translation": "m"
+        },
+        "ru": {
+          "original": "m",
+          "translation": "м."
+        }
+      },
+      "text": "m"
+    },
+    "tool": {
+      "data": {
+        "de": {
+          "original": "Tool",
+          "translation": "Werkzeug"
+        },
+        "es": {
+          "original": "Tool",
+          "translation": "Herramienta"
+        },
+        "fr": {
+          "original": "Tool",
+          "translation": "Outil"
+        },
+        "pt": {
+          "original": "Tool",
+          "translation": "Ferramenta"
+        },
+        "ru": {
+          "original": "Tool",
+          "translation": "Инструмент"
+        }
+      },
+      "text": "Tool"
+    },
+    "total": {
+      "data": {
+        "de": {
+          "original": "TOTAL",
+          "translation": "GESAMT"
+        },
+        "es": {
+          "original": "TOTAL",
+          "translation": "TOTAL"
+        },
+        "fr": {
+          "original": "TOTAL",
+          "translation": "TOTAL"
+        },
+        "pt": {
+          "original": "TOTAL",
+          "translation": "TOTAL"
+        },
+        "ru": {
+          "original": "TOTAL",
+          "translation": "ВСЕГО"
+        }
+      },
+      "text": "TOTAL"
+    },
+    "total_wins": {
+      "data": {
+        "de": {
+          "original": "Total Wins",
+          "translation": "Siege"
+        },
+        "es": {
+          "original": "Total Wins",
+          "translation": "Victorias"
+        },
+        "fr": {
+          "original": "Total Wins",
+          "translation": "Nombre de victoires"
+        },
+        "pt": {
+          "original": "Total Wins",
+          "translation": "Total de Vitórias"
+        },
+        "ru": {
+          "original": "Total Wins",
+          "translation": "Всего побед"
+        }
+      },
+      "text": "Total Wins"
+    },
+    "toughness": {
+      "data": {
+        "de": {
+          "original": "Toughness",
+          "translation": "Zähigkeit"
+        },
+        "es": {
+          "original": "Toughness",
+          "translation": "Resistencia"
+        },
+        "fr": {
+          "original": "Toughness",
+          "translation": "Résistance"
+        },
+        "pt": {
+          "original": "Toughness",
+          "translation": "Resistência"
+        },
+        "ru": {
+          "original": "Toughness",
+          "translation": "Живучесть"
+        }
+      },
+      "text": "Toughness"
+    },
+    "unranked": {
+      "data": {
+        "de": {
+          "original": "UNRANKED",
+          "translation": "KEIN RANG"
+        },
+        "es": {
+          "original": "UNRANKED",
+          "translation": "SIN CLASIFICAR"
+        },
+        "fr": {
+          "original": "UNRANKED",
+          "translation": "AUCUN RANG"
+        },
+        "pt": {
+          "original": "UNRANKED",
+          "translation": "SEM CLASSIFICAÇÃO"
+        },
+        "ru": {
+          "original": "UNRANKED",
+          "translation": "БЕЗ РЕЙТИНГА"
+        }
+      },
+      "text": "UNRANKED"
+    },
+    "video_unavailable": {
+      "data": {
+        "de": {
+          "original": "Video Unavailable",
+          "translation": "Video nicht verfügbar"
+        },
+        "es": {
+          "original": "Video Unavailable",
+          "translation": "Video no disponible"
+        },
+        "fr": {
+          "original": "Video Unavailable",
+          "translation": "Vidéo indisponible"
+        },
+        "pt": {
+          "original": "Video Unavailable",
+          "translation": "Vídeo Indisponível"
+        },
+        "ru": {
+          "original": "Video Unavailable",
+          "translation": "Видео недоступно"
+        }
+      },
+      "text": "Video Unavailable"
+    },
+    "votes": {
+      "data": {
+        "de": {
+          "original": "votes",
+          "translation": "Stimmen"
+        },
+        "es": {
+          "original": "votes",
+          "translation": "votos"
+        },
+        "fr": {
+          "original": "votes",
+          "translation": "Votes "
+        },
+        "pt": {
+          "original": "votes",
+          "translation": "votos"
+        },
+        "ru": {
+          "original": "votes",
+          "translation": "голосов"
+        }
+      },
+      "text": "votes"
+    },
+    "waiting_for_other_players": {
+      "data": {
+        "de": {
+          "original": "Waiting for other players",
+          "translation": "Warten auf andere Spieler ..."
+        },
+        "es": {
+          "original": "Waiting for other players",
+          "translation": "Esperando más jugadores"
+        },
+        "fr": {
+          "original": "Waiting for other players",
+          "translation": "En attente d'autres joueurs"
+        },
+        "pt": {
+          "original": "Waiting for other players",
+          "translation": "Aguardando outros jogadores"
+        },
+        "ru": {
+          "original": "Waiting for other players",
+          "translation": "Ожидание других игроков"
+        }
+      },
+      "text": "Waiting for other players"
+    },
+    "warfare": {
+      "data": {
+        "de": {
+          "original": "WARFARE",
+          "translation": "KRIEGSKUNST"
+        },
+        "es": {
+          "original": "WARFARE",
+          "translation": "GUERRA"
+        },
+        "fr": {
+          "original": "WARFARE",
+          "translation": "COMBAT"
+        },
+        "pt": {
+          "original": "WARFARE",
+          "translation": "COMBATE"
+        },
+        "ru": {
+          "original": "WARFARE",
+          "translation": "ВОЙНА"
+        }
+      },
+      "text": "WARFARE"
+    },
+    "weapon": {
+      "data": {
+        "de": {
+          "original": "Weapon",
+          "translation": "Waffe"
+        },
+        "es": {
+          "original": "Weapon",
+          "translation": "Arma"
+        },
+        "fr": {
+          "original": "Weapon",
+          "translation": "Arme"
+        },
+        "pt": {
+          "original": "Weapon",
+          "translation": "Arma"
+        },
+        "ru": {
+          "original": "Weapon",
+          "translation": "Оружие"
+        }
+      },
+      "text": "Weapon"
+    },
+    "win_rate": {
+      "data": {
+        "de": {
+          "original": "WIN RATE",
+          "translation": "SIEGESRATE"
+        },
+        "es": {
+          "original": "WIN RATE",
+          "translation": "DE EFICACIA"
+        },
+        "fr": {
+          "original": "WIN RATE",
+          "translation": "RÉUSSITE"
+        },
+        "pt": {
+          "original": "WIN RATE",
+          "translation": "FREQUÊNCIA DE VITÓRIAS"
+        },
+        "ru": {
+          "original": "WIN RATE",
+          "translation": "ПРОЦЕНТ ПОБЕД"
+        }
+      },
+      "text": "WIN RATE"
+    },
+    "wins": {
+      "data": {
+        "de": {
+          "original": "WINS",
+          "translation": "SIEGE"
+        },
+        "es": {
+          "original": "WINS",
+          "translation": "VICTORIAS"
+        },
+        "fr": {
+          "original": "WINS",
+          "translation": "VICTOIRES"
+        },
+        "pt": {
+          "original": "WINS",
+          "translation": "VITÓRIAS"
+        },
+        "ru": {
+          "original": "WINS",
+          "translation": "ПОБЕДЫ"
+        }
+      },
+      "text": "WINS"
+    },
+    "workshop": {
+      "data": {
+        "de": {
+          "original": "Workshop",
+          "translation": "Workshop"
+        },
+        "es": {
+          "original": "Workshop",
+          "translation": "Steam Workshop"
+        },
+        "fr": {
+          "original": "Workshop",
+          "translation": "Workshop"
+        },
+        "pt": {
+          "original": "Workshop",
+          "translation": "Oficina"
+        },
+        "ru": {
+          "original": "Workshop",
+          "translation": "Мастерская"
+        }
+      },
+      "text": "Workshop"
+    },
+    "you": {
+      "data": {
+        "de": {
+          "original": "You",
+          "translation": "Du"
+        },
+        "es": {
+          "original": "You",
+          "translation": "Tú"
+        },
+        "fr": {
+          "original": "You",
+          "translation": "Vous"
+        },
+        "pt": {
+          "original": "You",
+          "translation": "Você"
+        },
+        "ru": {
+          "original": "You",
+          "translation": "Твоя стат-ка"
+        }
+      },
+      "text": "You"
+    },
+    "you_have_no_spawn_point": {
+      "data": {
+        "de": {
+          "original": "You have no respawn point selected",
+          "translation": "Du hast keinen Ort zum Respawnen ausgewählt."
+        },
+        "es": {
+          "original": "You have no respawn point selected",
+          "translation": "Debes elegir un punto de reaparición"
+        },
+        "fr": {
+          "original": "You have no respawn point selected",
+          "translation": "Vous n'avez pas choisi de point de réapparition."
+        },
+        "pt": {
+          "original": "You have no respawn point selected",
+          "translation": "Você não possui um ponto de ressurgimento selecionado"
+        },
+        "ru": {
+          "original": "You have no respawn point selected",
+          "translation": "Не выбрана точка возрождения"
+        }
+      },
+      "text": "You have no respawn point selected"
+    },
+    "you_not_respawn_until_it_will_be_clear_you_can_choose_another_point": {
+      "data": {
+        "de": {
+          "original": "You can't respawn until the respawn point is clear. You can choose another one.",
+          "translation": "Du kannst dort erst respawnen, wenn der Respawnplatz frei ist. Du kannst jedoch einen anderen wählen."
+        },
+        "es": {
+          "original": "You can't respawn until the respawn point is clear. You can choose another one.",
+          "translation": "No podrás reaparecer hasta que la ubicación no esté libre de obstrucciones. Elige otra."
+        },
+        "fr": {
+          "original": "You can't respawn until the respawn point is clear. You can choose another one.",
+          "translation": "Vous ne pouvez pas réapparaître tant que le point de réapparition n'est pas libéré. Vous pouvez en choisir un autre."
+        },
+        "pt": {
+          "original": "You can't respawn until the respawn point is clear. You can choose another one.",
+          "translation": "Você não pode ressurgir até que o ponto de ressurgimento esteja desimpedido. Você pode escolher outro ponto."
+        },
+        "ru": {
+          "original": "You can't respawn until the respawn point is clear. You can choose another one.",
+          "translation": "Возрождение невозможно, пока точка не будет очищена. Можно выбрать другую."
+        }
+      },
+      "text": "You can't respawn until the respawn point is clear. You can choose another one."
+    },
+    "you_not_respawn_until_it_will_be_free_you_can_choose_another_point": {
+      "data": {
+        "de": {
+          "original": "You can't respawn until the respawn point is free. You can choose another one.",
+          "translation": "Du kannst dort erst respawnen, wenn der Respawnplatz frei ist. Du kannst jedoch einen anderen wählen."
+        },
+        "es": {
+          "original": "You can't respawn until the respawn point is free. You can choose another one.",
+          "translation": "No podrás reaparecer hasta que la ubicación no se haya liberado. Elige otra."
+        },
+        "fr": {
+          "original": "You can't respawn until the respawn point is free. You can choose another one.",
+          "translation": "Vous ne pouvez pas réapparaître tant que le point de réapparition n'est pas libre. Vous pouvez en choisir un autre."
+        },
+        "pt": {
+          "original": "You can't respawn until the respawn point is free. You can choose another one.",
+          "translation": "Você não pode ressurgir até que o ponto de ressurgimento esteja liberado. Você pode escolher outro ponto."
+        },
+        "ru": {
+          "original": "You can't respawn until the respawn point is free. You can choose another one.",
+          "translation": "Возрождение невозможно, пока точка не освободится. Можно выбрать другую."
+        }
+      },
+      "text": "You can't respawn until the respawn point is free. You can choose another one."
+    },
+    "you_not_respawn_until_you_choose_spawn_point": {
+      "data": {
+        "de": {
+          "original": "You cannot respawn until you choose a respawn point",
+          "translation": "Du musst einen Respawnplatz auswählen, bevor du respawnen kannst."
+        },
+        "es": {
+          "original": "You cannot respawn until you choose a respawn point",
+          "translation": "No podrás reaparecer hasta que no hayas elegido una ubicación"
+        },
+        "fr": {
+          "original": "You cannot respawn until you choose a respawn point",
+          "translation": "Vous ne pouvez pas réapparaître tant que vous n'avez pas choisi de point de réapparition."
+        },
+        "pt": {
+          "original": "You cannot respawn until you choose a respawn point",
+          "translation": "Você não pode ressurgir até escolher um ponto de ressurgimento"
+        },
+        "ru": {
+          "original": "You cannot respawn until you choose a respawn point",
+          "translation": "Возрождение невозможно, пока не выбрана точка возрождения"
+        }
+      },
+      "text": "You cannot respawn until you choose a respawn point"
+    },
+    "your_selected_block_deck": {
+      "data": {
+        "de": {
+          "original": "YOUR SELECTED BLOCK DECK",
+          "translation": "DEINE AUSGEWÄHLTEN BLÖCKE"
+        },
+        "es": {
+          "original": "YOUR SELECTED BLOCK DECK",
+          "translation": "BLOQUES ELEGIDOS"
+        },
+        "fr": {
+          "original": "YOUR SELECTED BLOCK DECK",
+          "translation": "VOTRE SÉLECTION DE BLOCS"
+        },
+        "pt": {
+          "original": "YOUR SELECTED BLOCK DECK",
+          "translation": "BLOCOS ESCOLHIDOS"
+        },
+        "ru": {
+          "original": "YOUR SELECTED BLOCK DECK",
+          "translation": "ВЫБРАННОЕ СНАРЯЖЕНИЕ"
+        }
+      },
+      "text": "YOUR SELECTED BLOCK DECK"
+    },
+    "your_team_didn_t_surrender": {
+      "data": {
+        "de": {
+          "original": "Your team didn't surrender!",
+          "translation": "Dein Team hat nicht kapituliert!"
+        },
+        "es": {
+          "original": "Your team didn't surrender!",
+          "translation": "¡Tu equipo no se rindió!"
+        },
+        "fr": {
+          "original": "Your team didn't surrender!",
+          "translation": "Votre équipe n'a pas capitulé !"
+        },
+        "pt": {
+          "original": "Your team didn't surrender!",
+          "translation": "Sua equipe não se rendeu!"
+        },
+        "ru": {
+          "original": "Your team didn't surrender!",
+          "translation": "Твоя команда отказалась сдаваться!"
+        }
+      },
+      "text": "Your team didn't surrender!"
+    },
+    "your_team_surrendered": {
+      "data": {
+        "de": {
+          "original": "Your team surrendered!",
+          "translation": "Dein Team hat kapituliert!"
+        },
+        "es": {
+          "original": "Your team surrendered!",
+          "translation": "¡Tu equipo se rindió!"
+        },
+        "fr": {
+          "original": "Your team surrendered!",
+          "translation": "Votre équipe a capitulé !"
+        },
+        "pt": {
+          "original": "Your team surrendered!",
+          "translation": "Sua equipe se rendeu!"
+        },
+        "ru": {
+          "original": "Your team surrendered!",
+          "translation": "Твоя команда сдалась!"
+        }
+      },
+      "text": "Your team surrendered!"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "unit_device_generic_smoketrap_vanisher",
+  "allow_underwater": false,
+  "block_binding": "none",
+  "block_movement": false,
+  "can_rotate": false,
+  "category": "unit",
+  "data": {
+    "type": "common"
+  },
+  "device_type": "none",
+  "enabled_effects": [],
+  "fall_hit_modifier": 0,
+  "ground_only": true,
+  "init_effects": [
+    "effect_device_smokebomb_aura_vanisher"
+  ],
+  "killscore_icon": "killscroll_mine_icon",
+  "labels": [],
+  "level": 1,
+  "lifetime": 13,
+  "material": "material_metal",
+  "movement": {
+    "gravity": 10,
+    "start_speed": 0,
+    "type": "falling"
+  },
+  "pivot_type": "center",
+  "prefab": "Prefabs/UnitsEffects/NinjaKatanaSmoke",
+  "scope": "public",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "treat_hits_as_owner_hits": false
+}

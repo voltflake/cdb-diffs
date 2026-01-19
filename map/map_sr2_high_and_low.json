@@ -1,0 +1,494 @@
+{
+  "_id": "map_sr2_high_and_low",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 153,
+        "g": 153,
+        "r": 153
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_rush_2",
+    "properties": {
+      "audio_ambience": "map_ambience_stronghold",
+      "barrier_1_team_1": 83.5,
+      "barrier_1_team_2": 108.5,
+      "barrier_2_team_1": 0,
+      "barrier_2_team_2": 192.5,
+      "kill_position": 0.4,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "LavaPlane",
+      "plane_position": 0.3,
+      "render": "Sunset"
+    },
+    "schema": 4,
+    "size": {
+      "x": 192,
+      "y": 44,
+      "z": 128
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 16.5,
+          "y": 20,
+          "z": 64.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 175.5,
+          "y": 20,
+          "z": 64.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 66,
+          "y": 24,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 122,
+          "y": 24,
+          "z": 62
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_rush"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 30,
+          "z": 91
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 30,
+          "z": 37
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 96,
+          "y": 35,
+          "z": 64
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 26.5,
+          "z": 68.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 26.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 25.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 25.5,
+          "z": 69.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 26.5,
+          "z": 58.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 26.5,
+          "z": 59.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 25.5,
+          "z": 88.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 73.5,
+          "y": 25.5,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 25.5,
+          "z": 88.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 118.5,
+          "y": 25.5,
+          "z": 39.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 160.5,
+          "y": 16.5,
+          "z": 84.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 160.5,
+          "y": 16.5,
+          "z": 43.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 16.5,
+          "z": 43.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 31.5,
+          "y": 16.5,
+          "z": 84.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_radar"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 17.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 17.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 17.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 68.5,
+          "y": 17.5,
+          "z": 82.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 123.5,
+          "y": 17.5,
+          "z": 52.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 123.5,
+          "y": 17.5,
+          "z": 75.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_heal_station"
+      },
+      {
+        "position": {
+          "x": 123.5,
+          "y": 17.5,
+          "z": 82.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      },
+      {
+        "position": {
+          "x": 123.5,
+          "y": 17.5,
+          "z": 45.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_device_generic_ammo_resupply"
+      }
+    ],
+    "version": 66
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Confined arena with routes on different levels. One Base.",
+        "translation": "Eine begrenzte Arena mit Routen auf verschiedenen Ebenen. Eine Basis."
+      },
+      "es": {
+        "original": "Confined arena with routes on different levels. One Base.",
+        "translation": "Un escenario de espacio limitado y varios niveles. Un núcleo."
+      },
+      "fr": {
+        "original": "Confined arena with routes on different levels. One Base.",
+        "translation": "Une arène confinée avec des passages à tous les niveaux. Une base."
+      },
+      "pt": {
+        "original": "Confined arena with routes on different levels. One Base.",
+        "translation": "Área confinada com rotas em diversos planos. Uma Base."
+      },
+      "ru": {
+        "original": "Confined arena with routes on different levels. One Base.",
+        "translation": "Крытое поле боя с коридорами на всех уровнях. Одна база."
+      }
+    },
+    "text": "Confined arena with routes on different levels. One Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-high-and-low-thumb.jpg",
+  "large_image": "https://www.blocknload.com/wp-content/uploads/2015/09/arena-high-and-low-full.jpg",
+  "name": {
+    "data": {
+      "de": {
+        "original": "High and Low",
+        "translation": "High and Low"
+      },
+      "es": {
+        "original": "High and Low",
+        "translation": "High and Low"
+      },
+      "fr": {
+        "original": "High and Low",
+        "translation": "High and Low"
+      },
+      "pt": {
+        "original": "High and Low",
+        "translation": "High and Low"
+      },
+      "ru": {
+        "original": "High and Low",
+        "translation": "High and Low"
+      }
+    },
+    "text": "High and Low"
+  },
+  "scope": "public"
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_destroy_15_heroblock",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "hero_blocks_destroyed",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Destroy 9 enemy Hero Blocks over any number of matches",
+        "translation": "Zerstör in egal wie vielen Matchen 9 gegnerische Heldenblöcke."
+      },
+      "es": {
+        "original": "Destroy 9 enemy Hero Blocks over any number of matches",
+        "translation": "Destruye 9 bloques propios de cada personaje en una o más partidas"
+      },
+      "fr": {
+        "original": "Destroy 9 enemy Hero Blocks over any number of matches",
+        "translation": "Détruire 9 blocs spéciaux ennemis (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Destroy 9 enemy Hero Blocks over any number of matches",
+        "translation": "Destruir 9 blocos de herói inimigos num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Destroy 9 enemy Hero Blocks over any number of matches",
+        "translation": "Уничтожь 9 вражеских особых блоков за любое число матчей"
+      }
+    },
+    "text": "Destroy 9 enemy Hero Blocks over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "destroy",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Keep Your Junk - Multimatch",
+        "translation": "Behalt deinen Schrott - Multimatch"
+      },
+      "es": {
+        "original": "Keep Your Junk - Multimatch",
+        "translation": "Esto te pertenece"
+      },
+      "fr": {
+        "original": "Keep Your Junk - Multimatch",
+        "translation": "Opération recyclage (multi)"
+      },
+      "pt": {
+        "original": "Keep Your Junk - Multimatch",
+        "translation": "Suma com as Quinquilharias - Várias Partidas"
+      },
+      "ru": {
+        "original": "Keep Your Junk - Multimatch",
+        "translation": "Все свое беру с собой (несколько боев)"
+      }
+    },
+    "text": "Keep Your Junk - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_generic_landmine": 200
+  },
+  "scope": "public",
+  "total_value_required": 9
+}

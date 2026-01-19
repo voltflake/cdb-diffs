@@ -1,0 +1,72 @@
+{
+  "_id": "challenge_multimatch_win_brawn_3",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "win_brawn",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Win 2 matches with Brawn Role Heroes",
+        "translation": "Gewinne 2 Matche mit Kraftpaket-Helden."
+      },
+      "es": {
+        "original": "Win 2 matches with Brawn Role Heroes",
+        "translation": "Gana 2 partidas con personajes de la clase Fuerza"
+      },
+      "fr": {
+        "original": "Win 2 matches with Brawn Role Heroes",
+        "translation": "Remporter 2 parties avec un héros de la classe « Muscles »."
+      },
+      "pt": {
+        "original": "Win 2 matches with Brawn Role Heroes",
+        "translation": "Vencer 2 partidas com heróis no papel de Força"
+      },
+      "ru": {
+        "original": "Win 2 matches with Brawn Role Heroes",
+        "translation": "Выиграй 2 сражения героем «Сила»"
+      }
+    },
+    "text": "Win 2 matches with Brawn Role Heroes"
+  },
+  "friend_challenge_allowed": false,
+  "label": "brawn",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Move Out - Multimatch",
+        "translation": "Auf geht‘s! - Multimatch"
+      },
+      "es": {
+        "original": "Move Out - Multimatch",
+        "translation": "Hasta la victoria, con fuerza"
+      },
+      "fr": {
+        "original": "Move Out - Multimatch",
+        "translation": "Guerre de mouvement (multi)"
+      },
+      "pt": {
+        "original": "Move Out - Multimatch",
+        "translation": "Ofensiva - Várias Partidas"
+      },
+      "ru": {
+        "original": "Move Out - Multimatch",
+        "translation": "В атаку! (несколько боев)"
+      }
+    },
+    "text": "Move Out - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_boxer_gravity_well": 150
+  },
+  "scope": "public",
+  "total_value_required": 2
+}

@@ -1,0 +1,226 @@
+{
+  "_id": "map_sc_heroes_causeway",
+  "category": "map",
+  "data": {
+    "blocks_data": "",
+    "cameras": [],
+    "color_palette": [
+      {
+        "a": 255,
+        "b": 151,
+        "g": 151,
+        "r": 151
+      },
+      {
+        "a": 255,
+        "b": 247,
+        "g": 251,
+        "r": 167
+      },
+      {
+        "a": 255,
+        "b": 248,
+        "g": 167,
+        "r": 224
+      }
+    ],
+    "colors_data": "",
+    "match": "shield_capture",
+    "properties": {
+      "audio_ambience": "map_ambience_heroespg",
+      "barrier_1_team_1": 76.5,
+      "barrier_1_team_2": 89.5,
+      "barrier_2_team_1": 0.5,
+      "barrier_2_team_2": 165.5,
+      "kill_position": 0.9,
+      "max_fall_height": 25,
+      "min_fall_height": 5,
+      "plane": "",
+      "plane_position": 0.7,
+      "render": "DaytimeWarm"
+    },
+    "schema": 4,
+    "size": {
+      "x": 166,
+      "y": 38,
+      "z": 116
+    },
+    "spawn_points": [
+      {
+        "direction": "right",
+        "label": "base",
+        "position": {
+          "x": 26.5,
+          "y": 9,
+          "z": 57.5
+        },
+        "team": "team1"
+      },
+      {
+        "direction": "left",
+        "label": "base",
+        "position": {
+          "x": 139.5,
+          "y": 9,
+          "z": 57.5
+        },
+        "team": "team2"
+      }
+    ],
+    "triggers": [],
+    "units": [
+      {
+        "position": {
+          "x": 83,
+          "y": 21,
+          "z": 90
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 21,
+          "z": 26
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point"
+      },
+      {
+        "position": {
+          "x": 83,
+          "y": 20,
+          "z": 58
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "neutral",
+        "unit_key": "unit_special_drop_point_blockbuster"
+      },
+      {
+        "position": {
+          "x": 24,
+          "y": 15,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_base_shield_capture"
+      },
+      {
+        "position": {
+          "x": 68,
+          "y": 15,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team1",
+        "unit_key": "unit_shield_line_1_to_base_sc"
+      },
+      {
+        "position": {
+          "x": 92,
+          "y": 15,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_shield_line_1_to_base_sc"
+      },
+      {
+        "position": {
+          "x": 135,
+          "y": 15,
+          "z": 55
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "team": "team2",
+        "unit_key": "unit_base_shield_capture"
+      }
+    ],
+    "version": 23
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Kämpft euch über den Damm oder nutzt die Türme. Ein Generator und eine Basis."
+      },
+      "es": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Cruza el viaducto o sube a las torres.\nUn generador y un núcleo."
+      },
+      "fr": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Affrontez-vous sur la chaussée ou partez à l'assaut des tours. Un cube et une base."
+      },
+      "pt": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Trave uma emocionante batalha neste clássico cenário. Um Cubo e uma Base."
+      },
+      "ru": {
+        "original": "Fight over the causeway or branch out to the towers. One Cube and a Base.",
+        "translation": "Сражайтесь на насыпи или пробивайся к башням. Один куб и база."
+      }
+    },
+    "text": "Fight over the causeway or branch out to the towers. One Cube and a Base."
+  },
+  "image": "https://www.blocknload.com/wp-content/uploads/2015/04/Heroes-Causeway.jpg",
+  "large_image": "",
+  "name": {
+    "data": {
+      "de": {
+        "original": "[SC] The Causeway",
+        "translation": "[SC] The Causeway"
+      },
+      "es": {
+        "original": "[SC] The Causeway",
+        "translation": "[SC] The Causeway"
+      },
+      "fr": {
+        "original": "[SC] The Causeway",
+        "translation": "[SC] The Causeway"
+      },
+      "pt": {
+        "original": "[SC] The Causeway",
+        "translation": "[PE] The Causeway"
+      },
+      "ru": {
+        "original": "[SC] The Causeway",
+        "translation": "[SC] The Causeway"
+      }
+    },
+    "text": "[SC] The Causeway"
+  },
+  "scope": "public"
+}

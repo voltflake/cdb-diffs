@@ -1,0 +1,10 @@
+{
+  "_id": "achievement_hero_lvl_trondson_achieve_your_coal",
+  "category": "achievement",
+  "requires_stats_float": {},
+  "requires_stats_int": {
+    "int_hero_lvl_unit_hero_trondson": 100
+  },
+  "scope": "public",
+  "steam_tag": "achievement_hero_lvl_trondson_achieve_your_coal"
+}

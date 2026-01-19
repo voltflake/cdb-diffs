@@ -1,0 +1,49 @@
+{
+  "_id": "skin_ninja_s2",
+  "bundle": "character_ninja",
+  "category": "skin",
+  "death_music_sting": {
+    "container_name": "music_zone",
+    "event_name": "death_ninja"
+  },
+  "fps_bundle": "fps_ninja_s2",
+  "fps_prefab": "Prefabs/Player/NinjaPlayerS2",
+  "hero_key": "unit_hero_ninja",
+  "icon_portrait": "portrait_ninja",
+  "icon_portrait_profile": "shop_ninja_s2",
+  "learning_music": {
+    "container_name": "Music_FrontEnd",
+    "event_name": "ninja_learning"
+  },
+  "lockin_music": {
+    "container_name": "music_lobby",
+    "event_name": "ninja_lockin"
+  },
+  "name": {
+    "data": {
+      "de": {
+        "original": "O.P. Robes",
+        "translation": "O.P.-Roben"
+      },
+      "es": {
+        "original": "O.P. Robes",
+        "translation": "Toga"
+      },
+      "fr": {
+        "original": "O.P. Robes",
+        "translation": "Tenue de ninja"
+      },
+      "pt": {
+        "original": "O.P. Robes",
+        "translation": "O.P. Trajes"
+      },
+      "ru": {
+        "original": "O.P. Robes",
+        "translation": "O.P. в робе"
+      }
+    },
+    "text": "O.P. Robes"
+  },
+  "prefab": "Prefabs/Units/NinjaS2",
+  "scope": "public"
+}

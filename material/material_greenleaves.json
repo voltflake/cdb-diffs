@@ -1,0 +1,18 @@
+{
+  "_id": "material_greenleaves",
+  "block_center_effect": "Prefabs/Effects/Instant/Block_Hit_center_greenleaves",
+  "block_falling_impact_sound": "Play_leaf_impact",
+  "category": "material",
+  "destroy_prefab": "Prefabs/Effects/Instant/Block_Destruct_center_greenleaves",
+  "destroy_sound": {
+    "container_name": "blocks_green_leaf",
+    "event_name": "destroy"
+  },
+  "footstep_surface_name": "Leaf",
+  "impact_prefab": "Prefabs/Effects/Instant/Block_Hit_pos_greenleaves",
+  "impact_sound": {
+    "container_name": "blocks_green_leaf",
+    "event_name": "impact"
+  },
+  "scope": "public"
+}

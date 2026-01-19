@@ -1,0 +1,31 @@
+{
+  "_id": "effect_hero_engineer_bfs_build",
+  "category": "effect",
+  "effect": {
+    "buffs": {
+      "build_speed": 1
+    },
+    "targeting": {
+      "affected_team": "friendly",
+      "affected_units": [
+        "player"
+      ],
+      "caster_owned_only": false,
+      "ignore_caster": false
+    },
+    "type": "buff"
+  },
+  "gui_info": {
+    "icon": "gameplayeffects_buildspeed",
+    "icon_form_type": "round",
+    "icon_pos_type": "positive"
+  },
+  "labels": [
+    "buff_combat"
+  ],
+  "positive": true,
+  "prefab_player": "",
+  "prefab_unit": "Prefabs/Effects/Constant/Unit/EngineerIconRushBuild",
+  "scope": "public",
+  "scores": 1
+}

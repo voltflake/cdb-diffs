@@ -1,0 +1,193 @@
+{
+  "_id": "gear_sarge_stone_rocket_launcher",
+  "ammo": [
+    {
+      "mag_size": 1,
+      "pool": {
+        "base_regen": 0.25,
+        "pool_size": 6
+      }
+    }
+  ],
+  "animation_tag": "M60",
+  "category": "gear",
+  "cone_of_fire": {
+    "angle": 1,
+    "crouch_mod": -0.5,
+    "jump_mod": 15,
+    "max_bloom": 0,
+    "move_mod": 6,
+    "reset_delay": 0.2,
+    "reset_speed": 5
+  },
+  "description": {
+    "data": {
+      "de": {
+        "original": "Fires an explosive projectile, or as the kids say, launches a rocket. Most effective against blocks.",
+        "translation": "Feuert ein Explosionsprojektil ab, oder einfacher ausgedrückt - ne ordentliche Rakete! Sehr effektiv gegen Blöcke."
+      },
+      "es": {
+        "original": "Fires an explosive projectile, or as the kids say, launches a rocket. Most effective against blocks.",
+        "translation": "Lanza un proyectil explosivo. Más útil contra bloques que contra enemigos."
+      },
+      "fr": {
+        "original": "Fires an explosive projectile, or as the kids say, launches a rocket. Most effective against blocks.",
+        "translation": "Lance un projectile explosif, aussi appelé roquette par les spécialistes. Il est plus efficace contre les blocs."
+      },
+      "pt": {
+        "original": "Fires an explosive projectile, or as the kids say, launches a rocket. Most effective against blocks.",
+        "translation": "Dispara um projétil explosivo ou, como diz a garotada, lança um foguete. Mais eficaz contra blocos."
+      },
+      "ru": {
+        "original": "Fires an explosive projectile, or as the kids say, launches a rocket. Most effective against blocks.",
+        "translation": "Стреляет разрывным снарядом или, как говорят дети, ракетой. Наиболее эффективное оружие для уничтожения блоков."
+      }
+    },
+    "text": "Fires an explosive projectile, or as the kids say, launches a rocket. Most effective against blocks."
+  },
+  "drop_time": 0.2,
+  "equip_effects": [],
+  "icon": "weaponicon_seargent_W2",
+  "killscore_icon": "icon_killscore_rocketlauncher",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Rocket Launcher",
+        "translation": "Raketenwerfer"
+      },
+      "es": {
+        "original": "Rocket Launcher",
+        "translation": "Lanzacohetes"
+      },
+      "fr": {
+        "original": "Rocket Launcher",
+        "translation": "Lance-roquettes"
+      },
+      "pt": {
+        "original": "Rocket Launcher",
+        "translation": "Lança-foguetes"
+      },
+      "ru": {
+        "original": "Rocket Launcher",
+        "translation": "Ракетница"
+      }
+    },
+    "text": "Rocket Launcher"
+  },
+  "pickup_time": 0.8,
+  "prefab": "rocket_launcher",
+  "primary_fire_icon": "sargestone_icon_W2_rocketlauncher",
+  "reload": {
+    "reload_time": 2,
+    "type": "full_clip"
+  },
+  "render_fov": 30,
+  "reticles": [
+    {
+      "application": "opponent_only",
+      "preview_damage_range": 70,
+      "preview_max_range": 70,
+      "show_in_ads": false,
+      "type": "broken_circle"
+    }
+  ],
+  "scope": "public",
+  "tools": [
+    {
+      "ammo": {
+        "ammo_index": 0,
+        "auto_reload_after_last_shot": true,
+        "auto_reload_on_empty_gun_fire": true,
+        "auto_reload_on_empty_gun_switch": true,
+        "low_ammo_bullets_count": 0,
+        "rate": 1,
+        "reload_message_bullets_count": 0
+      },
+      "auto_fire": false,
+      "auto_switch": true,
+      "bullet": {
+        "min_speed": 35,
+        "projectile_key": "projectile_sarge_rpg_rocket",
+        "type": "projectile"
+      },
+      "hit_effect": {
+        "break_on_effect_fail": false,
+        "constant": [],
+        "instant": [
+          {
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 40,
+              "world_damage": 30
+            },
+            "impact": "impact_explosion_rocket",
+            "radius": 3,
+            "type": "splash_damage",
+            "unit_const_effects": [],
+            "unit_inst_effects": []
+          },
+          {
+            "affect_caster": true,
+            "effect_range": 3,
+            "force": 7,
+            "linear_falloff": true,
+            "midair_force": 7,
+            "type": "knockback"
+          },
+          {
+            "crit_modifier": 1,
+            "damage": {
+              "ignore_defences": false,
+              "ignore_invincibility": false,
+              "melee": false,
+              "mining": false,
+              "objective_damage": 0,
+              "player_damage": 0,
+              "world_damage": 15
+            },
+            "type": "damage"
+          }
+        ],
+        "type": "bunch"
+      },
+      "hit_on_out_of_range": true,
+      "range": 70,
+      "recoil": {
+        "angle": 0,
+        "angle_variance": 20,
+        "clearance": 0,
+        "first_modifier": 1,
+        "horizontal_tolerance": 20,
+        "magnitude": 15,
+        "magnitude_variance": 3,
+        "persistent_recovery": true,
+        "recovery": 35,
+        "vertical_tolerance": 20
+      },
+      "timing": {
+        "attack_time": 0.75
+      },
+      "type": "shot"
+    },
+    {
+      "auto_switch": true,
+      "camera_fov": 25,
+      "cone_of_fire": {
+        "angle": 0.5,
+        "crouch_mod": -0.5,
+        "jump_mod": 15,
+        "max_bloom": 10,
+        "move_mod": 2,
+        "reset_delay": 0.2,
+        "reset_speed": 3
+      },
+      "move_speed_mod": 0.5,
+      "scope": false,
+      "type": "aiming"
+    }
+  ]
+}

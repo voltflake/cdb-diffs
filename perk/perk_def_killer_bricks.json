@@ -1,0 +1,93 @@
+{
+  "_id": "perk_def_killer_bricks",
+  "category": "perk",
+  "description": {
+    "data": {
+      "de": {
+        "original": "Gain 70% extra Bricks for killing a Hero and Your kills earn team mates 70 extra Bricks/ Build times are 10% longer",
+        "translation": "+70 % Ziegel für Heldenkills. Deine Kills geben Teammitgliedern +70 Ziegel. Bauzeit +10 %."
+      },
+      "es": {
+        "original": "Gain 70% extra Bricks for killing a Hero and Your kills earn team mates 70 extra Bricks/ Build times are 10% longer",
+        "translation": "+70 % ladrillos al eliminar héroes. Tus bajas otorgan +70 ladrillos al equipo. Tiempo de construcción +10 %."
+      },
+      "fr": {
+        "original": "Gain 70% extra Bricks for killing a Hero and Your kills earn team mates 70 extra Bricks/ Build times are 10% longer",
+        "translation": "+70 % de briques pour les héros éliminés. Vos éliminations donnent +70 briques aux alliés. Temps de construction +10 %."
+      },
+      "pt": {
+        "original": "Gain 70% extra Bricks for killing a Hero and Your kills earn team mates 70 extra Bricks/ Build times are 10% longer",
+        "translation": "+70 % de tijolos ao eliminar heróis. Suas eliminações concedem +70 tijolos à equipe. Tempo de construção +10 %."
+      },
+      "ru": {
+        "original": "Gain 70% extra Bricks for killing a Hero and Your kills earn team mates 70 extra Bricks/ Build times are 10% longer",
+        "translation": "+70 % кирпичей за убийство героя. Ваши убийства дают союзникам +70 кирпичей. Время строительства +10 %."
+      }
+    },
+    "text": "Gain 70% extra Bricks for killing a Hero and Your kills earn teammates 70 extra Bricks/ Build times are 10% longer"
+  },
+  "description_2": {
+    "data": {
+      "de": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "es": {
+        "original": "[Draft]",
+        "translation": "[DRAFT]"
+      },
+      "fr": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "pt": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      },
+      "ru": {
+        "original": "[Draft]",
+        "translation": "[Draft]"
+      }
+    },
+    "text": "[Draft]"
+  },
+  "icon": "shop_perk_def_killer_bricks",
+  "label": "killer_bricks",
+  "level": 1,
+  "name": {
+    "data": {
+      "de": {
+        "original": "Killer Bricks",
+        "translation": "Killerbausteine"
+      },
+      "es": {
+        "original": "Killer Bricks",
+        "translation": "Cubos mortales"
+      },
+      "fr": {
+        "original": "Killer Bricks",
+        "translation": "Briques en série"
+      },
+      "pt": {
+        "original": "Killer Bricks",
+        "translation": "Tijolos Assassinos"
+      },
+      "ru": {
+        "original": "Killer Bricks",
+        "translation": "Кирпичный убийца"
+      }
+    },
+    "text": "Killer Bricks"
+  },
+  "perk_mods": [
+    {
+      "constant": [
+        "effect_perk_killer_bricks_kill",
+        "effect_perk_killer_bricks"
+      ],
+      "type": "effect"
+    }
+  ],
+  "scope": "public",
+  "slot_type": "defensive"
+}

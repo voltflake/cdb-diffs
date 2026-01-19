@@ -1,0 +1,80 @@
+{
+  "_id": "challenge_multimatch_spend_30000_duplicate",
+  "category": "challenge",
+  "challenge_type": "multi_match",
+  "counters": [
+    {
+      "score": "blocks_built_resource",
+      "type": "score"
+    },
+    {
+      "score": "devices_built_resource",
+      "type": "score"
+    },
+    {
+      "score": "hero_blocks_built_resource",
+      "type": "score"
+    }
+  ],
+  "description": {
+    "data": {
+      "de": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Verwende in egal wie vielen Matchen 12.000 Bausteine auf beliebige Blöcke."
+      },
+      "es": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Gasta 12.000 cubos en cualquier tipo de bloques en una o más partidas"
+      },
+      "fr": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Dépenser 12 000 briques tous blocs confondus (pas de limite de parties)."
+      },
+      "pt": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Gastar 12.000 tijolos em qualquer tipo de bloco num número qualquer de partidas"
+      },
+      "ru": {
+        "original": "Spend 12,000 Bricks on any types of Block over any number of matches",
+        "translation": "Потрать 12000 кирпичей на блоки любого типа за любое число матчей"
+      }
+    },
+    "text": "Spend 12,000 Bricks on any types of Block over any number of matches"
+  },
+  "friend_challenge_allowed": false,
+  "label": "spend",
+  "name": {
+    "data": {
+      "de": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Big Spender - Multimatch"
+      },
+      "es": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Derroche de recursos"
+      },
+      "fr": {
+        "original": "Big Spender - Multimatch",
+        "translation": "La folie des grandeurs (multi)"
+      },
+      "pt": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Gastador - Várias Partidas"
+      },
+      "ru": {
+        "original": "Big Spender - Multimatch",
+        "translation": "Сладкая жизнь (несколько боев)"
+      }
+    },
+    "text": "Big Spender - Multimatch"
+  },
+  "random_weight": 100,
+  "reward": {
+    "virtual": 1000
+  },
+  "rubble_rewards": {
+    "rubble_block_foam": 200
+  },
+  "scope": "public",
+  "total_value_required": 12000
+}
